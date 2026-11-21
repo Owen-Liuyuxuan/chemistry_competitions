@@ -7,4 +7,14 @@
 5. 用`python3 scripts/build_catalog.py`重建切片与目录，用`python3 scripts/build_site.py`构建网页，再执行`python3 scripts/verify.py`和`node --check web/app.js`。每次调整坐标需删除对应derived文件后重建，并视觉检查边界。
 6. 原图归档初赛由`scripts/collect_china.py`处理，国决来源由`scripts/collect_finals.py`处理。国外探索脚本存在中间状态，常规补档应用主来源清单，避免从探索脚本重置人工纠错记录。
 
-本版不生成教学与解答，不将论文评析冒充比赛官方评分标准。
+## 逐题盲解与教学拆解
+
+1. 主代理用 `python scripts/teaching_packets.py <批次> blind <卷ID> <首题> <末题>` 导出仅含题面的材料。解题代理只查阅 `output/teaching/<批次>/blind/` 下的题面材料，并将推导写入该目录的 `submission.json`。按小问记录遇到的切片缺失、假设和未解之处。
+2. 主代理检查题号、图文完整性与推导后，用 `python scripts/teaching.py blind <批次> <代理>` 冻结原始推导。只有冻结同一批题号后，`teaching_packets.py` 才允许生成 `review` 阶段的参考材料。
+3. 代理在 `review/submission.json` 中逐题核对关键结果和推导路径，写下易错点、课堂讲解要点和核查依据。无配对答案时保留缺口，并独立检验推导。开放设计任务依据任务书约束和验证指标审查。
+4. 主代理抽查化学结论、原件出处和差异分类，再用 `python scripts/teaching.py review <批次> <代理>` 冻结对照记录。构建时校验源切片指纹、题号覆盖及盲解文件哈希，并将记录装入 `dist/data/teaching.json`。
+
+`catalog/teaching/blind/` 与 `catalog/teaching/review/` 保存阶段快照。阶段间的订正记在对照记录中。图像切片调整后，构建会指出关联快照，以便复核受影响的推导。
+
+
+用 `python scripts/teaching_progress.py` 查看各竞赛的已冻结盲解、已冻结对照和按卷待办。在线补充答案登记在 `catalog/teaching/external-references.json`，逐题对照写入对应页码，原卷撤题记录其状态。

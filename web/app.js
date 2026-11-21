@@ -17,6 +17,20 @@
   };
   const kindLabels = {problems:'试题',solutions:'参考答案',combined:'题目与答案',preparatory:'预备题',report:'赛事资料',rules:'赛事规则'};
   let data, resources, competitions;
+  let teaching = {};
+  let teachingAvailable = true;
+  const verdictLabels = {
+    matches: '与参考答案一致',
+    corrected: '对照后订正',
+    alternative: '独立解法与答案等价',
+    source_issue: '参考资料需复核',
+    partial: '部分结论待核实',
+    no_reference: '无配对答案，已独立核查',
+    open_project: '开放任务，已按约束审查',
+    withdrawn: '原卷撤题'
+  };
+  const blindLabels = {solved:'已完成独立推导',partial:'部分小问待解',blocked:'题面或条件待补充'};
+  const teachingState = (id) => teaching[id]?.review ? 'reviewed' : teaching[id]?.blind ? 'blind' : 'queued';
   let view = 'papers', page = 1, currentQuestion = null, readerTab = 'problem', paperFilter = '';
   let filtered = [], visibleQuestions = [];
   const pageSize = 24;
@@ -52,17 +66,20 @@
     const query = $('#search').value.trim().toLocaleLowerCase();
     const terms = query.split(/\s+/).filter(Boolean);
     const competition = $('#competition').value, year = $('#year').value, tag = $('#tag').value, answer = $('#answer').value;
+    const learning = $('#teaching').value;
     const rows = data[view].filter((row) => {
       if (competition && row.competition !== competition) return false;
       if (year && String(row.year) !== year) return false;
       if (view === 'questions' && paperFilter && row.paper_id !== paperFilter) return false;
+      if (view === 'questions' && teachingAvailable && learning && teachingState(row.id) !== learning) return false;
+      const lesson = view === 'questions' ? teaching[row.id] : null;
       if (view !== 'coverage') {
         const tags = view === 'papers' ? getQuestionTags(row) : row.tags || [];
         if (tag && !tags.includes(tag)) return false;
         if (answer === 'paired' && !hasAnswer(row)) return false;
         if (answer === 'missing' && hasAnswer(row)) return false;
       }
-      const searchText = [row.id,row.title,row.year,row.stage,row.competition,competitionName(row.competition),row.text_excerpt,row.notes,...(row.tags || []),...(view === 'papers' ? getQuestionTags(row) : []),statusLabel(row.status)].join(' ').toLocaleLowerCase();
+      const searchText = [row.id,row.title,row.year,row.stage,row.competition,competitionName(row.competition),row.text_excerpt,row.notes,lesson?.title,...(lesson?.review?.pitfalls || []),...(lesson?.review?.teaching || []),...(row.tags || []),...(view === 'papers' ? getQuestionTags(row) : []),statusLabel(row.status)].join(' ').toLocaleLowerCase();
       return terms.every((term) => searchText.includes(term));
     });
     const sort = $('#sort').value;
@@ -78,7 +95,10 @@
   }
 
   function questionCard(question) {
-    return `<article class="question-card"><div class="question-top"><span>${escape(question.competition)} / ${escape(question.year)} / ${escape(question.stage)}</span><span class="question-number">${escape(question.number)}</span></div><h3><button type="button" data-question="${escape(question.id)}">${escape(question.title || `第 ${question.number} 题`)}</button></h3>${question.excerpt_method === 'ocr' ? '<p class="excerpt">题面以原卷图像展示 · OCR 文本用于辅助检索</p>' : question.text_excerpt ? `<p class="excerpt">${escape(question.text_excerpt)}</p>` : ''}<div class="tags">${(question.tags || []).map((tag) => tagHtml(tag,true)).join('')}</div><div class="question-bottom"><span class="answer-status ${question.solution ? 'paired' : ''}">${question.solution ? '● 已关联答案' : question.format === 'open_project' ? '◇ 开放任务，无唯一答案' : '○ 答案待补充'}</span><button type="button" class="read-button" data-question="${escape(question.id)}">阅读原题 ↗</button></div></article>`;
+    const lesson = teaching[question.id];
+    const title = lesson?.title || question.title || `第 ${question.number} 题`;
+    const lessonStatus = lesson?.review ? '教学拆解已整理' : lesson?.blind ? '已有盲解' : '';
+    return `<article class="question-card"><div class="question-top"><span>${escape(question.competition)} / ${escape(question.year)} / ${escape(question.stage)}</span><span class="question-number">${escape(question.number)}</span></div><h3><button type="button" data-question="${escape(question.id)}">${escape(title)}</button></h3>${question.excerpt_method === 'ocr' ? '<p class="excerpt">题面以原卷图像展示 · OCR 文本用于辅助检索</p>' : question.text_excerpt ? `<p class="excerpt">${escape(question.text_excerpt)}</p>` : ''}<div class="tags">${(question.tags || []).map((tag) => tagHtml(tag,true)).join('')}</div>${lessonStatus ? `<p class="question-lesson">${lessonStatus}</p>` : ''}<div class="question-bottom"><span class="answer-status ${question.solution ? 'paired' : ''}">${question.solution ? '● 已关联答案' : question.format === 'open_project' ? '◇ 开放任务，无唯一答案' : '○ 答案待补充'}</span><button type="button" class="read-button" data-question="${escape(question.id)}">阅读原题 ↗</button></div></article>`;
   }
 
   function coverageCard(row) {
@@ -107,21 +127,61 @@
     }
     $('#tag-filter').hidden = view === 'coverage';
     $('#answer-filter').hidden = view === 'coverage';
+    $('#teaching-filter').hidden = view !== 'questions' || !teachingAvailable;
+    $('#teaching-progress').hidden = view !== 'questions';
+    if (view === 'questions' && teachingAvailable) {
+      const lessons = data.questions.map((row) => teachingState(row.id));
+      const reviewed = lessons.filter((state) => state === 'reviewed').length;
+      const blind = lessons.filter((state) => state !== 'queued').length;
+      $('#teaching-progress').textContent = `全库 ${data.questions.length} 道题与任务 · ${blind} 份盲解 · ${reviewed} 份教学拆解`;
+    } else {
+      $('#teaching-progress').textContent = '教学数据暂时无法读取。';
+    }
   }
 
   function resetFilters() {
-    for (const id of ['search','competition','year','tag','answer']) $(`#${id}`).value = '';
+    for (const id of ['search','competition','year','tag','answer','teaching']) $(`#${id}`).value = '';
     $('#sort').value = 'newest';
     paperFilter = ''; page = 1;
     if (location.hash.startsWith('#questions?')) history.replaceState(null,'','#questions');
     render();
   }
 
+  const noteList = (title, items) => items?.length
+    ? `<section class="lesson-notes"><h4>${escape(title)}</h4><ul>${items.map((item) => `<li>${escape(item)}</li>`).join('')}</ul></section>`
+    : '';
+
+  function renderTeaching(question) {
+    const lesson = teaching[question.id];
+    if (!lesson) {
+      const title = teachingAvailable ? '这道题的盲解待整理' : '教学数据暂时无法读取';
+      return `<div class="empty"><h3>${title}</h3></div>`;
+    }
+    const {blind, review} = lesson;
+    const steps = blind.steps.map(({label, body}) =>
+      `<section class="lesson-step"><h4>${escape(label)}</h4><p>${escape(body)}</p></section>`).join('');
+    const analysis = review ? `<section class="lesson-panel">
+      <h3>对照与教学</h3><p class="lesson-status">${escape(verdictLabels[review.verdict])}</p>
+      <p class="lesson-text">${escape(review.comparison)}</p>
+      ${review.reference ? `<p>${sourceLink(review.reference.url, review.reference.label)}</p>` : ''}
+      ${noteList('核查依据', review.checks)}
+      ${noteList('易错点', review.pitfalls)}
+      ${noteList('教学要点', review.teaching)}
+    </section>` : '<p class="lesson-status">参考资料对照与教学拆解待整理。</p>';
+    return `<div class="teaching-reader">
+      <p class="lesson-meta">AI 辅助解析 · 化学结构与题面条件请对照原卷</p>
+      <details class="lesson-panel" open><summary>独立盲解</summary>
+        <p class="lesson-status">${escape(blindLabels[blind.status])}</p>
+        ${steps}${noteList('盲解时的疑问', blind.uncertainties)}
+      </details>${analysis}
+    </div>`;
+  }
+
   function renderReader() {
     const question = currentQuestion;
     if (!question) return;
     $('#reader-meta').textContent = `${competitionName(question.competition)} · ${question.year} · ${question.stage} · 第 ${question.number} 题`;
-    $('#reader-title').textContent = question.title || `第 ${question.number} 题`;
+    $('#reader-title').textContent = teaching[question.id]?.title || question.title || `第 ${question.number} 题`;
     $('#reader-tags').innerHTML = (question.tags || []).map((tag) => tagHtml(tag)).join('');
     $('#reader-status').textContent = `切分状态：${statusLabel(question.review_status)}${question.notes ? ' · '+question.notes : ''}`;
     for (const button of document.querySelectorAll('[data-reader-tab]')) {
@@ -130,7 +190,9 @@
     }
     const block = question[readerTab], resource = resources.get(block?.resource_id);
     const segments = block?.segments || [];
-    if (!block) {
+    if (readerTab === 'teaching') {
+      $('#reader-body').innerHTML = renderTeaching(question);
+    } else if (!block) {
       $('#reader-body').innerHTML = '<div class="empty"><h3>尚未关联参考答案</h3><p>可先查阅本卷原件与来源记录，后续补充的答案将在此处关联。</p></div>';
     } else {
       let header = `<div class="reader-info"><span>来源：${escape(resource?.authority || '见原始来源')}</span>${resource?.local_path ? `<a href="${safeUrl(resource.local_path)}#page=${Number(segments[0]?.page) || 1}" target="_blank" rel="noopener">打开整卷 ↗</a>` : ''}${sourceLink(resource?.landing_url || resource?.source_url)}<span>${escape(kindLabels[resource?.kind] || '')}</span></div>`;
@@ -191,9 +253,14 @@
 
   async function init() {
     try {
+      const teachingRequest = fetch('data/teaching.json').then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      }).catch(() => { teachingAvailable = false; return {}; });
       const response = await fetch('data/catalog.json');
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       data = await response.json();
+      teaching = await teachingRequest;
       for (const key of ['resources','papers','questions','coverage','competitions']) if (!Array.isArray(data[key])) data[key] = [];
       resources = new Map(data.resources.map((row) => [row.id,row]));
       competitions = new Map(data.competitions.map((row) => [row.id,row]));
@@ -202,7 +269,7 @@
       $('#filters').addEventListener('submit',(event) => event.preventDefault());
       let timer;
       $('#search').addEventListener('input',() => { clearTimeout(timer);timer=setTimeout(() => { page=1;render(); },150); });
-      for (const id of ['competition','year','tag','answer','sort']) $(`#${id}`).addEventListener('change',() => { page=1;render(); });
+      for (const id of ['competition','year','tag','answer','teaching','sort']) $(`#${id}`).addEventListener('change',() => { page=1;render(); });
       $('#reset').addEventListener('click',resetFilters);
       document.addEventListener('click',(event) => {
         const button = event.target.closest('[data-question],[data-paper],[data-tag],[data-page],[data-reset]');

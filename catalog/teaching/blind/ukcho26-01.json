@@ -1,0 +1,205 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-21T08:15:21+00:00",
+  "packet_sha256": "eff79ef3a922c27af9a0bdba74b815ed25864c1fd1e796a3f299550525f7ab81",
+  "sources": {
+    "ukcho-2026-round-1-q1": [
+      [
+        "derived/ukcho-2026-round-1-problems/q01-problem-01.webp",
+        "f48aceb6c59301b4e9a753ade25d0ca9cda16c2eaac6a2df891739b3ff93e838",
+        2
+      ]
+    ],
+    "ukcho-2026-round-1-q2": [
+      [
+        "derived/ukcho-2026-round-1-problems/q02-problem-01.webp",
+        "d997d8ae63d345448fcf1e9dee0f8d37359ef91d33e4a6d85a2c99584ecbd900",
+        3
+      ],
+      [
+        "derived/ukcho-2026-round-1-problems/q02-problem-02.webp",
+        "b21f8e6eb20e24bb73b1997e54ddcdbab0f829b5e51f94b0e0e59ef17c28a904",
+        4
+      ],
+      [
+        "derived/ukcho-2026-round-1-problems/q02-problem-03.webp",
+        "c2c38eec8443a48f4855c8e7cde6f46a776e8dfccc257a9446927285e756a0e7",
+        5
+      ]
+    ],
+    "ukcho-2026-round-1-q3": [
+      [
+        "derived/ukcho-2026-round-1-problems/q03-problem-01.webp",
+        "a78f60b96ed099bc2a1aece949db6ba6132857331e2bce6a3568179f584c4c82",
+        6
+      ],
+      [
+        "derived/ukcho-2026-round-1-problems/q03-problem-02.webp",
+        "7a8677b2650b29395b2dc60ecc803e8c35742cd917c494ccae6359cb68fe733d",
+        7
+      ],
+      [
+        "derived/ukcho-2026-round-1-problems/q03-problem-03.webp",
+        "87326fcc2811e8afd4531bf418baaebd265757620ae91b6c7fe6c94855a52012",
+        8
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2026-round-1-q1": {
+      "title": "泳池中的含氯物种与亨利定律",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 氯的氧化数",
+          "body": "Cl₂ 是单质，Cl 的氧化数为 0。HOCl 中 H 为 +1、O 为 −2，故 Cl 为 +1。HCl 中 H 为 +1，故 Cl 为 −1。"
+        },
+        {
+          "label": "(b) 碳酸钠与次氯酸",
+          "body": "碳酸根接受质子，HOCl 转化为 OCl⁻。进行完全中和可写为 Na₂CO₃ + 2HOCl → 2NaOCl + H₂O + CO₂；若只写第一步质子转移，则为 Na₂CO₃ + HOCl → NaHCO₃ + NaOCl。"
+        },
+        {
+          "label": "(c)(i) 次氯酸根歧化",
+          "body": "一个 Cl 从 +1 升到 +5，另外两个 Cl 各从 +1 降到 −1，得电子与失电子均为 4。离子方程式为 3OCl⁻ → ClO₃⁻ + 2Cl⁻。"
+        },
+        {
+          "label": "(c)(ii) 氯酸根的形状",
+          "body": "中心 Cl 周围有三个 Cl–O 成键电子域和一对孤电子，VSEPR 类型为 AX₃E，离子为三角锥形。"
+        },
+        {
+          "label": "(d) 尿素水解",
+          "body": "(NH₂)₂CO + H₂O → 2NH₃ + CO₂。"
+        },
+        {
+          "label": "(e) 一氯胺的点叉式",
+          "body": "以 • 表示 N 的价电子，× 表示 H 的价电子，○ 表示 Cl 的价电子。\n                 ••\nH (×•) N (•○) Cl (○○)(○○)(○○)\n                 (•×)\n                   H\nN 为中心，与两个 H 和一个 Cl 各共享一对电子。N 上有一对孤电子，Cl 上有三对孤电子。"
+        },
+        {
+          "label": "(f) 气相平衡分压",
+          "body": "由题给常数的单位可知 c = kₕp。p = c/kₕ = (5.0 × 10⁻⁴)/435 atm = 1.15 × 10⁻⁶ atm，按两位有效数字为 1.1 × 10⁻⁶ atm。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2026-round-1-q2": {
+      "title": "异腈结构与 Passerini 反应",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 异腈共振式",
+          "body": "将一对 N≡C 的 π 电子移到 N 上，得到 R–N(:)=C(:)。N 和末端 C 各有一对孤电子，形式电荷均为 0。"
+        },
+        {
+          "label": "(b)(i) 化合物 B",
+          "body": "B 为 CH₂=CH–CH₂–C≡N。氰根通过碳端与原来连 Br 的烯丙位碳成键。"
+        },
+        {
+          "label": "(b)(ii) 沉淀",
+          "body": "溴化银 AgBr。Ag⁺ 与离去的 Br⁻ 形成乳黄色沉淀。"
+        },
+        {
+          "label": "(c) 嗅觉阈值的分子数",
+          "body": "50 m³ = 5.0 × 10⁴ dm³。n = cV = 4.0 × 10⁻³ mol，所以分子数为 nNₐ = 2.4 × 10²¹。"
+        },
+        {
+          "label": "(d)(i) 化合物 C",
+          "body": "C 为 H–C(=O)–NH–R，即 N-取代甲酰胺。水解切开酰基的 C–N 键，得到 RNH₂ 和一碳羧酸。"
+        },
+        {
+          "label": "(d)(ii) 化合物 D",
+          "body": "D 为 H–C(=O)–OH，即甲酸。它不含 R，碳质量分数为 12.01/46.03 ≈ 26.1%。"
+        },
+        {
+          "label": "(e) 分子式方程式",
+          "body": "C₃H₇N + CHCl₃ + 3NaOH → C₄H₅N + 3NaCl + 3H₂O。异腈 A 保留烯丙基，并增加一个异腈碳。"
+        },
+        {
+          "label": "(f) Zaytsev 试验阳性",
+          "body": "从左起圈第 3、4 个，即丁-2-胺和 3-甲氧基苯胺。它们分别是脂肪族和芳香族伯胺，且都有游离的 –NH₂。"
+        },
+        {
+          "label": "(g) 逆推 E 的三种反应物",
+          "body": "乙酸 CH₃C(=O)OH 提供乙酰氧基。环丙基异腈 c-C₃H₅–N⁺≡C⁻ 提供左端的环丙基酰胺。将 E 中连接乙酰氧基的碳改为 –CHO 并去掉左侧酰胺，即得醛 OHC–CH(CH₂CH₂CH₃)–NH–C(=O)–B，其中 B 是题图右侧 N 上带 R 的原稠合双环，通过邻 N 的 CH 连到酰胺羰基。完整醛的线式为 O=CC(CCC)NC(=O)C1N([*])CC2CCCC12，[*] 表示 R。"
+        },
+        {
+          "label": "(h) Isobel 的组合数",
+          "body": "异腈 2 种（苯基、正丙基），羧酸 3 种，酮 3 种。两种异腈分别写成 NC 和 CN 是因为连接方向不同，图中有机基团都连在 N 上。共 2 × 3 × 3 = 18 种。"
+        },
+        {
+          "label": "(i) 可能的立体中心",
+          "body": "在 R¹C(=O)O–C*(R³)(R⁴)–C(=O)NHR² 中标记 C*，即原醛或酮的羰基碳。它成为四面体碳，其中 R³ 和 R⁴ 不同时可为立体中心。"
+        },
+        {
+          "label": "(j) Cynthia 的组合数",
+          "body": "两种异腈和三种羧酸各任选一。环戊酮在羰基碳两边有等价的环路径，每组出 1 个产物。丙醛、苯甲醛和丁-2-酮各生成一对对映体。共 2 × 3 × (1 + 2 + 2 + 2) = 42 种。"
+        },
+        {
+          "label": "(k) Galvin 的组合数",
+          "body": "三个多异腈分子依次给出 2、1、2 个不等价反应位点。芳环上两个异腈与甲基的相对位置不同，链状二异腈的两端等价，第三个分子的三个中心碳直连异腈等价，另一个异腈隔着 CH₂。三种酸的羧基分别提供 1、3、1 个不等价位点。中间的酸是苯-1,2,4-三甲酸，右边对苯二甲酸的两个羧基等价。两种酮都是对称的，因此总数为 (2 + 1 + 2) × (1 + 3 + 1) × 2 = 50。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2026-round-1-q3": {
+      "title": "指甲花醌的互变异构与平衡",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 用平衡百分比求 K₁",
+          "body": "K₁ = [B]/[A] = 0.003/99.997 ≈ 3 × 10⁻⁵。两项的百分号相消。"
+        },
+        {
+          "label": "(b) 用 K₂ 求各组分百分比",
+          "body": "设 C 的平衡摩尔分数为 x，则 D 的摩尔分数为 0.23x，归一化得 x(1 + 0.23) = 1。C 占 81.3%，D 占 18.7%。"
+        },
+        {
+          "label": "(c) 判断能形成烯醇的羰基化合物",
+          "body": "圈上排第 1、3、4 个和下排第 4 个，即环己酮、(CH₃)₃C–C(=O)–CH₃、CH₂=CH–CH₂–CHO、CH₂=CH–C(=O)–CH₃。它们各有至少一个与羰基碳直接相邻且带 H 的碳。"
+        },
+        {
+          "label": "(d)(i) 两种烯醇",
+          "body": "题图中右上角 CH₂ 是可迁移氢的位置。把它的一个 H 转到上方羰基氧，并在 CH 与上方羰基碳之间形成双键，得到 OC1=CC(=O)C(=O)c2ccccc21。若转到右下方羰基氧并形成相应双键，则得 O=C1C=C(O)C(=O)c2ccccc21。两种写法均保留图示环并合位置。"
+        },
+        {
+          "label": "(d)(ii) 分子内氢键",
+          "body": "在右下方产生 OH 的第二种烯醇中，从该 O–H 的 H 向正下方相邻羰基的 O 画虚线，表示 O–H···O=C。"
+        },
+        {
+          "label": "(e) 橙色变棕色的反应",
+          "body": "选 oxidation（氧化）。图中橙色物种的两个酚羟基转成醌式 C=O，伴随净失去两个氢。"
+        },
+        {
+          "label": "(f)(i) 磷化合物的互变异构体",
+          "body": "(CH₃O)₂P(=S)–OH ⇌ (CH₃O)₂P(=O)–SH。将羟基 H 转到 S 上，并将双键从 P=S 换成 P=O。"
+        },
+        {
+          "label": "(f)(ii) 硝基甲烷的互变异构体",
+          "body": "CH₃–N⁺(=O)–O⁻ ⇌ CH₂=N⁺(–OH)–O⁻。一个甲基 H 移到原双键氧上，同时形成 C=N。"
+        },
+        {
+          "label": "(g)(i) 乙酰胺的其他互变异构体",
+          "body": "CH₃–C(OH)=NH 与 CH₂=C(OH)–NH₂。可分别把氨基 H 或甲基 H 移至羰基 O，双键换到对应的 C–N 或 C–C 键。"
+        },
+        {
+          "label": "(g)(ii) 羟基亚胺的其他互变异构体",
+          "body": "从 HN=CH–CH(OH)–CH₃ 出发，依次可得 H₂N–CH=C(OH)–CH₃、H₂N–CH₂–C(=O)–CH₃、H₂N–CH₂–C(OH)=CH₂。先令 N 接受相邻含羟基碳上的 H，得到第一种烯醇。该烯醇转成酮后，从甲基一端烯醇化得到第三种。"
+        },
+        {
+          "label": "(h) 用平均键焓估算反应焓",
+          "body": "以断键焓总和减成键焓总和。变化的键为 C–C、C=O、C–H 转为 C=C、C–O、O–H。ΔᵣH° ≈ (348 + 743 + 412) − (612 + 360 + 463) = +68 kJ mol⁻¹。"
+        },
+        {
+          "label": "(i) 气相互变异构平衡",
+          "body": "将熵统一为 −0.01148 kJ K⁻¹ mol⁻¹，得 ΔᵣG° = ΔᵣH° − TΔᵣS° = −32.58 − 298(−0.01148) = −29.15896 kJ mol⁻¹。由 ΔᵣG° = −RT ln K 得 Kgas = exp(29158.96/(8.314 × 298)) ≈ 1.29 × 10⁵。"
+        },
+        {
+          "label": "(j) 水相互变异构平衡",
+          "body": "沿循环从水相酮逆向脱溶剂、在气相生成烯醇、再溶剂化烯醇。ΔᵣG°water = −29.15896 + (−109.2) − (−126.0) = −12.35896 kJ mol⁻¹，故 Kwater = exp(12358.96/(8.314 × 298)) ≈ 1.47 × 10²。若用题面指定的备用 Kgas = 3.05 × 10⁶，则对应 Kwater ≈ 3.46 × 10³。"
+        }
+      ],
+      "uncertainties": [
+        "第 8 页给出的 3.05 × 10⁶ 是供 (j) 后续计算使用的题面备用值，与 (i) 热力学参数给出的独立计算值不同。"
+      ]
+    }
+  }
+}

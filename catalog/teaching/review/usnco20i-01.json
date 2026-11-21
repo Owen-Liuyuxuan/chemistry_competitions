@@ -1,0 +1,610 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-21T08:19:29+00:00",
+  "packet_sha256": "2192cec75d43c16957c2be5830c0e54d0a39194be32d976d92743845971ba7c1",
+  "sources": {
+    "usnco-2020-national-i-q1": [
+      [
+        "derived/usnco-2020-national-i-combined/q01-solution-01.webp",
+        "416a438a25152f7b553461ee021280f2c59513bb1025915e223d63e1684a2ef9",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q2": [
+      [
+        "derived/usnco-2020-national-i-combined/q02-solution-01.webp",
+        "d9ba8e97de6656f5def585286bd3aec03f1ca715b6fedd3a59933bdb94d15b27",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q3": [
+      [
+        "derived/usnco-2020-national-i-combined/q03-solution-01.webp",
+        "71343cdbf281dbfa1c4c27abb78ab6801c78d4d0e4ba4d11b3bf8bbedfa95b50",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q4": [
+      [
+        "derived/usnco-2020-national-i-combined/q04-solution-01.webp",
+        "bb99f0c524f5e8a6d64d5826c741b155be40032f808785c5e9979afe1f2ee7c7",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q5": [
+      [
+        "derived/usnco-2020-national-i-combined/q05-solution-01.webp",
+        "a85185d61909814931ea1969cd1a48d02e9ffcfbbeae1d80793949d348f4b280",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q6": [
+      [
+        "derived/usnco-2020-national-i-combined/q06-solution-01.webp",
+        "65e0fb7d52973e84a745fd4e202126298078b7218f75f0896c4dd77ce1b6da9e",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q7": [
+      [
+        "derived/usnco-2020-national-i-combined/q07-solution-01.webp",
+        "518abf3bdaf588e34bbc522a63bc9ba73668efeeba72dc4386048bd633e29223",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q8": [
+      [
+        "derived/usnco-2020-national-i-combined/q08-solution-01.webp",
+        "4584b51dd4739403f3ab5be3761b68d80161c6c5eb4592889fe02ab59e3e79a0",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q9": [
+      [
+        "derived/usnco-2020-national-i-combined/q09-solution-01.webp",
+        "1306228e1638a0254a06740972645338ecc68e630f8e3dbff72ac0253eb7bef2",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q10": [
+      [
+        "derived/usnco-2020-national-i-combined/q10-solution-01.webp",
+        "f9dc5a03e2e3668731f54e0f3ec96b2fa790fa3937336ad5079bf55aeb865428",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q11": [
+      [
+        "derived/usnco-2020-national-i-combined/q11-solution-01.webp",
+        "d7f1ec923ebc409868d0a5d823421c047dbfd4298305f2b9ee068eeff8ca1fef",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q12": [
+      [
+        "derived/usnco-2020-national-i-combined/q12-solution-01.webp",
+        "e6c621af2bf8b7c2173d5562f65bbc6ba40bd7fda33c4e78273a1d8cde2a80e1",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q13": [
+      [
+        "derived/usnco-2020-national-i-combined/q13-solution-01.webp",
+        "c006c5097587235cad41dcd9e300c48dbf278f1bb633e109921dce6111479972",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q14": [
+      [
+        "derived/usnco-2020-national-i-combined/q14-solution-01.webp",
+        "ee232886932de24b16385776393c8bb8e10e69f1766de399be253f0dfcff0f06",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q15": [
+      [
+        "derived/usnco-2020-national-i-combined/q15-solution-01.webp",
+        "518c3f6a4be22b03b39a95c3d4eb0b76dd2495e085b536ea1c1270521705f70b",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q16": [
+      [
+        "derived/usnco-2020-national-i-combined/q16-solution-01.webp",
+        "0360f85c608526424b7d85f659c146284a8511d80d913dae6fa2ae41a68f079e",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q17": [
+      [
+        "derived/usnco-2020-national-i-combined/q17-solution-01.webp",
+        "043c421e7c07991b533eb5dcad87c83e5bd0522c64a3d30ee91e96c84fd4bae0",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q18": [
+      [
+        "derived/usnco-2020-national-i-combined/q18-solution-01.webp",
+        "dc1f83806f7b6b81841e95d31c5614945bb78679a7dbafbdb8bbe7084caf758a",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q19": [
+      [
+        "derived/usnco-2020-national-i-combined/q19-solution-01.webp",
+        "f77b28888779a7a3720d4a227d34e6b6407adbf90b82a892d2224eb361d41903",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q20": [
+      [
+        "derived/usnco-2020-national-i-combined/q20-solution-01.webp",
+        "a5cf796018f12e4e919d1818f688443a2e52ccf16ba1498b2efec538b50c5907",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q21": [
+      [
+        "derived/usnco-2020-national-i-combined/q21-solution-01.webp",
+        "802e18488ddd1e347bcb0099b6e952bd0765196b1dcecfb0abf8c3592b19c8c2",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q22": [
+      [
+        "derived/usnco-2020-national-i-combined/q22-solution-01.webp",
+        "5563752235c1b9a6702aba21f0fd36478f43410edac84d17302986f74751ec84",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q23": [
+      [
+        "derived/usnco-2020-national-i-combined/q23-solution-01.webp",
+        "b10144424933a4bc033c6cfd951ca4cb3f614f1b1317a6a7390bc746347768c9",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q24": [
+      [
+        "derived/usnco-2020-national-i-combined/q24-solution-01.webp",
+        "80fe078be107b7c123e6742df9bd103d6699d178d460dac5464aad27ad17512b",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q25": [
+      [
+        "derived/usnco-2020-national-i-combined/q25-solution-01.webp",
+        "576f9ee678919316c0193c167f74abf9a6aefb1218d3c4ee71f445fe165632d0",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q26": [
+      [
+        "derived/usnco-2020-national-i-combined/q26-solution-01.webp",
+        "6c56eae7436f42a55e6747f347be3c1d4de95b9f6c9b3100460ee0234b91e344",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q27": [
+      [
+        "derived/usnco-2020-national-i-combined/q27-solution-01.webp",
+        "0a6417f140800090eb3048a13ed93b909d2b132d8377e6bb0ee3b61757c4d9cd",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q28": [
+      [
+        "derived/usnco-2020-national-i-combined/q28-solution-01.webp",
+        "838e8a1cac052e49d7b3d7c2d30ddaad75f022bf3e1a56b0420e140e38cde095",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q29": [
+      [
+        "derived/usnco-2020-national-i-combined/q29-solution-01.webp",
+        "68264f2cebe31401057bf892993e1278ea657e1d60f9bbbca044f930cae27a1d",
+        11
+      ]
+    ],
+    "usnco-2020-national-i-q30": [
+      [
+        "derived/usnco-2020-national-i-combined/q30-solution-01.webp",
+        "0438d97a2000c2e17abb7540baa0fc35dba69bd424476657ec1c0e08a8072bb8",
+        11
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2020-national-i-q1": {
+      "verdict": "matches",
+      "comparison": "第 1 题官方答案第 11 页为 A，与盲解一致。盲解按 HCl 与 Fe₂S₃ 的 6∶1 计量比得 0.25 mol。",
+      "checks": [
+        "配平式两侧分别有 2 个 Fe、3 个 S、6 个 Cl 和 6 个 H。"
+      ],
+      "pitfalls": [
+        "把 FeCl₃ 的下标 3 当成每摩尔 Fe₂S₃ 所需的 HCl 数，会漏掉一个式量单位中的两个 Fe。"
+      ],
+      "teaching": [
+        "先由 Fe³⁺ 和 S²⁻ 的电荷写出 Fe₂S₃，再用平衡后的系数作物质的量换算。"
+      ]
+    },
+    "usnco-2020-national-i-q2": {
+      "verdict": "matches",
+      "comparison": "第 2 题官方答案第 11 页为 D，与盲解一致。盲解判定 O₂ 为限量试剂，得到剩余 CH₄ 约 6.25 g。",
+      "checks": [
+        "以题目选项使用的近似摩尔质量计算，15.0 g O₂ 可消耗 15.0 × 16/(32 × 2) = 3.75 g CH₄。"
+      ],
+      "pitfalls": [
+        "把 10.0 g 与 15.0 g 直接按系数比较会混淆质量和物质的量。"
+      ],
+      "teaching": [
+        "把各反应物的可用摩尔数分别除以其计量系数，用较小的结果限定反应进度，再求过量物的剩余量。"
+      ]
+    },
+    "usnco-2020-national-i-q3": {
+      "verdict": "matches",
+      "comparison": "第 3 题官方答案第 11 页为 B，与盲解一致。盲解比较每克样品含有的原子摩尔数，乙烷最高。",
+      "checks": [
+        "C₂H₆ 有 8 个原子，8/30.0 ≈ 0.267 mol 原子每克，高于 C₆H₆ 的 12/78.0 ≈ 0.154 mol 每克。"
+      ],
+      "pitfalls": [
+        "按每个分子所含原子数排序会误选苯，忽略苯在相同质量下的分子数较少。"
+      ],
+      "teaching": [
+        "先求单位质量的分子或原子物质的量，再乘每个粒子的原子数。题目若改为等物质的量，比较标准随之变化。"
+      ]
+    },
+    "usnco-2020-national-i-q4": {
+      "verdict": "matches",
+      "comparison": "第 4 题官方答案第 11 页为 B，与盲解一致。盲解从总硝酸根扣除硝酸镁的贡献，得原酸浓度 0.650 M。",
+      "checks": [
+        "总 NO₃⁻ 为 0.250 mol，镁盐贡献 2 × 0.3000 × 0.200 = 0.120 mol，酸提供其余 0.130 mol。"
+      ],
+      "pitfalls": [
+        "把 0.200 M Mg(NO₃)₂ 直接当作其溶液的 [NO₃⁻]，会漏掉式量单位中的第二个硝酸根。"
+      ],
+      "teaching": [
+        "列出每种溶液分别提供的离子摩尔数，用混合体积计算终态总量，用原液体积还原所求浓度。"
+      ]
+    },
+    "usnco-2020-national-i-q5": {
+      "verdict": "matches",
+      "comparison": "第 5 题官方答案第 11 页为 A，与盲解一致。按计量近似，盲解所列 0.05 mol NaOH 与 0.15 mol 天然碱满足两项浓度要求。",
+      "checks": [
+        "在 1.00 L 中，钠的物质的量为 0.05 + 3 × 0.15 = 0.50 mol，扣除被 OH⁻ 消耗的量后，HCO₃⁻ 为 0.15 − 0.05 = 0.10 mol。"
+      ],
+      "pitfalls": [
+        "选项 B 看似直接带入 0.10 mol HCO₃⁻，却漏算 OH⁻ 与 HCO₃⁻ 反应。"
+      ],
+      "teaching": [
+        "先列 Na⁺ 守恒，再做 HCO₃⁻ 的酸碱计量。若题目改问精确的平衡物种浓度，再引入碳酸盐的酸碱平衡。"
+      ]
+    },
+    "usnco-2020-national-i-q6": {
+      "verdict": "matches",
+      "comparison": "第 6 题官方答案第 11 页为 B，与盲解一致。盲解判定 NaCl 溶液增浓后密度上升，只有凝固点下降。",
+      "checks": [
+        "1.0 M 到 2.0 M 的区间内 NaCl 水溶液密度增加，单位溶剂中溶解粒子增多使凝固点降低。"
+      ],
+      "pitfalls": [
+        "凝固点降低量 ΔT_f 会变大，实际凝固点 T_f 却变小，混看二者容易判断错方向。"
+      ],
+      "teaching": [
+        "把状态性质与变化量分开写，T_f = T_f⁰ − ΔT_f，再判断密度和凝固点各自的趋势。"
+      ]
+    },
+    "usnco-2020-national-i-q7": {
+      "verdict": "matches",
+      "comparison": "第 7 题官方答案第 11 页为 D，与盲解一致。盲解认出 Ba²⁺ 所对应的黄绿色焰色。",
+      "checks": [
+        "给出的四种离子中，典型颜色依次为钾的淡紫、钙的砖红、锶的鲜红和钡的黄绿。"
+      ],
+      "pitfalls": [
+        "钙、锶、钡同族，但可见发射颜色不同，按元素族机械类推会误选。"
+      ],
+      "teaching": [
+        "用颜色组配对记忆，先区分红色系和黄绿色，再用不同发射成分解释焰色鉴别。"
+      ]
+    },
+    "usnco-2020-national-i-q8": {
+      "verdict": "matches",
+      "comparison": "第 8 题官方答案第 11 页为 C，与盲解一致。盲解在三档中选择蓝色配合物吸收较强的 635 nm。",
+      "checks": [
+        "溶液观察为蓝色意味着蓝光透过较多，红光一档更接近强吸收区。固定光程时，吸光系数 ε 越大，吸光度对浓度越敏感。"
+      ],
+      "pitfalls": [
+        "选 470 nm 是把看到的透射颜色当成主要吸收颜色，吸光度对浓度的响应会较弱。"
+      ],
+      "teaching": [
+        "先由透射颜色推吸收波段，再用 A = εℓc 比较候选波长。若给吸收谱，直接在仪器档位中比较吸光系数。"
+      ]
+    },
+    "usnco-2020-national-i-q9": {
+      "verdict": "matches",
+      "comparison": "第 9 题官方答案第 11 页为 C，与盲解一致。盲解判定室内向冷溶液传热，使吸热焓变的测定值偏小。",
+      "checks": [
+        "无盖时，从室内补入的热量抵消部分温降，|ΔT| 减小，使以 −mcΔT 计算的正反应热偏小。"
+      ],
+      "pitfalls": [
+        "沿用放热反应时热向室内逸出的方向，会把吸热场景中的热流判反。"
+      ],
+      "teaching": [
+        "先画反应、溶液和环境三者的热流，再从实测温降推导计算值的偏差。"
+      ]
+    },
+    "usnco-2020-national-i-q10": {
+      "verdict": "matches",
+      "comparison": "第 10 题官方答案第 11 页为 A，与盲解一致。盲解将题设的毒性与爆炸危险同时对应到叠氮化钠。",
+      "checks": [
+        "叠氮根是挥发性叠氮酸 HN₃ 的共轭碱。题目给出的两项危险均与叠氮酸相关。"
+      ],
+      "pitfalls": [
+        "只依据毒性作答容易误选亚硫酸盐，二氧化硫符合毒性这一项。"
+      ],
+      "teaching": [
+        "把毒性和爆炸危险作为两个判断条件，逐一核对选项所涉及的物质。"
+      ]
+    },
+    "usnco-2020-national-i-q11": {
+      "verdict": "matches",
+      "comparison": "第 11 题官方答案第 11 页为 A，与盲解一致。盲解确认乙醇还原酸化重铬酸盐时有颜色变化，题设反应无气体生成。",
+      "checks": [
+        "橙色重铬酸根中的 Cr(VI) 接受电子变为绿色 Cr³⁺，乙醇的氧化产物可为乙醛或乙酸。"
+      ],
+      "pitfalls": [
+        "把氧化反应等同于燃烧，会误以为乙醇的碳必然成为 CO₂。"
+      ],
+      "teaching": [
+        "先追踪无机氧化剂的氧化态和颜色，再写出有机物对应的氧化产物来判断气体现象。"
+      ]
+    },
+    "usnco-2020-national-i-q12": {
+      "verdict": "matches",
+      "comparison": "第 12 题官方答案第 11 页为 D，与盲解一致。盲解同时判断了是否沉淀以及沉淀的颜色，选含铜的碳酸盐组合。",
+      "checks": [
+        "Cu²⁺ 与碳酸根在水溶液中形成蓝绿色的碱式碳酸铜类沉淀，BaCO₃ 则为白色。"
+      ],
+      "pitfalls": [
+        "选项 B 确实形成沉淀，但只检验溶解性会漏掉题目要求的有色条件。"
+      ],
+      "teaching": [
+        "先按溶解性判断哪些组合会生成固相，再结合铜盐和钡盐的特征判断固相颜色。"
+      ]
+    },
+    "usnco-2020-national-i-q13": {
+      "verdict": "matches",
+      "comparison": "第 13 题官方答案第 11 页为 B，与盲解一致。盲解据 CFCl₃ 的较低正常沸点判断它在 25 °C 时的饱和蒸气压最高。",
+      "checks": [
+        "CFCl₃ 的正常沸点约 24 °C，25 °C 时的饱和蒸气压已超过 1 atm，另外三种的正常沸点均高于 25 °C。"
+      ],
+      "pitfalls": [
+        "仅按摩尔质量排序会误判 CHCl₃，它与 CFCl₃ 的分子极性和分子间吸引也不同。"
+      ],
+      "teaching": [
+        "用正常沸点对应饱和蒸气压为 1 atm 作为比较阈值。在同一温度，位于各自正常沸点哪一侧即可确定本题排序的首位。"
+      ]
+    },
+    "usnco-2020-national-i-q14": {
+      "verdict": "matches",
+      "comparison": "第 14 题官方答案第 11 页为 B，与盲解一致。盲解先验证液体用尽，再用变化后的气相物质的量算出压力下降 25%。",
+      "checks": [
+        "原有蒸气为 2n/3，扩容后若仍保持饱和需 4n/3，大于总量 n。全蒸发后 P₂/P₁ = (n/2V)/[(2n/3)/V] = 0.75。"
+      ],
+      "pitfalls": [
+        "直接套波义耳定律会得到压力减半，因为计算沿用了原气相物质的量。"
+      ],
+      "teaching": [
+        "先在假设存在液相时计算饱和所需蒸气量，超出库存就切换到全气相气体定律。"
+      ]
+    },
+    "usnco-2020-national-i-q15": {
+      "verdict": "matches",
+      "comparison": "第 15 题官方答案第 11 页为 A，与盲解一致。盲解用水可形成较多氢键解释其正常沸点最高。",
+      "checks": [
+        "水同时有两个供体氢和两个受体方向，HF 的供体数受限，NH₃ 的受体方向受限，水因而能形成连通度更高的氢键网络。"
+      ],
+      "pitfalls": [
+        "只比较单条氢键强度会忽略把分子从整个液体网络分离所涉及的多条相互作用。"
+      ],
+      "teaching": [
+        "画出每个分子的供体与受体位置，再估算连接数。若按每摩尔计算独立氢键，一条氢键由两个分子共享。"
+      ]
+    },
+    "usnco-2020-national-i-q16": {
+      "verdict": "matches",
+      "comparison": "第 16 题官方答案第 11 页为 B，与盲解一致。盲解用 STP 下的真实气体偏差选出摩尔体积最小的 NH₃。",
+      "checks": [
+        "同温同压下 Vₘ = ZRT/P。NH₃ 具有较强的分子间吸引，常压下其 Z 在给定气体中最小。"
+      ],
+      "pitfalls": [
+        "把理想气体关系当成精确值会得到四种气体体积相等，错过本题要比较的真实气体偏差。"
+      ],
+      "teaching": [
+        "先以理想气体的 RT/P 为共同参考，再判断给定温、压下吸引与排斥对压缩因子的贡献。"
+      ]
+    },
+    "usnco-2020-national-i-q17": {
+      "verdict": "matches",
+      "comparison": "第 17 题官方答案第 11 页为 C，与盲解一致。盲解按固体结构区分，选熔点最高的共价网络固体 SiO₂。",
+      "checks": [
+        "SiO₂ 的熔化涉及三维 Si–O 键网络的重排。OF₂ 和 ClO₂ 的分子晶体由分子间作用维系，MgF₂ 由离子晶格维系。"
+      ],
+      "pitfalls": [
+        "看到 Mg²⁺ 与 F⁻ 就默认离子固体熔点最高，会漏掉 SiO₂ 的三维成键网络。"
+      ],
+      "teaching": [
+        "先辨认晶体由分子、离子还是连续网络构成，再比较具体物质的熔点。"
+      ]
+    },
+    "usnco-2020-national-i-q18": {
+      "verdict": "matches",
+      "comparison": "第 18 题官方答案第 11 页为 B，与盲解一致。盲解将题图的固态钾识别为体心立方。",
+      "checks": [
+        "常规晶胞的八个顶点各有共享原子，晶胞内部还有一个体心原子，合计 8 × 1/8 + 1 = 2 个原子。"
+      ],
+      "pitfalls": [
+        "把投影中被遮挡的球判断为面心原子，会把体心立方认成面心立方。"
+      ],
+      "teaching": [
+        "从透视图先划出一个完整立方体，再看额外原子位于体心还是面心。也可用每胞 2 与 4 个原子的计数区分两种晶胞。"
+      ]
+    },
+    "usnco-2020-national-i-q19": {
+      "verdict": "matches",
+      "comparison": "第 19 题官方答案第 11 页为 C，与盲解一致。盲解用盖斯定律算得乙炔的标准生成焓 +156.7 kJ mol⁻¹。",
+      "checks": [
+        "由石墨和 H₂ 燃烧得到与乙炔燃烧相同的产物，前一路径焓变 −1072.9 kJ mol⁻¹，减去乙炔燃烧焓 −1229.6 kJ mol⁻¹ 得目标值。"
+      ],
+      "pitfalls": [
+        "直接相加两条燃烧路径会保留产物并让乙炔出现在反应物一侧，符号和净反应均错。"
+      ],
+      "teaching": [
+        "先写目标生成式 2C(石墨) + H₂ → C₂H₂，再按产物抵消的方向组合反应并同步处理焓值。"
+      ]
+    },
+    "usnco-2020-national-i-q20": {
+      "verdict": "matches",
+      "comparison": "第 20 题官方答案第 11 页为 A，与盲解一致。盲解判定 ClF 升华的熵增最大。",
+      "checks": [
+        "在可比较的状态下，S(气) − S(固) 可拆为正的 S(液) − S(固) 与 S(气) − S(液)。选项 D 两侧均为合计 1 mol 的小双原子气体。"
+      ],
+      "pitfalls": [
+        "把选项 D 的两种生成物数为 2 mol 气体会夸大熵增，其计量系数各为 1/2。"
+      ],
+      "teaching": [
+        "先用相态判断同一物质的熵差，再检查有化学反应的选项是否显著改变气相粒子总量或分子自由度。"
+      ]
+    },
+    "usnco-2020-national-i-q21": {
+      "verdict": "matches",
+      "comparison": "第 21 题官方答案第 11 页为 D，与盲解一致。盲解给出正的摩尔溶解焓 +56.8 kJ mol⁻¹。",
+      "checks": [
+        "以题给比热计算，102.0 g 溶液的热量变化为 102.0 × 4.184 × (−1.44) J ≈ −0.615 kJ。溶解吸收对应热量，除以 2.00/184.92 mol 得 +56.8 kJ mol⁻¹。"
+      ],
+      "pitfalls": [
+        "把 0.615 kJ 当成摩尔溶解焓会选 B，这一热量只对应 2.00 g 样品。"
+      ],
+      "teaching": [
+        "依次写出溶液总质量、温差符号、溶解热和单位物质的量的热效应，逐步检查单位。"
+      ]
+    },
+    "usnco-2020-national-i-q22": {
+      "verdict": "matches",
+      "comparison": "第 22 题官方答案第 11 页为 B，与盲解一致。盲解指出两图线性只要求命题 II 的反应焓恒定。",
+      "checks": [
+        "令 ΔG° = a + bT，则 ΔG°/T = a(1/T) + b。由吉布斯–亥姆霍兹关系，斜率 a 等于 ΔH°，而 b 可非零。"
+      ],
+      "pitfalls": [
+        "把线性变化理解成温度无关，会误以为 ΔG° 必须恒定。"
+      ],
+      "teaching": [
+        "把两个图的横、纵坐标写在公式里，分别指出斜率代表 ΔH° 或 −ΔS°，再看哪一项必须恒定。"
+      ]
+    },
+    "usnco-2020-national-i-q23": {
+      "verdict": "matches",
+      "comparison": "第 23 题官方答案第 11 页为 B，与盲解一致。盲解给出的转变温度约为 13.8 °C，低温灰锡稳定，高温白锡稳定。",
+      "checks": [
+        "白锡转灰锡的 ΔG° = −2020 + 7.04T，以 J mol⁻¹ 计。温度小于 286.93 K 时为负，超过该值时为正。"
+      ],
+      "pitfalls": [
+        "只求 ΔG° = 0 得不到稳定相。若漏看题设转化方向，会把白锡与灰锡对调。"
+      ],
+      "teaching": [
+        "先统一 ΔH° 与 ΔS° 的能量单位求交点，再代入交点两侧的温度并对应到所写反应方向。"
+      ]
+    },
+    "usnco-2020-national-i-q24": {
+      "verdict": "matches",
+      "comparison": "第 24 题官方答案第 11 页为 D，与盲解一致。盲解将 ln S 的斜率换算为 ln Kₛₚ 的斜率，得 +17.2 kJ mol⁻¹。",
+      "checks": [
+        "题图拟合斜率为 −689.92 K，且按浓度近似 Kₛₚ = (2S)²S = 4S³。故 ΔH° = −R × 3 × (−689.92 K)。"
+      ],
+      "pitfalls": [
+        "直接把图线斜率乘 −R 会得到 5.74 kJ mol⁻¹，漏掉溶度积对 S 的三次方关系。"
+      ],
+      "teaching": [
+        "先由溶解方程把 S 换成平衡常数，再用范特霍夫斜率。对在纯水中简单解离的盐， ln S 的倍率来自溶解式的离子化学计量数之和。"
+      ]
+    },
+    "usnco-2020-national-i-q25": {
+      "verdict": "matches",
+      "comparison": "第 25 题官方答案第 11 页为 A，与盲解一致。盲解用 0 到 10 min 两端点的浓度差求出 A 的平均消耗速率。",
+      "checks": [
+        "题图给出 [A]₀ ≈ 0.60 M、[A]₁₀ ≈ 0.30 M，割线斜率约 −0.03 M min⁻¹，消耗速率取正。"
+      ],
+      "pitfalls": [
+        "读初始切线斜率得到瞬时速率。若乘产物的系数 2，则算成了 B 的生成速率。"
+      ],
+      "teaching": [
+        "在浓度图上连两个指定时刻的点，再按题目所问的物种和消耗或生成方向处理符号及系数。"
+      ]
+    },
+    "usnco-2020-national-i-q26": {
+      "verdict": "matches",
+      "comparison": "第 26 题官方答案第 11 页为 A，与盲解一致。盲解由三组准一级半衰期确定 A、B 和 H⁺ 都为一级。",
+      "checks": [
+        "pH 固定时 [B] 翻倍，60 s 为 120 s 的一半。[B] 固定且 pH 增加 0.50 时，[H⁺] 降到原来的 10^(−0.50)，半衰期增至 190/60 ≈ √10 倍。"
+      ],
+      "pitfalls": [
+        "把 190/60 直接当作速率常数倍数会把反应级数的符号判反，一级 kₒᵦₛ 与半衰期成反比。"
+      ],
+      "teaching": [
+        "逐对挑选仅有一个变量变化的数据行，再将 pH 换成 [H⁺] 的倍数，以半衰期反推出各级数。"
+      ]
+    },
+    "usnco-2020-national-i-q27": {
+      "verdict": "matches",
+      "comparison": "第 27 题官方答案第 11 页为 B，与盲解一致。盲解将 20.0 min 换算为秒，按二级积分式得到 [NOCl] ≈ 0.036 M。",
+      "checks": [
+        "题给 k 针对消失速率，故 1/[NOCl]ₜ = 1/0.043 + 0.0037 × 1200 ≈ 27.70 M⁻¹。"
+      ],
+      "pitfalls": [
+        "把 20 直接乘以单位为 M⁻¹ s⁻¹ 的 k，会严重低估消耗量。"
+      ],
+      "teaching": [
+        "用 k 的单位判断它应乘的时间单位。代入后检查 1/[NOCl] 随时间是否正确增大。"
+      ]
+    },
+    "usnco-2020-national-i-q28": {
+      "verdict": "matches",
+      "comparison": "第 28 题官方答案第 11 页为 D，与盲解一致。盲解用 α 分支的衰变常数算得部分半衰期约 169 min。",
+      "checks": [
+        "总衰变常数是两分支之和，λᵅ = 0.359 λ总。因此 α 的部分半衰期为 60.6/0.359。"
+      ],
+      "pitfalls": [
+        "把总半衰期乘 35.9% 会得 21.8 min，混淆了成比例分配的衰变常数与其倒数。"
+      ],
+      "teaching": [
+        "先用分支比拆分总衰变常数，再换算部分半衰期。去掉其他衰变通道后衰变更慢，可用来核对量级。"
+      ]
+    },
+    "usnco-2020-national-i-q29": {
+      "verdict": "matches",
+      "comparison": "第 29 题官方答案第 11 页为 B，与盲解一致。在单步正逆一级模型下，盲解对偏离平衡的浓度取对数，得到直线。",
+      "checks": [
+        "由 K = 1.00 和物料守恒，平衡时 [A] 为 [A]₀/2。令 x = [A] − [A]₀/2，则 dx/dt = −(k正 + k逆)x。"
+      ],
+      "pitfalls": [
+        "直接画 ln[A] 采用的是浓度最终趋零的不可逆一级结果，此题 [A] 有非零平衡下限。"
+      ],
+      "teaching": [
+        "先由物料守恒找平衡浓度，再写正逆净速率。线性化时对随时间指数衰减的偏离量取对数。"
+      ]
+    },
+    "usnco-2020-national-i-q30": {
+      "verdict": "matches",
+      "comparison": "第 30 题官方答案第 11 页为 B，与盲解一致。盲解验证 I 可由限速第一步得到，并判定 II 与题设完整机理速率律不相容。",
+      "checks": [
+        "若第一步正向限速，则速率正比于 [NO₂Cl]。若第一步先快速预平衡，则第二步给出 k₂K[NO₂Cl]²/[NO₂]，速率仍依赖产物浓度。"
+      ],
+      "pitfalls": [
+        "只看到预平衡结果的平方分子就认定 II 成立，会丢掉可变的 [NO₂] 分母。"
+      ],
+      "teaching": [
+        "先写出各基元步骤的速率式，再用慢步或预平衡假设消去 Cl 中间体，检查所得式中是否仍含其他物种。"
+      ]
+    }
+  },
+  "blind_sha256": "f1d77b8082195f931334a1d5322fad51dd766d254dd5e3d8302bcccd691a46cd"
+}

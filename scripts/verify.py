@@ -2,7 +2,8 @@
 from pathlib import Path
 import collections,hashlib,json,fitz
 from PIL import Image
-R=Path(__file__).resolve().parents[1];data=json.loads((R/'catalog/catalog.json').read_text());resources={r['id']:r for r in data['resources']};papers={p['id']:p for p in data['papers']};questions={q['id']:q for q in data['questions']};docs={};images=0
+from teaching import assemble, read_json
+R=Path(__file__).resolve().parents[1];data=json.loads((R/'catalog/catalog.json').read_text(encoding='utf-8'));resources={r['id']:r for r in data['resources']};papers={p['id']:p for p in data['papers']};questions={q['id']:q for q in data['questions']};docs={};images=0
 assert len(resources)==len(data['resources']);assert len(papers)==len(data['papers']);assert len(questions)==len(data['questions'])
 for r in resources.values():
  if r.get('local_path'):
@@ -24,11 +25,14 @@ for p in papers.values():
  nums=sorted(questions[id]['number'] for id in p['question_ids']);assert nums==list(range(1,len(nums)+1)),(p['id'],nums)
  assert p['problem_resource_id'] in resources
 for d in docs.values():d.close()
+teaching = assemble(questions, papers)
 if (R/'dist').exists():
+ assert read_json(R/'dist/data/teaching.json') == teaching
  for q in questions.values():
   for b in [q['problem'],q['solution']]:
    if b:
     for s in b['segments']:assert (R/'dist'/s['image']).is_file()
  for r in resources.values():
   if r.get('local_path'):assert (R/'dist'/r['local_path']).is_file()
+print(f"Teaching: {len(teaching)} frozen blind attempts, {sum('review' in row for row in teaching.values())} supervised reviews.")
 print(f"PASS: {len(resources)} resources, {len(papers)} paper/task records, {len(questions)} questions, {images} image segments. All hashes, geometry, pairing exclusions and static paths checked.")

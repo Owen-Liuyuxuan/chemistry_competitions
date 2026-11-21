@@ -1,0 +1,549 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-21T08:15:41+00:00",
+  "packet_sha256": "ef31415d070dcfe713f30c1bc6bfa483bdee3ec1185f4fc7b2780105b8e97492",
+  "sources": {
+    "usnco-2020-national-i-q1": [
+      [
+        "derived/usnco-2020-national-i-combined/q01-problem-01.webp",
+        "79032eb4cce87394cfffd46829075f8f90c69a1c0c08b78208d1e33c74ee2dd7",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q2": [
+      [
+        "derived/usnco-2020-national-i-combined/q02-problem-01.webp",
+        "3613278b92fde64d2f811caba8d7d4df69ef1d28beee80480bf5cd53a7139847",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q3": [
+      [
+        "derived/usnco-2020-national-i-combined/q03-problem-01.webp",
+        "693a3eddb252d9b25ee4ea573fea72499d48a72dd14e34c55c80235d2bf3def0",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q4": [
+      [
+        "derived/usnco-2020-national-i-combined/q04-problem-01.webp",
+        "69e31048b186e7b468ed4342923ef0381549a5584e396e6830381b076d3465fd",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q5": [
+      [
+        "derived/usnco-2020-national-i-combined/q05-problem-01.webp",
+        "96175ad59000aed52b9bbf2040b123a280b8b2534fefa3e6394fc515f9f019fe",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q6": [
+      [
+        "derived/usnco-2020-national-i-combined/q06-problem-01.webp",
+        "626da79dd842e69c0f2fa0e6d519cb12114c8b6b615fa6f6c167218050a37423",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q7": [
+      [
+        "derived/usnco-2020-national-i-combined/q07-problem-01.webp",
+        "32bed7af915b1772822e58dac7a8c463893fbdf72fb5689c6071cd8c5cf68c29",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q8": [
+      [
+        "derived/usnco-2020-national-i-combined/q08-problem-01.webp",
+        "ad53bde0b0443960a4fb9b7be966c99addca1483f4ea7983734fa16e29bccf55",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q9": [
+      [
+        "derived/usnco-2020-national-i-combined/q09-problem-01.webp",
+        "609095c4eea2652c6a39e2db58cada2869bb5ca5f7f21b31a38be055deeff294",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q10": [
+      [
+        "derived/usnco-2020-national-i-combined/q10-problem-01.webp",
+        "c2ec8f054e8c5b972522e249bcee125da8ced3f0cce52d4a8fc32e6e3b303bef",
+        3
+      ]
+    ],
+    "usnco-2020-national-i-q11": [
+      [
+        "derived/usnco-2020-national-i-combined/q11-problem-01.webp",
+        "ad0120124a76949b39d55e2ae4dd85ffdfcfade185921e50ea52d6704ad67ca5",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q12": [
+      [
+        "derived/usnco-2020-national-i-combined/q12-problem-01.webp",
+        "91cbb402446e53d0b28867ec4a4df79a0f615f2817ad8f76db77da5e223c2d96",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q13": [
+      [
+        "derived/usnco-2020-national-i-combined/q13-problem-01.webp",
+        "5b9e3e1cacad6c385014ae28b4fc5aba2719bd2b1b2d2ddf29260696706d8783",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q14": [
+      [
+        "derived/usnco-2020-national-i-combined/q14-problem-01.webp",
+        "ff1f683d81df36df4d98cba94ee8efd2437f02675d453c8a20a44d1715579d23",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q15": [
+      [
+        "derived/usnco-2020-national-i-combined/q15-problem-01.webp",
+        "2422cd75fb92d284dcdd0e8074bd3e40398f5a937d41220ac114d04d62aa4395",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q16": [
+      [
+        "derived/usnco-2020-national-i-combined/q16-problem-01.webp",
+        "13741d0a26fc3af6988af54ab5d2ebbd9edb9b441aaf7f9f2ed6aad85c5bfd67",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q17": [
+      [
+        "derived/usnco-2020-national-i-combined/q17-problem-01.webp",
+        "08388ae8ff04f2e01abe211de7d67bb0d1086c1e78c45656a975336d4ac91d44",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q18": [
+      [
+        "derived/usnco-2020-national-i-combined/q18-problem-01.webp",
+        "1e9ad270337d2be08ebef9b7d74fb988e143aaac16b8c162d9c17fd5df8b1c78",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q19": [
+      [
+        "derived/usnco-2020-national-i-combined/q19-problem-01.webp",
+        "f79b47e5ac1a7836397b6bb2a1d32f06ad8aa2d98cee5300361c8b76fc631822",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q20": [
+      [
+        "derived/usnco-2020-national-i-combined/q20-problem-01.webp",
+        "e85301c2e5f06c2ee407f0d6072da96ad368d0ebe2a5824475c50a78c63dc7d8",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q21": [
+      [
+        "derived/usnco-2020-national-i-combined/q21-problem-01.webp",
+        "bc1caf330574edfe27505e858e04c7d75011fb2e396414909145b9e773b8b708",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q22": [
+      [
+        "derived/usnco-2020-national-i-combined/q22-problem-01.webp",
+        "6089d6964478445cb7176e535e07108b06ba70fb2fb9d15d485d088759d74002",
+        4
+      ]
+    ],
+    "usnco-2020-national-i-q23": [
+      [
+        "derived/usnco-2020-national-i-combined/q23-problem-01.webp",
+        "d28a61c6334bd580449b7d2b239c9bbd041ce700aabb9170888c1b595c9445d1",
+        5
+      ]
+    ],
+    "usnco-2020-national-i-q24": [
+      [
+        "derived/usnco-2020-national-i-combined/q24-problem-01.webp",
+        "8c262fbd5b278748f08a259a0b4c666a56ee5f7c1998ce8a07162dca6d85fb36",
+        5
+      ]
+    ],
+    "usnco-2020-national-i-q25": [
+      [
+        "derived/usnco-2020-national-i-combined/q25-problem-01.webp",
+        "ddc3bb38b8bac9170165b581f7a911952a3af3b732548df466f036b563278ebb",
+        5
+      ]
+    ],
+    "usnco-2020-national-i-q26": [
+      [
+        "derived/usnco-2020-national-i-combined/q26-problem-01.webp",
+        "8e631ba2e7dd01743c43fa294c096d564886c021b1c4d3d6b8f14197eba48d99",
+        5
+      ]
+    ],
+    "usnco-2020-national-i-q27": [
+      [
+        "derived/usnco-2020-national-i-combined/q27-problem-01.webp",
+        "1dec3671108ea93c417c418748ac4dab69b60b4d7e01ff78a61e767d93f12183",
+        5
+      ]
+    ],
+    "usnco-2020-national-i-q28": [
+      [
+        "derived/usnco-2020-national-i-combined/q28-problem-01.webp",
+        "60a2b2d33e8aed283997dd53dd8dff274157b3c5039e2d1146353594702122c7",
+        5
+      ]
+    ],
+    "usnco-2020-national-i-q29": [
+      [
+        "derived/usnco-2020-national-i-combined/q29-problem-01.webp",
+        "3f3fe6b4faee130303668d98535f6b26639269fad07bec006e05a7f5dd63f628",
+        5
+      ]
+    ],
+    "usnco-2020-national-i-q30": [
+      [
+        "derived/usnco-2020-national-i-combined/q30-problem-01.webp",
+        "fa4f4cffe573978fcb9396aeb68facb774250683d54ae8af577cfc657d1cc191",
+        5
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2020-national-i-q1": {
+      "title": "硫化铁与氯化氢的计量关系",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "配平 Fe₂S₃ + 6 HCl → 2 FeCl₃ + 3 H₂S。Fe₂S₃ 与 HCl 的物质的量比为 1∶6，所需 Fe₂S₃ 为 1.5/6 = 0.25 mol，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q2": {
+      "title": "甲烷燃烧的限量试剂",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "15.0 g O₂ 为 0.46875 mol，按 2∶1 的计量比只能消耗 0.234375 mol CH₄，即 3.75 g。O₂ 为限量试剂，剩余 CH₄ 为 10.0 − 3.75 = 6.25 g，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q3": {
+      "title": "等质量样品的原子数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "1.00 g 样品中原子的物质的量等于每个粒子的原子个数除以摩尔质量。CO、C₂H₆、C₆H₆、Kr 分别得到 2/28.0、8/30.0、12/78.0、1/83.8 mol。C₂H₆ 最大，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q4": {
+      "title": "混合溶液的硝酸根守恒",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "混合后 NO₃⁻ 共 0.500 × 0.5000 = 0.250 mol。Mg(NO₃)₂ 提供 2 × 0.3000 × 0.200 = 0.120 mol，剩余 0.130 mol 来自 HNO₃。原硝酸浓度为 0.130/0.2000 = 0.650 M，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q5": {
+      "title": "天然碱与氢氧化钠的配液",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "设 NaOH 和天然碱分别为 x、y mol。每摩尔天然碱提供 3 mol Na⁺、1 mol HCO₃⁻。按题设的计量近似，OH⁻ 定量消耗 HCO₃⁻ 生成 CO₃²⁻，故 x + 3y = 0.50，y − x = 0.10。解得 x = 0.05、y = 0.15，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q6": {
+      "title": "盐浓度对密度和凝固点的影响",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "在给定浓度区间，NaCl 水溶液的密度随浓度上升而增大。溶解的粒子更多，凝固点下降的幅度也更大，故只有 II 减小，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q7": {
+      "title": "钡离子的焰色",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Ba²⁺ 的典型焰色为黄绿色或苹果绿色。钾为淡紫色，钙为砖红色，锶为鲜红色，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q8": {
+      "title": "比色计的测量波长",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "蓝色溶液透过较多蓝光，应选互补色一侧吸收更强的波长。在给定三档中选红光 635 nm，配合比尔–朗伯定律可得到更灵敏的浓度响应，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q9": {
+      "title": "吸热量热中的环境热交换",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "吸热反应使溶液冷却后，室内的热会传入开口量热杯，使测得的降温幅度小于理想绝热条件下的降温。按 qᵣₓₙ = −mcΔT 算得的正焓变绝对值偏小，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q10": {
+      "title": "叠氮化物的遇酸危害",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "叠氮根是叠氮酸 HN₃ 的共轭碱。题目所指兼具毒性与爆炸危险的挥发性物质是叠氮酸，对应的盐是叠氮化钠，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q11": {
+      "title": "酸化重铬酸钾氧化乙醇",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "橙色的 Cr(VI) 被还原为绿色的 Cr³⁺，乙醇被氧化为乙醛或进一步氧化为乙酸，反应没有产生气体的计量步骤。只有 I，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q12": {
+      "title": "碳酸盐沉淀的颜色",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Cu²⁺ 与 CO₃²⁻ 混合会产生蓝绿色的含铜沉淀，在水中通常形成碱式碳酸铜。Ba²⁺ 与 CO₃²⁻ 生成的 BaCO₃ 是白色，两种乙酸组合均无有色沉淀，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q13": {
+      "title": "卤代甲烷的蒸气压",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "CFCl₃ 的常压沸点约为 24 °C，是四者中最低的，因此在 25 °C 时，其饱和蒸气压最高，略高于 1 atm。较重的氯、溴取代物有更强的色散作用，CHCl₃ 的极性也使分子间吸引更强。选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q14": {
+      "title": "扩容时液气平衡与压力",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "设环己烷总量为 n，初始蒸气量为 2n/3，压力为 40 °C 下的饱和蒸气压。若容积翻倍后仍饱和，则需 4n/3 蒸气，超过总量，故液体全部蒸发。忽略液体体积并按理想气体计算，P₂/P₁ = (n/2V)/[(2n/3)/V] = 3/4，压力下降 25%，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q15": {
+      "title": "氢键数与正常沸点",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "H₂O 兼有两个供体氢和两个受体方向，能形成较丰富的氢键网络。NH₃ 的主要受体方向较少，HF 的供体氢较少。每摩尔水可形成的氢键更多，这是水沸点最高的最佳解释，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q16": {
+      "title": "真实气体的摩尔体积",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "在 STP 下，以理想气体为基准比较。NH₃ 的极性和氢键使分子间吸引最强，导致该条件下的压缩因子 Z 更小，Vₘ = ZRT/P 也更小，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q17": {
+      "title": "固体类型与熔点",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "SiO₂ 是三维共价网络固体，熔化要重排连接整个网络的强 Si–O 键。OF₂、ClO₂ 是分子固体，MgF₂ 是离子固体，这几种物质中 SiO₂ 的熔点最高，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q18": {
+      "title": "钾晶体的晶胞",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "题图所示钾晶体为体心立方。每个立方晶胞在八个顶点有原子，并有一个原子占据立方体中心位置，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q19": {
+      "title": "用盖斯定律计算乙炔的生成焓",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "两倍石墨燃烧加一倍氢气燃烧，得到 2C(石墨) + H₂ + 5/2 O₂ → 2CO₂ + H₂O，焓变为 2(−393.5) − 285.9 = −1072.9 kJ mol⁻¹。再加上乙炔燃烧的逆反应，抵消 CO₂、H₂O 和 O₂，得到 ΔH°f = −1072.9 + 1229.6 = 156.7 kJ mol⁻¹，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q20": {
+      "title": "氯氟化物相变的熵增",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "由固态直接升华成气态，包含熔化和汽化对应的熵增，超过只熔化或只汽化。选项 D 中的裂解式两边气体总物质的量相同，缺少固态变为气态带来的大幅熵增。选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q21": {
+      "title": "溶解焓的量热计算",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "ΔT = 21.56 − 23.00 = −1.44 K。102.0 g 溶液放出的热量为 102.0 × 4.184 × 1.44 = 614.5 J，因此溶解过程吸热 0.6145 kJ。除以溶质的 2.00/184.92 mol，得到 +56.8 kJ mol⁻¹，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q22": {
+      "title": "自由能线性关系与反应焓",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "由吉布斯–亥姆霍兹关系，ΔG°/T 对 1/T 图线在任意温度的斜率为 ΔH°。图为直线，故 ΔH° 恒定。ΔG° 对 T 为直线时仍可有非零斜率 −ΔS°，所以 ΔG° 未必恒定。只有 II，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q23": {
+      "title": "白锡和灰锡的转变温度",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "平衡时 ΔG° = 0，T = ΔH°/ΔS° = (−2020)/(−7.04) = 286.93 K，即约 13.8 °C。白锡转为灰锡的 ΔG° = −2020 + 7.04T（J mol⁻¹），低于转变温度时为负，故低温灰锡稳定，高温白锡稳定。选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q24": {
+      "title": "由溶解度斜率求溶解焓",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "若摩尔溶解度为 S，溶液中 [Ag⁺] = 2S、[SO₄²⁻] = S，故按浓度近似 Kₛₚ = 4S³，ln Kₛₚ = ln 4 + 3 ln S。图中 ln S 对 1/T 的斜率是 −689.92 K，故 ln Kₛₚ 图线的斜率为 3(−689.92 K)。由范特霍夫关系，ΔH° = 3 × 689.92 × R = 17.2 kJ mol⁻¹，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q25": {
+      "title": "由浓度曲线求平均消耗速率",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "从图读出 [A]₀ ≈ 0.60 M、[A]₁₀ ≈ 0.30 M。A 的平均消耗速率是 −Δ[A]/Δt = (0.60 − 0.30)/10 = 0.03 M min⁻¹，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q26": {
+      "title": "从准一级半衰期确定速率律",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "用 kₒᵦₛ = ln 2/t₁⁄₂ 比较各条件。pH 固定而 [B] 翻倍时，半衰期减半，说明对 B 为一级。[B] 固定而 pH 从 1.00 升至 1.50 时，[H⁺] 降为原来的 1/√10，半衰期增至 190/60 ≈ √10 倍，说明对 H⁺ 也为一级。结合题给的 A 一级，Rate = k[A][B][H⁺]，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q27": {
+      "title": "二级反应的积分速率方程",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "用 1/[NOCl]ₜ = 1/[NOCl]₀ + kt，并把 20.0 min 换成 1200 s。代入得 1/[NOCl]ₜ = 1/0.043 + 0.0037 × 1200 = 27.70 M⁻¹，故 [NOCl]ₜ = 0.036 M，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q28": {
+      "title": "并行衰变的部分半衰期",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "α 分支比满足 λᵅ/λ总 = 0.359。由于半衰期和衰变常数成反比，α 部分半衰期为 60.6/0.359 = 169 min，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q29": {
+      "title": "可逆一级反应的线性图",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按单步 A ⇌ B 的正逆一级模型，K = k正/k逆 = 1.00，物料守恒给出 [A]平衡 = [A]₀/2。净速率满足 d[A]/dt = −(k正 + k逆)([A] − [A]平衡)，所以 ln([A] − 0.5[A]₀) 对时间作图为直线，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-i-q30": {
+      "title": "由分步机理判断速率律",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "若第一步正向慢，产生 Cl 自由基的速率与 [NO₂Cl] 成正比，I 可以成立。若第一步快速预平衡，[Cl] = K[NO₂Cl]/[NO₂]，第二步慢给出速率 k₂K[NO₂Cl]²/[NO₂]，其中产物 NO₂ 的浓度会变化。更一般地，Cl 的稳态近似给出速率正比于 [NO₂Cl]²/(k₋₁[NO₂] + k₂[NO₂Cl])，也体现了这个浓度依赖。因此 II 作为完整速率律不相容，选 B。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

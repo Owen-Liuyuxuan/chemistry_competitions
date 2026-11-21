@@ -30,3 +30,11 @@
 - USNCO三个部分现已由独立版式适配器完成486题切分，见`usnco_split_hints.json`和`scripts/usnco_hints.py`。I卷双栏及共享题干、III卷设备/答题纸/评分表使用非连续片段；2022 I卷误附Local答案及2024 III实验2缺评分均不配对。
 
 重建提示：`python3 research/foreign/make_split_hints.py`。采集脚本保留了探索过程，`collect.py` 会重建初始清单，随后需按顺序执行 `fallback.py`, RSC 重试及 `complete_icho.py`, `finalize.py`；常规使用应由仓库主采集器读取已核验的 `resources.json` 下载，勿直接重跑探索脚本覆盖修订元数据。
+
+
+### USNCO 2022 National Part I 对照来源
+
+原卷末页标为 Local Section Exam，逐题索引继续排除该页。ACS 国赛档案的独立 solutions 链接指向 Luke Chen 编写、Qiang Chen 审校的 26 页注释解答，覆盖同一套 National Exam。浏览索引可读取全文，当前本机直连下载返回 HTML。对照阶段可使用该注释解答及页码，原卷第 44 题标为 Question removed。
+
+- [ACS 国赛档案](https://www.acs.org/education/olympiad/prepare-for-exams.html)
+- [2022 National Part I 注释解答](https://www.acs.org/content/dam/acsorg/education/students/highschool/olympiad/pastexams/2022-usnco-national-part-i-solutions.pdf)

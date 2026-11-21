@@ -1,0 +1,201 @@
+"""Freeze independent solutions and assemble supervised teaching notes."""
+import argparse
+import hashlib
+from datetime import datetime, timezone
+from functools import cache
+
+from teaching_packets import PACKETS, ROOT, read_json, write_json
+
+TEACHING = ROOT / "catalog" / "teaching"
+BLIND_STATES = {"solved", "partial", "blocked"}
+REVIEW_STATES = {"matches", "corrected", "alternative", "source_issue",
+                 "partial", "no_reference", "open_project", "withdrawn"}
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def timestamp():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def snapshot_digest(path):
+    # Keep the hash stable if Git checks out text files with CRLF.
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+def nonempty(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def text_list(value, minimum=0):
+    return isinstance(value, list) and len(value) >= minimum and all(map(nonempty, value))
+
+
+def validate_blind(qid, row):
+    require(nonempty(row.get("title")), f"{qid}: missing title")
+    require(row.get("status") in BLIND_STATES, f"{qid}: invalid blind status")
+    steps = row.get("steps")
+    require(isinstance(steps, list) and all(
+        isinstance(step, dict) and nonempty(step.get("label")) and nonempty(step.get("body"))
+        for step in steps
+    ), f"{qid}: invalid steps")
+    require(steps or row["status"] == "blocked", f"{qid}: missing derivation")
+    require(text_list(row.get("uncertainties"), int(row["status"] != "solved")),
+            f"{qid}: invalid uncertainties")
+
+
+@cache
+def external_references():
+    path = TEACHING / "external-references.json"
+    return read_json(path) if path.exists() else {}
+
+
+def validate_review(qid, row, question, paper, blind):
+    verdict = row.get("verdict")
+    require(verdict in REVIEW_STATES, f"{qid}: invalid verdict")
+    external = external_references().get(paper["id"])
+    if "reference_page" in row:
+        require(external is not None and verdict != "withdrawn", f"{qid}: unexpected reference page")
+    if paper.get("format") == "open_project":
+        require(verdict == "open_project", f"{qid}: open project has no unique key")
+    elif external:
+        if question["number"] in external["withdrawn"]:
+            require(verdict == "withdrawn", f"{qid}: withdrawn problem must not be scored")
+        else:
+            require(verdict not in {"no_reference", "open_project", "withdrawn"},
+                    f"{qid}: compare the published supplemental reference")
+            page = row.get("reference_page")
+            require(type(page) is int and 1 <= page <= external["pages"],
+                    f"{qid}: supplemental reference page is required")
+    elif not question.get("solution"):
+        require(verdict == "no_reference", f"{qid}: no answer is paired")
+    else:
+        require(verdict not in {"no_reference", "open_project", "withdrawn"}, f"{qid}: expected a comparison")
+    require(blind["status"] == "solved" or verdict not in {"matches", "alternative"},
+            f"{qid}: incomplete blind attempt cannot fully match the key")
+    require(nonempty(row.get("comparison")), f"{qid}: missing comparison")
+    for key in ("pitfalls", "teaching"):
+        require(text_list(row.get(key), 1), f"{qid}: missing {key}")
+    require(text_list(row.get("checks")), f"{qid}: invalid checks")
+    if verdict in {"no_reference", "open_project"}:
+        require(row["checks"], f"{qid}: independent checks required")
+
+
+def source_fingerprints(questions, ids, field):
+    return {
+        qid: [(segment.get("image"), segment.get("sha256"), segment["page"])
+              for segment in (questions[qid].get(field) or {}).get("segments", [])]
+        for qid in ids
+    }
+
+
+def packet_fingerprints(directory, manifest, sources):
+    for qid, record in manifest.items():
+        require(len(record["fragments"]) == len(sources[qid]), f"{qid}: incomplete packet")
+        for fragment, (_, sha256, page) in zip(record["fragments"], sources[qid]):
+            require(fragment["page"] == page, f"{qid}: changed packet page")
+            if sha256:
+                require(digest(directory / fragment["image"]) == sha256, f"{qid}: changed packet image")
+    return digest(directory / "input.json")
+
+
+def freeze(batch, stage, questions, papers, agent):
+    target = TEACHING / stage / f"{batch}.json"
+    require(not target.exists(), f"Snapshot already exists: {target}")
+    directory = PACKETS / batch / stage
+    manifest = read_json(directory / "input.json")
+    submission = read_json(directory / "submission.json")
+    require(set(submission) == set(manifest), "Submission must cover every question in the packet")
+    field = "problem" if stage == "blind" else "solution"
+    sources = source_fingerprints(questions, submission, field)
+    snapshot = {
+        "agent": agent,
+        "frozen_at": timestamp(),
+        "packet_sha256": packet_fingerprints(directory, manifest, sources),
+        "sources": sources,
+        "entries": submission,
+    }
+    if stage == "blind":
+        require(not (PACKETS / batch / "review" / "input.json").exists(),
+                "Reference packet already existed before the blind freeze")
+        for qid, row in submission.items():
+            validate_blind(qid, row)
+    else:
+        blind_path = TEACHING / "blind" / target.name
+        blind = read_json(blind_path)
+        require(set(submission) == set(blind["entries"]), "Review and blind scope differ")
+        snapshot["blind_sha256"] = snapshot_digest(blind_path)
+        for qid, row in submission.items():
+            validate_review(qid, row, questions[qid], papers[questions[qid]["paper_id"]],
+                            blind["entries"][qid])
+    write_json(target, snapshot)
+    print(f"{stage} freeze {batch}: {len(submission)} questions, SHA-256 {snapshot_digest(target)}")
+
+
+def assemble(questions, papers):
+    result = {}
+    blind_snapshots = {}
+    for path in sorted((TEACHING / "blind").glob("*.json")):
+        batch = read_json(path)
+        blind_snapshots[path.name] = batch, snapshot_digest(path)
+        require(set(batch["entries"]) <= questions.keys(), f"{path.name}: unknown question")
+        require(batch["sources"] == json_sources(questions, batch, "problem"),
+                f"{path.name}: problem slices changed since blind freeze")
+        for qid, blind in batch["entries"].items():
+            require(qid not in result, f"{qid}: duplicate blind record")
+            validate_blind(qid, blind)
+            result[qid] = {"title": blind["title"], "blind": blind}
+
+    for path in sorted((TEACHING / "review").glob("*.json")):
+        batch = read_json(path)
+        require(path.name in blind_snapshots, f"{path.name}: blind freeze missing")
+        blind, blind_hash = blind_snapshots[path.name]
+        require(batch["blind_sha256"] == blind_hash, f"{path.name}: blind snapshot changed")
+        require(batch["frozen_at"] >= blind["frozen_at"], f"{path.name}: review preceded blind freeze")
+        require(batch["entries"].keys() == blind["entries"].keys(), f"{path.name}: inconsistent scope")
+        require(batch["sources"] == json_sources(questions, batch, "solution"),
+                f"{path.name}: reference slices changed since review freeze")
+        for qid, review in batch["entries"].items():
+            question = questions[qid]
+            validate_review(qid, review, question, papers[question["paper_id"]], result[qid]["blind"])
+            if "reference_page" in review:
+                external = external_references()[question["paper_id"]]
+                review = {
+                    **review,
+                    "reference": {"label": external["label"], "url": f'{external["url"]}#page={review["reference_page"]}'}
+                }
+            result[qid]["review"] = review
+    return result
+
+
+def json_sources(questions, snapshot, field):
+    fingerprints = source_fingerprints(questions, snapshot["entries"], field)
+    return {qid: [list(row) for row in rows] for qid, rows in fingerprints.items()}
+
+
+def load_catalog():
+    data = read_json(ROOT / "catalog" / "catalog.json")
+    return ({row["id"]: row for row in data["questions"]},
+            {row["id"]: row for row in data["papers"]})
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("stage", choices=("blind", "review"))
+    parser.add_argument("batch")
+    parser.add_argument("agent")
+    args = parser.parse_args()
+    if not args.batch.replace("-", "").replace("_", "").isalnum():
+        parser.error("Invalid batch name")
+    freeze(args.batch, args.stage, *load_catalog(), args.agent)
+
+
+if __name__ == "__main__":
+    main()
