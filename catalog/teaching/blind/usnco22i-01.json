@@ -1,0 +1,551 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-21T08:29:28+00:00",
+  "packet_sha256": "3faefa65ecefda394f88c9fc3d842f501d26117d59824158e8752408ca55dd7d",
+  "sources": {
+    "usnco-2022-national-i-q1": [
+      [
+        "derived/usnco-2022-national-i-combined/q01-problem-01.webp",
+        "d03801901b953187ddb547f7f72338a65be9225c57b43f4fb91b79b3e49e0861",
+        3
+      ]
+    ],
+    "usnco-2022-national-i-q2": [
+      [
+        "derived/usnco-2022-national-i-combined/q02-problem-01.webp",
+        "3d36cf8b3b4ffc571f1ad36f1459ee08e04431636efbf4f8336b0114261465f7",
+        3
+      ]
+    ],
+    "usnco-2022-national-i-q3": [
+      [
+        "derived/usnco-2022-national-i-combined/q03-problem-01.webp",
+        "ce5c337dc6416198e55b1a4e15143b9edab47bb322559d6cdc888c7e6a08d50d",
+        3
+      ]
+    ],
+    "usnco-2022-national-i-q4": [
+      [
+        "derived/usnco-2022-national-i-combined/q04-problem-01.webp",
+        "3887dd028f19f6a581c94f2bea0522180a7adcb34eb707e69f24758211dcab45",
+        3
+      ]
+    ],
+    "usnco-2022-national-i-q5": [
+      [
+        "derived/usnco-2022-national-i-combined/q05-problem-01.webp",
+        "067019167219cbcde5f920906617fb6acd9a77330f59a8e49e5b123c7ca496ad",
+        3
+      ]
+    ],
+    "usnco-2022-national-i-q6": [
+      [
+        "derived/usnco-2022-national-i-combined/q06-problem-01.webp",
+        "5041271345a88d7004e21bf48ccfadf757acb4471eba320883ccd687377953ae",
+        3
+      ]
+    ],
+    "usnco-2022-national-i-q7": [
+      [
+        "derived/usnco-2022-national-i-combined/q07-problem-01.webp",
+        "a8eb1207e450f5279fbdf0133a8aca222b5c21058b68ae9fe43b8a525c8f2afe",
+        3
+      ]
+    ],
+    "usnco-2022-national-i-q8": [
+      [
+        "derived/usnco-2022-national-i-combined/q08-problem-01.webp",
+        "76f9cfd4281aea6400eb7933c2cef5dc044135c845ae869abe10c97f994c960f",
+        3
+      ]
+    ],
+    "usnco-2022-national-i-q9": [
+      [
+        "derived/usnco-2022-national-i-combined/q09-problem-01.webp",
+        "cebbe801380410af70b0985bb57c62393afdb2dfe07e8c89c61826bfb8a94d2e",
+        3
+      ]
+    ],
+    "usnco-2022-national-i-q10": [
+      [
+        "derived/usnco-2022-national-i-combined/q10-problem-01.webp",
+        "a6170487dc7329d470d0492792e9218b1a91b67082affed15aeab89493ce2c83",
+        4
+      ]
+    ],
+    "usnco-2022-national-i-q11": [
+      [
+        "derived/usnco-2022-national-i-combined/q11-problem-01.webp",
+        "527c081b4ab6211dc44f77fb3dd7987b46e15f111cd4dcf3ee8ee7000ef19df8",
+        4
+      ]
+    ],
+    "usnco-2022-national-i-q12": [
+      [
+        "derived/usnco-2022-national-i-combined/q12-problem-01.webp",
+        "d513739df290b40a0a02c7125e4c9777a48a5a86c0099c43a8d4093c123df338",
+        4
+      ]
+    ],
+    "usnco-2022-national-i-q13": [
+      [
+        "derived/usnco-2022-national-i-combined/q13-problem-01.webp",
+        "95e65f1f6d989d4c20db092e9f43a9cbec3619b0bc4d4dd1923d16d06231f989",
+        4
+      ]
+    ],
+    "usnco-2022-national-i-q14": [
+      [
+        "derived/usnco-2022-national-i-combined/q14-problem-01.webp",
+        "ced89f6e43cf972e49d0adccf5593c70434196c0617f2c167b3ea9975cb65a4f",
+        4
+      ]
+    ],
+    "usnco-2022-national-i-q15": [
+      [
+        "derived/usnco-2022-national-i-combined/q15-problem-01.webp",
+        "cc0e59f45c019742232b70c7c1de82faeb62fd47566c584766f54c65b34e7762",
+        4
+      ]
+    ],
+    "usnco-2022-national-i-q16": [
+      [
+        "derived/usnco-2022-national-i-combined/q16-problem-01.webp",
+        "56c59451bc7ba159d4aadbcb7c2e9c03c3e01b468ca53603f0a056d5c3e06145",
+        4
+      ]
+    ],
+    "usnco-2022-national-i-q17": [
+      [
+        "derived/usnco-2022-national-i-combined/q17-problem-01.webp",
+        "24c268e00d9a7d00d40dfe9939595d6d9b91138cd9b487c322feaa914d7c234c",
+        4
+      ]
+    ],
+    "usnco-2022-national-i-q18": [
+      [
+        "derived/usnco-2022-national-i-combined/q18-problem-01.webp",
+        "a181c822de76ded2aab2c6087d1fd27b1402649410663d0271b5fe2c526d0a64",
+        5
+      ]
+    ],
+    "usnco-2022-national-i-q19": [
+      [
+        "derived/usnco-2022-national-i-combined/q19-problem-01.webp",
+        "fdaf07d5c74b68936371fc026a10093b5921acec7d5bcc0cfd114d74bc514129",
+        5
+      ]
+    ],
+    "usnco-2022-national-i-q20": [
+      [
+        "derived/usnco-2022-national-i-combined/q20-problem-01.webp",
+        "5697ac02842a27057b3be8b884f2f1b31480d535087bfe4c91c05a206e631c92",
+        5
+      ]
+    ],
+    "usnco-2022-national-i-q21": [
+      [
+        "derived/usnco-2022-national-i-combined/q21-problem-01.webp",
+        "56134a9c731e48bf2ee337e3b1ea097fb2d76a9e6822cdf73420c4a3e6acb764",
+        5
+      ]
+    ],
+    "usnco-2022-national-i-q22": [
+      [
+        "derived/usnco-2022-national-i-combined/q22-problem-01.webp",
+        "d09081b4c01c33d4168f9693d12c3c9efed10faa7d41dcb1aa2cafa39e8aa548",
+        5
+      ]
+    ],
+    "usnco-2022-national-i-q23": [
+      [
+        "derived/usnco-2022-national-i-combined/q23-problem-01.webp",
+        "ae90bfd34461c6a6014add25f0d2c0ca3bc4727c8a922612e62842ba09e7dab2",
+        5
+      ]
+    ],
+    "usnco-2022-national-i-q24": [
+      [
+        "derived/usnco-2022-national-i-combined/q24-problem-01.webp",
+        "30ac5552ed4cf2183b69c1727240246b666bd83ecb972b67c21f25d2c1e2012b",
+        6
+      ]
+    ],
+    "usnco-2022-national-i-q25": [
+      [
+        "derived/usnco-2022-national-i-combined/q25-problem-01.webp",
+        "61041a8eb8bc1d18fc89acff3291f0c581c6493b8668689cde9b4c50b9d91a61",
+        6
+      ]
+    ],
+    "usnco-2022-national-i-q26": [
+      [
+        "derived/usnco-2022-national-i-combined/q26-problem-01.webp",
+        "41d5887715486b432afb09e7f6db13bf7a1f77f545281d552a24426bfab6d74d",
+        6
+      ]
+    ],
+    "usnco-2022-national-i-q27": [
+      [
+        "derived/usnco-2022-national-i-combined/q27-problem-01.webp",
+        "c687e02b6c1c934f1836a9f2e858508e6f9fbbb6ba885c3c1980955b6c593523",
+        6
+      ]
+    ],
+    "usnco-2022-national-i-q28": [
+      [
+        "derived/usnco-2022-national-i-combined/q28-problem-01.webp",
+        "44719acbbeec8ab241cb7a134ffb9eb9cd0076f0334f0c7c24ebdbd06093cf6e",
+        6
+      ]
+    ],
+    "usnco-2022-national-i-q29": [
+      [
+        "derived/usnco-2022-national-i-combined/q29-problem-01.webp",
+        "29370c19d7e13703014cf9fb37b2ce7e5c838ffe48d95ff3a5d2f1cf780056ed",
+        6
+      ]
+    ],
+    "usnco-2022-national-i-q30": [
+      [
+        "derived/usnco-2022-national-i-combined/q30-problem-01.webp",
+        "c440fbe77571c74e2a0a44c4d0e99dedd28ae3b676c4e81ef37d122c2f695cf5",
+        7
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2022-national-i-q1": {
+      "title": "锶形成氨基化物的反应计量",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "锶形成 Sr²⁺，产物为 Sr(NH₂)₂。配平计量式 Sr + 2 NH₃ → Sr(NH₂)₂ + H₂，得到 Sr 与 H₂ 的物质的量比为 1∶1。0.125/87.62 = 1.43 × 10⁻³ mol H₂，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q2": {
+      "title": "由砷质量分数和抗磁性判断分子式",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按相对原子质量计算，C₂H₆As 和 C₄H₁₂As₂ 的砷质量分数均约 71.4%，另两项均约 72.1%。C₂H₆As 含 2 × 6 + 6 + 33 = 51 个电子，至少有一个未配对电子。C₄H₁₂As₂ 有偶数电子，与抗磁性相容，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q3": {
+      "title": "用产率折线判断限量试剂",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "图中 1.00 g Fe 落在产物质量随 Fe 加入量线性增加的区间，故 Fe 是限量试剂。约 2.00 g Fe 时产物达到 10.6 g 的平台，质量倍数约 5.3，与 FeBr₃ 的式量比相符。越过拐点后 Fe 过量。选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q4": {
+      "title": "由铜质量反推矿石中硫化铜的含量",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "设原样含 x g CuS，则含 (89.0 − x) g Cu₂S。两者的铜质量分数分别为 63.55/95.61 ≈ 0.6647 和 127.10/159.16 ≈ 0.7986。由 0.6647x + 0.7986(89.0 − x) = 67.5 得 x ≈ 26.7 g，最接近 26.6 g，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q5": {
+      "title": "次氯酸根的碘量滴定计量",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "题给反应串联得到 1 mol OCl⁻ 对应 1 mol I₃⁻，再对应 2 mol S₂O₃²⁻。硫代硫酸根用量为 0.0235 × 0.02123 = 4.99 × 10⁻⁴ mol，故原液 [OCl⁻] = (4.99 × 10⁻⁴)/(2 × 0.0750) ≈ 3.33 × 10⁻³ M，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q6": {
+      "title": "磷酸盐溶液的沸点升高",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "用稀溶液近似比较溶质粒子浓度，Na₃PO₄、Na₂HPO₄、NaH₂PO₄ 分别约为 0.40、0.90、1.00 mol/L 粒子。0.70 M H₃PO₄ 仅部分电离，其粒子浓度仍低于 1.00 mol/L。0.50 M NaH₂PO₄ 的沸点最高，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q7": {
+      "title": "锶的焰色",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Sr 的典型焰色为鲜红色。Na 为亮黄色，B 常见绿色焰色。在给定四项中选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q8": {
+      "title": "铁(III)与草酸根配位的颜色变化",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "草酸根可与 Fe(III) 配位，形成颜色不同于原铁盐溶液的草酸铁(III)配合物。Br₂ 氧化氯离子在水中不利，碳酸盐与酸主要形成无色产物，题给醋酸与钴盐也无相应的明显颜色变化。选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q9": {
+      "title": "氧化铝膜的钝化作用",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Al 在空气中表面形成致密、附着性好的 Al₂O₃ 膜，抑制氧和水继续接触内部金属。选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q10": {
+      "title": "用气相色谱分辨卸甲液成分",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "商用卸甲液主要由可挥发的溶剂组分组成，气相色谱可将它们分离为具有不同保留时间的峰。在峰充分分辨时可据此估计组分数，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q11": {
+      "title": "耐酸的金属硫化物沉淀",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Cd²⁺ 形成溶度很低的 CdS，在题设的 1 M HCl 检验下可保留沉淀。MnS 在酸中较易溶解，Ca²⁺、Ba²⁺ 不符合该沉淀反应，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q12": {
+      "title": "排水集气法测摩尔质量的误差",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按 M → M²⁺ 的电子计量，每摩尔金属生成 1 mol H₂。样品部分氧化后，称量仍计入氧化物，但这部分金属已处于氧化态，不能产生对应的 H₂，使计算的 m/n(H₂) 偏大。压力假定过高或漏扣水蒸气分压都会使算得的 n(H₂) 偏大。选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q13": {
+      "title": "等摩尔气体扩散后的分压",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "初始两气体的 PV 分别为 1.00 × 1.0 和 0.5 × 2.0，温度相等，故物质的量相同。混合后各气体共享总容积 3.0 L，所以分压相等，均约 1/3 atm。选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q14": {
+      "title": "溴代甲烷沸点与色散作用",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "CHBr₃ 比 CH₂Br₂ 多一个可极化性大的 Br，电子云更容易产生瞬时偶极，伦敦色散作用更强。这是 CHBr₃ 沸点较高的主要原因，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q15": {
+      "title": "三相点以下的乙炔相变",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "1 atm 低于乙炔的三相点压力 1.2 atm。在这一等压加热路径上没有稳定液相，固态乙炔经过固–气边界直接升华，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q16": {
+      "title": "六氟化硫的非理想膨胀",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "用 PV = ZnRT。300 K、近常压下 SF₆ 的分子间吸引使 Z < 1。恒压升温至 600 K 时 Z 增大，故体积比为 2Z₆₀₀/Z₃₀₀ > 2。300 K 下减压时吸引造成的偏差也减小，1 atm 的 Z 大于 2 atm 的 Z，故恒温膨胀的体积比也大于 2。两项均符合，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q17": {
+      "title": "苯与六氟苯形成的 1∶1 晶体",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "两种物质的纯样熔点都约为 5 °C，但等物质的量混合物在明显更高的温度窄范围熔化。最合理的解释是二者按 1∶1 形成稳定的混合分子晶体，其固相结构和熔点不同于任一纯组分。选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q18": {
+      "title": "ABC₃ 晶胞中棱心原子的近邻",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按图例，C 在棱中点，B 在顶点，A 在体心。以晶胞边长 a 计，从一个 C 到同一条棱两端的 B 均为 a/2，其他邻位更远。两个最近的 B 与该 C 共线，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q19": {
+      "title": "氦气球冷缩时的功与熵",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "冷却使气球体积减小，液氮一侧的外压在边界向内移动时对气球做功。氦气向低温氮传热，氮吸热，部分液氮也可汽化，故氮的熵增加。I、II 均成立，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q20": {
+      "title": "用溶解热求溶液的 pH",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "以 1.00 L 最终溶液为基准，其质量为 1000 g，升温 1.0 K 所吸收的热为 4.184 kJ。KOH 的溶解量约为 4.184/57.6 = 0.0726 mol，且完全电离，故 pOH ≈ 1.14，pH ≈ 12.9，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q21": {
+      "title": "由标准生成焓和标准熵求生成自由能",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "生成 1 mol ClF₃ 的反应为 ½Cl₂(g) + 3/2 F₂(g) → ClF₃(g)，故 ΔS° = 281.6 − ½(223.1) − 3/2(202.8) = −134.15 J mol⁻¹ K⁻¹。ΔG°f = −158.9 − 298(−0.13415) ≈ −118.9 kJ mol⁻¹，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q22": {
+      "title": "由三相点和标准熵求溴的汽化焓",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "三相点处液溴与 0.058 bar 的气溴平衡，故 0 = ΔG°vap + RT ln(0.058/1)，从而 ΔG°vap ≈ +6.29 kJ mol⁻¹。用 ΔH°vap = ΔG°vap + TΔS°vap 得约 6.29 + 23.67 = 30.0 kJ mol⁻¹，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q23": {
+      "title": "比较醇与烷烃的汽化熵",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "在摩尔质量相近时，伯醇液体中的氢键有序地限制分子的取向，汽化后这些限制明显减弱，因而汽化熵变比直链烷烃大。图 A 的伯醇虚线在所比较的范围内明显高于烷烃曲线，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q24": {
+      "title": "用溶解度曲线求碘酸钠一水合物的溶解焓",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "溶解得到等物质的量的 Na⁺ 和 IO₃⁻，结晶水进入溶剂。以浓度近似离子活度并令水活度约为 1，则 K ≈ S²，所以 ln K 对 1/T 的斜率为 2(−2088 K)。由范特霍夫关系得到 ΔH° ≈ 2 × 2088 × 8.314 = 34.7 kJ mol⁻¹，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q25": {
+      "title": "由两条衰变支路求总半衰期",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "平行的 β 衰变与电子俘获使总衰变常数为两个分支常数之和。由 λ = ln 2/t₁⁄₂ 得 1/t总 = 1/35.4 + 1/173，以日为单位，故 t总 ≈ 29.4 d，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q26": {
+      "title": "用初速法确定二氧化氮的反应级数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "比较实验 1 和 2，[CO] 翻倍而初速不变，故对 CO 为零级。比较实验 2 和 3，[NO₂] 变为 3 倍，初速变为 1.53 × 10⁻⁶/(1.70 × 10⁻⁷) = 9 倍，故对 NO₂ 为二级。Rate = k[NO₂]²，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q27": {
+      "title": "活化能与中间体的相对能量",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按题目采用的反应坐标图模型，中间体是相邻过渡态之间的能量低谷，整条路径的最高势垒高于中间体。从起始反应物到最高过渡态的能量差因此大于形成各中间体的能量差，选 C。"
+        }
+      ],
+      "uncertainties": [
+        "这里用反应坐标图的势垒解释选项。复杂多步反应由温度依赖测得的表观活化能需结合机理定义。"
+      ]
+    },
+    "usnco-2022-national-i-q28": {
+      "title": "由吸光度衰减判断准一级动力学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "有色晶紫的吸光度与其浓度成正比，ln(吸光度) 随时间线性下降，说明对晶紫是一级。OH⁻ 大量过量，实验过程中可近似保持其浓度，单条曲线无法确定它的反应级数。只有 I，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q29": {
+      "title": "比较可逆反应趋近平衡的时间",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "在单步可逆一级模型下，从纯 R 出发有 [P]平衡 − [P](t) = [P]平衡 exp[−(k正 + k逆)t]，达到相对误差 5% 的时间为 ln 20/(k正 + k逆)。B 的正向势垒与 A 同为最低，同时 B 的逆向势垒也最小，故和最大的为 B。选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-i-q30": {
+      "title": "由饱和初速曲线判断中间体机理",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "对 A ⇌ I、I + B → 产物用稳态近似，得到 [I] ≈ k₁[A]/(k₋₁ + k₂[B])，初速为 k₁k₂[A][B]/(k₋₁ + k₂[B])。它在低 [B] 时近线性增长、高 [B] 时接近平台，符合题图。若捕获 I 的步骤对 B 为二级，低 [B] 端则应随 [B]² 增长。选 A。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

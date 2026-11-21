@@ -78,6 +78,18 @@ def main():
     ]
     if not questions:
         parser.error("No eligible questions found")
+    if args.stage == "blind":
+        combined = []
+        for question in questions:
+            problem = question["problem"]
+            answer = question.get("solution") or {}
+            problem_images = {segment["sha256"] for segment in problem["segments"]}
+            answer_images = {segment["sha256"] for segment in answer.get("segments", [])}
+            if problem_images & answer_images:
+                combined.append(question["id"])
+        if combined:
+            parser.error("Question and solution share an identical slice. Prepare answer-free source crops: "
+                         + ", ".join(combined))
     if args.stage == "review":
         frozen = ROOT / "catalog" / "teaching" / "blind" / f"{args.batch}.json"
         if not frozen.exists() or set(read_json(frozen)["entries"]) != {q["id"] for q in questions}:
