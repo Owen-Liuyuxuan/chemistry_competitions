@@ -83,7 +83,8 @@
         if (answer === 'paired' && !hasAnswer(row)) return false;
         if (answer === 'missing' && hasAnswer(row)) return false;
       }
-      const searchText = [row.id,row.title,row.year,row.stage,row.competition,competitionName(row.competition),row.text_excerpt,row.notes,lesson?.title,...(lesson?.review?.pitfalls || []),...(lesson?.review?.teaching || []),...(row.tags || []),...(view === 'papers' ? getQuestionTags(row) : []),statusLabel(row.status)].join(' ').toLocaleLowerCase();
+      const searchText = [row.id,row.title,row.year,row.stage,row.competition,competitionName(row.competition),row.text_excerpt,row.notes,lesson?.title,
+        verdictLabels[lesson?.review?.verdict],lesson?.review?.comparison,...(lesson?.review?.pitfalls || []),...(lesson?.review?.teaching || []),...(row.tags || []),...(view === 'papers' ? getQuestionTags(row) : []),statusLabel(row.status)].join(' ').toLocaleLowerCase();
       return terms.every((term) => searchText.includes(term));
     });
     const sort = $('#sort').value;

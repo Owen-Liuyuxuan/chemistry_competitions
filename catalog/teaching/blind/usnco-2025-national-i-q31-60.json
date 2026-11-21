@@ -1,0 +1,549 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-21T14:53:00+00:00",
+  "packet_sha256": "b53b331a79c6e6c1ec2ff903b832d7a2890b5b0a5545b187a0aa526cdaa73468",
+  "sources": {
+    "usnco-2025-national-i-q31": [
+      [
+        "derived/usnco-2025-national-i-combined/q31-problem-01.webp",
+        "b4418feca9054b586138979eb31d8e5838cb6f2f8e1782efb7021bf1769d876e",
+        6
+      ]
+    ],
+    "usnco-2025-national-i-q32": [
+      [
+        "derived/usnco-2025-national-i-combined/q32-problem-01.webp",
+        "90c3b61ecc1870a180a17c506aae27a28752c59aa281637b5611c432f4c76541",
+        6
+      ]
+    ],
+    "usnco-2025-national-i-q33": [
+      [
+        "derived/usnco-2025-national-i-combined/q33-problem-01.webp",
+        "db8417657f3bfdc53be604a8e5b4ef76ea80d0c9cb216e7ba7fa3dee301ab267",
+        6
+      ]
+    ],
+    "usnco-2025-national-i-q34": [
+      [
+        "derived/usnco-2025-national-i-combined/q34-problem-01.webp",
+        "e6d9d5c245469a905630dc6fdde773f9e7ce740582eba0bd97483fe26fc43e7e",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q35": [
+      [
+        "derived/usnco-2025-national-i-combined/q35-problem-01.webp",
+        "14f3f11defd71c444910dfddffdf324baee3cb6a70523c7e8af791d276db6ab5",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q36": [
+      [
+        "derived/usnco-2025-national-i-combined/q36-problem-01.webp",
+        "eca2c86f76049b0d21c65f90217b8ee46f54033b4a1ee9b80a5b5137a68bf799",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q37": [
+      [
+        "derived/usnco-2025-national-i-combined/q37-problem-01.webp",
+        "94e4393250cca2ed9931f5869352bcac75370717cee3af908e684439f781b2c5",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q38": [
+      [
+        "derived/usnco-2025-national-i-combined/q38-problem-01.webp",
+        "1156ded93bdb7a7071c85588dc7a2dcda3627559a9a392e7a3f1d03565fe1c2f",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q39": [
+      [
+        "derived/usnco-2025-national-i-combined/q39-problem-01.webp",
+        "572bcac6225b37e705c9248ef99d66d20c9f1ae061c346249bab01615b53b7df",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q40": [
+      [
+        "derived/usnco-2025-national-i-combined/q40-problem-01.webp",
+        "4510101ef9d1a38649df19d57c3c6390cb7ff67c1d56dab2b40112ba8f508b3a",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q41": [
+      [
+        "derived/usnco-2025-national-i-combined/q41-problem-01.webp",
+        "c59403e9e85862527f6e8c13b10c2ec37e5ae8d30a7a50574cea29b07cb2817e",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q42": [
+      [
+        "derived/usnco-2025-national-i-combined/q42-problem-01.webp",
+        "868238d12e2fd7b5e245789b85c868564016121addb931ca042c6752b72d6471",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q43": [
+      [
+        "derived/usnco-2025-national-i-combined/q43-problem-01.webp",
+        "fc31f98b6e426bf67a82e31f2c929746878279737aec8f8ab67ec0eb8a86de20",
+        7
+      ]
+    ],
+    "usnco-2025-national-i-q44": [
+      [
+        "derived/usnco-2025-national-i-combined/q44-problem-01.webp",
+        "fb2c801e8d0f875f14e37495f6726f263d14c6b9b5dbfab6819a691b9b63fa36",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q45": [
+      [
+        "derived/usnco-2025-national-i-combined/q45-problem-01.webp",
+        "48d20b5d59bda5a973d757247d2f6e26193b7af636e1c60b752dbbd881ccd66c",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q46": [
+      [
+        "derived/usnco-2025-national-i-combined/q46-problem-01.webp",
+        "697658592503f446796be808d343f4338539fdef4bc88528b305786453e851a8",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q47": [
+      [
+        "derived/usnco-2025-national-i-combined/q47-problem-01.webp",
+        "b8058526c8e4047f3fddd2ee0af5d4dc339fba5f80f15bc98a99837118f9bf87",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q48": [
+      [
+        "derived/usnco-2025-national-i-combined/q48-problem-01.webp",
+        "33c44a1aba7970cb5e78dc62d8ea444c7923e1747acb7bf7a854df243b69b0a0",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q49": [
+      [
+        "derived/usnco-2025-national-i-combined/q49-problem-01.webp",
+        "3bb2977b5a74a4230d4893aed55ea651b2e78127aca5e4f7f3c6f8bc4f1c0a8b",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q50": [
+      [
+        "derived/usnco-2025-national-i-combined/q50-problem-01.webp",
+        "d89e547375a1b4d87450d2318213ae53ac49ef41d22a6d6cada0600a3c958f68",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q51": [
+      [
+        "derived/usnco-2025-national-i-combined/q51-problem-01.webp",
+        "dde3537a43ff47f7b504376b0aa8654c5ceac3b5df4a865f5c37f0715d7a0b6c",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q52": [
+      [
+        "derived/usnco-2025-national-i-combined/q52-problem-01.webp",
+        "21761303fbd2821387860fe93677d60424f3daa707e7020be5dd739cc668627b",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q53": [
+      [
+        "derived/usnco-2025-national-i-combined/q53-problem-01.webp",
+        "54b04b3a0c7a72cf2c6f2fcd604fddb005cae1b4d20142beea89c9d95f700e05",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q54": [
+      [
+        "derived/usnco-2025-national-i-combined/q54-problem-01.webp",
+        "4fa6fb00813cb6b6fb0b0baea453b1dd87255498c033fe36912ed4e5e0400c96",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q55": [
+      [
+        "derived/usnco-2025-national-i-combined/q55-problem-01.webp",
+        "7c720cf2b6e0f557ef9fe52a5ae8a9260e88a0926d75c0336c1705b45fc389c1",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q56": [
+      [
+        "derived/usnco-2025-national-i-combined/q56-problem-01.webp",
+        "1034eb6089af12f8ee10791f30ae2c1bd7c7f00c53f87c2e5b94c62c27b53b70",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q57": [
+      [
+        "derived/usnco-2025-national-i-combined/q57-problem-01.webp",
+        "377aefb6d071ebf3a7e97f1e987689a3a74a62e3485d2d0cb049b809e02c0a5a",
+        8
+      ]
+    ],
+    "usnco-2025-national-i-q58": [
+      [
+        "derived/usnco-2025-national-i-combined/q58-problem-01.webp",
+        "9a70fc3def08e594a34006f41baa230ff9aa555248c48ad9d0ad33268436a9de",
+        9
+      ]
+    ],
+    "usnco-2025-national-i-q59": [
+      [
+        "derived/usnco-2025-national-i-combined/q59-problem-01.webp",
+        "7500fe6688f3aed2939e94859b9cddb651cb06d6d7d865cd648163297b5c2d85",
+        9
+      ]
+    ],
+    "usnco-2025-national-i-q60": [
+      [
+        "derived/usnco-2025-national-i-combined/q60-problem-01.webp",
+        "f14b09e14a75f8ede2138ac360c7e126c19af0d1ff9a724a3f44490933f14504",
+        9
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2025-national-i-q31": {
+      "title": "合并两个银盐沉淀平衡",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "将生成 AgCl 的反应反转并整体乘 2，其平衡常数变为 1/K₁²。再加上生成 Ag₂CrO₄ 的反应，银离子消去，得到题给净反应，K=K₂/K₁²，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q32": {
+      "title": "由电离比例与 pH 求烯丙铵的 pKₐ",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "烯丙胺与其共轭酸的浓度比为 (1−0.0361)/0.0361≈26.7。由 pH=pKₐ+log([胺]/[铵]) 得 pKₐ≈11.12−log(26.7)=9.69，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q33": {
+      "title": "甲酸滴定缓冲区的物种浓度排序",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "由图读等当体积约 27 mL，15.0 mL 已超过半等当点，故 [HCOO⁻]>[HCOOH]，且加入的 Na⁺ 也超过剩余甲酸量。此时图示 pH 为酸性，由电荷守恒 [HCOO⁻]=[Na⁺]+[H⁺]−[OH⁻]>[Na⁺]。因此 [HCOO⁻]>[Na⁺]>[HCOOH]，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q34": {
+      "title": "碳酸钙分解的固相余量与气压",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "3.0 g CaCO₃ 若全分解，所得 CO₂ 分压为 (3.0/100.09)RT/30.0≈0.0997 bar，与题给 0.10 bar 的精度一致。因此第一批可能已耗尽，观测值不足以确定两固相共存时的 Kₚ。再加入固体后，压力可能达到共存压力，也可能接近全部分解所给的 0.20 bar，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q35": {
+      "title": "等初始分压气体反应的平衡组成",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "设正向压力变化量为 x，Kₚ=(0.60+x)²/(0.60−x)²=3.75。由正的平方根解得 SO₂ 的平衡分压 0.60−x=1.20/(1+√3.75)≈0.409 bar，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q36": {
+      "title": "配位使碘酸镉全部溶解的碘离子量",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "固体刚好溶尽时 [IO₃⁻]=0.200 M，[Cd²⁺]=2.5×10⁻⁸/0.200²=6.25×10⁻⁷ M，几乎全部 0.100 M 的镉形成 [CdI₄]²⁻。用 K_f 求得游离 [I⁻]=[0.100/(1.3×10⁶×6.25×10⁻⁷)]^(1/4)≈0.592 M。计入配位所占约 0.400 mol，1.00 L 中需总量约 0.99 mol，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q37": {
+      "title": "磷钼酸根中钼的平均氧化态",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "设钼的平均氧化态为 x，磷取 +5，氧取 −2。由 5+12x−80=−3 得 x=+6.00，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q38": {
+      "title": "锌银原电池中的电极与电子方向",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Zn 的还原电势比 Ag 低，锌被氧化为 Zn²⁺，所以锌是阳极且质量下降。Ag⁺ 在阴极被还原并被消耗，外电路电子由锌流向银，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q39": {
+      "title": "由电解耗电量识别金盐",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "电解电荷为 0.130×4700=611 C，约合 0.00633 mol 电子。按电流用于析金的题设模型，Au(I) 需 1 电子，Au(III) 需 3 电子。对 1.000 g CsAuCl₄，Au(III) 所需电子量为 3/471.7≈0.00636 mol，与实测相符，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q40": {
+      "title": "硅光伏对带隙上下光子的能量损失",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "低于带隙的光子不能有效激发电子跨带隙。高于带隙的光子产生的载流子可先处于较高能级，其超出带边的能量主要经热化损失。I、II 都成立，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q41": {
+      "title": "用能斯特式求高锰酸根的还原电势",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按浓度近似活度，Q=0.0200/[0.0100×(0.200)⁸]，log₁₀Q≈5.893。25 °C、n=5 时 E=1.51−(0.05916/5)log₁₀Q≈1.44 V，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q42": {
+      "title": "合并三条还原半反应的电势",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "三条半反应依次相加，净转移 8e⁻。由 ΔG°=−nFE° 相加得 E°=[2(1.15)+4(0.74)+2(−0.11)]/8=0.63 V，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q43": {
+      "title": "由逐级电离能识别元素族",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "IE₂ 为 1450，IE₃ 为 7730 kJ/mol，跃升发生在移走两个电子之后，第三次开始从紧束缚内层移电子。该题候选中对应有两个价电子的第 2 族，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q44": {
+      "title": "锑原子基态 5p 中的指定轨道",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Sb 的价电子排布为 5s²5p³。n=5、ℓ=1、m_l=0 指向一个 5p 轨道。按洪特规则三个 5p 电子分别单占三个轨道，所以该轨道有一个电子，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q45": {
+      "title": "磁量子数与径向节点的约束",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "径向节点数为 n−ℓ−1，同样的径向节点只固定 n−ℓ，m_l 一致也只限制 ℓ≥|m_l|。例如 2s 和 3p 的 m_l 都可为 0，且都只有一个径向节点，但 n、ℓ 各不相同，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q46": {
+      "title": "第三周期与第二周期 p 区的电子亲和能",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "3p 轨道比同族元素的 2p 更大，新增电子与原有电子的排斥较小。把这一点与其它同族效应合在一起，可解释题中第三周期元素的得电子放能更大，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q47": {
+      "title": "比较元素的电负性差异",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "用常见 Pauling 标度，P 约 2.19，As 约 2.18，差值约 0.01。其余各对差值较大，P 与 As 最近，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q48": {
+      "title": "钋-212 的放射性衰变类型",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "²¹²Po 的典型衰变为发射 α 粒子。质量数减 4、原子序数减 2，子核为 ²⁰⁸Pb，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q49": {
+      "title": "四氯合金酸根的平面正方形构型",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "AuCl₄⁻ 中 Au 为 +3，其 d⁸ 组态常见平面正方形配位。BH₄⁻、ZnCl₄²⁻ 为四面体，SF₄ 为跷跷板形，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q50": {
+      "title": "CNO⁻ 的最稳定连接方式",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "N–C–O 骨架可以给出 N≡C–O⁻，满足八隅体且将负形式电荷置于最电负的氧。中心 C 有两个成键方向，为线形，因此选线形 NCO⁻，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q51": {
+      "title": "双乙二胺二氯合钴的立体异构体",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "两个 Cl 可在八面体中相邻或相对，形成顺、反两种几何类型。反式整体非手性，顺式有一对互为镜像的构型，故总数 1+2=3，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q52": {
+      "title": "乙酰正离子的 σ 键和 π 键",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "主要共振式为 CH₃–C≡O⁺，其中羰基碳满足八隅体。共有三条 C–H、一条 C–C、一条 C–O σ 键，C≡O 还包含两条 π 键。酰基中心的 C–C–O 近似线形，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q53": {
+      "title": "抗坏血酸中最酸的羟基质子",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "C 所标的烯二醇羟基脱质子后，负电荷可沿 O–C=C–C=O 的共轭体系离域到内酯羰基氧。D 所标羟基的连接位置无法提供同样的长程共轭，A 为普通醇羟基，B 为碳氢质子。最酸的是 C，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q54": {
+      "title": "氟化氮分子的顺磁性和电离能",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "NF 有 12 个价电子，在与 O₂ 类似的分子轨道模型中，两个简并的 π* 各有一电子，故有两个未配对电子。从较高能 π* 反键轨道移去电子较从原子 N 的 2p 容易，因而两项均正确，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q55": {
+      "title": "C₄H₈ 的构造异构和顺反异构",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "该分子式有一个不饱和度。烯烃为 1-丁烯、顺与反 2-丁烯、2-甲基丙烯，共四种。环烷烃为环丁烷与甲基环丙烷，共两种。合计 6 种，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q56": {
+      "title": "环己酮的羰基红外吸收",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "约 1715 cm⁻¹ 的强带对应普通饱和酮的 C=O 伸缩。图 C 是环己酮，其余分别是烯烃、醇和醚，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q57": {
+      "title": "用碳-13 核磁区分两种戊醇",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "3-戊醇中心两侧均为乙基，具有对称性，只给三个不同碳环境。2-戊醇两侧不等价，五个碳的环境各异。用 ¹³C NMR 的信号数可直接区分，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q58": {
+      "title": "由古塔胶重复单元识别单体",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "聚合物每个基本重复片段含四个主链碳、一个甲基及一个剩余的 C=C，符合共轭二烯的 1,4-加成。逆推单体是 CH₂=C(CH₃)–CH=CH₂，即 2-甲基-1,3-丁二烯，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q59": {
+      "title": "酯的对映体在不同催化环境中的水解",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "二者在唯一手性中心上为相反构型，是对映体。非手性的硫酸催化环境中速率相同。猪肝酯酶为手性催化剂，对两种镜像底物的结合与反应势垒可不同，故仅 II，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2025-national-i-q60": {
+      "title": "从环式糖的立体化学判断开链糖来源",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "酸催化开环会除去环状半缩醛建立的异头位构型，但保留其它手性中心。B、C 为 D-葡萄糖的不同异头形式，D 为可开环成 D-葡萄糖的呋喃糖形式。A 的非异头碳上有一个 OH 构型与葡萄糖不同，开环不会将其改成 D-葡萄糖，选 A。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}
