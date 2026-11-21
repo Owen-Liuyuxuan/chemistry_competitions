@@ -18,3 +18,5 @@
 
 
 用 `python scripts/teaching_progress.py` 查看各竞赛的已冻结盲解、已冻结对照和按卷待办。在线补充答案登记在 `catalog/teaching/external-references.json`，逐题对照写入对应页码，原卷撤题记录其状态。
+
+用 `python scripts/prepare_teaching_batches.py` 为待盲解题生成题包。脚本复用现有题包，并写出 `output/teaching/ready.json`，可由题号查找批次。题答仍共用切片的题会列入待分切清单。
