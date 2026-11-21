@@ -32,4 +32,9 @@ if __name__=='__main__':
    res=requests.get(url,timeout=45);res.raise_for_status();d=fitz.open(stream=res.content,filetype='pdf');p=R/'originals/china'/f'{rid}.pdf';p.write_bytes(res.content);x.update(status='downloaded',local_path=str(p.relative_to(R)),pages=len(d))
   except Exception as e:x.update(status='fetch_failed',notes=str(e))
   rows.append(x)
- (R/'research/china/finals.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2));print([(x['id'],x['status'],x.get('pages')) for x in rows])
+ manifest=R/'research/china/finals.json'
+ if manifest.exists():
+  collected={row['id'] for row in rows}
+  rows.extend(row for row in json.loads(manifest.read_text(encoding='utf-8')) if row['id'] not in collected)
+ manifest.write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8',newline='\n')
+ print([(x['id'],x['status'],x.get('pages')) for x in rows])

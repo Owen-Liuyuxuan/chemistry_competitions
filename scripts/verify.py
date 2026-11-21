@@ -8,7 +8,16 @@ assert len(resources)==len(data['resources']);assert len(papers)==len(data['pape
 for r in resources.values():
  if r.get('local_path'):
   path=R/r['local_path'];assert path.is_file(),path;assert hashlib.sha256(path.read_bytes()).hexdigest()==r['sha256'],path
-  with fitz.open(path) as d:assert len(d)==r['pages']
+  with fitz.open(path) as d:
+   assert len(d)==r['pages']
+   if 'page_sha256' in r:
+    pages=[]
+    for page in d:
+     images_on_page=page.get_images()
+     assert len(images_on_page)==1,(r['id'],page.number)
+     raw=d.extract_image(images_on_page[0][0])['image']
+     pages.append(hashlib.sha256(raw).hexdigest())
+    assert pages==r['page_sha256'],r['id']
 for q in questions.values():
  assert q['paper_id'] in papers and q['id'] in papers[q['paper_id']]['question_ids']
  assert 2020<=q['year']<=2026 and q['problem'] and q['tags']

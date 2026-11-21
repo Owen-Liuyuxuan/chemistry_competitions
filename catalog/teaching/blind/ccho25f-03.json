@@ -1,0 +1,123 @@
+{
+  "agent": "ccho",
+  "frozen_at": "2026-11-21T09:05:27+00:00",
+  "packet_sha256": "e739215bd492eef5f14d230ef17ad8ddfede62297a45ca67ccce2432e74e381a",
+  "sources": {
+    "ccho-2025-final-1-q4": [
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-01.webp",
+        "27273a0576034bf50b3fd7d08c2c3950041f03e6e81a7f8789db24ad713de284",
+        6
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-02.webp",
+        "1772d6c62d031f568a3aa38f30cd335b6dffab4f9706f95c4d7502ed9146e504",
+        7
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-03.webp",
+        "cba31d587abf74eac4ed9aa0ad3a210f12c3c711b84136bfe3cda27677544718",
+        7
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-04.webp",
+        "69d55f8e887a90942cc66d39390fd6652bf2fe99750413812bbca72fcf6e1f34",
+        7
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-05.webp",
+        "7156c997f5d69644aab13d2ab8172cc9c00b5d52e4f2f91afdb6449fa22a235b",
+        7
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-06.webp",
+        "97722461ff3c67a77413577eba2a3d17f1fbe390ccf12d74d26dbd39eb2e50ab",
+        8
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-07.webp",
+        "3c4317e49fc4a3951a023746b76f8569d72b2e0a70e0d51788e6c6aeab9854c0",
+        8
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-08.webp",
+        "1b0ad9b08c91ed4273c416f634f992806c631fd196e18d8b70b66511bf32ff69",
+        8
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-09.webp",
+        "c577994af2b6108af3ff383b260fe6e650af39a8608091d49d688b8f21f06c0e",
+        8
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-10.webp",
+        "d32d091aef513ff2e2e8af32ef539b3d3f9b9c93d2e024c8d3d786bf9a5ab4fc",
+        8
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-11.webp",
+        "a33b958b0d420369fb12eac94a0595a92c6dbea217829e6ae2ec30d41481b70f",
+        8
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-12.webp",
+        "13a42f36b247b10a9b3ebccc092683c911cae833fed394c9e7d093ebc824f28e",
+        9
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q04-problem-13.webp",
+        "8adfadfa91aaa7877700f285eac9e80e372a4e798f200de56fa6088eaccc1fb6",
+        9
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2025-final-1-q4": {
+      "title": "二氧化碳电解的热力学、选择性与能效",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "4.1.1 二氧化碳分解的标准电压",
+          "body": "由 CO₂→CO+½O₂ 得 ΔᵣG°=(-137.2)-(-394.4)=+257.2 kJ mol⁻¹，标准态 O₂ 的生成吉布斯能为零。每转化一份 CO₂ 需要 2 个电子，所以外加可逆分解电压 U°=ΔᵣG°/(2F)=1.333 V。"
+        },
+        {
+          "label": "4.1.2 由两温度求熵变和可逆热",
+          "body": "1298 K 时 ΔᵣG°=2F×0.92 V≈177.5 kJ mol⁻¹。按 ΔH°、ΔS° 不变，ΔᵣS°=[257.2−177.5] kJ mol⁻¹/(1298−298) K≈+79.7 J mol⁻¹ K⁻¹。1000 K 可逆等温进行时，反应吸热 q_rev=TΔᵣS°≈+79.7 kJ mol⁻¹，其余能量由可逆电功提供。ΔᵣH°≈280.9 kJ mol⁻¹是两者之和。"
+        },
+        {
+          "label": "4.1.3 非标准分压下的温度系数",
+          "body": "气体反应商 Q=(p_CO/p°)(p_O₂/p°)^(1/2)/(p_CO₂/p°)=0.010√0.21=0.004583。可逆分解电压为 U=ΔᵣG°/(2F)+(RT/2F)ln Q。在给定瞬时分压下，温度系数为 (−ΔᵣS°+R ln Q)/(2F)≈−6.45×10⁻⁴ V K⁻¹。"
+        },
+        {
+          "label": "4.1.4 封闭体系中温度系数的绝对值",
+          "body": "选 E，先减小后增大。电解消耗 CO₂、生成 CO 和 O₂，Q 单调变大，所以有符号的温度系数逐渐增大，初始为负。继续推进到 Q=exp(ΔᵣS°/R)≈1.45×10⁴ 时系数为零。继续消耗 CO₂，Q 可更大，系数转正并增大。"
+        },
+        {
+          "label": "4.2.1 电势–pH 图上的物种",
+          "body": "含碳物种按题意取标准活度，298 K 的两条还原电势为 φ_CO=−0.105−0.05916 pH，φ_HCOO⁻=−0.223−0.02958 pH。两线约在 pH 3.99 相交，低 pH 时 CO 线较高且斜率较陡，高 pH 时 HCOO⁻ 线较高且斜率较缓。图的上区 C 对应 CO₂，下左区 A 对应 CO，下右区 B 对应 HCOO⁻。"
+        },
+        {
+          "label": "4.2.2 让甲酸根相对 CO 优先生成",
+          "body": "要求 φ_HCOO⁻>φ_CO，即 pH>(0.223−0.105)/0.02958≈3.99。可选择两条电势之间的阴极电势，使生成甲酸根在热力学上允许而 CO 路径尚未允许。需要游离甲酸时可在分离后酸化。"
+        },
+        {
+          "label": "4.2.3 在热力学上同时避开析氢",
+          "body": "取析出 H₂ 的参考分压为 p°，2H⁺+2e⁻→H₂ 的 φ_H₂=−0.05916 pH。令甲酸根的还原电势高于析氢线，得 −0.223+0.02958 pH>0，即 pH>7.54。此时 CO 的还原线也低于析氢线，故可在 φ_H₂ 与 φ_HCOO⁻ 之间选阴极电势，优先获得甲酸盐。用 4.3 的 Kₐ 将甲酸根质子化并入半反应，得 φ°(CO₂/HCOOH)=−0.223+(RT/2F)ln(1/Kₐ)≈−0.112 V，针对标准态游离甲酸又变成 −0.112−0.05916 pH，始终低于析氢线。可先制甲酸盐再用工艺分离或酸化。若另取 p(H₂)，临界 pH=7.54−log₁₀[p(H₂)/p°]。"
+        },
+        {
+          "label": "4.3.1 甲酸的平均法拉第效率",
+          "body": "生成总甲酸当量 n=0.11 mol L⁻¹×2.1 L=0.231 mol，每份甲酸相当于两份电子，实际总电量 It=0.150 A×100×3600 s=5.40×10⁴ C。平均法拉第效率是 2Fn/(It)=0.8255，约 83%。"
+        },
+        {
+          "label": "4.3.2 按实际甲酸活度计算能量效率",
+          "body": "阳极 H₂ 氧化、阴极 CO₂ 还原，合并为 CO₂(g)+H₂(g)→HCOOH(aq)。由 φ°(CO₂/HCOOH)≈−0.1123 V 得净反应 ΔᵣG°≈21.7 kJ mol⁻¹。设甲酸的解离浓度为 x，则 x²/(0.11−x)=1.8×10⁻⁴，x≈0.00436 mol L⁻¹，[HCOOH]≈0.1056 mol L⁻¹。以稀溶液浓度近似活度，两进料气体取标态，产物操作浓度下 ΔᵣG=ΔᵣG°+RTln(0.1056)≈16.1 kJ mol⁻¹。实际输入电能为 1.1×It=59.4 kJ，生成甲酸的可逆净反应能为 0.231×16.1≈3.72 kJ，因此效率约 6.3%。"
+        }
+      ],
+      "uncertainties": [
+        "4.1.3 温度系数按固定瞬时分压定义。若另规定密闭容器定容加热并令各分压随 T 变，求导有附加项。",
+        "4.2.3 题面只明确含碳物种的标准状态，氢气按常用标准分压作为比较线；分压改变的阈值一并写出。",
+        "4.3.2 能效采用产物给出浓度下的净反应可逆电能与实际电输入之比，以稀溶液活度近似和给定操作浓度评价。"
+      ]
+    }
+  }
+}

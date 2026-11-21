@@ -1,0 +1,553 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-21T09:11:00+00:00",
+  "packet_sha256": "1b3196b8fa8cdd71e835471f0361e7acaa120ed8288cd4de6794b5502c1867d4",
+  "sources": {
+    "usnco-2021-national-i-q31": [
+      [
+        "derived/usnco-2021-national-i-combined/q31-problem-01.webp",
+        "06745b9e9ae256918acf56ebc6d98db05fc16e49a8d0924773f66ff84d40f895",
+        6
+      ]
+    ],
+    "usnco-2021-national-i-q32": [
+      [
+        "derived/usnco-2021-national-i-combined/q32-problem-01.webp",
+        "c86abd0fb37f2426213b829626e92a8f820e780946b1b07e0c9d5eff77915bc7",
+        7
+      ]
+    ],
+    "usnco-2021-national-i-q33": [
+      [
+        "derived/usnco-2021-national-i-combined/q33-problem-01.webp",
+        "559cb23e2b39d869a473d1fc9a9a2b8c12c02d4b28765674770f256764aee3ae",
+        7
+      ]
+    ],
+    "usnco-2021-national-i-q34": [
+      [
+        "derived/usnco-2021-national-i-combined/q34-problem-01.webp",
+        "594e26491293770c51d329f5523643ca89f73dbbef4f62db93db581cd812392a",
+        7
+      ]
+    ],
+    "usnco-2021-national-i-q35": [
+      [
+        "derived/usnco-2021-national-i-combined/q35-problem-01.webp",
+        "31b153b4b3acd4d74ac77716bef18a03c9cfd4fec7c329b388679f7f310f97b4",
+        7
+      ]
+    ],
+    "usnco-2021-national-i-q36": [
+      [
+        "derived/usnco-2021-national-i-combined/q36-problem-01.webp",
+        "3d90eead21742a022fb75ab21432b1d7bd3271b894fffe0dbf7f26e8e5466293",
+        7
+      ]
+    ],
+    "usnco-2021-national-i-q37": [
+      [
+        "derived/usnco-2021-national-i-combined/q37-problem-01.webp",
+        "e8639b73bcb8312d27358fea6498a1f70bdc7dbd1ea0d5bd0ec70085efc66f8a",
+        7
+      ]
+    ],
+    "usnco-2021-national-i-q38": [
+      [
+        "derived/usnco-2021-national-i-combined/q38-problem-01.webp",
+        "3601d9d497c7971cd9af126ba203dcd4c08b34dfdeaa52cbcd05ae9b936365f3",
+        7
+      ]
+    ],
+    "usnco-2021-national-i-q39": [
+      [
+        "derived/usnco-2021-national-i-combined/q39-problem-01.webp",
+        "37521c5f325c24246db58555f3c13480611c68b759f2c571a22f0cc82be9273e",
+        7
+      ]
+    ],
+    "usnco-2021-national-i-q40": [
+      [
+        "derived/usnco-2021-national-i-combined/q40-problem-01.webp",
+        "85484e59d2eeb05b1a98f051d8d583db052098a1489e90175aa7b7feb1e7bbea",
+        8
+      ]
+    ],
+    "usnco-2021-national-i-q41": [
+      [
+        "derived/usnco-2021-national-i-combined/q41-problem-01.webp",
+        "b741decbed75f62936bfd2a06df6dfef955f140c95775ee8377697353ad280a9",
+        8
+      ]
+    ],
+    "usnco-2021-national-i-q42": [
+      [
+        "derived/usnco-2021-national-i-combined/q42-problem-01.webp",
+        "218d666fef9f766c6dd58b7abf0502fd5e04e3ac253caeb2e1f7430b6817ecf5",
+        8
+      ]
+    ],
+    "usnco-2021-national-i-q43": [
+      [
+        "derived/usnco-2021-national-i-combined/q43-problem-01.webp",
+        "7cf371c7922b7bbe92ae32fe710697c95c78c1d67be5dbce42276f7d9857ba03",
+        8
+      ]
+    ],
+    "usnco-2021-national-i-q44": [
+      [
+        "derived/usnco-2021-national-i-combined/q44-problem-01.webp",
+        "61849767a423bb40cd629bb3898cb177a7dad53d29a429519dbc853a2b7bf098",
+        8
+      ]
+    ],
+    "usnco-2021-national-i-q45": [
+      [
+        "derived/usnco-2021-national-i-combined/q45-problem-01.webp",
+        "476dca5a41c8efac2d62759b4a52261e51c994aceab8d2298505cd4b44a0eaf2",
+        8
+      ]
+    ],
+    "usnco-2021-national-i-q46": [
+      [
+        "derived/usnco-2021-national-i-combined/q46-problem-01.webp",
+        "c71d524155b8fa76d8f0f02dada7d908f1923c6257ee89e28ba24019e341b262",
+        8
+      ]
+    ],
+    "usnco-2021-national-i-q47": [
+      [
+        "derived/usnco-2021-national-i-combined/q47-problem-01.webp",
+        "76bf3829e313654158c659872bcb85d3be50eb358d9d57f538c8890caff3a52f",
+        8
+      ]
+    ],
+    "usnco-2021-national-i-q48": [
+      [
+        "derived/usnco-2021-national-i-combined/q48-problem-01.webp",
+        "306b53c6a7167eaf9d326dc05a3ea570ed4f42d802d3fa90778dca9d5d85a72f",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q49": [
+      [
+        "derived/usnco-2021-national-i-combined/q49-problem-01.webp",
+        "44eba4b47de915b0fcab4db391ed2b250efccfe31e62f80fc68783fed3efd301",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q50": [
+      [
+        "derived/usnco-2021-national-i-combined/q50-problem-01.webp",
+        "95025b4a6c5f750aa2c884e51feaa04b28380ae8ca8765a61e01fc206fca62ff",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q51": [
+      [
+        "derived/usnco-2021-national-i-combined/q51-problem-01.webp",
+        "7a499c3bbc11149e258e0b29ac461eb97a2a00eb533387da2238ce433ab59afb",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q52": [
+      [
+        "derived/usnco-2021-national-i-combined/q52-problem-01.webp",
+        "f81f5fe692be8114fa55ba4a29ad28d557fad576c0dac859cb1d46adfe3ef85d",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q53": [
+      [
+        "derived/usnco-2021-national-i-combined/q53-problem-01.webp",
+        "9d4aafc5c30663cc7f38ff833cba9e98ecfe2f75eb382e3026610044d1720259",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q54": [
+      [
+        "derived/usnco-2021-national-i-combined/q54-problem-01.webp",
+        "f57f865a75bb1dd42b69403070c7e4d59dbff25d812f663bd40b7d2c859f45d1",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q55": [
+      [
+        "derived/usnco-2021-national-i-combined/q55-problem-01.webp",
+        "1b6fed008d0e81e86d0501055d5db63607f3d3af77800fb658f0d7697a489af2",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q56": [
+      [
+        "derived/usnco-2021-national-i-combined/q56-problem-01.webp",
+        "ff61db58566997849379ee96ce1bad9063012f441c4f25e8201fa4818573bc2a",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q57": [
+      [
+        "derived/usnco-2021-national-i-combined/q57-problem-01.webp",
+        "07de69096ef8a1ec23f6094de2698754aec6e17f00c1ba63b5017f8b74d91739",
+        9
+      ]
+    ],
+    "usnco-2021-national-i-q58": [
+      [
+        "derived/usnco-2021-national-i-combined/q58-problem-01.webp",
+        "7b1218ec38f3f282a2c18905f30c2f20f74ea4efe75dbf6e6d09efd8e8d4a6f6",
+        10
+      ]
+    ],
+    "usnco-2021-national-i-q59": [
+      [
+        "derived/usnco-2021-national-i-combined/q59-problem-01.webp",
+        "d0c485c56280afbb79d6a93d027caeeda978cd94cf419aed378c5e91245578a3",
+        10
+      ]
+    ],
+    "usnco-2021-national-i-q60": [
+      [
+        "derived/usnco-2021-national-i-combined/q60-problem-01.webp",
+        "3430b50588c1a473f9546112359b9756d726e0b095095cfe2e7e73eabeb111e9",
+        10
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2021-national-i-q31": {
+      "title": "亚硝酸的电离百分比",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "令 [H⁺] = [NO₂⁻] = x，平衡时 [HNO₂] = 0.10−x。解 x²/(0.10−x)=7.2×10⁻⁴ 得 x≈0.00813 M，电离度为 100x/0.10≈8.1%，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q32": {
+      "title": "由粒子图判断气相反应方向",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "图中有 2 个 A₂、2 个 B₂、4 个 AB。反应两边气体总计量数相同，共同的浓度或分压换算因子会约去，所以 Q=4²/(2×2)=4。Q>K=2.5，反应净向左进行，生成更多反应物，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q33": {
+      "title": "液态甲醇生成反应的平衡移动",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "正向反应放热，升温降低 K，使甲醇平衡产量下降。移去部分纯液态甲醇时，只要仍有该液相，甲醇的活度保持为 1，反应商和气相平衡组成保持原值。两种改变都不能增加平衡产量，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q34": {
+      "title": "按临界钙离子浓度排列沉淀顺序",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "以未沉淀的各阴离子浓度约 0.010 M 计，Ca₃(PO₄)₂ 达饱和需 [Ca²⁺]=(10⁻²⁵/0.010²)^(1/3)=1.0×10⁻⁷ M。CaSO₃ 对应 6.8×10⁻⁶ M，CaF₂ 对应 5.3×10⁻⁵ M。依阈值从小到大，磷酸钙、亚硫酸钙、氟化钙依次析出，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q35": {
+      "title": "由溶解度随 pH 的变化识别氟化钡",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "曲线在低 pH 端斜率接近 −2/3，约 pH 3 附近平缓过渡，随后溶解度趋于平台。BaF₂ 溶解产生 1 个 Ba²⁺ 和 2 个 F⁻，酸性条件下 F⁻ 质子化为 HF，转折与 HF 的 pKₐ≈3.2 相符。若游离 F⁻ 分数为 α，Kₛₚ=4α²S³，低 pH 下 log α 随 pH 近似线性，故 dlog S/dpH≈−2/3，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q36": {
+      "title": "由氯化银初沉点反推加入的银量",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "初现沉淀时 [Cl⁻]≈0.0500/0.1500=0.333 M，因此 [Ag⁺]≈5.40×10⁻¹⁰ M。若 n 是加入的 AgNO₃ 的摩尔数，银几乎全在 [Ag(NH₃)₂]⁺ 中，游离 NH₃ 浓度近似为 (0.1000−2n)/0.1500。代入 n/0.1500=Kf[Ag⁺][NH₃]²，解得 n≈3.16×10⁻³ mol，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q37": {
+      "title": "氯分子歧化的产物比例",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "初态 Cl 的氧化数为 0。生成 Cl⁻ 时每个 Cl 得 1e⁻，生成 ClO₃⁻ 时每个 Cl 失 5e⁻。电子守恒要求每生成 1 mol ClO₃⁻ 同时生成 5 mol Cl⁻，即 5∶1，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q38": {
+      "title": "硫代硫酸根中两个硫的氧化数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "S₂O₃²⁻ 的一端为与三个 O 相连的中心 S，另一端为末端 S。按 Lewis 式将 S–O 电子判给 O、S–S 电子在同元素间等分，中心 S 为 +5，末端 S 为 −1。相加为 +4，与 O 和总电荷的计量一致，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q39": {
+      "title": "电化学生成过氧化氢的法拉第产率",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "生成 1 mol H₂O₂ 对应还原转移 2 mol e⁻，故测得的 H₂O₂ 对应用于产物的 4.00×10⁻³ mol e⁻。总电量 0.150×110.0×60=990 C，相当于 0.01026 mol e⁻。法拉第产率约 39.0%，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q40": {
+      "title": "由电极电势求碘化银溶度积",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "AgI(s)+e⁻→Ag(s)+I⁻ 与 Ag(s)→Ag⁺+e⁻ 相加得到目标溶解反应。按一电子过程合并自由能，ΔG°=−F(−0.15−0.80)=0.95F。Kₛₚ=exp[−0.95F/(RT)]≈8.6×10⁻¹⁷，最接近 C 的数值，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q41": {
+      "title": "放电与渗透导致的两半池液面变化",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按电池能放电并由盐桥迁移离子补偿电荷的模型，Zn 阳极每放出一个 Zn²⁺，盐桥补入两个 NO₃⁻，溶质粒子共增三个。Cu 阴极每消耗一个 Cu²⁺，盐桥补入两个 Na⁺，净增一个粒子。左侧粒子浓度上升较多，水通过膜由右流向左，左侧液面更高，选 C。"
+        }
+      ],
+      "uncertainties": [
+        "图中用电压表连接两电极。若将其严格当成理想开路且没有电流，题示初始等渗不会被电池反应改变，图 A 才相符。"
+      ]
+    },
+    "usnco-2021-national-i-q42": {
+      "title": "由铬电极质量变化求标准电池电势",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "增重 4.50 g 对应 0.0865 mol Cr，1.00 L 中 [Cr³⁺] 降至约 0.0135 M，另一半池 [Zn²⁺] 升至约 0.230 M。总反应转移 6e⁻，完全放电时 E=0、Q≈0.230³/0.0135²≈67.0，故 E°=(0.05916/6)log₁₀Q≈0.018 V，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q43": {
+      "title": "硅原子基态的占据轨道数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Si 的基态排布是 1s²2s²2p⁶3s²3p²。1s、2s、3s 各占 1 个轨道，2p 占 3 个轨道，3p 的两电子按洪特规则分占 2 个，总数为 1+1+3+1+2=8，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q44": {
+      "title": "氢原子吸收的最长波长",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "吸收要求 n 增大，仅 A 和 B 符合。氢原子跃迁能量 ΔE=13.6(1/n初²−1/n末²) eV。1→3 约需 12.1 eV，而 2→6 仅需约 3.02 eV，因此后者所吸收的波长更长，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q45": {
+      "title": "过渡金属二价离子的未配对电子数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Cr²⁺、Co²⁺、Ni²⁺、Zn²⁺ 的价层组态分别为 3d⁴、3d⁷、3d⁸、3d¹⁰。气相离子按洪特规则排布，未配对电子数依次是 4、3、2、0，故 Cr²⁺ 最多，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q46": {
+      "title": "与氟第一电离能最接近的元素",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "F 的第一电离能约为 17.4 eV。O、Ne、Cl、Ar 分别约为 13.6、21.6、13.0、15.8 eV。Ar 与 F 的差约为 1.6 eV，四项中最小，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q47": {
+      "title": "硒-79 的放射性衰变类型",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "⁷⁹Se 有 34 个质子、45 个中子。相同质量数的稳定同量异位素 ⁷⁹Br 有 35 个质子，硒-79 可经 β⁻ 衰变将一个中子转为质子，使质量数不变而原子序数增加 1，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q48": {
+      "title": "镧系收缩对钯和铂键长的影响",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Pt 在 Pd 下方，但 Pt 之前填入的 4f 电子屏蔽较弱，增加的核电荷使 5d 系金属的原子尺寸相对缩小。镧系收缩使 Pd 和 Pt 的大小接近，与两种氯配合物键长相近相符，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q49": {
+      "title": "含氮氧物种的 O–N–O 键角",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按电子域排斥的定性比较，NO₂ 的 N 上只有一个未配对电子，其电子域排斥弱，使两条 N–O 键之间的角度张开。NO₂⁻ 的完整孤对更强地压缩键角，NO₃⁻ 的对称平面结构给出 120°。N₂O₄ 的 N–N 键占据第三个成键方向。按这一模型，NO₂ 的 O–N–O 角最大，选 A。"
+        }
+      ],
+      "uncertainties": [
+        "NO₂ 与 N₂O₄ 的键角可以接近，电子域模型只作定性预测。若要求实际角度的精确排序，需使用对应相态的结构数据。"
+      ]
+    },
+    "usnco-2021-national-i-q50": {
+      "title": "CNO⁻ 最稳定的连接方式",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "将 C 放在中央，可以写出 ⁻O–C≡N 等八隅体贡献式，且把负形式电荷放在电负性最大的 O 上。中心 C 有两个成键电子域，呈直线。以 N 或 O 为中心的候选需要更不利的形式电荷分布，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q51": {
+      "title": "原子轨道相互作用的主要条件",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "轨道能量接近、对称性与取向兼容、原子核间距允许有效重叠，都会直接影响相互作用强度。来自不同主量子数的轨道也可在满足这些条件时混合，是否有相同 n 的判别力最低，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q52": {
+      "title": "二氟二氮和四氟联氨的氮氮键",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "FNNF 的 Lewis 式为 F–N=N–F，具平面顺、反异构。N₂F₄ 的 N–N 为单键，FNNF 的 N=N 双键应更短。把两个 F 都接到同一个 N 会引入形式电荷分离。错误叙述是 C，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q53": {
+      "title": "四配位配合物的几何异构",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "平面正方形中，两 CO 可在相邻位或相对位，给出顺、反构型。正四面体的任意两顶点关系相同，旋转可使这些排列重合。只符合 I，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q54": {
+      "title": "硅中施主和受主的补偿掺杂",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "As 是施主，使 A 成为 n 型。B 元素作受主，0.5 ppm 的受主部分补偿 1.0 ppm 的施主。按载流子浓度主导的掺杂模型，材料 B 仍为 n 型，净施主浓度小于 A 但高于本征硅的载流子水平，导电率顺序为纯 Si＜材料 B＜材料 A，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q55": {
+      "title": "由分子式判断可行官能团",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "C₆H₁₂O 只含一个 O，酯官能团需两个 O，故 I 不可。分子的一个不饱和度可由单环提供，且醚只需一个氧，故 II 可行。例如由六个 CH₂ 和一个 O 构成的七元环醚就符合，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q56": {
+      "title": "共轭二烯亲电加成的中间体",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "亲电体与共轭二烯的一端形成新键后，正电荷可在烯丙基的两个端位离域。共振稳定降低形成这一中间体的能垒，解释其亲电加成更快，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q57": {
+      "title": "丙酮在碱性水溶液中的可能产物",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "A 是丙酮的水合物，D 是丙酮自身羟醛加成的 β-羟基酮，D 脱水可给 C 的 α,β-不饱和酮。B 是两个原羰基碳偶联所得的邻二醇，需要不同的还原偶联反应，因此选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q58": {
+      "title": "羰基红外伸缩频率的比较",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "B 是酰胺。N 的孤电子对与羰基共轭，使 C=O 键的有效键级和伸缩力常数下降。与题中的醛、酯、酰氯相比，酰胺羰基伸缩频率最低，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q59": {
+      "title": "酸性水中烯烃和炔烃的反应速率",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "A 的环内双键取代程度最高，质子加到适当一端时可在另一端形成三级碳正离子。B 的末端双键通常先形成二级碳正离子，C、D 的炔键质子化会涉及能量更高的乙烯基正离子。故 A 的亲电加成最快，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2021-national-i-q60": {
+      "title": "由二肽的序列方向计数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "普通线性二肽具有不同的 N 端和 C 端，交换两个残基会改变序列。两个位置各有 20 种氨基酸可选，同一种也可使用两次，因此共有 20×20=400 种，选 D。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

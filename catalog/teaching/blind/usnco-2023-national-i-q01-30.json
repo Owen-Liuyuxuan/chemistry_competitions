@@ -1,0 +1,563 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-21T09:18:16+00:00",
+  "packet_sha256": "6e07aa1770074faf285d56c4eacd76b3835f3325fb47d7cb307d48ca50a6e2d9",
+  "sources": {
+    "usnco-2023-national-i-q1": [
+      [
+        "derived/usnco-2023-national-i-combined/q01-problem-01.webp",
+        "32dd05cb8aa355f54615f978863e37f19eee8f1704aa7e8965d04e75751748c9",
+        3
+      ]
+    ],
+    "usnco-2023-national-i-q2": [
+      [
+        "derived/usnco-2023-national-i-combined/q02-problem-01.webp",
+        "657c70b3ee538eb068c3f082d766f0fdd1d35c1013f81dd088739a42b7bd8045",
+        3
+      ]
+    ],
+    "usnco-2023-national-i-q3": [
+      [
+        "derived/usnco-2023-national-i-combined/q03-problem-01.webp",
+        "900d546f22abffe7abcb6879f0b8550344c99a92e6207d5170fdfab02d81ded6",
+        3
+      ]
+    ],
+    "usnco-2023-national-i-q4": [
+      [
+        "derived/usnco-2023-national-i-combined/q04-problem-01.webp",
+        "02a6ae7c35b50e7c122996c5f5a2df1d9181e6e36b13a16206e59d2689a6683b",
+        3
+      ]
+    ],
+    "usnco-2023-national-i-q5": [
+      [
+        "derived/usnco-2023-national-i-combined/q05-problem-01.webp",
+        "d7e2c93818e9d84fa7235b8959afc1fc43b6f28b2723fe6409e0ea06d9d44793",
+        3
+      ]
+    ],
+    "usnco-2023-national-i-q6": [
+      [
+        "derived/usnco-2023-national-i-combined/q06-problem-01.webp",
+        "3bab0b409c04e1ea9a4f3920ed88a047906cf8d774c98b88bfefb81404aa76ec",
+        3
+      ]
+    ],
+    "usnco-2023-national-i-q7": [
+      [
+        "derived/usnco-2023-national-i-combined/q07-problem-01.webp",
+        "3234979c46554b38024227396f5aaa58c81b6b0d2ad6880443b8df57c230e10a",
+        3
+      ]
+    ],
+    "usnco-2023-national-i-q8": [
+      [
+        "derived/usnco-2023-national-i-combined/q08-problem-01.webp",
+        "39562ee81b9020fa64cb1cbded06f15249d572de1665f7072111e7d3b6b1717e",
+        3
+      ]
+    ],
+    "usnco-2023-national-i-q9": [
+      [
+        "derived/usnco-2023-national-i-combined/q09-problem-01.webp",
+        "3374a4e86d0c3a0caf076641ac701843ebbe214103b7a45a64a1ce870f010549",
+        4
+      ]
+    ],
+    "usnco-2023-national-i-q10": [
+      [
+        "derived/usnco-2023-national-i-combined/q10-problem-01.webp",
+        "aea3cca94b225af1951bd3564e826d5a6b74111a23406761162dca0ceeecb00b",
+        4
+      ]
+    ],
+    "usnco-2023-national-i-q11": [
+      [
+        "derived/usnco-2023-national-i-combined/q11-problem-01.webp",
+        "c5f7df04647325d9d07a3589a98913ee958b72052e9b9cfa362486bd019bb344",
+        4
+      ]
+    ],
+    "usnco-2023-national-i-q12": [
+      [
+        "derived/usnco-2023-national-i-combined/q12-problem-01.webp",
+        "212555349aef4f80ce522e64ffae9266c21048784f09c0df39ff7058969b79df",
+        4
+      ]
+    ],
+    "usnco-2023-national-i-q13": [
+      [
+        "derived/usnco-2023-national-i-combined/q13-problem-01.webp",
+        "e59b02e4bf4ec94b6f28c915cd9c5307062bd5f7436b53ebc00a37ee2ad64bdd",
+        4
+      ]
+    ],
+    "usnco-2023-national-i-q14": [
+      [
+        "derived/usnco-2023-national-i-combined/q14-problem-01.webp",
+        "b45741b2c6064bde3edd103b402131eaca0bae71750518df5ee456582d5df897",
+        4
+      ]
+    ],
+    "usnco-2023-national-i-q15": [
+      [
+        "derived/usnco-2023-national-i-combined/q15-problem-01.webp",
+        "60306269afb87b4429f74d990605e9c9262fa8a98c57f13c0b28800f932119c7",
+        4
+      ]
+    ],
+    "usnco-2023-national-i-q16": [
+      [
+        "derived/usnco-2023-national-i-combined/q16-problem-01.webp",
+        "367e228cf6bf0cbd0e4b82a22a0d7d7a751522eedc1432f2accaad15636782a3",
+        4
+      ]
+    ],
+    "usnco-2023-national-i-q17": [
+      [
+        "derived/usnco-2023-national-i-combined/q17-problem-01.webp",
+        "67e29ec17a919adb06352576c1561942f7ceacdcee4138b349e6df5c66a732b1",
+        4
+      ]
+    ],
+    "usnco-2023-national-i-q18": [
+      [
+        "derived/usnco-2023-national-i-combined/q18-problem-01.webp",
+        "048db50bed9f59573af6ab8816fccb4b5e176241a36409edee6455bc5fc227b6",
+        5
+      ]
+    ],
+    "usnco-2023-national-i-q19": [
+      [
+        "derived/usnco-2023-national-i-combined/q19-problem-01.webp",
+        "906a55f11a33843b0b6f35b224a4291758fc7a4517fbf37148fcd7069b135c75",
+        5
+      ]
+    ],
+    "usnco-2023-national-i-q20": [
+      [
+        "derived/usnco-2023-national-i-combined/q20-problem-01.webp",
+        "6cca2ef71109ea0dae6e6a04a75c71048c3b309adf1a3f67ad7c627374263894",
+        5
+      ]
+    ],
+    "usnco-2023-national-i-q21": [
+      [
+        "derived/usnco-2023-national-i-combined/q21-problem-01.webp",
+        "73e964c3addc1fafeffd14bc020e650249cf9030aff6380a1912ad0cddddd4d4",
+        5
+      ]
+    ],
+    "usnco-2023-national-i-q22": [
+      [
+        "derived/usnco-2023-national-i-combined/q22-problem-01.webp",
+        "195138761f9f50cd0e5fe550de0371a4d80fdbd811b22a5f58ed9935bb194951",
+        5
+      ]
+    ],
+    "usnco-2023-national-i-q23": [
+      [
+        "derived/usnco-2023-national-i-combined/q23-problem-01.webp",
+        "305a66a14ca3762299f48b8218c055902a9b954477314ad6813404eccd929a90",
+        5
+      ]
+    ],
+    "usnco-2023-national-i-q24": [
+      [
+        "derived/usnco-2023-national-i-combined/q24-problem-01.webp",
+        "6783e81ab78be804d6d1054cefba5f6e9547958bb6e2cd6623f07fd6649583c1",
+        6
+      ]
+    ],
+    "usnco-2023-national-i-q25": [
+      [
+        "derived/usnco-2023-national-i-combined/q25-problem-01.webp",
+        "096054b36291ee22457a68d9104b0d97403ff25e0fc2812d3495d9e9c3495e11",
+        6
+      ]
+    ],
+    "usnco-2023-national-i-q26": [
+      [
+        "derived/usnco-2023-national-i-combined/q26-problem-01.webp",
+        "3fe5b26bbc88445a50ac1b447b42e2e3765b56aa21077206bdb2485a573ac3ce",
+        6
+      ]
+    ],
+    "usnco-2023-national-i-q27": [
+      [
+        "derived/usnco-2023-national-i-combined/q27-problem-01.webp",
+        "3d2538f6de985c5b79775e6f8f414af80755dea6a5bc10fb25c32d21efab797c",
+        6
+      ]
+    ],
+    "usnco-2023-national-i-q28": [
+      [
+        "derived/usnco-2023-national-i-combined/q28-problem-01.webp",
+        "dace3d07eff18c7047338771abf390276295c1a8d871b0b9d30e8234ed4e086d",
+        6
+      ]
+    ],
+    "usnco-2023-national-i-q29": [
+      [
+        "derived/usnco-2023-national-i-combined/q29-problem-01.webp",
+        "63c1d112c4b05ee024ad953227cae6f6054bcbc660fd8f3d610050d1cda35e23",
+        6
+      ]
+    ],
+    "usnco-2023-national-i-q30": [
+      [
+        "derived/usnco-2023-national-i-combined/q30-problem-01.webp",
+        "59e3d386b70047a87a32f2a1fb9fcd40c29ea54303e45c788610bfd0241f84da",
+        7
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2023-national-i-q1": {
+      "title": "由质量分数求氨基酸的氮原子数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "每摩尔物质含 H 约 174×0.081=14.1 g、C 约 174×0.413=71.9 g，两个 O 占约 32.0 g。剩余氮约 56.0 g mol⁻¹，相当于 4 个 N，故 x=4，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q2": {
+      "title": "三草酸合铁酸钾三水合物的产率",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "K₂C₂O₄ 和 FeCl₃ 分别为 0.0602 和 0.0308 mol。前者需除以计量系数 3，可生成 0.0201 mol 产物，比铁盐可生成的量小，故草酸钾限量。水合产物摩尔质量约为 491.2 g mol⁻¹，理论质量约 9.85 g，产率 5.74/9.85≈58.3%，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q3": {
+      "title": "体积分数、质量分数与摩尔分数的比较",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "统一换为 CCl₄ 的质量分数。按体积可加近似，5% v/v 对应 5×1.59/(5×1.59+95×0.68)≈11.0%。5 mol% 对应 5×153.8/(5×153.8+95×100.2)≈7.47%。5% w/w 本身为 5.00%，故 A 最高，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q4": {
+      "title": "比较等质量酸溶液的沸点升高",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "沸点升高取决于每千克水中的有效粒子数。H₃PO₄、H₃AsO₄ 的第一步电离也不完全。H₂SO₄、H₂SeO₄ 的第一步近乎完全电离，此浓度下第二步都有限。硫酸的摩尔质量约 98，低于硒酸的约 145，等质量时给出更多溶质粒子，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q5": {
+      "title": "由结晶水失重求复盐中的金属",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "0.802 g 的水对应 (0.802/18.015)/22≈2.02×10⁻³ mol 复盐。由 1.000 g 残渣得无水式量约 494，减去 4 个硫酸根约 384，余下 M_A+2M_B≈110。若 M_A 是 Fe，则 M_B≈27.1，对应 Al，且 Fe²⁺+2Al³⁺ 平衡四个硫酸根。Ca、Ti 不给出合适的第二种金属，Ba 单独已超过这部分式量，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q6": {
+      "title": "氧气体积与限量试剂的曲线",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "题给计量比为 1 mol OCl⁻ 对 1 mol H₂O₂，生成 1 mol O₂。过氧化氢总量为 3.0 mmol，等量的 0.40 M 次氯酸盐对应 7.5 mL。过拐点后 O₂ 上限为 3.0 mmol，常温常压下约 70–75 mL。符合先线性上升再于此处达平台的是图 D，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q7": {
+      "title": "溶解矿石时量取盐酸的仪器",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "题中盐酸用于溶解矿石并提供酸性介质，铁含量由定量加入的 KMnO₄ 计算。盐酸只需量取约 10 mL，10 mL 量筒的精度足以满足该用途，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q8": {
+      "title": "锰(II)水溶液的弱显色",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "水合 Mn²⁺ 是高自旋 d⁵，常见的 d–d 跃迁涉及改变总自旋，吸收很弱，溶液仅浅粉色。给定浓度相同，Mn²⁺ 的颜色最淡，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q9": {
+      "title": "铵盐与氢氧化钡的沉淀及逸气现象",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Ba²⁺ 与 SO₄²⁻ 形成白色 BaSO₄ 沉淀。同时 OH⁻ 从 NH₄⁺ 接受质子，形成挥发性 NH₃。题意下两种现象均可观察，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q10": {
+      "title": "铜镍合金的选择性碘量分析",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按题意，Cu²⁺ 可与 I⁻ 反应生成 CuI，并释放与铜量成比例的 I₂，Ni²⁺ 不发生同样的定量反应。由硫代硫酸根对碘的滴定量可反推铜量，再除以合金质量，选 A。"
+        }
+      ],
+      "uncertainties": [
+        "选择性判断针对题给的金属离子。若把方法用于实际样品，残余硝酸的氧化干扰也会影响碘的物料衡算。"
+      ]
+    },
+    "usnco-2023-national-i-q11": {
+      "title": "钾的高氯酸盐溶解度",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "给定四种盐中，KClO₄ 的水溶解度相对低。K⁺ 的水合稳定作用较小，而 Li⁺、Mg²⁺ 和 Ca²⁺ 的高氯酸盐较易溶于水。对应离子为 K⁺，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q12": {
+      "title": "蓝铜矿杂质对铜质量分数的偏差",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按灼烧残渣为 CuO 的重量分析模型，孔雀石的铜质量分数为 2M(Cu)/M(Cu₂CO₃(OH)₂)≈57.5%。蓝铜矿的值为 3M(Cu)/M(Cu₃(CO₃)₂(OH)₂)≈55.3%，混入后会降低测值，选 C。"
+        }
+      ],
+      "uncertainties": [
+        "推导按题意采用残渣定量换算 CuO 的模型。部分失水或分解不完全会使残渣偏重，因而按此模型算出的铜偏高。"
+      ]
+    },
+    "usnco-2023-national-i-q13": {
+      "title": "轮胎气体升温和膨胀后的压力",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "固定气体量，P₂=P₁(T₂/T₁)(V₁/V₂)=72×(328.15/298.15)/1.050≈75.5 psi，最接近 75 psi，选 B。"
+        }
+      ],
+      "uncertainties": [
+        "这里将题给压力代入气体方程作为绝对压力。若 72 psi 指常见的表压，应先转换为绝对压力，算出的末态表压约 77 psi，最接近的选项仍是 B。"
+      ]
+    },
+    "usnco-2023-national-i-q14": {
+      "title": "含氧异构体的正常沸点",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "A 为酮，D 为醚，B 和 C 都有可形成分子间氢键的 O–H。B 是支化较多的含 C=C 的三级醇，羟基较受空间遮蔽。C 的环戊醇为二级醇，能形成较强的分子间缔合，因此沸点最高，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q15": {
+      "title": "相同正常沸点下的加压沸点比较",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "从共同的 1 atm 沸点 T₁ 出发，用 ln(P₂/P₁)≈(ΔHᵥₐₚ/R)(1/T₁−1/T₂)。加到 2.0 atm 时左侧相同，汽化焓更大的 Q 只需较小的 1/T₁−1/T₂，即较小的升温。故 Q 在 2.0 atm 的沸点较低，选 A。"
+        }
+      ],
+      "uncertainties": [
+        "用克劳修斯–克拉佩龙的近似形式，在所比较的温区将汽化焓视作近似不变。"
+      ]
+    },
+    "usnco-2023-national-i-q16": {
+      "title": "白锡与灰锡的相边界",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "白锡转化为灰锡放热。在两相共存温度，ΔS=ΔH/T<0，因此低温侧稳定的是灰锡，高温侧是白锡。灰锡密度较低，白锡转灰锡的 ΔV>0。由克拉佩龙式 dP/dT=ΔS/ΔV<0，边界负斜率且左侧为灰锡，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q17": {
+      "title": "面心立方镍的最近邻距离",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "面心立方中，同一面的顶点原子与面心原子是最近邻，核间距为面对角线的一半。由 a√2/2=352/√2≈249 pm，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q18": {
+      "title": "定容升温的饱和蒸气压与全气相压力",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "原图前段为凝聚相与蒸气共存，压力由该温度的饱和蒸气压决定，因此在 2 L 容器中这一段初始重合。体积翻倍后相同温度下维持饱和所需的气相物质的量更多，样品会在较低温度全部汽化。全气相阶段同温压力及 P–T 直线斜率约为原来一半，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q19": {
+      "title": "熔化的标准自由能与平衡常数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "由 ΔG°=−RT ln K，300 K 时 ΔG°>0 直接给出 ln K<0、K<1。单点的 ΔG° 数据只给出该点固液标准态的化学势差，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q20": {
+      "title": "反应焓与自由能最接近的反应",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "ΔG°=ΔH°−TΔS°，所求对应 |ΔS°| 最小。B 的反应物和产物都是双原子气体，且气体总摩尔数相同，熵变较小。A 增加气体摩尔数，C、D 从凝聚态生成气体，熵变相对大，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q21": {
+      "title": "从碘的加热曲线求汽化熵",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "图中高温平台在约 458 K，汽化平台消耗的热量约为 540−205=335 J。碘的物质的量为 2.00/253.8≈0.00788 mol。正常沸点处 ΔS°ᵥₐₚ=ΔH°ᵥₐₚ/T≈335/(0.00788×458)≈92.8 J mol⁻¹ K⁻¹，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q22": {
+      "title": "由热滴定曲线求中和焓",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "峰值在约 28 mL HCl，此处接近等当点，反应了约 0.028 mol。混合液质量约 48 g，从 22.0 °C 升至约 29.7–29.8 °C，吸热 q≈48×4.184×7.7 J≈1.55 kJ。中和焓约为 −1.55/0.028≈−55 kJ mol⁻¹，按读图精度选最接近的 −54 kJ mol⁻¹，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q23": {
+      "title": "等比例稀释对配位反应自由能的影响",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "在初态，Q=K=C/(C×C²)。三者都变为 0.1C 后，分子缩小 10 倍，分母缩小 1000 倍，因此 Q/K=100。ΔG=RT ln(Q/K)≈11.4 kJ mol⁻¹，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q24": {
+      "title": "由 pH 对温度的斜率求硫酸氢根电离焓",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "等量 HSO₄⁻ 与 SO₄²⁻ 提供近似等浓度缓冲对，故 pH≈pKₐ=−log₁₀Kₐ。范特霍夫式给 d(pKₐ)/d(1/T)=ΔH°/(R ln 10)。图线斜率 −1254 K 对应 ΔH°≈−1254×8.314×ln 10≈−24.0 kJ mol⁻¹，选 A。"
+        }
+      ],
+      "uncertainties": [
+        "采用题目的常规缓冲近似，忽略电离对两物种浓度比的细微影响及浓溶液的活度系数变化。"
+      ]
+    },
+    "usnco-2023-national-i-q25": {
+      "title": "氢氧根过量时的准一级反应时间",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "[OH⁻] 约为 1.00 M，远大于 CH₃I 浓度，可视作恒定。准一级速率常数 k_obs=k[OH⁻]≈6.5×10⁻⁵ s⁻¹，故 t=ln(0.010/0.0020)/k_obs≈2.5×10⁴ s，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q26": {
+      "title": "由过渡态构型判断指前因子的相对大小",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "气相 N₂O₄ 的单分子解离可经过较松散的过渡态，比分子内异构化的受限构型有更多可及运动状态。水相解离也受溶剂组织约束，而双分子过程需要合适的相遇与取向。按过渡态熵的定性判断，B 的指前因子预期最大，选 B。"
+        }
+      ],
+      "uncertainties": [
+        "这是一项定性比较。严格数值比较需给出动力学数据或统一标准态。一次与二次反应的 A 原本单位不同。"
+      ]
+    },
+    "usnco-2023-national-i-q27": {
+      "title": "消色时间对三种起始浓度的依赖",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "碘物种是限量试剂，反应过程中丙酮和 H⁺ 近似保持初始浓度。由题给速率及 I₃⁻ 的计量，t≈[I₃⁻]₀/(k[丙酮]₀[H⁺]₀)。所以对丙酮和酸为反比，对 I₃⁻ 为正比，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q28": {
+      "title": "由两条衰减曲线辨认反应级数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "两次实验的 B 初始值约为 0.010 和 0.004 M，但 B 各自减半约需要同样的 100 s，符合对 B 一级，表观速率常数约 0.0069 s⁻¹。两次的 A 都从 0.50 M 开始且远过量，未提供独立改变 A 的数据，不能判断 A 的级数，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q29": {
+      "title": "用实验速率律筛选二氧化氮反应机理",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "机理 I 的慢步给 r=k₂[N₂O₄][CO]，第一步预平衡使 [N₂O₄] 与 [NO₂]² 成正比，故仍含 [CO]。机理 II 的慢步直接消耗两个 NO₂，给 r=k[NO₂]²，与实验一致。只有 II，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-i-q30": {
+      "title": "比较不同温度的反应坐标图",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "通常的反应坐标图中，小幅升温增大分子越过能垒的概率，能垒与反应焓近似沿用原图。图 A 保持正向能垒、相对产物焓以及原有的放热方向，选 A。"
+        }
+      ],
+      "uncertainties": [
+        "将 300–340 K 内热容引起的各态相对焓变化视为小量，按题目给出的示意图比较。"
+      ]
+    }
+  }
+}

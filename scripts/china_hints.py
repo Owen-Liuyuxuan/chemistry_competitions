@@ -6,7 +6,7 @@ def norm(t):return re.sub(r'\s+','',unicodedata.normalize('NFKC',t))
 def detect(rid):
  p=R/'catalog/pages'/f'{rid}.json'
  if not p.exists():return []
- rows=json.loads(p.read_text());found=[]
+ rows=json.loads(p.read_text(encoding='utf-8'));found=[]
  for p in rows:
   for l in p['lines']:
    text=norm(l['text']);m=re.match(r'第(\d{1,2})[题趟颢]',text)

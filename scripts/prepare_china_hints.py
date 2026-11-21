@@ -48,6 +48,97 @@ PROBLEM_ONLY = {
   dict(page=6, clip=[53,188,555,233]),
   dict(page=6, clip=[53,317,555,332]),
   dict(page=6, clip=[53,386,555,403])
+ ],
+ ('ccho-2025-final-theory-1', 4): [
+  dict(page=6, clip=[53,519,555,640]),
+  dict(page=7, clip=[53,181,555,214]),
+  dict(page=7, clip=[53,386,555,430]),
+  dict(page=7, clip=[53,584,555,616]),
+  dict(page=7, clip=[53,685,555,731]),
+  dict(page=8, clip=[53,85,555,157]),
+  dict(page=8, clip=[410,405,534,505]),
+  dict(page=8, clip=[53,198,555,212]),
+  dict(page=8, clip=[53,407,407,481]),
+  dict(page=8, clip=[53,632,555,709]),
+  dict(page=8, clip=[410,506,534,609]),
+  dict(page=9, clip=[53,87,555,117]),
+  dict(page=9, clip=[53,181,555,196])
+ ],
+ ('ccho-2025-final-theory-1', 5): [
+  dict(page=9, clip=[53,364,555,561]),
+  dict(page=10, clip=[53,151,555,181]),
+  dict(page=10, clip=[53,304,555,548]),
+  dict(page=11, clip=[53,89,555,153]),
+  dict(page=11, clip=[53,460,555,490]),
+  dict(page=11, clip=[53,657,555,734]),
+  dict(page=12, clip=[53,83,555,173]),
+  dict(page=12, clip=[53,319,555,449]),
+  dict(page=12, clip=[53,563,555,608]),
+  dict(page=12, clip=[53,608,555,701]),
+  dict(page=13, clip=[53,263,555,292]),
+  dict(page=13, clip=[53,370,555,431])
+ ],
+ ('ccho-2025-final-theory-1', 6): [
+  dict(page=13, clip=[53,551,555,729]),
+  dict(page=14, clip=[53,83,555,128]),
+  dict(page=14, clip=[53,342,555,402]),
+  dict(page=14, clip=[53,418,414,478]),
+  dict(page=14, clip=[415,424,524,542]),
+  dict(page=14, clip=[53,611,555,733]),
+  dict(page=15, clip=[53,228,555,461]),
+  dict(page=15, clip=[53,616,555,633]),
+  dict(page=15, clip=[53,692,555,726]),
+  dict(page=16, clip=[53,83,371,157]),
+  dict(page=16, clip=[360,85,525,209]),
+  dict(page=16, clip=[53,185,373,214]),
+  dict(page=16, clip=[53,311,555,330])
+ ],
+ ('ccho-2025-final-theory-1', 7): [
+  dict(page=16, clip=[53,386,555,534]),
+  dict(page=17, clip=[53,87,555,134]),
+  dict(page=17, clip=[53,699,555,731]),
+  dict(page=18, clip=[53,84,555,188])
+ ],
+ ('ccho-2025-final-theory-1', 8): [
+  dict(page=18, clip=[53,268,555,356]),
+  dict(page=18, clip=[53,397,555,427]),
+  dict(page=18, clip=[53,453,555,482]),
+  dict(page=18, clip=[53,509,555,581]),
+  dict(page=18, clip=[53,596,555,640]),
+  dict(page=18, clip=[53,654,555,698]),
+  dict(page=19, clip=[53,87,555,342]),
+  dict(page=19, clip=[53,367,555,381]),
+  dict(page=19, clip=[53,408,555,423]),
+  dict(page=19, clip=[53,450,555,465])
+ ],
+ ('ccho-2025-final-theory-1', 9): [
+  dict(page=19, clip=[53,491,555,638]),
+  dict(page=19, clip=[53,638,430,685]),
+  dict(page=20, clip=[53,130,555,301]),
+  dict(page=20, clip=[53,375,555,442]),
+  dict(page=20, clip=[53,529,555,679]),
+  dict(page=21, clip=[53,89,555,142]),
+  dict(page=21, clip=[53,207,555,260]),
+  dict(page=21, clip=[53,328,555,394]),
+  dict(page=21, clip=[53,473,555,615]),
+  dict(page=22, clip=[53,97,555,189])
+ ],
+ ('ccho-2025-final-theory-1', 10): [
+  dict(page=22, clip=[53,310,555,595]),
+  dict(page=22, clip=[53,622,555,726]),
+  dict(page=23, clip=[53,86,555,101]),
+  dict(page=23, clip=[53,128,555,142]),
+  dict(page=23, clip=[53,198,555,213]),
+  dict(page=23, clip=[53,315,555,409]),
+  dict(page=23, clip=[53,477,555,547]),
+  dict(page=23, clip=[53,617,555,673]),
+  dict(page=24, clip=[53,86,555,147]),
+  dict(page=24, clip=[53,234,555,359]),
+  dict(page=24, clip=[53,611,555,642]),
+  dict(page=24, clip=[53,700,555,715]),
+  dict(page=25, clip=[53,85,555,142]),
+  dict(page=25, clip=[53,239,555,287]),
+  dict(page=25, clip=[53,371,555,458])
  ]
 }
 
@@ -72,8 +163,8 @@ for year in range(2020,2027):
 for year in range(2020,2024):
  for n in [1,2]:add(f'ccho-{year}-final-{n}',year,f'决赛理论第{n}场',f'ccho-{year}-juesai-{n}',f'ccho-{year}-juesai-grading-{n}' if year in [2021,2022] else None,'题面为第三方重排版；原分值等须与官方版本核对。')
 add('ccho-2024-final-1',2024,'决赛理论第一场','ccho-2024-final-theory-1','ccho-2024-juesai-1-guide','题卷为扫描原卷；答案来自第三方命题评析，未经官方核验。')
-add('ccho-2024-final-2',2024,'决赛理论第二场','ccho-2024-juesai-2-guide','ccho-2024-juesai-2-guide','暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。')
-add('ccho-2025-final-1',2025,'决赛理论','ccho-2025-final-theory-1','ccho-2025-final-theory-1','原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。')
+add('ccho-2024-final-2',2024,'决赛理论第二场','ccho-2024-final-theory-2','ccho-2024-juesai-2-guide','题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。')
+add('ccho-2025-final-1',2025,'决赛理论','ccho-2025-final-theory-1','ccho-2025-final-theory-1','原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。')
 # 2026 scans: 15 pages pure questions followed by 29 pages scoring reference.
 rid='ccho-2026-final-theory';h=detect(rid)
 for role,lo,hi in [('problems',1,15),('solutions',16,44)]:

@@ -1,0 +1,234 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-21T09:07:04+00:00",
+  "packet_sha256": "db71dc2d377fd91d0e25e5a63e2e138db69e088b73fb0eb824b163798a4d3d97",
+  "sources": {
+    "icho-2020-theoretical-q7": [
+      [
+        "derived/icho-2020-theoretical-combined/q07-problem-01.webp",
+        "5350b915318d626edd389fc6fbe21558e9e61ba75d08a6046d2f59c753e33622",
+        34
+      ],
+      [
+        "derived/icho-2020-theoretical-combined/q07-problem-02.webp",
+        "90982564fef134dd9e6042fee2ad833aac4d8da7f162ba43ba39a5540b4e4f14",
+        35
+      ],
+      [
+        "derived/icho-2020-theoretical-combined/q07-problem-03.webp",
+        "3c5b8471229157cfd7e8dfc9ba9bcf301eb279a9f21aa62101cce2e789cfd91f",
+        36
+      ],
+      [
+        "derived/icho-2020-theoretical-combined/q07-problem-04.webp",
+        "26e48802f8f8db861113548939ef80813957d19e047696952181a9dc0efaac72",
+        37
+      ]
+    ],
+    "icho-2020-theoretical-q8": [
+      [
+        "derived/icho-2020-theoretical-combined/q08-problem-01.webp",
+        "57b9f3fe3b9c2d116959f37cfd7fedf424c8cc9fe5ef808b2d4b7945ada2ca33",
+        38
+      ],
+      [
+        "derived/icho-2020-theoretical-combined/q08-problem-02.webp",
+        "dfeef8f67595360a5c728cdb6e96a4a077cb8307742e52de8ec12a71b55f6925",
+        39
+      ],
+      [
+        "derived/icho-2020-theoretical-combined/q08-problem-03.webp",
+        "db6f43cd5f375d53d9b73c6c45afbbb5b3607066fe98ce3ebd61cc66d42158e2",
+        40
+      ],
+      [
+        "derived/icho-2020-theoretical-combined/q08-problem-04.webp",
+        "b85af420c58a90fe93cb0043660b1cb51782f2e1e201820bc06aebd0f488ab3d",
+        41
+      ]
+    ],
+    "icho-2020-theoretical-q9": [
+      [
+        "derived/icho-2020-theoretical-combined/q09-problem-01.webp",
+        "b471cae64f8f2220e6fbd4ea06233f86a702e2dbaa3f4a0a1614f46571461d5c",
+        42
+      ],
+      [
+        "derived/icho-2020-theoretical-combined/q09-problem-02.webp",
+        "e6b7f04855a011e2da08625cd41afd41615354954f0007c3147326ea9dda4a7e",
+        43
+      ],
+      [
+        "derived/icho-2020-theoretical-combined/q09-problem-03.webp",
+        "2a820ec9de6de7c198d716908ccf8d4b07c8a4bbf5b1bef6106c4acba21d3f36",
+        44
+      ],
+      [
+        "derived/icho-2020-theoretical-combined/q09-problem-04.webp",
+        "0952b8d6a9dfcb2742c5ac5aed783b1fc3c167b9692b2acedbfd3b51f7d678d5",
+        45
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2020-theoretical-q7": {
+      "title": "酞菁的大环共轭、配位结构与单重态氧",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "7.1 粗线大环的 π 电子数",
+          "body": "沿图中的一圈闭合粗线计数，有 9 个双键，每个提供 2 个 π 电子，共 18 个。上下段的亚胺 N 在路径上，左右段的 NH 位于粗线路径内侧，沿图指定的外围路径计数即可。"
+        },
+        {
+          "label": "7.2 Cu、Ti、Si、Ce 的配位数",
+          "body": "按化合物 2–5 顺序是 4、5、6、8。Pc 环以四个内侧 N 配位，Ti 再连一个端氧，Si 再连两个轴向 Cl，Ce 同时连上下两个 Pc 环。Ti=O 按一个供体原子计。"
+        },
+        {
+          "label": "7.3 Cu、Ti、Ce 的氧化数",
+          "body": "金属络合后的酞菁配体按 Pc²⁻ 计，端氧按 O²⁻ 计。2 中 Cu 为 +2，3 中 Ti 为 +4，5 有两个 Pc²⁻，Ce 为 +4。"
+        },
+        {
+          "label": "7.4 四个配合物的配位构型",
+          "body": "按题表由上到下填 4、5、3、2。4 有平面的 N₄ 与两个轴向 Cl，为八面体。5 由上下两层 N₄ 构成题图的四方棱柱。3 平面的 N₄ 加一个顶端 O，为四方锥。2 为平面正方形。"
+        },
+        {
+          "label": "7.5 磁性",
+          "body": "2、3、4、5 分别填 p、d、d、d。Cu²⁺ 为 d⁹，有一个未成对电子。Ti⁴⁺ 为 d⁰，Si⁴⁺ 和 Ce⁴⁺ 分别为 [Ne] 和 [Xe]，在题设配体电荷模型下三者无未成对电子。"
+        },
+        {
+          "label": "7.6 Si 离子基态及 2p 量子数",
+          "body": "4 中 Pc²⁻ 加上两个 Cl⁻，故 Si 为 +4。14 个电子减去 4 后，Si⁴⁺ 为 1s²2s²2p⁶。六个 2p 电子的 (n,l,mₗ,mₛ) 分别为 (2,1,−1,+½)、(2,1,−1,−½)、(2,1,0,+½)、(2,1,0,−½)、(2,1,+1,+½)、(2,1,+1,−½)。"
+        },
+        {
+          "label": "7.7 F 与 G 环四聚的可能产物",
+          "body": "用题图 F₄ 的四个扇区，按上、右、下、左列出代表。除已给 (F,F,F,F) 外，画 (G,G,G,G)、(F,F,F,G)、(F,G,G,G)、(F,F,G,G) 和 (F,G,F,G)。两种 F₂G₂ 中，前者 F 相邻，标 cis。后者 F 相对，标 trans。旋转或翻转图案不会增加新的连接，总数为 6。"
+        },
+        {
+          "label": "7.8 最低单重态氧的 MO 图与键级",
+          "body": "取两核连线为 z 轴。自低向高排 σ2s [↑↓]，σ*2s [↑↓]，σ2p_z [↑↓]，同高的 π2p_x [↑↓] 与 π2p_y [↑↓]，同高的两格 π*2p，其中一格 [↑↓]、一格空，最后 σ*2p_z 空。若画全电子图，在最下方加 σ1s [↑↓]、σ*1s [↑↓]。按题意顶端两电子成对，S = 0。价电子中成键 8、反键 4，键级 (8 − 4)/2 = 2。"
+        },
+        {
+          "label": "7.9 形成单重态氧的摩尔跃迁能",
+          "body": "单光子 ΔE = hc/λ，λ = 1270 × 10⁻⁹ m。乘 Nₐ 并由 J 换算为 kJ，得 Nₐhc/λ ≈ 94.19 kJ mol⁻¹，约 94.2 kJ mol⁻¹。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2020-theoretical-q8": {
+      "title": "硼的储氢化学、硼氮骨架与铜铂合金",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "8.1 无水硼砂生成硼氢化钠",
+          "body": "Na₂B₄O₇ + 16Na + 8H₂ + 7SiO₂ → 4NaBH₄ + 7Na₂SiO₃。四个 B 进入四个 NaBH₄，16 个 H 完全进入 BH₄⁻，剩余的 Na、Si、O 配成硅酸钠。"
+        },
+        {
+          "label": "8.2 氨硼烷的反应方程式",
+          "body": "2NaBH₄ + (NH₄)₂SO₄ → 2NH₃·BH₃ + Na₂SO₄ + 2H₂。每个 NH₄⁺ 贡献氨片段，每个 BH₄⁻ 贡献硼烷片段，余下一个质子和一个氢化物组成 H₂。"
+        },
+        {
+          "label": "8.3 BH₄⁻ 与氨硼烷的几何",
+          "body": "BH₄⁻ 中 B 在正四面体中心，四个 H 在四个顶点。氨硼烷画成 H₃N→BH₃，N、B 各连三个 H 及另一个中心，局域上都近四面体。沿 N–B 键可用交错构象表示。"
+        },
+        {
+          "label": "8.4 氢质量百分数",
+          "body": "NaBH₄ 的 M ≈ 37.832 g mol⁻¹，w(H) = 4.032/37.832 × 100% ≈ 10.66%。NH₃BH₃ 的 M ≈ 30.865 g mol⁻¹，w(H) = 6.048/30.865 × 100% ≈ 19.60%。"
+        },
+        {
+          "label": "8.5 两种储氢材料的水解计量",
+          "body": "NaBH₄ + 2H₂O → NaBO₂ + 4H₂。NH₃BH₃ + 2H₂O → NH₄BO₂ + 3H₂。两式都以题给偏硼酸根 BO₂⁻ 为硼的产物。"
+        },
+        {
+          "label": "8.6 硼酸与氮化硼的计量",
+          "body": "B₂O₃ + 3H₂O → 2B(OH)₃。B₂O₃ + 2NH₃ → 2BN + 3H₂O。后者的 BN 是片层材料的式量单位。"
+        },
+        {
+          "label": "8.7 环状硼酸根、硼酸与氮化硼片层",
+          "body": "B₃O₆³⁻ 画成 B–O–B–O–B–O 六元环，每个 B 各带一个环外 O⁻，三个环氧各桥连两个 B，外围括号标 3−。硼酸 B(OH)₃ 画为 B 中心、三个 B–O–H 支臂的平面三角。氮化硼取一片由五个正六边形在平面共边排成的蜂窝片段。每个环按 B–N–B–N–B–N 排列，两个环共用一条 B–N 边，同一顶点只标一个元素。首环有 3 个 B，之后每加一环新画两个 B，共 11 个 B。"
+        },
+        {
+          "label": "8.8 二硼烷生成反应的配平",
+          "body": "4BF₃ + 3LiBH₄ → 2B₂H₆ + 3LiBF₄。总计 B 7、F 12、Li 3、H 12，左右相等。"
+        },
+        {
+          "label": "8.9 B₂H₆ 的氢桥几何",
+          "body": "两 B 各连两个端 H。另有两个桥 H，各自同时接向两 B，形成两条 B–H–B 三中心二电子键。两个 B 与四个端 H 共平面，桥 H 分居该平面两侧。不画直接的 B–B 键。"
+        },
+        {
+          "label": "8.10 H₃B–CO 的 Lewis 式",
+          "body": "画 H₃B⁻–C≡O⁺:，O 保留一对孤电子，C 用其孤对与 B 成键。B、C 均为四键，价电子数分别为 3 和 4，形式电荷分别为 −1 和 0。O 有三键一孤对，形式电荷为 +1。"
+        },
+        {
+          "label": "8.11 CO 的键长变化",
+          "body": "选第 3 项。CO 从碳端以主要为非键性的孤电子对向 BH₃ 的空轨道给电子，C–O 键长无明显变化或仅略变。"
+        },
+        {
+          "label": "8.12 硼嗪的两步反应配平",
+          "body": "第一步 3NH₄Cl + 3BCl₃ → B₃N₃H₃Cl₃ + 9HCl。第二步 B₃N₃H₃Cl₃ + 3LiBH₄ + 3THF → B₃N₃H₆ + 3LiCl + 3BH₃·THF。THF 的 O 配位稳定作为副产物的 BH₃。"
+        },
+        {
+          "label": "8.13 硼嗪及三氯衍生物",
+          "body": "硼嗪为平面交替 B、N 的六元环，画三个交替 B=N，每个 B、N 对外各连一个 H。三氯衍生物同样画交替 B、N 环，三个 B 的外侧各连一个 Cl，三个 N 各保留一个 H。"
+        },
+        {
+          "label": "8.14 以 Pt 为分母的氢气生成 TOF",
+          "body": "用 1 atm、273.15 K 的气体摩尔体积 22.414 L mol⁻¹，n(H₂) = 0.06725/22.414 ≈ 3.000 × 10⁻³ mol。催化剂含 Pt 质量 5.0 mg × 0.082 = 0.410 mg，对应 2.102 × 10⁻⁶ mol。TOF = n(H₂)/(n(Pt) × 5 min) ≈ 2.86 × 10² min⁻¹。"
+        },
+        {
+          "label": "8.15 位点计数和合金组成",
+          "body": "六个面心各共享给相邻两个晶胞，共 3 个 Cu。八个顶点各共享给八个晶胞，共 1 个 Pt。因此 Cu:Pt = 3:1，按题要求的原子摩尔百分数 x = 75、y = 25。"
+        },
+        {
+          "label": "8.16 Cu–Pt 有序晶胞示意",
+          "body": "画一立方体，八个角全标 Pt，六个面的中央全标 Cu，立方体内部留空心。以分数坐标注明时，Pt 位于所有 (0 或 1, 0 或 1, 0 或 1) 顶点。Cu 位于 (0 或 1,½,½)、(½,0 或 1,½)、(½,½,0 或 1)。"
+        },
+        {
+          "label": "8.17 随机 Cu₂Pt 合金密度",
+          "body": "fcc 常规晶胞有 4 个原子，占位平均为 8/3 个 Cu 和 4/3 个 Pt。棱长 380 pm = 3.80 × 10⁻⁸ cm。ρ = [(8/3)M(Cu)+(4/3)M(Pt)]/[Nₐ(3.80 × 10⁻⁸ cm)³] ≈ 13.0 g cm⁻³。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2020-theoretical-q9": {
+      "title": "阳极溶出、EDTA 返滴定与硫化物沉淀",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "9.1 两个溶出峰",
+          "body": "选第 4 项。负电位阶段使金属在 Pt 丝上沉积，之后从负到正的扫描给出两个阳极氧化峰。Ni²⁺/Ni 的标准还原电位低于 Cu²⁺/Cu，结合扫描顺序，先出现的峰 1 对应 Ni→Ni²⁺，后出现的峰 2 对应 Cu→Cu²⁺。"
+        },
+        {
+          "label": "9.2 较负电位下的气体",
+          "body": "选第 5 项，析出 H₂。当工作电极电位足够负，水可被还原：2H₂O + 2e⁻ → H₂ + 2OH⁻。"
+        },
+        {
+          "label": "9.3 扫描速率",
+          "body": "扫描区间由 −0.50 V 到 +0.50 V，用时 2 min = 120 s，故速率为 1000 mV/120 s = 8.33 mV s⁻¹。图 1b 纵轴把负电位画在上方，扫描实际走向正电位。"
+        },
+        {
+          "label": "9.4 AgCl/Ag 的标准电极电势",
+          "body": "电池左边氢电极氧化，右边 AgCl 还原，总反应为 ½H₂(g) + AgCl(s) → H⁺(aq) + Cl⁻(aq) + Ag(s)，n = 1。以 1 bar 为标准压强，取活度为浓度除以 1 mol L⁻¹，Q = (0.0150)²/√0.92。Ecell = E°cell − (RT/F)ln Q，因此 E°cell = 0.437 + (RT/F)ln Q ≈ 0.22238 V。标准氢电极电势为零，所以 E°(AgCl/Ag) ≈ +0.222 V。"
+        },
+        {
+          "label": "9.5 第 5 步的目的",
+          "body": "选第 5 项，从载有 Cu、Ni 的 Pt 丝选择性溶出 Ni。图中 +0.05 V 已越过第一个氧化峰，而第二个氧化峰在更正的电位。题设恒电位计时的意义是使该电位对应的溶出完全。"
+        },
+        {
+          "label": "9.6 络合与返滴定净离子式",
+          "body": "样品中的 Ni²⁺ 先与加入的 EDTA 络合，可按试剂式写 Ni²⁺ + H₄Y → [NiY]²⁻ + 4H⁺。调至 pH 10 后，用标准 Ni²⁺ 消耗剩余的 EDTA，按去质子化配体记作 Ni²⁺ + Y⁴⁻ → [NiY]²⁻。若写单质子形式，则 Ni²⁺ + HY³⁻ → [NiY]²⁻ + H⁺。两次均为 1:1。"
+        },
+        {
+          "label": "9.7 原废水的 Ni²⁺ 质量浓度",
+          "body": "按 EDTA 对 BaCO₃ 的滴定度理解，5 mL 相当于 5 × 3.85 mg = 19.25 mg BaCO₃，Ba²⁺ 与 EDTA 为 1:1，故初始 n(EDTA) = 0.01925/197.335 ≈ 9.75499 × 10⁻⁵ mol。返滴定用去的 Ni²⁺ 对应剩余 EDTA 0.09560 × 0.0010 = 9.560 × 10⁻⁵ mol。两者差为样品 Ni²⁺，约 1.9499 × 10⁻⁶ mol。该量来自 10 mL 原样，浓度约 (1.9499 × 10⁻⁶ × 58.6934 × 10³)/0.010 = 11.44 mg L⁻¹。为避免相近量相减放大舍入误差，先保留计算位。"
+        },
+        {
+          "label": "9.8 通入 H₂S 时 NiS 开始析出的 pH",
+          "body": "第 5 步的接收液同为 10 mL，故起始 [Ni²⁺] ≈ 1.950 × 10⁻⁴ mol L⁻¹。临界时 [S²⁻] = Ksp/[Ni²⁺] ≈ 2.05 × 10⁻¹⁶ mol L⁻¹。两级电离常数相乘得 Kₐ₁Kₐ₂ = [H⁺]²[S²⁻]/[H₂S]。令 [H₂S] = 0.10 mol L⁻¹，求得 [H⁺] ≈ 7.80 × 10⁻⁴ mol L⁻¹，最低 pH ≈ 3.11。pH 上升时游离 S²⁻ 增多。若用题面指定备用 20 mg L⁻¹，则 [Ni²⁺] ≈ 3.41 × 10⁻⁴ mol L⁻¹，临界 pH ≈ 2.99。"
+        }
+      ],
+      "uncertainties": [
+        "第 9 题 EDTA 的 BaCO₃ 换算语句量纲写法有歧义，按滴定度 3.85 mg BaCO₃ 每 mL EDTA 计算。"
+      ]
+    }
+  }
+}

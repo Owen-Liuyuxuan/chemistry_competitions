@@ -11911,56 +11911,41 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 1,
-    "title": "第1 题铍类化合物的结构和性质",
+    "title": "第1题铍类化合物的结构和性质",
     "tags": [
       "酸碱平衡",
-      "氧化还原",
       "光谱与表征",
       "无机化学",
       "配位化学",
       "结构化学",
-      "有机化学",
-      "有机合成",
       "分析化学",
-      "实验操作",
       "绿色化学"
     ],
-    "text_excerpt": "1 (2024 年10 月27 日 13:00-17:00 广州) 第1 题(11 分, 4%)铍类化合物的结构和性质 分析与解答 近年来,主族元素的金属有机化学涌现出了很多有趣的结构,这些结构频繁的出现在各类化学试题中,例 如第37 届初赛的第一题。环戊二烯负离子是一种常⻅的配体,有两种常⻅的配位方式:η1与η5,为中心原子M 分别提供2 或6 个电子: 1-1-1 要满足八隅律,Be2+ 需要8 个电子。因此Be(C5H5)2可记为:Be(η1-C5H5)(η5-C5H5),其结构为: 上述结构是在低温下用X 射线衍射技术确定的,其不采用类似二茂铁的结构可能与Be 的价电子层只能容纳8 个 电子有关。但有趣的是,Be(C5Me5)2的晶体X 射线衍射表明其结构为Be(η5-C5Me5)2,Be−C 距离在196.9~211.4 pm 之间变化。 10.1002/chem.200304876 此外,η3-环戊二烯基非常少⻅且难",
+    "text_excerpt": "第1题(11分)铍类化合物的结构和性质 1-1由于元素铍的高毒性,导致其化学性质知之甚少。作为最轻的元素之一,铍 可以为化学键的模型研究提供基础。因此,科学家对铍的性质进行了系统深入的 研究。首先,以BeCl2为原料制备了Be(CsHs)2: BeCl2 + 2NaCsHs → Be(CsHs)2 + 2NaC1 产物Be(CsHs)2的偶极矩为2.24D,且铍原子满足八隅律。\"H和13CNMR的表征 表明Be(CsHs)2中所有氢或碳的化学环境基本一致。 1-1-1画出Be(CsHs)2的结构; 1-1-2解释IH和13CNMR图谱为何均只有一个信号峰。 Be2(CsHs)2: PhCH3 → Be2(CsHs)2 Mg2L2+ 2 Be(C5H5)2 1-2-1确定此反应中的氧化剂。 1-2-2 Be2(CsHs)2与 Be(CsHs)2两者结构之间存在一定的差别,为以下问题提供准 确的答案: 1-2-2-1Be氧化态高的是",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
-        {
-          "page": 1,
-          "clip": [
-            0.0,
-            113.17,
-            595.276,
-            841.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q01-problem-01.webp",
-          "sha256": "a1fcf0a3e04a6b32d0290b9d9ccee7bd4349e723bdfa5f15f2f5fd2bfc14fbc6"
-        },
         {
           "page": 2,
           "clip": [
             0.0,
-            0.0,
-            595.276,
-            841.89
+            410.0,
+            1080.0,
+            1370.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q01-problem-02.webp",
-          "sha256": "ad517e366552b491e559a46242d551d3c36b50bc843a593327c6b8589f49c3b5"
+          "image": "derived/ccho-2024-final-theory-2/q01-problem-01.webp",
+          "sha256": "96569f66701d5cb15b45716ddb4a28b196e3ac29a55e57453554d34795362737"
         },
         {
           "page": 3,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            176.77
+            1080.0,
+            142.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q01-problem-03.webp",
-          "sha256": "d494315861e0f09700e59b5101813f0a0eb5d92766125611de581b358cfc52b5"
+          "image": "derived/ccho-2024-final-theory-2/q01-problem-02.webp",
+          "sha256": "78edd420a529979da8d5f7d9413d94aa18cf5eccd9fcb4637a9418371167d736"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -12005,9 +11990,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2024-final-2-q2",
@@ -12016,66 +12001,40 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 2,
-    "title": "第2 题硅的团簇",
+    "title": "第2题硅的团簇",
     "tags": [
       "化学计量",
       "光谱与表征",
-      "无机化学",
       "结构化学",
-      "有机化学",
       "有机合成",
       "分析化学",
-      "电化学",
-      "材料化学",
       "绿色化学"
     ],
-    "text_excerpt": "3 第2 题(28 分, 10%)硅的团簇 分析与解答 碳元素独当一面,撑起了有机化学的半边天。而同族的硅元素却没有这么丰富的成键能力,受限于Si−Si 单 键的强度(C−C: 348 kJ mol−1, Si−Si: 222 kJ mol−1),硅难以形成类似烷烃的⻓链,这导致硅的分子化合物种类 远少于碳。 硅作为重要的半导体材料,主导了90%以上的半导体市场,广泛应用于芯、太阳能电池及传感器,构建了 现代信息技术的物理基石。尽管形成的分子多样性受限,硅在固态材料领域的不可替代性,使其成为电子工业的 『碳』。 2-1 R2SiCl2 和RSiCl3 被Na/K 还原,产物包含8 个Si,不同化学环境的Si 原子比例为6:2。考虑到R2SiCl2 和RSiCl3比例恰好接近3:1,可推测R−Si 在这里应该不会断裂,而所有的Si−Cl 被还原。产物包含6 个环境相 同的R2Si 以及2 个环境相同的RSi。由于硅Si−Si 单键",
+    "text_excerpt": "第2题(28分)硅的团簇 硅具有与碳类似,但又有不同的成键特性。硅团簇的结构、成键特点及与碳 类似物的差别是重要而有趣的。在研究中,常用29SiNMR表征硅团簇中Si的不 同化学环境,最终确定团簇结构说明:(1)本题中除2-4外,硅团簇中的Si均满 足八隅律;(2)图中黑色圆点代表Si原子;2-4中,R=2,4,6-三异丙基苯基,其 余R=甲基;(3)作图时可以用黑色圆点代表Si原子,R代表烃基,需明确画出 Si原子之间及与R之间的连接关系;(4)如有多种几何/立体异构体,只需画出其 中一种,不要求立体化学)。 2-1摩尔比为2.75:1的R2SiCl2和RSiCl3与Na/K合金在萘中进行反应,发现产物 中存在0.5%左右的含有8个Si原子的团簇A,A中不含Cl,共有2种不同化学 环境的Si原子,其比例为1:3。后续研究表明,通过某种甲基氯硅烷B在Li的 作用下发生二聚,可以高产率得到A。画出A和B的结构式。 2-2研究表明,",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
         {
           "page": 3,
           "clip": [
             0.0,
-            176.77,
-            595.276,
-            841.89
+            142.0,
+            1080.0,
+            1383.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q02-problem-01.webp",
-          "sha256": "318bd5c51d9d32285a74e72edbb9ed4aa29f447c4d8cc9caa2dc3d3e422aac7a"
+          "image": "derived/ccho-2024-final-theory-2/q02-problem-01.webp",
+          "sha256": "383b27c69df3f2dba07f9a512ddb9c0d2cb47cbde65b2707dd09910d54fe0409"
         },
         {
           "page": 4,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            841.89
+            1080.0,
+            507.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q02-problem-02.webp",
-          "sha256": "4e5aaea503507755dc3b7026cc2e87a95527e8ce80383b14c3b14b9d6b4a0eda"
-        },
-        {
-          "page": 5,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q02-problem-03.webp",
-          "sha256": "40f119fea68d2dd92900112229f2f7cdc0ed1059a44ac8e635ae3d3c5040425b"
-        },
-        {
-          "page": 6,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            448.21
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q02-problem-04.webp",
-          "sha256": "0577380d599413bd07f9d814d26d76852ae8f4331dde307ca9433c5529937224"
+          "image": "derived/ccho-2024-final-theory-2/q02-problem-02.webp",
+          "sha256": "e975901d5109ea7b88e84b851f6bb74441705b3b95b0079437d9a0dc72009c7b"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -12131,9 +12090,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2024-final-2-q3",
@@ -12142,48 +12101,37 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 3,
-    "title": "第3 题同位素",
+    "title": "第3题同位素",
     "tags": [
-      "无机化学",
+      "光谱与表征",
       "物理化学",
-      "分析化学"
+      "电化学"
     ],
-    "text_excerpt": "6 第3 题(30 分, 11%)同位素 分析与解答 3-1 本题考查学生对物理公式的学习和使用能力,对于相同的力常数,但约化质量不同的情况,有: ν\": ν# = $ μ# μ\" 当分子从H−H 变为H−D 时,约化质量由0.504 变为0.672。变重之后频率降低,因此波数由4400 cm−1 变为 3811 cm−1。当分子从H−I 变为D−I 时,约化质量由1.000 变为1.983,波数由2310 cm−1变为1640 cm−1。 3-2 继续通过题目所给的公式进行计算,注意有效数字的修约规则。 3-2-1 化学键的键能等于零点能E$ = %& # ,通过3-1 的频率计算四个分子的键能,进而求出反应焓变(乘法保留四 位有效数字): H−H: E$ = N' %( #) = 26.32 kJ mol−1 H−D: E$ = 22.79 kJ mol−1 H−I: E$ = 13.82 kJ mol−1 D−I: E$ ",
+    "text_excerpt": "第3题(30分)同位素 通过观察氢原子光谱的展宽现象发现了氢的同位素氙,氛的发现加深了人们 对同位素性质的理解,从而扩展了同位素的应用。本题涉及的有关计算中,采用 氢的相对原子质量为1.008,氙的相对原子质量为2.014。 化学键的伸缩振动可近似用简谐振动描述,其频率v=x/μ/2元,式中k为力 常数,可以认为H与D参与成键的力常数x相等;u为约化质量,以C-H键为例, μ=mcm/(mc+mu)。在振动基态时的能量称为零点能Eo,E。=hv/2,式中h为 普朗克常数。化学键的键能定义为能量零点(原子相距无限远时)和相应化学键振 动零点能的差值大小,因此用D取代H后会使化学键的键能发生微小的改变。 3-1若H2分子的振动频率为4400cm-1,HI的振动频率为2310cm-l,计算HD与 DI分子的振动频率(单位:cm-1)。 3-2对气相同位素交换反应 H2(g)+DI(g)=HD(g)+ HI(g)进行了研究,假设其在 很",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
         {
-          "page": 6,
+          "page": 4,
           "clip": [
             0.0,
-            448.21,
-            595.276,
-            841.89
+            507.0,
+            1080.0,
+            1427.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q03-problem-01.webp",
-          "sha256": "d23ab184fb57e0784d24f900b52e904b3768b1964c197432d1825213fdb6eb3a"
+          "image": "derived/ccho-2024-final-theory-2/q03-problem-01.webp",
+          "sha256": "147f34cbe1f2badec41a641f1f2bd187e4ba4b707e302125859157abb1ea06cc"
         },
         {
-          "page": 7,
+          "page": 5,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            841.89
+            1080.0,
+            175.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q03-problem-02.webp",
-          "sha256": "a4e3643a63a07d6385976ed838956086dd7caac1abd62b474472a549688630c1"
-        },
-        {
-          "page": 8,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            120.61
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q03-problem-03.webp",
-          "sha256": "03e4b4e57da2756d397243dc61b06487dcf59c167d45a3e6df2290f7f0d28907"
+          "image": "derived/ccho-2024-final-theory-2/q03-problem-02.webp",
+          "sha256": "bcb0ce369944affa6649c9f0d598f08378084dc9a533cfa119799a769ff22692"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -12228,9 +12176,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2024-final-2-q4",
@@ -12239,52 +12187,45 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 4,
-    "title": "第4 题N−H 键的活化",
+    "title": "第4题N-H键的活化",
     "tags": [
+      "化学计量",
       "酸碱平衡",
       "氧化还原",
       "无机化学",
       "配位化学",
       "结构化学",
+      "有机合成",
       "物理化学",
-      "分析化学"
+      "分析化学",
+      "电化学",
+      "实验操作"
     ],
-    "text_excerpt": "8 第4 题(35 分, 11%)N−H 键的活化 分析与解答 4-1-1 化学键的活化过程会断开该化学键,题目告知Ir 的氧化数发生变化,A 的氧化数为+1,为低氧化态。所以 此处应当发生氧化加成,形成Ir−NH2 以及Ir−H 键。题目中并未告知烯烃的去留,故猜测反应后烯烃可能从体 系中脱离,或发生β-H 插入。(由于反应目的为活化N−H 键,故认为生成Ir−H 键比Ir−C 更合适一些): 反应前后Ir 的氧化数为+1 和+3。 4-1-2 夹心化合物B 中Zr 的氧化数为+4,由于Zr 不可能为+6 价,所以反应结束后会脱去一分子H2,得到仍为 +4 价的产物: 4-2-1 已知化合物C 中具有三个成键电子组。若P 具有−1 的形式电荷,要求Lewis 结构式分配6 个电子给P。 所以要么其电子组构型为AX3。三个成键电子组均为双键。要么构型为AX3E,且只有一个成键电子组为双键。 电子组构型为AX3的结构具有太多的形式",
+    "text_excerpt": "第4题(35分)N-H键的活化 4-1过渡金属配合物对氨分子中N-H键的活化,通常包括过渡金属中心的氧化加 成及其氢化物的去质子化两个步骤。科学家发展了一种金属铱配合物A活化N- H键。其结构如下: Ph ptBu PBu2 PhTpy C21H15N3309.37 4-1-1分子A的结构为平面四边形,可与NH3在室温下反应实现对N-H键的活 化,金属氧化数发生了变化。确定反应前后金属Ir的氧化数,并画出产物的结构 式。 4-1-2B也可以活化NH3中N-H键。确定产物中Zr的氧化数,判断反应前后金 属Zr的氧化数是否有变化。 4-2除了过渡金属配合物外,主族化合物C也能活化NH3中N-H键。 4-2-1画出当P的形式电荷为-1时化合物C所有稳定的共振结构,并标出所有形 式电荷。 4-2-2画出当P的形式电荷为-2时化合物C所有稳定的共振结构,并标出所有形 式电荷。 4-2-3C与NH3反应后的产物为D。D中P的氧化数为+5,写",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
         {
-          "page": 8,
+          "page": 5,
           "clip": [
             0.0,
-            120.61,
-            595.276,
-            841.89
+            175.0,
+            1080.0,
+            1419.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q04-problem-01.webp",
-          "sha256": "4fe3814194745183253e8c6ddbc004f5a60a213d0c47c38a0c3fc00901edd73a"
+          "image": "derived/ccho-2024-final-theory-2/q04-problem-01.webp",
+          "sha256": "47126dae8a4bbf0a061daa2f87402cb6377654cb9466d282d1e4be3e3da21903"
         },
         {
-          "page": 9,
+          "page": 6,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            841.89
+            1080.0,
+            590.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q04-problem-02.webp",
-          "sha256": "9496f5f3f879f5e9cf91cc9947b451aa6151206b2fbe67506ff93289dcb8a464"
-        },
-        {
-          "page": 10,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            195.49
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q04-problem-03.webp",
-          "sha256": "b1ced6622faaea2fcae87ba81ed6bc4719d4b834d17437f99145db30863ac7d1"
+          "image": "derived/ccho-2024-final-theory-2/q04-problem-02.webp",
+          "sha256": "fd120ba0160b628475091d3f03f0cf431161ba0d7656a62b4834cbbeffdd42e8"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -12329,9 +12270,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2024-final-2-q5",
@@ -12340,9 +12281,10 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 5,
-    "title": "第5 题乙醇代谢中的反应",
+    "title": "第5题乙醇代谢中的反应",
     "tags": [
       "化学计量",
+      "氧化还原",
       "物理化学",
       "分析化学",
       "电化学",
@@ -12350,42 +12292,42 @@
       "生物化学",
       "材料化学"
     ],
-    "text_excerpt": "10 第5 题(37 分, 11%)乙醇代谢中的反应 分析与解答 5-1 考察原电池电极反应方程式及电池符号。在反应1 中,RibO 被还原,在阴极(原电池正极)上反应。CH3CHO 在阳极(原电池负极)上被氧化。根据反应1 产物CH3COOH(aq),可判断此反应为酸性条件,所以: 负极: CH3CHO(aq) + H2O(l) → CH3COOH(aq) + 2 H+(aq) + 2 e− 正极: RibO(aq) + 2 H+(aq) + 2 e− → Rib(aq) + H2O(l) 电池符号: (−) Pt | CH3CHO(aq), CH3COOH(aq), H+(aq) || RibO(aq), Rib(aq), H+(aq) | Pt (+) 5-2 考察生化标准态下和标准态下,二者电极电势、电动势的转化。根据反应1,电池的总反应与氢离子浓度无 关。因此,生化标准态下和化学标准态下,二者电动势相等,即E⊕= E⊖",
+    "text_excerpt": "第5题(37分)乙醇代谢中的反应 人酒量的大小与乙醇代谢能力的大小有关。通常认为乙醇在人体内的代谢过 程可分为两步:(1)乙醇被氧化为乙醛;(2)乙醛被氧化为乙酸。乙酸通过尿液排 出体外。人体内的乙醛可与处于氧化态的核黄素(以RibO表示)发生氧化还原 反应生成乙酸和还原态的核黄素(以Rib表示),反应方程式为: 反应1:RibO(aq)+CH3CHO(aq) Rib(aq)+CH3COOH(aq) 5-1将上述反应设计为电池,给出电池的表示式,并分别写出正、负极发生的电 极反应。 生化标准态,规定氢离子浓度为10-7molL-\",除氢离子外其它物质的浓度与化学 标准态的规定相同。计算反应1的平衡常数。 5-3研究发现,生化标准态时,乙醛与氧化态的核黄素(RibO)几乎不会发生反应, 结合5-2的计算结果解释这一现象。 5-4乙醇脱氢酶催化乙醇被烟酰胺腺嘌呤二核苷酸(NAD*)氧化为乙醛的反应方 程式如下: 反应2: CH3CH",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
         {
-          "page": 10,
+          "page": 6,
           "clip": [
             0.0,
-            195.49,
-            595.276,
-            841.89
+            590.0,
+            1080.0,
+            1349.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q05-problem-01.webp",
-          "sha256": "d844a706d18c04eb457b89a33a0ac21e5e58e514a3c004a35ee4a4513af0f335"
+          "image": "derived/ccho-2024-final-theory-2/q05-problem-01.webp",
+          "sha256": "5a706d8b2ac0678dc861f1f275a83b2914d28fa6f9793589beb527430d56d147"
         },
         {
-          "page": 11,
+          "page": 7,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            841.89
+            1080.0,
+            1393.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q05-problem-02.webp",
-          "sha256": "3632177f4462c9367c3cb9d9931279d86d75a0e64901052e96edc40e99ab6de4"
+          "image": "derived/ccho-2024-final-theory-2/q05-problem-02.webp",
+          "sha256": "66c86f6e1d4e6c3c76e2ca2d3873a6746df21ba38689dbde3d02dd029c1c6469"
         },
         {
-          "page": 12,
+          "page": 8,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            458.53
+            1080.0,
+            321.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q05-problem-03.webp",
-          "sha256": "b9e0ed1f42e7dff1f6e524a19603173e59494eaa514368c6f7a03b33cbed08d3"
+          "image": "derived/ccho-2024-final-theory-2/q05-problem-03.webp",
+          "sha256": "6f51b72ef4b6e108f6d1f0976d843e99cccb7b6eb8952f1044601fc93640a0c1"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -12430,9 +12372,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2024-final-2-q6",
@@ -12441,72 +12383,37 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 6,
-    "title": "第6 题高压N2和氮化物结构",
+    "title": "第6题高压N2和氮化物结构",
     "tags": [
-      "无机化学",
       "配位化学",
       "结构化学",
-      "分析化学",
-      "绿色化学"
+      "材料化学"
     ],
-    "text_excerpt": "12 第6 题(22 分, 9%)高压N2和氮化物结构 分析与解答 6-1 我们先观察右侧的更为简洁的结构,其中存在『三元环』以及『九元环』。题目告知,结构中不存在三元 环,而含有扭曲的N10 环,不难想到这10 个原子的位置应当为九并三形成的外侧桥环上。我们也可以在另一个 图中找到这样的10 元环,在下图中用红色线条圈出: 题目告知,10 元环包括5 组平行的N-N 边,其中4 组间距相同,1 组间距不同。我们对平行的边进行标号,可 看出间距不同的边为左图已标出的垂直的两条(标记为d)。 Neo·COBP 学术讨论QQ 群:713939323 教练交流群:653773551 13 观察可知结构中包含6 种不同取向的N-N 键。左图中近似垂直的N-N 键有两种不同的方向。每一个N10 环包 含5 种取向的N-N。例如下图中的N10 环含有标记为a、c、d、e、f 以及a、b、c、d、f 的边。在这情况下, 间距不同的边分别为e ",
+    "text_excerpt": "第6题(22分)高压N2和氮化物结构 氮气分子中的三重键非常稳定,但在高压下形成N-N单键形式结合的多氮 网络结构,是一种高能材料,在储能、推进剂、炸药等领域具有重要应用价值。 cg-N是一种典型的多氮 晶体,每个N原子与3个N原 子以 N-N 单键结合,所有的 N- N键长均为1.346A,原子排列 如右图所示,形成扭曲的N10 等边环结构,其中共有五组平 行的N-N对边,其中四组的间 距为2.991A。 6-1确定cg-N晶体的点阵类型,计算该晶胞参数与晶体密度(提示:结构中不存 在三元环)。 6-2当压力升高时,cg-N可转化为具有层状二维 结构的bp-N,其中N原子以等长的N-N单键相 连,构成2个原子厚的二维层,晶胞中具有唯一 的等效点系,其分数坐标为(0,0.4011,0.1090), 晶胞参数a=2.134A,b=6.534A,c=2.860A。 右图分别为沿a轴和c轴的投影视图,其中部分 不同高度位置的N原子用数",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
         {
-          "page": 12,
+          "page": 8,
           "clip": [
             0.0,
-            458.53,
-            595.276,
-            841.89
+            321.0,
+            1080.0,
+            1418.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q06-problem-01.webp",
-          "sha256": "c09eb7a0baf29b6cf07ff856f1961e50c4fb6697d54547ce9eeb97e25d44893f"
+          "image": "derived/ccho-2024-final-theory-2/q06-problem-01.webp",
+          "sha256": "be9879257c22e393b316bd330ea6b77fa0bba7c2911cc2878bcd1aab05ebe93a"
         },
         {
-          "page": 13,
+          "page": 9,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            841.89
+            1080.0,
+            563.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q06-problem-02.webp",
-          "sha256": "43536cb056adc324267298200cf467b59d6d0fcc491e191cb4720d7c97987e8e"
-        },
-        {
-          "page": 14,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q06-problem-03.webp",
-          "sha256": "9c6e2c8339692544fa4b1d3c03cbc94c4f2398fd01a6911bcc38c826984bc3ae"
-        },
-        {
-          "page": 15,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q06-problem-04.webp",
-          "sha256": "075c47b00fcb3b917b7f0727c4ccd1aad2c3876d9d6736e082cbc761a41fc217"
-        },
-        {
-          "page": 16,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            443.17
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q06-problem-05.webp",
-          "sha256": "8357b95f3b959601a3b56a1604ef40805362e91b22f4e19be52a3acf14fcb355"
+          "image": "derived/ccho-2024-final-theory-2/q06-problem-02.webp",
+          "sha256": "bec2f01f167cdda807b1c3082fd631dccf593d4bd7ae2d968736f1b2d6b5bdc6"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -12573,9 +12480,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2024-final-2-q7",
@@ -12584,50 +12491,39 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 7,
-    "title": "第7 题自旋化学",
+    "title": "第7题自旋化学",
     "tags": [
       "配位化学",
       "结构化学",
       "物理化学",
-      "分析化学",
+      "实验操作",
       "绿色化学"
     ],
-    "text_excerpt": "16 第7 题(24 分, 10%)自旋化学 分析与解答 7-1 依题意,DTBSQ 为−1 价,带1 个单电子,若 DTBSQ 保持该结构不变,则此时Co 为+2 价,有单电子。 因此,该配合物中电子总数为奇数,则单电子数也必为奇数,n只能为1、3 或5。S为总自旋⻆动量量子数,等 于每个电子的自旋⻆动量⻆量子数(s = 1/2)之和,所以S= n/2。通过公式μ = In(n+ 2) = 2IS(S+ 1)可计算单 电子数与自旋量子数。分别带入1.92 与4.33 验证,1ls的n = 1,S = 1/2。1hs的n = 3,S = 3/2。 7-2 从化合物1 的配位环境可知,bpy 以及DTBSQ 均作为双⻮配体进行配位。先不考虑配体的氧化态(DTBSQ 配体的π 系统未画出),配合物的结构为: 上述结构存在6 个异构体(其中3 个为对映异构体)。本题不对立体化学做要求,任意一种均可得分。 O Co O O O N N ",
+    "text_excerpt": "第7题(24分)自旋化学 在氮气保护下,将含0.1 mmol Co4(O2C6H2(Bu))(其中 Bu [O2C6H2(Bu)2]为 3,5-二叔丁基半醒阴离子自由基,简称 Bu DTBSQ,结构如右图)的深蓝绿色甲苯溶液与含0.4mmol2,2'- 联吡啶(bpy)的甲苯溶液混合后,溶液迅速变为蓝黑色,蒸发 结晶得到化合物1与甲苯的加合物晶体。1的化学式为 Co(O2CeH2(Bu)2)2(bpy)。实验结果表明,晶体中Co的配位环境为 O4Nz,磁矩为 1.92μB(uB为玻尔磁子)。在甲苯溶液中,化合物1的磁矩μ(1)随温度(T)变化如下 表所示,进一步升高温度μ(1)趋近于4.33LB,说明1在不同环境下可分别呈现高 和低自旋两种状态,分别标记为1hs和1is,实验测量得到的磁矩为两种自旋态的 平均磁矩:电子自旋共振谱(EPR)表征证明1Is的信号源于配体。 320 250 T/K 290 230 350 2.07 2",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
         {
-          "page": 16,
+          "page": 9,
           "clip": [
             0.0,
-            443.17,
-            595.276,
-            841.89
+            563.0,
+            1080.0,
+            1398.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q07-problem-01.webp",
-          "sha256": "060d6335a372b2f448bc5407467c8bf589bda847835306235cb459760e4b1cbd"
+          "image": "derived/ccho-2024-final-theory-2/q07-problem-01.webp",
+          "sha256": "c29aead632a98b4faf3402deecbc4cc883fd66bbc784f39e80947a3069265ff4"
         },
         {
-          "page": 17,
+          "page": 10,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            841.89
+            1080.0,
+            87.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q07-problem-02.webp",
-          "sha256": "cff770781640678667aefe705e803e5dc767e2d5dde893f8b635773eb2d40753"
-        },
-        {
-          "page": 18,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            236.77
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q07-problem-03.webp",
-          "sha256": "7a7968038711be014134583d5147dd2c0d5d4aaf85eab60f22ed10f27989a794"
+          "image": "derived/ccho-2024-final-theory-2/q07-problem-02.webp",
+          "sha256": "84bdcaeae28ce2439a476ad22d22d5b168de76be6b4e6eccf4a7179fdd7440ef"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -12672,9 +12568,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2024-final-2-q8",
@@ -12683,41 +12579,37 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 8,
-    "title": "第8 题有机化学基本概念",
+    "title": "第8题有机化学基本概念",
     "tags": [
-      "酸碱平衡",
       "无机化学",
       "有机化学",
-      "有机合成",
-      "物理化学",
-      "分析化学",
-      "实验操作"
+      "物理化学"
     ],
-    "text_excerpt": "18 第8 题(16 分, 7%)有机化学基本概念 分析与解答 8-1 格氏试剂的引发剂要求易于与表面的Mg 发生反应,这样能暴露出内部的Mg,从而引发⻧代烃的反应。 碘单质和1,2-二溴乙烷均能达到目的,后者与Mg 发生E1cb 反应,得到乙烯。本题答案为ad。 1,3-二溴丙烷与Mg 生成格氏试剂,随后可能偶联得到复杂产物,或者形成双格氏试剂,干扰后续反应。而 溴甲烷会与Mg 反应生成甲基溴化镁,故这两者不可用作引发剂。 8-2-1 乳化是油分散在水中形成亚稳态胶团的现象。碱性溶液能水解油脂产生脂肪酸根,导致乳化现象。而表面 活性剂作为两亲性化合物,本身就能分散油滴。事实上,脂肪酸根就是肥皂的主要成分,也是一种表面活性剂。 本题答案为bd。 8-2-2 下列四种方法均可能解决乳化。由于乳化是热力学不稳定的,⻓时间放置能恢复油水分离的稳定状态,可 视为在乳化状态→油水分离状态的热力学平衡移动。加入无机盐能增强水相的极性,增加水",
+    "text_excerpt": "第8题有机化学基本概念(16分) 8-1格氏试剂的制备常需要引发剂才能促进反应的顺利进行,以下可以作为引发 剂的有:() (a)碘;(b)1,3-二漠丙烷;(c)溴甲烷;(d)1,2-二溴乙烷:(e)以上试剂均不可以。 8-2乳化是液一液界面现象,两种不相溶的液体,如油与水,在容器中分成两层, 密度小的油在上层,密度大的水在下层。而在某些情况下,油被分散在水中,形 成乳状液,该过程叫乳化。这种体系在热力学上是不稳定的。在萃取过程中,在 振荡后也会发生乳化,出现有机层和水层不能分层或分层很慢的现象。 8-2-1以下可能会乳化的混合溶液有:() 含表面活性剂的混合溶液。 8-2-2解决乳化现象的措施有:( (a)长时间静置;(b)加入饱和NaCl水溶液;(c)加入少量乙醇;(d)过滤。 8-3以下可用于从水溶液中萃取有机产物的溶剂有:() (a)氯仿;(b)乙醚;(c)乙醇;(d)正丁醇;(e)乙酸乙酯。 8-4 用纽曼投影式表示以",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
         {
-          "page": 18,
+          "page": 10,
           "clip": [
             0.0,
-            236.77,
-            595.276,
-            841.89
+            87.0,
+            1080.0,
+            1437.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q08-problem-01.webp",
-          "sha256": "a0700b5afdba55a58b0bb11363f2441446e878077e4c810b2720ca90dfed110c"
+          "image": "derived/ccho-2024-final-theory-2/q08-problem-01.webp",
+          "sha256": "6046aea23c84756472c3efedb6ef866dcb1426834f138027967e667e91c04111"
         },
         {
-          "page": 19,
+          "page": 11,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            475.09
+            1080.0,
+            54.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q08-problem-02.webp",
-          "sha256": "39e78a8fcd34984d46f11f59acf2d892a60381820daaafd4b1fd2d4395b7017c"
+          "image": "derived/ccho-2024-final-theory-2/q08-problem-02.webp",
+          "sha256": "7bd38ead592299e42286bc9dbd5da136940ff012b4b975ef73a62edf458f990d"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -12751,9 +12643,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2024-final-2-q9",
@@ -12762,7 +12654,7 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 9,
-    "title": "第9 题有机化学基本概念",
+    "title": "第9题碳正离子化学",
     "tags": [
       "气体与物态",
       "酸碱平衡",
@@ -12770,68 +12662,34 @@
       "结构化学",
       "有机化学",
       "有机合成",
-      "物理化学",
       "分析化学",
-      "绿色化学"
+      "生物化学"
     ],
-    "text_excerpt": "19 第9 题(35 分, 14%)有机化学基本概念 分析与解答 9-1 下列化合物以SN1 机理进行溶剂解,SN1 反应的决速步为碳正离子的形成,碳正离子稳定性越差,则形成 碳正离子步骤的活化能更大,反应更难进行。桥环张力越大,碳正离子稳定性越差,反应越难进行。因此顺序为 3、1、4、2。 9-2 观察A 的结构,其特点是存在一个朝内的叔氢。A 被质子化形成碳正离子,这一步应当形成三级的正离子: 如果我们把上述碳正离子的空p 轨道画出来,就能看出,其与叔氢存在较强的作用: 事实上,我们完全可以用三中心两电子键来描述这一结构。质子化的二氮双环也具有类似结构,其中的化学键为 传统的对称氢键: H H H H Neo·COBP 学术讨论QQ 群:713939323 教练交流群:653773551 20 上述碳正离子具有很高的对称性,现在考虑哪些氢原子可以被D 取代。由于质子化是可逆的,用D+进行质子化, 并消除H+重新形成烯烃,就完",
+    "text_excerpt": "第9题碳正离子化学(35分) 碳正离子化学是有机化学的基础之一。碳正离子是亲电基团,其反应性在于 存在一个缺乏完整八隅体的碳原子,并且受到与相邻基团或原子的电子效应所影 响。给电子基团可以稳定碳正离子,并降低其反应活性;而吸电子基团使碳正离 子不稳定,并增加其反应活性。经过100多年的发展,碳正离子化学变得更为丰 富多彩。 9-1以下化合物均可能进行溶剂解反应,按难易程度从易到难进行排序(LG:离 去基团): LG LG LG LG 研究表明,烯烃A在不同溶剂中与干燥的HCI均不能发生亲电加成反应;而在 CF?COOD溶液中在室温下反应,然后用NaHCO3水溶液淬灭,形成了A的氛代 衍生物A。依据这些信息,回答以下问题: HCI CF3COOD NaHCO3 9-2产物A中最多可以有多少个氙原子?并画出A的结构式。 9-3化合物A在室温下溶于三氟乙酸或三氟甲磺酸,所得溶液在核磁共振氢谱中 有多少组氢信号(提示:不考虑溶剂的氢)?",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
         {
-          "page": 19,
+          "page": 11,
           "clip": [
             0.0,
-            475.09,
-            595.276,
-            841.89
+            54.0,
+            1080.0,
+            1307.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q09-problem-01.webp",
-          "sha256": "040c142a77d335ff6b0fc0a8dd4d2af7341ddc665cc9119dd8dc42fb40670a3d"
+          "image": "derived/ccho-2024-final-theory-2/q09-problem-01.webp",
+          "sha256": "50d6e051950c7af4993229b5f5e24dac0874f08935d4d82a178c485d3f1e0194"
         },
         {
-          "page": 20,
+          "page": 12,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            841.89
+            1080.0,
+            930.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q09-problem-02.webp",
-          "sha256": "bb30f77b2be8e719bed527cf2adaf90344a8ce0ff04e0d3a04cff63bfdc708d5"
-        },
-        {
-          "page": 21,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q09-problem-03.webp",
-          "sha256": "880808c4c6edc0aaefaceb415ae2e867aee648394306297e954a150fdcaa2910"
-        },
-        {
-          "page": 22,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q09-problem-04.webp",
-          "sha256": "21b38f54254f289323c18e4adced07a6d014e90d89f877a15557c2fac5291540"
-        },
-        {
-          "page": 23,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            437.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q09-problem-05.webp",
-          "sha256": "1aaccba12f307a800e3023bb4f44c030ae920ddc06e80d26c570cf112fdf97e1"
+          "image": "derived/ccho-2024-final-theory-2/q09-problem-02.webp",
+          "sha256": "60e3fc3632b3b6521df579ef5dcda19fe10d21fdd0daa3e50d5f6518116f9771"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -12898,9 +12756,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2024-final-2-q10",
@@ -12909,75 +12767,38 @@
     "year": 2024,
     "stage": "决赛理论第二场",
     "number": 10,
-    "title": "第10 题氮杂环的编辑化学",
+    "title": "第10题氮杂环的编辑化学",
     "tags": [
       "酸碱平衡",
-      "无机化学",
       "结构化学",
       "有机化学",
-      "有机合成",
-      "物理化学",
-      "分析化学",
-      "实验操作"
+      "分析化学"
     ],
-    "text_excerpt": "23 第10 题(33 分, 13%)氮杂环的编辑化学 分析与解答 10-1 反应前后,N 原子发生了变化。显然这一过程需要先打开吡啶环,替换掉N 原子,然后再关环。这不由让 我们想到了Zincke 反应: 反应机理如下: 现在来看试题中的条件,首先用Tf2O 活化吡啶,之后二苄基胺从位阻更小的右侧进攻,打开吡啶环,得到 中间产物A。 请读者自己思考,最后一步的开环,是否为6 电子的周环反应? 10.1038/s41467-024-50139-w N Ar RNH N R Ar = NO NO N Ar RNH N Ar N H R N Ar N H R RNH N R N H R N R N H R P Neo·COBP 学术讨论QQ 群:713939323 教练交流群:653773551 24 随后加入15NH4Cl,其替换掉TfN 基团后,重新闭环获得产物: A 用AcOD 处理,可形成中间产物: 碳正离子被二",
+    "text_excerpt": "第10题氮杂环的编辑化学(33分) 吡啶环在不同的反应条件下可以与亲电基团进行芳香亲电取代反应,也可以 与亲核试剂进行芳香亲核取代反应,这是在芳环上引入取代基的最佳方法。最近, 一些研究结果表明吡啶环可以在亲电试剂和亲核试剂的共同作用下通过同位素 编辑实现2-苯基吡啶环中的14N转化为15N: Tf2O (1.0 equiv), HNBn2 (1.2 equiv) 15NH4CI (2 equiv) collidine (1.0equiv),EtOAc NaOAc (2equiv) -78°C-rt EtOH, 70 °°C, 12 h 98% 10-1当上述反应的中间产物A先用过量的AcOD处理,再用15NH4C1关环,得 共12页,第11页 到吡啶环上两个氢被氙代的产物B,画出该产物B和中间产物A的结构式: 10-2依据以上信息,为以下反应提供合理的产物: 10-2-1 Tf2O (1.0 equiv), HNBn2 (1.",
     "problem": {
-      "resource_id": "ccho-2024-juesai-2-guide",
+      "resource_id": "ccho-2024-final-theory-2",
       "segments": [
         {
-          "page": 23,
+          "page": 12,
           "clip": [
             0.0,
-            437.89,
-            595.276,
-            841.89
+            930.0,
+            1080.0,
+            1339.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q10-problem-01.webp",
-          "sha256": "332a8eefc4002975fd25f360d13840ba490b40d20e04dac2e73d9c2656c570e5"
+          "image": "derived/ccho-2024-final-theory-2/q10-problem-01.webp",
+          "sha256": "ec6d3a719d8a913779d4288d3ea2232774304067b48e279fca3912bc6bd095eb"
         },
         {
-          "page": 24,
+          "page": 13,
           "clip": [
             0.0,
             0.0,
-            595.276,
-            841.89
+            1080.0,
+            1370.0
           ],
-          "image": "derived/ccho-2024-juesai-2-guide/q10-problem-02.webp",
-          "sha256": "e40ce5a038eba6c946d06bad99c131fbd08b8d085a0785b0fa8c2e71b97bfea7"
-        },
-        {
-          "page": 25,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q10-problem-03.webp",
-          "sha256": "c0b9d749169dcd65d1e60304eaaee00d2b4119f52865c545f6b4eba8bbde1590"
-        },
-        {
-          "page": 26,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q10-problem-04.webp",
-          "sha256": "842ee971e316ddd00beaca8ea591f7a6ad5b9d740c64df5b49cf6384ee803456"
-        },
-        {
-          "page": 27,
-          "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
-          ],
-          "image": "derived/ccho-2024-juesai-2-guide/q10-problem-05.webp",
-          "sha256": "93145388b744f8f753b355d715b08d61f3e1b1d9280243b1aaa87f2a1975ed86"
+          "image": "derived/ccho-2024-final-theory-2/q10-problem-02.webp",
+          "sha256": "50a615449479775c98fc3c26939352553a8b2bb0c49a359a678b65c036d2a732"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -13044,9 +12865,9 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "题卷来自自主选拔在线转载，包含封面和12页正文。答案来自第三方教学评析。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "ccho-2025-final-1-q1",
@@ -13131,7 +12952,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -13299,7 +13120,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -13476,7 +13297,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -13498,53 +13319,152 @@
       "化学工程",
       "绿色化学"
     ],
-    "text_excerpt": "第 4 题 电化 学 CO 还 原 (28 分 ) 利用 电化 学 方法 将 CO 还原 转 化 为 高 附加 值 化 学 品 是 重要 的 碳 中 和 技术 。 在 固态 氧化 物 电 解 池 或 水 溶液 电解 池 中 均 可 以 实现 CO 的 电化 学 还 原 。 4.1 固态 氧化 物 电解 池 以 具有 较 高 0 迁移 率 的 固体 氧化 物 为 电解 质 , 在 高 温 下 进行 电解 , 可 以 将 CO 还 原 成 CO (反应 D): CO2(g) > CO(g) + 1/2 Ox(g) (RAL 1) 4.1.1 BA 298 K 下 ArGne (CO2) =-394.4 kJ mol-!, ArGn® (CO) =-137.2 kJ mol!, ARAL 1 ZE 298 K, 标准 状态 下 的 理论 分 解 电 压 。 ER: 电解 反应 COx(g) 一 CO(g) + 1/2 Or(g) Ar",
+    "text_excerpt": "第 4 题 电化 学 CO 还 原 (28 分 ) 利用 电化 学 方法 将 CO 还原 转 化 为 高 附加 值 化 学 品 是 重要 的 碳 中 和 技术 。 在 固态 氧化 物 电 解 池 或 水 溶液 电解 池 中 均 可 以 实现 CO 的 电化 学 还 原 。 4.1 固态 氧化 物 电解 池 以 具有 较 高 0 迁移 率 的 固体 氧化 物 为 电解 质 , 在 高 温 下 进行 电解 , 可 以 将 CO 还 原 成 CO (反应 D): CO2(g) > CO(g) + 1/2 Ox(g) (RAL 1) 4.1.1 BA 298 K 下 ArGne (CO2) =-394.4 kJ mol-!, ArGn® (CO) =-137.2 kJ mol!, ARAL 1 ZE 298 K, 标准 状态 下 的 理论 分 解 电 压 。 4.1.2 实验 测 得 1298KX 时 反应 1 在 标准 状态 下 的 ",
     "problem": {
       "resource_id": "ccho-2025-final-theory-1",
       "segments": [
         {
           "page": 6,
           "clip": [
-            0.0,
-            518.5,
-            595.276,
-            841.89
+            53.0,
+            519.0,
+            555.0,
+            640.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q04-problem-01.webp",
-          "sha256": "7af65576cb12df0ebf6213518604a420d84a2422ffcf9030f15f7955034c3099"
+          "sha256": "27273a0576034bf50b3fd7d08c2c3950041f03e6e81a7f8789db24ad713de284"
         },
         {
           "page": 7,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            181.0,
+            555.0,
+            214.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q04-problem-02.webp",
-          "sha256": "f44a9a42511fc821f2812ea18b5446e12a4e1578f62f181e5947e7e4a3f7c0db"
+          "sha256": "1772d6c62d031f568a3aa38f30cd335b6dffab4f9706f95c4d7502ed9146e504"
+        },
+        {
+          "page": 7,
+          "clip": [
+            53.0,
+            386.0,
+            555.0,
+            430.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-03.webp",
+          "sha256": "cba31d587abf74eac4ed9aa0ad3a210f12c3c711b84136bfe3cda27677544718"
+        },
+        {
+          "page": 7,
+          "clip": [
+            53.0,
+            584.0,
+            555.0,
+            616.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-04.webp",
+          "sha256": "69d55f8e887a90942cc66d39390fd6652bf2fe99750413812bbca72fcf6e1f34"
+        },
+        {
+          "page": 7,
+          "clip": [
+            53.0,
+            685.0,
+            555.0,
+            731.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-05.webp",
+          "sha256": "7156c997f5d69644aab13d2ab8172cc9c00b5d52e4f2f91afdb6449fa22a235b"
         },
         {
           "page": 8,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            85.0,
+            555.0,
+            157.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q04-problem-03.webp",
-          "sha256": "b48689b0d1a5a777aa4502417df79a5788e145927db293d817258cf86d6e6558"
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-06.webp",
+          "sha256": "97722461ff3c67a77413577eba2a3d17f1fbe390ccf12d74d26dbd39eb2e50ab"
+        },
+        {
+          "page": 8,
+          "clip": [
+            410.0,
+            405.0,
+            534.0,
+            505.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-07.webp",
+          "sha256": "3c4317e49fc4a3951a023746b76f8569d72b2e0a70e0d51788e6c6aeab9854c0"
+        },
+        {
+          "page": 8,
+          "clip": [
+            53.0,
+            198.0,
+            555.0,
+            212.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-08.webp",
+          "sha256": "1b0ad9b08c91ed4273c416f634f992806c631fd196e18d8b70b66511bf32ff69"
+        },
+        {
+          "page": 8,
+          "clip": [
+            53.0,
+            407.0,
+            407.0,
+            481.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-09.webp",
+          "sha256": "c577994af2b6108af3ff383b260fe6e650af39a8608091d49d688b8f21f06c0e"
+        },
+        {
+          "page": 8,
+          "clip": [
+            53.0,
+            632.0,
+            555.0,
+            709.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-10.webp",
+          "sha256": "d32d091aef513ff2e2e8af32ef539b3d3f9b9c93d2e024c8d3d786bf9a5ab4fc"
+        },
+        {
+          "page": 8,
+          "clip": [
+            410.0,
+            506.0,
+            534.0,
+            609.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-11.webp",
+          "sha256": "a33b958b0d420369fb12eac94a0595a92c6dbea217829e6ae2ec30d41481b70f"
         },
         {
           "page": 9,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            362.5
+            53.0,
+            87.0,
+            555.0,
+            117.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q04-problem-04.webp",
-          "sha256": "c10b1751546be556832301ae5772ee7fc5162bd7b8762b73d77a4e16b73d847e"
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-12.webp",
+          "sha256": "13a42f36b247b10a9b3ebccc092683c911cae833fed394c9e7d093ebc824f28e"
+        },
+        {
+          "page": 9,
+          "clip": [
+            53.0,
+            181.0,
+            555.0,
+            196.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q04-problem-13.webp",
+          "sha256": "8adfadfa91aaa7877700f285eac9e80e372a4e798f200de56fa6088eaccc1fb6"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -13600,7 +13520,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -13627,57 +13547,134 @@
         {
           "page": 9,
           "clip": [
-            0.0,
-            362.5,
-            595.276,
-            841.89
+            53.0,
+            364.0,
+            555.0,
+            561.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q05-problem-01.webp",
-          "sha256": "371b2b5d49d0611dc2c8b6fdff4a0113f06ab38505d0bc25e005f3e22cd171e3"
+          "sha256": "1244a65d6c52f6a26eddd2ca24526f1859842eb26e4371181d2490d668871bce"
         },
         {
           "page": 10,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            151.0,
+            555.0,
+            181.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q05-problem-02.webp",
-          "sha256": "ea6dc4838d35578afe3583d5351f9e7913ba4769e244d5addf369353d28ac181"
+          "sha256": "ea3a17e2ec8f0e4376292df6cd2300dd48746a1be470d1c8e0aaac9cb6ecf620"
+        },
+        {
+          "page": 10,
+          "clip": [
+            53.0,
+            304.0,
+            555.0,
+            548.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-03.webp",
+          "sha256": "9fc987d9554eb239eaedcee28ba25161dabb74de6935ac2f249b88e20559c101"
         },
         {
           "page": 11,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            89.0,
+            555.0,
+            153.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q05-problem-03.webp",
-          "sha256": "995852f07cbb53fb844d1fa185aeba43fc66e64be8503cbb41ec940370841d6b"
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-04.webp",
+          "sha256": "f4479a494926b89ed35fca242a488a2ff1258b3609a6dc4cb7a92a54293ad1f8"
+        },
+        {
+          "page": 11,
+          "clip": [
+            53.0,
+            460.0,
+            555.0,
+            490.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-05.webp",
+          "sha256": "6cd50deee722c83c89c71b65e98f8663851393edaa5d454ca6e59d7277758700"
+        },
+        {
+          "page": 11,
+          "clip": [
+            53.0,
+            657.0,
+            555.0,
+            734.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-06.webp",
+          "sha256": "0b8bfa4e5786eb7e62800e3b05976320eacadd63d72e1120f79ff02d1a4f6962"
         },
         {
           "page": 12,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            83.0,
+            555.0,
+            173.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q05-problem-04.webp",
-          "sha256": "ebe3a23bbf2f706619fe626cb69bfe49652bcd9bef03e130408db1e42988013e"
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-07.webp",
+          "sha256": "de27340eb530f1699d7d412ad09883135c9698bcf8f30ea585dd6c082ba0a91d"
+        },
+        {
+          "page": 12,
+          "clip": [
+            53.0,
+            319.0,
+            555.0,
+            449.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-08.webp",
+          "sha256": "5d59141b7ec4534ff3f12946661831f3ca4b3540bbe75a758d4a516c7cec72ce"
+        },
+        {
+          "page": 12,
+          "clip": [
+            53.0,
+            563.0,
+            555.0,
+            608.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-09.webp",
+          "sha256": "876df75a6ffd9499c27be85d567cb6fc25b58c28225ee7ea248ba693d5006bfd"
+        },
+        {
+          "page": 12,
+          "clip": [
+            53.0,
+            608.0,
+            555.0,
+            701.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-10.webp",
+          "sha256": "d6dde3ed525bd445dd1feeb3b91a476664477a9b2cb2d67ad47cf12f90d799cc"
         },
         {
           "page": 13,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            550.0
+            53.0,
+            263.0,
+            555.0,
+            292.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q05-problem-05.webp",
-          "sha256": "e4568573b3418b22cf59bf6ded7cd7e2ffe434cd64d4ddccf17902fe418374e5"
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-11.webp",
+          "sha256": "7bea56a946f34e30db5510256b427d07c27f7a2afa4b5fb4526e3e0c424ae006"
+        },
+        {
+          "page": 13,
+          "clip": [
+            53.0,
+            370.0,
+            555.0,
+            431.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q05-problem-12.webp",
+          "sha256": "10e95b1a5d1b8cafff4ad2d790b1b51cb9e55ed4d3a737d38cfb9bb02e70eaab"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -13744,7 +13741,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -13774,46 +13771,145 @@
         {
           "page": 13,
           "clip": [
-            0.0,
-            550.0,
-            595.276,
-            841.89
+            53.0,
+            551.0,
+            555.0,
+            729.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q06-problem-01.webp",
-          "sha256": "e0b9053f42ab63ad3bde905def61da59e34fa5355b8dafc70e7c089f9be7eba5"
+          "sha256": "347793299bb61546c2aa38a78a06d1990f18d152f4fcb93ae45c276a44848cce"
         },
         {
           "page": 14,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            83.0,
+            555.0,
+            128.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q06-problem-02.webp",
-          "sha256": "82822c2fc17c88dde6e5df3a3b3b3efc7cda3611adaa2bc7349c732e5663ae04"
+          "sha256": "9281760cf098d4b1b297617bc3f29c2f0416ed9223e14b42021b300670277a00"
+        },
+        {
+          "page": 14,
+          "clip": [
+            53.0,
+            342.0,
+            555.0,
+            402.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-03.webp",
+          "sha256": "d6f5c23a3edd9ceb0d8a1a560ceffbcbee617d4e86ffed26fe97bb60cdb91db7"
+        },
+        {
+          "page": 14,
+          "clip": [
+            53.0,
+            418.0,
+            414.0,
+            478.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-04.webp",
+          "sha256": "60ad32706cbb618c7eda83b4599b1b76550124abeaf201fc92fc029da5dd0d50"
+        },
+        {
+          "page": 14,
+          "clip": [
+            415.0,
+            424.0,
+            524.0,
+            542.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-05.webp",
+          "sha256": "c15471d2b8cbb030298df575eef418860f77b9b59198e05528671c054993e5ca"
+        },
+        {
+          "page": 14,
+          "clip": [
+            53.0,
+            611.0,
+            555.0,
+            733.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-06.webp",
+          "sha256": "5e0fb77787d99bc8a1cc8ba5d509d3f1fe2359b007406302c0ac2bba146536fe"
         },
         {
           "page": 15,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            228.0,
+            555.0,
+            461.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q06-problem-03.webp",
-          "sha256": "00d40fab10ac67a4ef4a87f48f074a0f356034d27dc6b2205ff531253ec028bf"
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-07.webp",
+          "sha256": "6bc0e97f394ef96c2599f2e9218610183089e0bf94837ca8cc2295df95f7e6f7"
+        },
+        {
+          "page": 15,
+          "clip": [
+            53.0,
+            616.0,
+            555.0,
+            633.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-08.webp",
+          "sha256": "efbd57e70af125fb1fc2872cf42015dbf6cda2f2a9e56246621f117810421d61"
+        },
+        {
+          "page": 15,
+          "clip": [
+            53.0,
+            692.0,
+            555.0,
+            726.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-09.webp",
+          "sha256": "06cb2cb3f68b111e60c9730f3e9ef9ae7cb8b445ac8f3ed458a28ceb0b1ea665"
         },
         {
           "page": 16,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            384.5
+            53.0,
+            83.0,
+            371.0,
+            157.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q06-problem-04.webp",
-          "sha256": "c6555f13aa1ecef89665adaf6c7fab9b3f9cd0e4125c7a6d8c80990da914bee0"
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-10.webp",
+          "sha256": "440ae579c6266abb804cb5b5344446e47289640d1f21b0472d715eb3cdbc9ee6"
+        },
+        {
+          "page": 16,
+          "clip": [
+            360.0,
+            85.0,
+            525.0,
+            209.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-11.webp",
+          "sha256": "718ef1ffc216ac54a9fad65489ca79a47229fd0082456735ae4fd80d1740589c"
+        },
+        {
+          "page": 16,
+          "clip": [
+            53.0,
+            185.0,
+            373.0,
+            214.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-12.webp",
+          "sha256": "976cb69cb3f96c3715bd8a1ec931c90b3696bb98a0ea9e8464ffe30f8c95728f"
+        },
+        {
+          "page": 16,
+          "clip": [
+            53.0,
+            311.0,
+            555.0,
+            330.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q06-problem-13.webp",
+          "sha256": "c31b3328972465040a574acf552180335d535057c911c27462dc2b6b9ee2acd5"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -13869,7 +13965,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -13896,35 +13992,46 @@
         {
           "page": 16,
           "clip": [
-            0.0,
-            384.5,
-            595.276,
-            841.89
+            53.0,
+            386.0,
+            555.0,
+            534.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q07-problem-01.webp",
-          "sha256": "cb0b5faf6d2b7022ad0df68fce17b5643ca74ed917eaa326eb0503e5f6237c65"
+          "sha256": "47258926bc0b25d0580891198757f219684bcd0e0f1c3321f1798039947e667e"
         },
         {
           "page": 17,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            87.0,
+            555.0,
+            134.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q07-problem-02.webp",
-          "sha256": "8f382dc87a3ef0ef2c040a0a4d20d22c48fc7ac1b9f4c50c6e8c74216e56d6ee"
+          "sha256": "415cdc31f79f284b19e6c3205aeca18ebbbe79f8ccc4ae790bf94f3a8b885e14"
+        },
+        {
+          "page": 17,
+          "clip": [
+            53.0,
+            699.0,
+            555.0,
+            731.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q07-problem-03.webp",
+          "sha256": "a959c32598a2b05b79afc07c763dcd2834bc16b8a6ebd2dee3325d35f5b39e42"
         },
         {
           "page": 18,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            267.5
+            53.0,
+            84.0,
+            555.0,
+            188.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q07-problem-03.webp",
-          "sha256": "1f8d32b3309364a9f9072977f596abbf12959ac9e8c3ae781d81f08f1598a030"
+          "image": "derived/ccho-2025-final-theory-1/q07-problem-04.webp",
+          "sha256": "6c27d27cb456316a01c93d0537a84181231fd88cb9e372092f88e9c5ef1c157e"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -13969,7 +14076,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -13989,31 +14096,119 @@
       "实验操作",
       "化学工程"
     ],
-    "text_excerpt": "A (44) 第 8 题 常见 有 机 化 合 物 提 纯 分 离 方法 〈18 分 ) 8.1 重 结晶 是 提纯 固体 有 机 化 合 物 的 常用 方法 之 一 。 8.1.1 重 结晶 最 重要 的 一 步 是 选择 合适 的 溶剂 。 所 选 溶剂 的 标准 包括 ; (a) 不 与 将 要 重 结晶 的 有 机 化 合 物 发 生 反应 ; (b) 在 高 温 下 , 有 机 化 合 物 在 其 中 有 较 大 的 溶解 度 ;而 在 室 温 时 , 溶 解 度 较 小 ,(c) 杂质 在 其 中 的 溶解 度 很 小 ,(d) 杂质 在 其 中 的 溶解 度 很 大 ,(e) 高 沸点 , 不 易 挥 Rs (f) 毒性 小 。 答案 , ab,c, df 共 5 个 : 答对 5 个 给 3 分 ! 4 个 给 2 分 ;3 个 给 1 分 ;3 个 以 下 不 给 分 答案 中 含 e; 不 得 分 8.1.2",
+    "text_excerpt": "A (44) 第 8 题 常见 有 机 化 合 物 提 纯 分 离 方法 〈18 分 ) 8.1 重 结晶 是 提纯 固体 有 机 化 合 物 的 常用 方法 之 一 。 8.1.1 重 结晶 最 重要 的 一 步 是 选择 合适 的 溶剂 。 所 选 溶剂 的 标准 包括 ; (a) 不 与 将 要 重 结晶 的 有 机 化 合 物 发 生 反应 ; (b) 在 高 温 下 , 有 机 化 合 物 在 其 中 有 较 大 的 溶解 度 ;而 在 室 温 时 , 溶 解 度 较 小 ,(c) 杂质 在 其 中 的 溶解 度 很 小 ,(d) 杂质 在 其 中 的 溶解 度 很 大 ,(e) 高 沸点 , 不 易 挥 Rs (f) 毒性 小 。 8.1.2 活性 炭 作为 脱色 剂 常用 于 重 结晶 过 程 中 除去 溶液 的 颜色 。 使 活性 炭 具 有 较 好 效果 的 溶剂 有 : (a) 水 ,@) 极 性 有 机 溶",
     "problem": {
       "resource_id": "ccho-2025-final-theory-1",
       "segments": [
         {
           "page": 18,
           "clip": [
-            0.0,
-            267.5,
-            595.276,
-            841.89
+            53.0,
+            268.0,
+            555.0,
+            356.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q08-problem-01.webp",
-          "sha256": "a4c6b49e3ad675d6bfcd653e214581d00f9e7d7992835c5a56d3dc802bb744e3"
+          "sha256": "ff8ecfa9b8fd6ff25356c3e30dd7d6c84d5e8395f026a042d430fe16ee89496d"
+        },
+        {
+          "page": 18,
+          "clip": [
+            53.0,
+            397.0,
+            555.0,
+            427.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q08-problem-02.webp",
+          "sha256": "6e1fbbd42f01be44c1828df226a890fd080b2bebcd1a5e6fb1ed44e80a75d333"
+        },
+        {
+          "page": 18,
+          "clip": [
+            53.0,
+            453.0,
+            555.0,
+            482.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q08-problem-03.webp",
+          "sha256": "bb006a39f6d54de98d6671adc020aa05e37b61bf595635e435882d07daadd4ae"
+        },
+        {
+          "page": 18,
+          "clip": [
+            53.0,
+            509.0,
+            555.0,
+            581.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q08-problem-04.webp",
+          "sha256": "451cb165f4db49dcce2db533897f1438c5d470a2ff5989beb8e7e6cb43035094"
+        },
+        {
+          "page": 18,
+          "clip": [
+            53.0,
+            596.0,
+            555.0,
+            640.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q08-problem-05.webp",
+          "sha256": "02af37b1598a7ddc77df439b8de67f80491969d8c06b98b331a281b7b92b0f3e"
+        },
+        {
+          "page": 18,
+          "clip": [
+            53.0,
+            654.0,
+            555.0,
+            698.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q08-problem-06.webp",
+          "sha256": "041de13fb97fb390be3566af957fe3f618d8019fb858e83cb0f20713eb52cc4d"
         },
         {
           "page": 19,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            489.5
+            53.0,
+            87.0,
+            555.0,
+            342.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q08-problem-02.webp",
-          "sha256": "d65f215ff6701314bd95296e1534059b44d38fdb7bf6be6af43793ef7de9baeb"
+          "image": "derived/ccho-2025-final-theory-1/q08-problem-07.webp",
+          "sha256": "4134e8802575a9e00838f244042be434b02bb81965661e4b3fd79e7e8c8ce751"
+        },
+        {
+          "page": 19,
+          "clip": [
+            53.0,
+            367.0,
+            555.0,
+            381.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q08-problem-08.webp",
+          "sha256": "f1af04798884e180dd1810c40c23b8979aab5f9a11658512449028ff94cd4ede"
+        },
+        {
+          "page": 19,
+          "clip": [
+            53.0,
+            408.0,
+            555.0,
+            423.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q08-problem-09.webp",
+          "sha256": "88f3c95ea0ddb855c334b1cebad3bc01ac02c8025f516fafd46670274675a824"
+        },
+        {
+          "page": 19,
+          "clip": [
+            53.0,
+            450.0,
+            555.0,
+            465.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q08-problem-10.webp",
+          "sha256": "c58c156fee7ff13b9af6ca2b6cec7505f76db0e15cf41a7fb2921159f17d775e"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -14047,7 +14242,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -14075,46 +14270,112 @@
         {
           "page": 19,
           "clip": [
-            0.0,
-            489.5,
-            595.276,
-            841.89
+            53.0,
+            491.0,
+            555.0,
+            638.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q09-problem-01.webp",
-          "sha256": "66998ca6bd16cbde5ebb72cc2211a4e018a65342aff79ea3d403833bfc1492b3"
+          "sha256": "b2facc7c04372061fd0dfd94ebc18097702709197bd35824ad8df27eacf8f933"
+        },
+        {
+          "page": 19,
+          "clip": [
+            53.0,
+            638.0,
+            430.0,
+            685.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q09-problem-02.webp",
+          "sha256": "7434ede029fba0cfc9b6b1bdb5a166e1c55b5a7132d63c8caf2b9a3788803b92"
         },
         {
           "page": 20,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            130.0,
+            555.0,
+            301.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q09-problem-02.webp",
-          "sha256": "5a72a16ee8596e3ca400e4a9f24dd58ee8a696ec469ef9a0e937e268af5bb7ab"
+          "image": "derived/ccho-2025-final-theory-1/q09-problem-03.webp",
+          "sha256": "a7705ed6b183131ccd86785d1a942b217cc4f59ff0a56eba5f54d533fd2a1bb3"
+        },
+        {
+          "page": 20,
+          "clip": [
+            53.0,
+            375.0,
+            555.0,
+            442.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q09-problem-04.webp",
+          "sha256": "3ab82b2594c551e5cee9ed3ff6ea7f219ddac6d9db12aad0ae5e33a945104232"
+        },
+        {
+          "page": 20,
+          "clip": [
+            53.0,
+            529.0,
+            555.0,
+            679.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q09-problem-05.webp",
+          "sha256": "dd7cba40d423e6378eb37e558838318a478e28b1887c50ad7d1bebd39e9eb803"
         },
         {
           "page": 21,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            89.0,
+            555.0,
+            142.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q09-problem-03.webp",
-          "sha256": "55347ee157fc24a4d810a2c38fe9ac5d7113bcdc27220f585f403c56a943353d"
+          "image": "derived/ccho-2025-final-theory-1/q09-problem-06.webp",
+          "sha256": "bf00d30859718a38a2bb025f46c462162ef7c91803c61b0e820078e29cb337a3"
+        },
+        {
+          "page": 21,
+          "clip": [
+            53.0,
+            207.0,
+            555.0,
+            260.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q09-problem-07.webp",
+          "sha256": "b32463080fedae14d7e94dddff267b93f26f59a845f585c737877e947fc1d9ab"
+        },
+        {
+          "page": 21,
+          "clip": [
+            53.0,
+            328.0,
+            555.0,
+            394.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q09-problem-08.webp",
+          "sha256": "9939bd3ec297b050113dd836ea2d5ba25fd381c99da50c56af6e6d40ab9313a5"
+        },
+        {
+          "page": 21,
+          "clip": [
+            53.0,
+            473.0,
+            555.0,
+            615.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q09-problem-09.webp",
+          "sha256": "106f6a29e42956a427afedf851fe14feaaac5802a8fe4bf26aa65a7c3ac98c24"
         },
         {
           "page": 22,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            308.0
+            53.0,
+            97.0,
+            555.0,
+            189.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q09-problem-04.webp",
-          "sha256": "f52b71a7854f16d0564ea032d390f1cad3554f2f49f6ed1215facf2521280d15"
+          "image": "derived/ccho-2025-final-theory-1/q09-problem-10.webp",
+          "sha256": "0701701752142e64e5fa5c27c07ca553ef4b3fff5efcfe742ccae4f3c6de6da7"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -14170,7 +14431,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -14201,46 +14462,167 @@
         {
           "page": 22,
           "clip": [
-            0.0,
-            308.0,
-            595.276,
-            841.89
+            53.0,
+            310.0,
+            555.0,
+            595.0
           ],
           "image": "derived/ccho-2025-final-theory-1/q10-problem-01.webp",
-          "sha256": "27d010735c028365413f81bac2ec69f784cf41c995cd6347695aa413b03ef122"
+          "sha256": "43d5c1f51e883672935aef455cec0edecd0175839aeeab89b6e0f65b940595aa"
+        },
+        {
+          "page": 22,
+          "clip": [
+            53.0,
+            622.0,
+            555.0,
+            726.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-02.webp",
+          "sha256": "708b8bcf7231303ff78cc26e6e5434a30ea49ca09f2f68c052d8eb9c2f4c4ffb"
         },
         {
           "page": 23,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            86.0,
+            555.0,
+            101.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q10-problem-02.webp",
-          "sha256": "a3f32f7c478c56ed91b48b387ea3ee519a9ec4f4a6b5a0fda5631cac83e0020e"
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-03.webp",
+          "sha256": "44803f16fd0bf56e646ce1e480a73a21fa8f0da9177e6b460632318901463d11"
+        },
+        {
+          "page": 23,
+          "clip": [
+            53.0,
+            128.0,
+            555.0,
+            142.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-04.webp",
+          "sha256": "0e77db0aab77f4a787e40aa62d575078b672bd2406b96e6adcee46e3b7469aa4"
+        },
+        {
+          "page": 23,
+          "clip": [
+            53.0,
+            198.0,
+            555.0,
+            213.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-05.webp",
+          "sha256": "d1f687b02c22cce1c46ca079ac7a2ccc5774550e203bd2b769f653ede9b6c92c"
+        },
+        {
+          "page": 23,
+          "clip": [
+            53.0,
+            315.0,
+            555.0,
+            409.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-06.webp",
+          "sha256": "a05506865c8a86d23c39a1068b4e209b8f0cacb7277964ac50046e0cb5346be7"
+        },
+        {
+          "page": 23,
+          "clip": [
+            53.0,
+            477.0,
+            555.0,
+            547.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-07.webp",
+          "sha256": "debcf4efbf35427aec0241d898d536e639be2ec4defc5813b7089cefe4eb3a71"
+        },
+        {
+          "page": 23,
+          "clip": [
+            53.0,
+            617.0,
+            555.0,
+            673.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-08.webp",
+          "sha256": "ee625281591b0aa2ec76c93f930af550abe7f9145d9ba990362afa9b40e48123"
         },
         {
           "page": 24,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            86.0,
+            555.0,
+            147.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q10-problem-03.webp",
-          "sha256": "3bba3df746c00dc92a5a8e329827cf49daa4923a5733b02a726514421a47d422"
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-09.webp",
+          "sha256": "3a38800997c5334b8a99428c0a672812eb3ee66f4d45834e653b231c63e03b9b"
+        },
+        {
+          "page": 24,
+          "clip": [
+            53.0,
+            234.0,
+            555.0,
+            359.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-10.webp",
+          "sha256": "4051c242d43ea32691e15618c62c355c791550dc4f8a2799ce6b0df7ca81468e"
+        },
+        {
+          "page": 24,
+          "clip": [
+            53.0,
+            611.0,
+            555.0,
+            642.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-11.webp",
+          "sha256": "a21159e7c5fd5597381d38a6f460be46cf4eebda84845e25e1da8c27a5c27e06"
+        },
+        {
+          "page": 24,
+          "clip": [
+            53.0,
+            700.0,
+            555.0,
+            715.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-12.webp",
+          "sha256": "41b971cc2d876ee1c544e5ea6232fb9cce3bfe5a4abbd8da95ac7cc9196774b7"
         },
         {
           "page": 25,
           "clip": [
-            0.0,
-            0.0,
-            595.276,
-            841.89
+            53.0,
+            85.0,
+            555.0,
+            142.0
           ],
-          "image": "derived/ccho-2025-final-theory-1/q10-problem-04.webp",
-          "sha256": "9b704ffdeee0f23ac5cd436a720185407ff44f9cfba2ea17bf7bf2c97300dfc9"
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-13.webp",
+          "sha256": "a976dceb5da7a6aab7d8eab8fcc7c695427aa6c13915bcdfbb93686462526e62"
+        },
+        {
+          "page": 25,
+          "clip": [
+            53.0,
+            239.0,
+            555.0,
+            287.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-14.webp",
+          "sha256": "65fd8e56446bafe5e819479e8d60e874c0f513f5e3bcd48507cb30ed274b5b7d"
+        },
+        {
+          "page": 25,
+          "clip": [
+            53.0,
+            371.0,
+            555.0,
+            458.0
+          ],
+          "image": "derived/ccho-2025-final-theory-1/q10-problem-15.webp",
+          "sha256": "b1a5e9a643711581be8ddd31b2b497ffe7f0e5e51040c8ad9b0a46a23a91e524"
         }
       ],
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -14296,7 +14678,7 @@
       "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
     },
     "review_status": "machine_checked",
-    "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+    "notes": "原件题答交错排版。原题按小问分切，参考答案保留对应题目的评分原页。第7题题干引用的 A 结构图及独立答题纸未随该归档版本提供。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },

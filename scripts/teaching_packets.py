@@ -34,6 +34,16 @@ def crop_text(page, clip):
     return "\n".join(lines)
 
 
+def shares_combined_slice(question):
+    problem = question["problem"]
+    answer = question.get("solution") or {}
+    if problem["resource_id"] != answer.get("resource_id"):
+        return False
+    problem_images = {segment["sha256"] for segment in problem["segments"]}
+    answer_images = {segment["sha256"] for segment in answer["segments"]}
+    return bool(problem_images & answer_images)
+
+
 def make_packet(batch, stage, questions):
     field = {"blind": "problem", "review": "solution"}[stage]
     directory = PACKETS / batch / stage
@@ -79,14 +89,7 @@ def main():
     if not questions:
         parser.error("No eligible questions found")
     if args.stage == "blind":
-        combined = []
-        for question in questions:
-            problem = question["problem"]
-            answer = question.get("solution") or {}
-            problem_images = {segment["sha256"] for segment in problem["segments"]}
-            answer_images = {segment["sha256"] for segment in answer.get("segments", [])}
-            if problem_images & answer_images:
-                combined.append(question["id"])
+        combined = [q["id"] for q in questions if shares_combined_slice(q)]
         if combined:
             parser.error("Question and solution share an identical slice. Prepare answer-free source crops: "
                          + ", ".join(combined))
