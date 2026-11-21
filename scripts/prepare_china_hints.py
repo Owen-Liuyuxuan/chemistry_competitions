@@ -36,6 +36,18 @@ PROBLEM_ONLY = {
   dict(page=3, clip=[53,472,555,514]),
   dict(page=3, clip=[53,601,555,648]),
   dict(page=4, clip=[53,86,555,143])
+ ],
+ ('ccho-2025-final-theory-1', 3): [
+  dict(page=4, clip=[53,257,555,674]),
+  dict(page=5, clip=[53,90,555,106]),
+  dict(page=5, clip=[53,158,555,205]),
+  dict(page=5, clip=[53,379,555,395]),
+  dict(page=5, clip=[53,506,555,567]),
+  dict(page=5, clip=[53,665,555,713]),
+  dict(page=6, clip=[53,85,555,101]),
+  dict(page=6, clip=[53,188,555,233]),
+  dict(page=6, clip=[53,317,555,332]),
+  dict(page=6, clip=[53,386,555,403])
  ]
 }
 
@@ -61,7 +73,7 @@ for year in range(2020,2024):
  for n in [1,2]:add(f'ccho-{year}-final-{n}',year,f'决赛理论第{n}场',f'ccho-{year}-juesai-{n}',f'ccho-{year}-juesai-grading-{n}' if year in [2021,2022] else None,'题面为第三方重排版；原分值等须与官方版本核对。')
 add('ccho-2024-final-1',2024,'决赛理论第一场','ccho-2024-final-theory-1','ccho-2024-juesai-1-guide','题卷为扫描原卷；答案来自第三方命题评析，未经官方核验。')
 add('ccho-2024-final-2',2024,'决赛理论第二场','ccho-2024-juesai-2-guide','ccho-2024-juesai-2-guide','暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。')
-add('ccho-2025-final-1',2025,'决赛理论','ccho-2025-final-theory-1','ccho-2025-final-theory-1','原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。')
+add('ccho-2025-final-1',2025,'决赛理论','ccho-2025-final-theory-1','ccho-2025-final-theory-1','原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。')
 # 2026 scans: 15 pages pure questions followed by 29 pages scoring reference.
 rid='ccho-2026-final-theory';h=detect(rid)
 for role,lo,hi in [('problems',1,15),('solutions',16,44)]:

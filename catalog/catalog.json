@@ -4433,7 +4433,7 @@
       "title": "2025 中国化学奥林匹克 · 决赛理论",
       "problem_resource_id": "ccho-2025-final-theory-1",
       "solution_resource_id": "ccho-2025-final-theory-1",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。",
       "question_ids": [
         "ccho-2025-final-1-q1",
         "ccho-2025-final-1-q2",
@@ -18773,7 +18773,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -18941,7 +18941,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -18959,8 +18959,7 @@
         "无机化学",
         "配位化学",
         "结构化学",
-        "有机化学",
-        "物理化学"
+        "有机化学"
       ],
       "text_excerpt": "第 3 题 晶体 交错 生长 (28 分 ) 交错 生长 /互生 结构 (Intergrowtb) 是 指 两 种 或 多 种 晶体 结构 在 同一 单 晶 中 交 蔡 、 媒 套 式 排列 的 现象 。 3.1 化 合 物 A 可 通过 PbBr 和 4- 氨 甲 基 四 氨 吡 哮 (AMTP) 在 HBr 溶液 中 结晶 获得 。 其 晶体 结构 如 图 a 所 示 (晶体 中 有 机 分 子 未 显示 ), 可 看 作 层 状 PbBm 结 构 (I 层 ) 与 层 状 钙 钛 矿 结构 (II 层 ) 交 蔷 排 列 形成 的 互 生 相 。 在 I 层 中 ,PbBr6 八 面体 以 共 楼 方式 连接 , 可 视 作 PbBmz 沿 (001) 晶 面 切割 所 得 ; EO RH, PbBre 八 面体 以 共 顶 点 方式 连接 , 可 视 作 立 方 钙 钛 矿 型 (CH3NHa)PbBm 沿 (001) ",
       "problem": {
@@ -18969,35 +18968,112 @@
           {
             "page": 4,
             "clip": [
-              0.0,
-              255.5,
-              595.276,
-              841.89
+              53.0,
+              257.0,
+              555.0,
+              674.0
             ],
             "image": "derived/ccho-2025-final-theory-1/q03-problem-01.webp",
-            "sha256": "ae0878f1d9a9773066db3753fcc9a8a21fee9f55cad45d40942383870dfa6f47"
+            "sha256": "4304bad4d2530799f5fbe0a7f38d0829bd81341fe92ef272331ebb05956c6dbc"
           },
           {
             "page": 5,
             "clip": [
-              0.0,
-              0.0,
-              595.276,
-              841.89
+              53.0,
+              90.0,
+              555.0,
+              106.0
             ],
             "image": "derived/ccho-2025-final-theory-1/q03-problem-02.webp",
-            "sha256": "c63f9f8c580aa32d72d1b3460282279f9677321103196ce2a4ac1d52c00f04ea"
+            "sha256": "5fba1bf725527002195c5e0b40bba5865dec2ea3b140f1d85570b3c4c063c289"
+          },
+          {
+            "page": 5,
+            "clip": [
+              53.0,
+              158.0,
+              555.0,
+              205.0
+            ],
+            "image": "derived/ccho-2025-final-theory-1/q03-problem-03.webp",
+            "sha256": "0201e015fd21e97bcb872c578c67fb0115a06e08c76cf7d37c64465c23454a51"
+          },
+          {
+            "page": 5,
+            "clip": [
+              53.0,
+              379.0,
+              555.0,
+              395.0
+            ],
+            "image": "derived/ccho-2025-final-theory-1/q03-problem-04.webp",
+            "sha256": "4f91181e925e94489640372bf4b680e291db24322ebaff0e837885df55657c6d"
+          },
+          {
+            "page": 5,
+            "clip": [
+              53.0,
+              506.0,
+              555.0,
+              567.0
+            ],
+            "image": "derived/ccho-2025-final-theory-1/q03-problem-05.webp",
+            "sha256": "94eb818330f02a648c1ceba9e68fe074fb7d1ff357335c8188fe1c7d4e2afbac"
+          },
+          {
+            "page": 5,
+            "clip": [
+              53.0,
+              665.0,
+              555.0,
+              713.0
+            ],
+            "image": "derived/ccho-2025-final-theory-1/q03-problem-06.webp",
+            "sha256": "503bdc2d9076977d8f9bcfa790f0c99682ebd2b473c62be437af69607c99f524"
           },
           {
             "page": 6,
             "clip": [
-              0.0,
-              0.0,
-              595.276,
-              518.5
+              53.0,
+              85.0,
+              555.0,
+              101.0
             ],
-            "image": "derived/ccho-2025-final-theory-1/q03-problem-03.webp",
-            "sha256": "a6e6c5aba6734f12cf5400edf2ded589de354035eefa62d9b10a5c8f9a93d942"
+            "image": "derived/ccho-2025-final-theory-1/q03-problem-07.webp",
+            "sha256": "d54cf33b2b8d28bf9ca5021f0e55bb0f5a275957c7e727285926d3b58a3dc9bc"
+          },
+          {
+            "page": 6,
+            "clip": [
+              53.0,
+              188.0,
+              555.0,
+              233.0
+            ],
+            "image": "derived/ccho-2025-final-theory-1/q03-problem-08.webp",
+            "sha256": "0410689f1e5c94366f7e14f830a57d6bc7c8569b31f4f1aa14eb02047cc6ad74"
+          },
+          {
+            "page": 6,
+            "clip": [
+              53.0,
+              317.0,
+              555.0,
+              332.0
+            ],
+            "image": "derived/ccho-2025-final-theory-1/q03-problem-09.webp",
+            "sha256": "6d0fe7823441e71a66bb2f8e1dd0d9a3394e6ea37ffcafc7cba2e1bab2fd9b70"
+          },
+          {
+            "page": 6,
+            "clip": [
+              53.0,
+              386.0,
+              555.0,
+              403.0
+            ],
+            "image": "derived/ccho-2025-final-theory-1/q03-problem-10.webp",
+            "sha256": "0ace50e5670e7909b3d13c93e0f3b253452efa0e2bb22cfed76c876a6baea7c3"
           }
         ],
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -19042,7 +19118,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -19166,7 +19242,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -19310,7 +19386,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -19435,7 +19511,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -19535,7 +19611,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -19613,7 +19689,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -19736,7 +19812,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -19862,7 +19938,7 @@
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
       },
       "review_status": "machine_checked",
-      "notes": "原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
+      "notes": "原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。 题号定位经顺序与连续性校验；OCR题名待人工逐字审校。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -62610,7 +62686,7 @@
       "title": "2025 中国化学奥林匹克 · 决赛理论",
       "status": "downloaded",
       "source_url": "https://cdn.gaokzx.com/zixunzhan/第39届化学竞赛(决赛)第1场试题答案1761372347896.pdf",
-      "notes": "10道/项已索引，10道已关联参考答案。原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。"
+      "notes": "10道/项已索引，10道已关联参考答案。原件题答交错排版。第1–3题的原题分片仅保留题面，其余题目的纯题面待切分。"
     },
     {
       "competition": "CChO",
