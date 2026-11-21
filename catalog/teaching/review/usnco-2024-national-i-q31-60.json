@@ -1,0 +1,610 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-21T14:49:31+00:00",
+  "packet_sha256": "e13008c2b087fbef4ac5114a22647f94bdf8ee5ab3e6bc93a8b821d1c7c6e945",
+  "sources": {
+    "usnco-2024-national-i-q31": [
+      [
+        "derived/usnco-2024-national-i-combined/q31-solution-01.webp",
+        "50e2515262104569b4ab4d0d14fd51d129c8563191392f1c49f9bc767b1628d7",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q32": [
+      [
+        "derived/usnco-2024-national-i-combined/q32-solution-01.webp",
+        "ff098606b5c8e445cb4068f74c2b8ed24daf5d5181e81c6def724695bd7fa132",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q33": [
+      [
+        "derived/usnco-2024-national-i-combined/q33-solution-01.webp",
+        "3faa9d89d6989d89141132f34d36a59e382623d97d1645439db24c26593da0fd",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q34": [
+      [
+        "derived/usnco-2024-national-i-combined/q34-solution-01.webp",
+        "786ba03abf1d23cac9583391a31db801a2ed81e9d0f47d2da5b6403a7a98e135",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q35": [
+      [
+        "derived/usnco-2024-national-i-combined/q35-solution-01.webp",
+        "51b5adcdd325865661e7cc3f4c3484b38aae570d5f5866f2823b48cd6fe77a55",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q36": [
+      [
+        "derived/usnco-2024-national-i-combined/q36-solution-01.webp",
+        "bcf05378e6bab60ea13f3fb6051aad0f10edaf01ef7c4c0645b1f17fcd96363e",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q37": [
+      [
+        "derived/usnco-2024-national-i-combined/q37-solution-01.webp",
+        "299dea8796e0830162ec4559bc53693f56f4d56ca8fc75c2e697af9fcb2122ee",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q38": [
+      [
+        "derived/usnco-2024-national-i-combined/q38-solution-01.webp",
+        "d4e64933df7e030b692c8241ac74d6fd922d80b8a5856c23046be7f9c421c2da",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q39": [
+      [
+        "derived/usnco-2024-national-i-combined/q39-solution-01.webp",
+        "c8f40d060b3547324765af7fdba0b3a02a95799a8e20b5c8b1b004f7bd64eee0",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q40": [
+      [
+        "derived/usnco-2024-national-i-combined/q40-solution-01.webp",
+        "24c5adb43747c44f3b2048d2f502803623cbacdab1ea9fd088878855d936e115",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q41": [
+      [
+        "derived/usnco-2024-national-i-combined/q41-solution-01.webp",
+        "4db1d4f0f573142ca8a6a089d0556abb2bf422bf72bac9f1185dbc23ecd25675",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q42": [
+      [
+        "derived/usnco-2024-national-i-combined/q42-solution-01.webp",
+        "6602def037f503b252ea587baf1b438a373c9317f36bde719d9f2b2d78408473",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q43": [
+      [
+        "derived/usnco-2024-national-i-combined/q43-solution-01.webp",
+        "7af33fe67c3e44a46113887443f06284f23a84d195bd6b82c11eea0c5a8f12af",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q44": [
+      [
+        "derived/usnco-2024-national-i-combined/q44-solution-01.webp",
+        "964b61db0881a7015c1ada80b3edacfd32b0b46eddf51fcc01c30035e6bc9320",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q45": [
+      [
+        "derived/usnco-2024-national-i-combined/q45-solution-01.webp",
+        "6a8935019c00ba39b4bfbdd6d87cca9ac5de343d902c0d107b15c14498bd239d",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q46": [
+      [
+        "derived/usnco-2024-national-i-combined/q46-solution-01.webp",
+        "7f25e3dea6bdb2f9cceb3e0713c70373c73ac96daba55db2130c9dfe74030924",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q47": [
+      [
+        "derived/usnco-2024-national-i-combined/q47-solution-01.webp",
+        "af7a92c580c2698b68e57991ed3bebc57d747946258c164dcc5155a033003068",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q48": [
+      [
+        "derived/usnco-2024-national-i-combined/q48-solution-01.webp",
+        "0fcb76fef7b9f63e4e8a62e82e19afe6bc433b1ab56b72956ea2f250beae1b69",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q49": [
+      [
+        "derived/usnco-2024-national-i-combined/q49-solution-01.webp",
+        "a1fe029ddfb16396fa4362376f21777d28f40f2eff71d56827dbc1d581f5edaf",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q50": [
+      [
+        "derived/usnco-2024-national-i-combined/q50-solution-01.webp",
+        "55338156f1e45ef5580da074865897201e4b3c8a20e95d7b643f1926f3a787c5",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q51": [
+      [
+        "derived/usnco-2024-national-i-combined/q51-solution-01.webp",
+        "1c10fae28d4c60c1ed115e522b23ec7f05e28f857ddef4c0d4a1e9e23d605833",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q52": [
+      [
+        "derived/usnco-2024-national-i-combined/q52-solution-01.webp",
+        "605b9514f25e0dd601a12ca85e5e88191cc9e965c244205e5b064aeb7aec8774",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q53": [
+      [
+        "derived/usnco-2024-national-i-combined/q53-solution-01.webp",
+        "848d68326ab0a2012a4cf8ae464ee11cddc9c6e947befdc4cd843b8f83276f64",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q54": [
+      [
+        "derived/usnco-2024-national-i-combined/q54-solution-01.webp",
+        "5ffe432977bb3d1fa232b3ec55941abde0c3b75b19b3cb25f08155f5634059f9",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q55": [
+      [
+        "derived/usnco-2024-national-i-combined/q55-solution-01.webp",
+        "02c99c5360799e855f15ade352211a31d0e24d6e7e35734ce33b8fc87f6611a1",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q56": [
+      [
+        "derived/usnco-2024-national-i-combined/q56-solution-01.webp",
+        "9d41504a1ef53854087999946d7de03212175a89b06a05c15ad3ceddea8ada49",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q57": [
+      [
+        "derived/usnco-2024-national-i-combined/q57-solution-01.webp",
+        "f58c015aea3640f2d4eae63901c63224ea229a9524110987d2efebcf972c9f7c",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q58": [
+      [
+        "derived/usnco-2024-national-i-combined/q58-solution-01.webp",
+        "2b6a7f751d14cb1bb056d0718d97865d17ed33f38385d2b5c18639ef5cf99ca1",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q59": [
+      [
+        "derived/usnco-2024-national-i-combined/q59-solution-01.webp",
+        "6efc90e6f7a1db6d0130294391ae1f4cadff0d1a10de9af3ed296faa2f7bf8a0",
+        11
+      ]
+    ],
+    "usnco-2024-national-i-q60": [
+      [
+        "derived/usnco-2024-national-i-combined/q60-solution-01.webp",
+        "8b8b7f9dcf044a5dc6b544b7e499dd796dc75759975502959dd18ac1766fde64",
+        11
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2024-national-i-q31": {
+      "verdict": "matches",
+      "comparison": "第 31 题官方答案第 11 页为 B。盲解把 10.2% 的电离比例换成平衡浓度，得到 Kₐ≈3.7×10⁻³。",
+      "checks": [
+        "x=0.320×0.102=0.03264 M，[HA]=0.28736 M，Kₐ=x²/[HA]。"
+      ],
+      "pitfalls": [
+        "省略分母中的 x 会得到约 3.3×10⁻³，恰为诱项 A。"
+      ],
+      "teaching": [
+        "先列离子和未电离酸，再检查电离比例是否足够小，决定能否忽略分母变化。"
+      ]
+    },
+    "usnco-2024-national-i-q32": {
+      "verdict": "matches",
+      "comparison": "第 32 题官方答案第 11 页为 D。盲解确认总计量数为 5 时，按简单离子解离模型无法出现系数 81。",
+      "checks": [
+        "若总解离计量数为 Σν，则 Kₛₚ=(∏ν^ν)x^Σν。总数 5 的多离子分组给 256、108、27、16、4 或 1，均非 81。"
+      ],
+      "pitfalls": [
+        "仅按幂次判定允许与否，会漏掉各离子系数被提升为自身的幂。"
+      ],
+      "teaching": [
+        "将幂次拆成各离子计量数的和，再逐组检查对应系数。"
+      ]
+    },
+    "usnco-2024-national-i-q33": {
+      "verdict": "matches",
+      "comparison": "第 33 题官方答案第 11 页为 D。盲解先做等物质的量的质子转移，再以 HPO₄²⁻ 为两性物种估算 pH≈9.76。",
+      "checks": [
+        "H₂PO₄⁻+PO₄³⁻⇌2HPO₄²⁻ 的 K≈10^(12.32−7.21)，反应近乎完成。HPO₄²⁻ 对应的两侧 pKₐ 为 7.21 和 12.32。"
+      ],
+      "pitfalls": [
+        "将两个初始离子直接当成一对共轭酸碱，用某一个 pKₐ 求 pH，会漏掉二者相差两个质子及混合后的转移。"
+      ],
+      "teaching": [
+        "先判断主要物种如何改变，再找这一物种可接受或给出质子的两对平衡。"
+      ]
+    },
+    "usnco-2024-national-i-q34": {
+      "verdict": "matches",
+      "comparison": "第 34 题官方答案第 11 页为 A。盲解由全单体参考压力与平衡总压之差算得 Kₚ≈0.35。",
+      "checks": [
+        "全为 NO₂ 时约 2.80 bar，二聚使总压降约 1.09 bar，恰对应 P(N₂O₄)。平衡时 P(NO₂)≈0.62 bar，按题示分解方向写比值。"
+      ],
+      "pitfalls": [
+        "将总压降当成 NO₂ 消耗量，会漏掉二聚同时形成了 N₂O₄。"
+      ],
+      "teaching": [
+        "先用反应前的气体质量求参考总压，再按气体计量数的净变化定位各分压。"
+      ]
+    },
+    "usnco-2024-national-i-q35": {
+      "verdict": "matches",
+      "comparison": "第 35 题官方答案第 11 页为 D。盲解指出反应右移使 H₂ 摩尔数增加，但同一恒压条件下 H₂ 分压的方向取决于初始组成。",
+      "checks": [
+        "设初始总量为 N、H₂ 为 d，加入水蒸气 w，正向进度 x。分压比由 (d+x)/(N+w) 与 d/N 决定。固定 K=1，取 CO=CO₂=u、H₂O=H₂=v 时有 x=uw/[2(u+v)+w]。对约 0.278 mol 加水，(u,v) 为 (1,0.1) 时分压上升，为 (0.1,1) 时分压下降。"
+      ],
+      "pitfalls": [
+        "把正向移动直接读作生成物分压升高，会漏掉恒总压下气相体积也增加。"
+      ],
+      "teaching": [
+        "先用反应商判定反应进度方向，再用摩尔分数把进度和总体积效应合到分压计算中。"
+      ]
+    },
+    "usnco-2024-national-i-q36": {
+      "verdict": "matches",
+      "comparison": "第 36 题官方答案第 11 页为 C。盲解联立氨的质子化和配位、AgCl 的初沉条件，得约 0.18 mol。",
+      "checks": [
+        "忽略加酸体积变化时，h mol HCl 使 [Cl⁻]≈h、游离 [NH₃]≈0.980−h，约 0.020 mol 氨已用于配位。代入初沉条件得 h≈0.288(0.980−h)²。"
+      ],
+      "pitfalls": [
+        "只把 HCl 当作提供氯离子的试剂，会漏掉它同时消耗稳定银配合物的游离氨。"
+      ],
+      "teaching": [
+        "先写溶液里酸和配体各去向何处，再将自由离子浓度代入溶度积。"
+      ]
+    },
+    "usnco-2024-national-i-q37": {
+      "verdict": "matches",
+      "comparison": "第 37 题官方答案第 11 页为 A。盲解识别出过硼酸钠含过氧键，其中氧的氧化数为 −1。",
+      "checks": [
+        "NaBO₃ 若所有 O 都为 −2，将要求 B 为 +5。采用过氧基中氧为 −1 后可与 B 为常见 +3 相容。"
+      ],
+      "pitfalls": [
+        "对所有化合物机械地套用 O 为 −2，会漏掉过氧化物这一例外。"
+      ],
+      "teaching": [
+        "先按通常取值做电荷总和检查，出现中心原子不合理价态时再寻找过氧键等结构证据。"
+      ]
+    },
+    "usnco-2024-national-i-q38": {
+      "verdict": "matches",
+      "comparison": "第 38 题官方答案第 11 页为 D。盲解配平电子后求得酸性总反应的 H⁺ 系数为 8。",
+      "checks": [
+        "铜每个失 2e⁻，硝酸根中的 N 由 +5 至 +2 得 3e⁻。两份硝酸根半反应各需 4H⁺。"
+      ],
+      "pitfalls": [
+        "只配平一份硝酸根会得到 4，却无法与铜的得失电子计量相消。"
+      ],
+      "teaching": [
+        "先配各半反应，再统一电子数，最后复核总 H、O 和电荷。"
+      ]
+    },
+    "usnco-2024-national-i-q39": {
+      "verdict": "matches",
+      "comparison": "第 39 题官方答案第 11 页为 C。盲解由两极的电子计量得到 Al 与消耗 C 的质量比约为 3.00∶1。",
+      "checks": [
+        "形成 Al 转移 3e⁻，C 到 CO₂ 转移 4e⁻。相同电量下 n(Al)/n(C)=4/3，质量比为 4×26.98/(3×12.01)。"
+      ],
+      "pitfalls": [
+        "直接用 Al 对 C 的摩尔质量比会得约 2.25，漏掉每种物质的电子数不同。"
+      ],
+      "teaching": [
+        "先用同一通过电子量列两极物质的量，再换算到题目所求的质量。"
+      ]
+    },
+    "usnco-2024-national-i-q40": {
+      "verdict": "matches",
+      "comparison": "第 40 题官方答案第 11 页为 C。盲解与理想的先后还原模型一致，析铜前需约 252 min。",
+      "checks": [
+        "初始 Cu²⁺ 约 1.00 M，Cu 电势取 0.337 V。铁氰根电势降至这一值时，氧化态与还原态比约为 10^(−0.033/0.05916)=0.277。消耗约 0.0783 mol e⁻，用 nF/(0.500 A) 换算得 252 min。"
+      ],
+      "pitfalls": [
+        "等到铁氰根全部还原才算开始析铜，会得到 322 min。理想分界是两个电势达到同一值。"
+      ],
+      "teaching": [
+        "先比较起始还原倾向，再由能斯特式解出电势交点的组成。最后把电子量换成时间，并说明忽略传质、极化及副反应。"
+      ]
+    },
+    "usnco-2024-national-i-q41": {
+      "verdict": "matches",
+      "comparison": "第 41 题官方答案第 11 页为 A。盲解以激发能使失电子和得电子过程分别更有利，判断激发态可作更强的氧化剂和还原剂。",
+      "checks": [
+        "相对于同一组氧化、还原参照，激发态能量高于基态，两种电子转移各自的自由能均可更低。"
+      ],
+      "pitfalls": [
+        "认为氧化性增强必伴随还原性降低，会忽略两种过程连接不同的末态。"
+      ],
+      "teaching": [
+        "从同一个激发态分别画通向阳离子和阴离子的能量箭头，再比较基态对应的过程。"
+      ]
+    },
+    "usnco-2024-national-i-q42": {
+      "verdict": "matches",
+      "comparison": "第 42 题官方答案第 11 页为 A。盲解将两套酸碱标准态的半反应组合并计入水的中和自由能，得 +163 kJ/mol。",
+      "checks": [
+        "两倍 PbO 还原加反向 PbO₂ 还原给约 +483 kJ/mol，同时净生 4H⁺、4OH⁻。加上四份 H⁺+OH⁻→H₂O 的 4RT ln K_w≈−320 kJ/mol，才得到所求的无水净式。"
+      ],
+      "pitfalls": [
+        "未经酸碱标准态校正就把约 +483 kJ/mol 当作结果，对应仍含 H⁺、OH⁻ 的另一总反应。"
+      ],
+      "teaching": [
+        "先用 −nFE° 转换并合成自由能，逐项核对总式中多出的物质，再以水的平衡反应消去它们。"
+      ]
+    },
+    "usnco-2024-national-i-q43": {
+      "verdict": "matches",
+      "comparison": "第 43 题官方答案第 11 页为 B。盲解确定气相得电子只对 N 吸热，Li 得电子放热。",
+      "checks": [
+        "Li 的新增电子填满 2s，N 的新增电子需在半满的 2p 轨道内与原电子配对。"
+      ],
+      "pitfalls": [
+        "将电子亲和能的数值符号和得电子过程焓变的符号混用，容易反转吸热判断。"
+      ],
+      "teaching": [
+        "先写原子与阴离子的价层组态，再问得电子时在哪里形成新增电子配对，并明确采用的热效应符号。"
+      ]
+    },
+    "usnco-2024-national-i-q44": {
+      "verdict": "matches",
+      "comparison": "第 44 题官方答案第 11 页为 D。盲解在给定原子中选出第一电离能最小的 Al。",
+      "checks": [
+        "同周期进入 p 亚层的 B、Al 最外电子比紧邻的 s² 对应原子更易电离。Al 的价电子又比 B 的位于更外的 3p。"
+      ],
+      "pitfalls": [
+        "只用同一周期从左到右电离能增加的概括，可能会误将 Mg 或 Be 选为最小。"
+      ],
+      "teaching": [
+        "先按亚层处理同周期的局部反常，再在上下周期之间比较壳层大小与屏蔽。"
+      ]
+    },
+    "usnco-2024-national-i-q45": {
+      "verdict": "matches",
+      "comparison": "第 45 题官方答案第 11 页为 B。盲解统计基态 As 中 m_l=1 的电子共 7 个。",
+      "checks": [
+        "2p、3p、3d 的 m_l=1 轨道各占 2 个，4p³ 的三个轨道按洪特规则各占 1 个，其中一个 m_l=1。"
+      ],
+      "pitfalls": [
+        "只从 p 亚层计数会漏掉全满的 3d 亚层也有一个 m_l=1 的轨道。"
+      ],
+      "teaching": [
+        "列出所有 ℓ≥1 的占据亚层，再对每个亚层单独数目标磁量子数上的电子。"
+      ]
+    },
+    "usnco-2024-national-i-q46": {
+      "verdict": "matches",
+      "comparison": "第 46 题官方答案第 11 页为 D。盲解由 n−ℓ−1 确认 3s 与 5d 都有两个径向节点。",
+      "checks": [
+        "3s 为 3−0−1=2，5d 为 5−2−1=2。3p、4s、4f 分别有 1、3、0 个。"
+      ],
+      "pitfalls": [
+        "只比 n 而选 3p，会漏掉 p 比 s 多一个角节点。"
+      ],
+      "teaching": [
+        "使用总节点 n−1 与角节点 ℓ 的差，分别对每个备选轨道核算。"
+      ]
+    },
+    "usnco-2024-national-i-q47": {
+      "verdict": "matches",
+      "comparison": "第 47 题官方答案第 11 页为 A。盲解识别 Ce 是此组中常见 +4 氧化态的镧系元素。",
+      "checks": [
+        "Ce⁴⁺ 达到 4f⁰，常见实例为 CeO₂。其余给定元素以 +3 为典型氧化态。"
+      ],
+      "pitfalls": [
+        "把镧系元素常见 +3 当成唯一可用价态，会漏掉稳定电子构型带来的个别例外。"
+      ],
+      "teaching": [
+        "先给出镧系的共同价态，再用 Ce⁴⁺ 的电子排布和常见化合物解释例外。"
+      ]
+    },
+    "usnco-2024-national-i-q48": {
+      "verdict": "matches",
+      "comparison": "第 48 题官方答案第 11 页为 B。盲解由 ⁵²V 向稳定 ⁵²Cr 的变化判定发射 β⁻。",
+      "checks": [
+        "⁵²V 比同量异位素 ⁵²Cr 的 Z 小 1。β⁻ 使 Z 增加 1 而 A 不变，与该变化相符。"
+      ],
+      "pitfalls": [
+        "只凭核素质量数较大就判负 β 衰变，漏掉应比较同一 A 下质子数与稳定核素的相对位置。"
+      ],
+      "teaching": [
+        "在同量异位素中定位母体和稳定端，用 Z 的改变方向区分 β⁻ 与质子减少的通道。"
+      ]
+    },
+    "usnco-2024-national-i-q49": {
+      "verdict": "matches",
+      "comparison": "第 49 题官方答案第 11 页为 C。盲解以酸性氢接在氧上且第二周期 N 遵守八隅体，选出图 C。",
+      "checks": [
+        "C 的 H–O–N 连接中，N 与一个末端 O 为双键、另一个为单键，形式电荷为 N⁺ 与 O⁻，总电荷为零。"
+      ],
+      "pitfalls": [
+        "看到所有原子都连上就选图 D，会忽略其氮超过八隅体。"
+      ],
+      "teaching": [
+        "先确认酸性质子位置，再逐原子数价电子并核算形式电荷。"
+      ]
+    },
+    "usnco-2024-national-i-q50": {
+      "verdict": "matches",
+      "comparison": "第 50 题官方答案第 11 页为 B。盲解和气相结构数据均支持仅 II。CO₂ 与 COS 的两条 C–O 键很接近，取相同的气相平衡键长口径比较。",
+      "checks": [
+        "气相结构汇编列 CO₂ 的平衡 C–O 为 1.160 Å，COS 为 1.157 Å，因此 I 不成立。光气 C=O 约 1.177 Å，气相尿素约 1.221 Å，支持 II。 [NIST 气相结构汇编](https://srd.nist.gov/JPCRD/jpcrd146.pdf) · [NIST 光气结构](https://cccbdb.nist.gov/listgeomexpx.asp?casno=75445&charge=0) · [NIST 尿素结构](https://cccbdb.nist.gov/listgeomexpx.asp?casno=57136&charge=0)"
+      ],
+      "pitfalls": [
+        "从两个分子单一 Lewis 式都画 C=O，无法排出相差仅约 0.003 Å 的键长顺序。"
+      ],
+      "teaching": [
+        "用数据判定 I 的小差异，并用尿素的氮孤对与羰基共轭理解 II 的拉长趋势。"
+      ]
+    },
+    "usnco-2024-national-i-q51": {
+      "verdict": "matches",
+      "comparison": "第 51 题官方答案第 11 页为 B。盲解采用题目常见的 π 给电子模型，得到 BF₃ 为较弱 Lewis 酸。",
+      "checks": [
+        "B 和 F 的价层 p 轨道都在第二层，重叠较有效，按题设解释 F 的 π 给电子使硼接受外部孤对的倾向减弱。"
+      ],
+      "pitfalls": [
+        "只按 F 的电负性就选更强 Lewis 酸，会忽略选项中的轨道重叠和给电子效应。"
+      ],
+      "teaching": [
+        "先比较 Lewis 给体与硼接受轨道，再指出定量酸性还取决于给体和加合结构的畸变代价。"
+      ]
+    },
+    "usnco-2024-national-i-q52": {
+      "verdict": "matches",
+      "comparison": "第 52 题官方答案第 11 页为 C。盲解判断 NH₃ 的键角同时大于 NF₃ 与 PH₃。",
+      "checks": [
+        "H–N–H 约 107°，F–N–F 约 102°，H–P–H 约 93°。NF₃ 的成键密度较远离中心，PH₃ 的成键更接近 p 轨道。"
+      ],
+      "pitfalls": [
+        "因为三种分子都呈三角锥形就预测同一个键角，会漏掉中心及外侧原子的影响。"
+      ],
+      "teaching": [
+        "先辨认共有分子形状，再分开比较外侧原子吸电子效应与中心原子的成键轨道差别。"
+      ]
+    },
+    "usnco-2024-national-i-q53": {
+      "verdict": "matches",
+      "comparison": "第 53 题官方答案第 11 页为 A。盲解分别定位 B₂ 的两个成键 π 单占轨道与 O₂ 的两个反键 π* 单占轨道，符合 I、II 的对应。",
+      "checks": [
+        "B₂ 的 π₂p 低于 σ₂p，剩余两个电子在简并 π 成键轨道单占。O₂ 的 π*₂p 低于 σ*₂p，最后两个电子单占简并 π* 轨道。"
+      ],
+      "pitfalls": [
+        "把 B₂ 所需的成键能级次序直接搬去解释 O₂，错认了产生顺磁性的占据轨道。"
+      ],
+      "teaching": [
+        "先数价电子并填低能层，再看最后两个电子进入哪对简并轨道。"
+      ]
+    },
+    "usnco-2024-national-i-q54": {
+      "verdict": "matches",
+      "comparison": "第 54 题官方答案第 11 页为 D。盲解由三个不对称双齿配体的 fac 与 mer 两类排列及各自镜像得到四种。",
+      "checks": [
+        "三个 N 给体可在同一个三角面上，也可排列在一个经线平面内。各类有两个不重合的镜像排列。"
+      ],
+      "pitfalls": [
+        "只按 N 的相对位置计到两个，漏掉 AB 型螯合配体在同一几何类别中的手性。"
+      ],
+      "teaching": [
+        "先固定给体集合的位置，再画三个 N–O 螯合连法及镜像，用旋转检验能否重合。"
+      ]
+    },
+    "usnco-2024-national-i-q55": {
+      "verdict": "matches",
+      "comparison": "第 55 题官方答案第 11 页为 A。盲解按三级羟基碳所连接的烷基分配，得到只有一种。",
+      "checks": [
+        "含羟基中心碳占掉一个碳，余下四个碳分给三个烷基，只能为 2、1、1。结构为 2-甲基-2-丁醇。"
+      ],
+      "pitfalls": [
+        "仅凭把 OH 放在编号较高的碳上判断三级，会忽略羟基碳须直接连三个碳。"
+      ],
+      "teaching": [
+        "先固定羟基碳的三条碳键，再对其余碳作正整数分配，用结构对称去重。"
+      ]
+    },
+    "usnco-2024-national-i-q56": {
+      "verdict": "matches",
+      "comparison": "第 56 题官方答案第 11 页为 A。盲解把 I 识别为反式 1,2-二氟构型，只有它可以形成光学活性的对映体。",
+      "checks": [
+        "I 的邻位两个 F 都为赤道位且上下相反。II 在相邻位为一轴一赤道、同侧，是顺式内消旋构型。"
+      ],
+      "pitfalls": [
+        "把两条都画斜的 F 键视为同侧，混淆纸面方向与椅式构象的上下方向。"
+      ],
+      "teaching": [
+        "先在椅式上标每个取代基的上下，再判顺反，最后比较两取代位的构型与整体对称性。"
+      ]
+    },
+    "usnco-2024-national-i-q57": {
+      "verdict": "matches",
+      "comparison": "第 57 题官方答案第 11 页为 B。盲解判定水相下层主要含苯甲酸根。",
+      "checks": [
+        "碳酸氢根接受苯甲酸的质子后，苯甲酸根带电并偏好水相。乙醚密度小于水，位于上层。"
+      ],
+      "pitfalls": [
+        "只凭原来的溶剂是乙醚就把苯甲酸骨架留在上层，忽略酸碱反应改变了物种。"
+      ],
+      "teaching": [
+        "先写出溶质质子化状态及两相分配倾向，再单独按密度从上、下层定位。"
+      ]
+    },
+    "usnco-2024-national-i-q58": {
+      "verdict": "matches",
+      "comparison": "第 58 题官方答案第 11 页为 B。盲解选甲基邻位兼硝基间位的芳环取代图 B。",
+      "checks": [
+        "以甲基所在碳为 1，硝基在 4。甲基导向的剩余邻位 2、6，与硝基的两个间位重合。"
+      ],
+      "pitfalls": [
+        "只沿一个取代基的定位去找位置，或者把芳环取代看成原取代基被换掉，会选错产品结构。"
+      ],
+      "teaching": [
+        "分别在同一苯环上标两种定位方向，读出共同指向的位置，再利用对称性合并等价产物。"
+      ]
+    },
+    "usnco-2024-national-i-q59": {
+      "verdict": "matches",
+      "comparison": "第 59 题官方答案第 11 页为 C。盲解识别无羰基的环状烯醚为最弱反应候选。",
+      "checks": [
+        "A 是酮、B 是内酯、D 是醛，均含亲电羰基。C 的烯醚没有相应羰基供亲核进攻。"
+      ],
+      "pitfalls": [
+        "看到 C 有两个杂化碳的双键就当成能像醛酮一样亲核加成，漏掉 C=C 与 C=O 的极性不同。"
+      ],
+      "teaching": [
+        "先从结构标出羰基与可能中和试剂的酸性质子，再据可反应位点比较各候选。"
+      ]
+    },
+    "usnco-2024-national-i-q60": {
+      "verdict": "matches",
+      "comparison": "第 60 题官方答案第 11 页为 B。盲解确认 RNA 和 DNA 的常用碱基均为两种嘌呤、两种嘧啶，常规主链裂解差异由 RNA 的 2′-OH 所致。",
+      "checks": [
+        "U 与 T 都是嘧啶。RNA 的 2′-OH 可参与分子内进攻并产生 2′,3′-环状磷酸中间体。DNA 的脱氧核糖缺少该羟基。"
+      ],
+      "pitfalls": [
+        "把 RNA 用 U 替代 T 当成嘌呤数目变化，或者忽略核糖上的 2′-OH，都会误判命题。"
+      ],
+      "teaching": [
+        "先按环骨架给碱基分类，再对比核糖和脱氧核糖的 2′ 位如何影响常规磷酸二酯键裂解。"
+      ]
+    }
+  },
+  "blind_sha256": "29ada3510a7b1ee588b5114a1cad0796226c4a5a9ac0cf34d702334afcff7693"
+}
