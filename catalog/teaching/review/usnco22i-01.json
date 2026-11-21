@@ -1,0 +1,460 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-21T08:33:56+00:00",
+  "packet_sha256": "852be6c4179831122b1fcce963389e4d515b87a0331745268400db8d37d3ed09",
+  "sources": {
+    "usnco-2022-national-i-q1": [],
+    "usnco-2022-national-i-q2": [],
+    "usnco-2022-national-i-q3": [],
+    "usnco-2022-national-i-q4": [],
+    "usnco-2022-national-i-q5": [],
+    "usnco-2022-national-i-q6": [],
+    "usnco-2022-national-i-q7": [],
+    "usnco-2022-national-i-q8": [],
+    "usnco-2022-national-i-q9": [],
+    "usnco-2022-national-i-q10": [],
+    "usnco-2022-national-i-q11": [],
+    "usnco-2022-national-i-q12": [],
+    "usnco-2022-national-i-q13": [],
+    "usnco-2022-national-i-q14": [],
+    "usnco-2022-national-i-q15": [],
+    "usnco-2022-national-i-q16": [],
+    "usnco-2022-national-i-q17": [],
+    "usnco-2022-national-i-q18": [],
+    "usnco-2022-national-i-q19": [],
+    "usnco-2022-national-i-q20": [],
+    "usnco-2022-national-i-q21": [],
+    "usnco-2022-national-i-q22": [],
+    "usnco-2022-national-i-q23": [],
+    "usnco-2022-national-i-q24": [],
+    "usnco-2022-national-i-q25": [],
+    "usnco-2022-national-i-q26": [],
+    "usnco-2022-national-i-q27": [],
+    "usnco-2022-national-i-q28": [],
+    "usnco-2022-national-i-q29": [],
+    "usnco-2022-national-i-q30": []
+  },
+  "entries": {
+    "usnco-2022-national-i-q1": {
+      "verdict": "matches",
+      "comparison": "第 1 题 ACS 注释解答第 1 页选 B。盲解与注释解答均由每摩尔锶生成一摩尔氢气得到 B。",
+      "checks": [
+        "Sr 从 0 价变为 +2，每摩尔锶对应生成 1 mol H₂。0.125/87.62 ≈ 0.00143 mol。"
+      ],
+      "pitfalls": [
+        "把 2NH₃ 的系数直接用到 H₂ 会误判锶与氢气的摩尔比。"
+      ],
+      "teaching": [
+        "先配平反应，再用氧化态变化对氢气的计量数作独立核验。"
+      ],
+      "reference_page": 1
+    },
+    "usnco-2022-national-i-q2": {
+      "verdict": "matches",
+      "comparison": "第 2 题 ACS 注释解答第 1 页选 D。两解均先按砷质量分数保留 B、D，再据未配对电子排除 B。注释解答还给出 D 可形成 As–As 键的闭壳层结构。",
+      "checks": [
+        "C₂H₆As 有奇数电子。C₄H₁₂As₂ 可写为 (CH₃)₂As–As(CH₃)₂，两个 As 均有三条单键和一对孤电子。"
+      ],
+      "pitfalls": [
+        "相同的质量分数并不能分辨经验式和它的整数倍。偶数电子也只使闭壳层成为可能。"
+      ],
+      "teaching": [
+        "按元素质量分数筛选经验组成，再用电子奇偶性和可行的 Lewis 结构验证抗磁性。"
+      ],
+      "reference_page": 1
+    },
+    "usnco-2022-national-i-q3": {
+      "verdict": "source_issue",
+      "comparison": "第 3 题 ACS 注释解答第 2 页选 A。盲解与注释解答均选 A，并由图支持 FeBr₃。注释中检验 FeBr₂ 的括号内把 Br 的原子量写成 77.90，应为约 79.90。",
+      "checks": [
+        "1.00 g 处曲线仍随 Fe 增加而上升。每 2.00 g Fe 若完全形成 FeBr₂，只得约 7.72 g，图示 10.6 g 则符合 FeBr₃。"
+      ],
+      "pitfalls": [
+        "图上能读出 10.6 g 产物，却仍需核对选项所写的产物化学式。"
+      ],
+      "teaching": [
+        "先读拐点两侧的限制试剂，再从斜率所代表的单位铁产量检验产物组成。"
+      ],
+      "reference_page": 2
+    },
+    "usnco-2022-national-i-q4": {
+      "verdict": "source_issue",
+      "comparison": "第 4 题 ACS 注释解答第 2 页选 B。两解均选 B。注释解答将铜的总摩尔数提前取为 1.06 mol，联立后报 27.7 g。用未舍入的 67.5/63.55 代入，得约 26.65–26.68 g，与盲解及选项 B 接近。",
+      "checks": [
+        "0.6647x + 0.7986(89.0 − x) = 67.5，x 是 CuS 的质量。用 32.07 作为硫的原子量时，x ≈ 26.65 g。"
+      ],
+      "pitfalls": [
+        "两个硫化物的铜质量分数相近，早期舍入使质量差方程中的小差值显著偏移。"
+      ],
+      "teaching": [
+        "并列写出总质量和铜质量守恒，保留中间数位，最后用原矿质量和铜质量反代。"
+      ],
+      "reference_page": 2
+    },
+    "usnco-2022-national-i-q5": {
+      "verdict": "matches",
+      "comparison": "第 5 题 ACS 注释解答第 2 页选 C。两解均用 1 mol 次氯酸根对应 2 mol 硫代硫酸根而选 C。注释中间值略有截位，保留给定精度得到 3.33 × 10⁻³ M。",
+      "checks": [
+        "(0.0235 × 0.02123)/(2 × 0.0750) = 0.003326… M。"
+      ],
+      "pitfalls": [
+        "只把滴定剂摩尔数除以样品体积会漏掉两步反应连起来的 2∶1 系数。"
+      ],
+      "teaching": [
+        "从滴定剂的量逆推中间离子，再逆推待测组分，用原样品体积求浓度。"
+      ],
+      "reference_page": 2
+    },
+    "usnco-2022-national-i-q6": {
+      "verdict": "matches",
+      "comparison": "第 6 题 ACS 注释解答第 3 页选 C。盲解与注释解答都按溶质粒子浓度估算，0.50 M NaH₂PO₄ 最大。",
+      "checks": [
+        "三种盐的 i·c 分别约为 0.40、0.90、1.00。H₃PO₄ 第一段也只部分电离，其有效粒子数不足以超过 1.00。"
+      ],
+      "pitfalls": [
+        "把 H₃PO₄ 机械写成四个独立粒子，会高估弱酸的解离程度。"
+      ],
+      "teaching": [
+        "先判断溶质在水中的解离程度，再以 ΔT_b ≈ iK_bm 比较。用摩尔浓度替代质量摩尔浓度时说明稀溶液近似。"
+      ],
+      "reference_page": 3
+    },
+    "usnco-2022-national-i-q7": {
+      "verdict": "matches",
+      "comparison": "第 7 题 ACS 注释解答第 3 页选 D。两解都把鲜红焰色识别为锶。",
+      "checks": [
+        "锶为鲜红，钠为亮黄，硼常见绿焰色，铝无本题所述的典型红焰色。"
+      ],
+      "pitfalls": [
+        "将强烈的发光亮度同红色混为一谈，容易把钠的亮黄焰误判。"
+      ],
+      "teaching": [
+        "用锶、钠、硼的实际发射颜色做配对，并把焰色看作由可见发射光谱决定的性质。"
+      ],
+      "reference_page": 3
+    },
+    "usnco-2022-national-i-q8": {
+      "verdict": "matches",
+      "comparison": "第 8 题 ACS 注释解答第 3 页选 C。两解均以 Fe(III) 和草酸根的配位解释颜色变化。注释进一步辨认出绿色的三草酸合铁(III)。",
+      "checks": [
+        "草酸根与 Fe³⁺ 形成 [Fe(C₂O₄)₃]³⁻，与原铁盐溶液呈色不同。题中碳酸盐遇酸虽有气体现象，涉及的物种呈无色。"
+      ],
+      "pitfalls": [
+        "把产生气泡视为颜色变化会误选 B。"
+      ],
+      "teaching": [
+        "先判断混合后出现何种新物种，再检查氧化态或配位环境是否改变、该变化是否影响可见吸收。"
+      ],
+      "reference_page": 3
+    },
+    "usnco-2022-national-i-q9": {
+      "verdict": "matches",
+      "comparison": "第 9 题 ACS 注释解答第 3 页选 A。两解都由铝的保护性氧化膜确定 A。",
+      "checks": [
+        "铝可形成附着致密的 Al₂O₃ 表层，抑制后续氧化。钙、锶的表面氧化产物在空气中仍可进一步反应，普通铁锈通常疏松。"
+      ],
+      "pitfalls": [
+        "所有这些金属都可形成氧化物，仅凭出现氧化物不足以判断有钝化行为。"
+      ],
+      "teaching": [
+        "用附着性、连续性和致密性判断氧化物能否隔绝基体与环境。"
+      ],
+      "reference_page": 3
+    },
+    "usnco-2022-national-i-q10": {
+      "verdict": "matches",
+      "comparison": "第 10 题 ACS 注释解答第 4 页选 A。两解均选择气相色谱来分开卸甲液中的挥发性溶剂。",
+      "checks": [
+        "挥发性成分在色谱柱中产生不同保留时间，组分峰彼此分辨时可以按峰数估计组分数。"
+      ],
+      "pitfalls": [
+        "单一沸点或窄沸程并不能可靠地确定混合物含有几个组分。"
+      ],
+      "teaching": [
+        "先看样品主要成分的挥发性，再选择能分离并检测各组分的方法。"
+      ],
+      "reference_page": 4
+    },
+    "usnco-2022-national-i-q11": {
+      "verdict": "matches",
+      "comparison": "第 11 题 ACS 注释解答第 4 页选 C。两解均按硫化物沉淀在题设酸度下的稳定性确定 Cd²⁺。",
+      "checks": [
+        "酸降低游离 S²⁻，但 CdS 的溶度积足够小，在题设 1 M HCl 判断中能保留沉淀。MnS 在酸中较易溶解。"
+      ],
+      "pitfalls": [
+        "仅检验某离子能否生成硫化物沉淀会留下 Mn²⁺，题目还给出了酸中不溶的条件。"
+      ],
+      "teaching": [
+        "先依据溶度积判断是否沉淀，再把硫化物的质子化平衡纳入酸度变化的分析。"
+      ],
+      "reference_page": 4
+    },
+    "usnco-2022-national-i-q12": {
+      "verdict": "matches",
+      "comparison": "第 12 题 ACS 注释解答第 5 页选 B。第 4–5 页注释的关键判定在第 5 页。两解均指出已氧化部分仍被计入样品质量，气体计量所得摩尔数却偏小。",
+      "checks": [
+        "气体计量给出 n(M)=n(H₂)，计算式为 Mₘ=m样品/n(H₂)。已有氧化物的样品使该比值偏大。"
+      ],
+      "pitfalls": [
+        "漏扣水蒸气分压或高估气压，都会使 n(H₂) 偏大，从而使所求摩尔质量偏小。"
+      ],
+      "teaching": [
+        "先写实际测量值进入公式的方式，再逐个考察误差影响的是分子、分母还是两者。"
+      ],
+      "reference_page": 5
+    },
+    "usnco-2022-national-i-q13": {
+      "verdict": "matches",
+      "comparison": "第 13 题 ACS 注释解答第 5 页选 D。两解均由等物质的量和共同终体积得出氩与氪的分压相等。",
+      "checks": [
+        "两个容器最初各有相同的 PV 值 1 atm·L。等温混合后，共同体积为 3.0 L，两分压各约 0.333 atm，总压约 0.667 atm。"
+      ],
+      "pitfalls": [
+        "同温意味着同样的平均平动动能，却不能推得不同摩尔质量气体有同样的平均速率。"
+      ],
+      "teaching": [
+        "先分别用原始 PV 求各气体的量，再用共同终体积算分压，并用体积分数分配到两个相连容器。"
+      ],
+      "reference_page": 5
+    },
+    "usnco-2022-national-i-q14": {
+      "verdict": "matches",
+      "comparison": "第 14 题 ACS 注释解答第 6 页选 A。第 5–6 页注释在第 6 页给出关键比较。两解都认为 CHBr₃ 的电子云更易极化，色散作用是沸点差的主因。",
+      "checks": [
+        "用 Br 取代一个 H 后，分子有更大、更可极化的电子云，分子间伦敦色散作用更强。"
+      ],
+      "pitfalls": [
+        "用分子内 C–Br 共价键的键能解释沸点会混淆汽化与化学键断裂。"
+      ],
+      "teaching": [
+        "先识别相变中需要克服的分子间作用，再比较同系列分子的极化率和主要相互作用。"
+      ],
+      "reference_page": 6
+    },
+    "usnco-2022-national-i-q15": {
+      "verdict": "matches",
+      "comparison": "第 15 题 ACS 注释解答第 6 页选 A。两解均沿低于三相点压力的等压线判断乙炔直接升华。",
+      "checks": [
+        "1 atm 低于 1.2 atm 三相点压力，加热固态乙炔时首先跨越固–气边界。"
+      ],
+      "pitfalls": [
+        "由三相点的一个坐标对推断固液密度关系，缺少固–液边界斜率。"
+      ],
+      "teaching": [
+        "在 P–T 图先标三相点，再画题设等压加热路径。密度问题另用固–液边界斜率判断。"
+      ],
+      "reference_page": 6
+    },
+    "usnco-2022-national-i-q16": {
+      "verdict": "source_issue",
+      "comparison": "第 16 题 ACS 注释解答第 6 页选 C。两解均选 C。第 6 页给出两种膨胀的正确方向。第 7 页技术说明先把升温时 Z 的变化写成减小，随后又用 Z 增大得到正确结论。固定压力升温时，本题应取 Z 增大。",
+      "checks": [
+        "用 V₂/V₁ = (Z₂/Z₁)(T₂/T₁)(P₁/P₂)。题给两个过程的理想气体比值均为 2，且近常压下 SF₆ 的 Z₂/Z₁ 都大于 1。"
+      ],
+      "pitfalls": [
+        "直接套理想气体定律只会得到恰好两倍，也无法判断真实体积比偏离 2 的方向。"
+      ],
+      "teaching": [
+        "把理想因子与 Z 的比值分开。先确定低压 SF₆ 的吸引主导区，再判断各过程为何使 Z 回升。"
+      ],
+      "reference_page": 6
+    },
+    "usnco-2022-national-i-q17": {
+      "verdict": "matches",
+      "comparison": "第 17 题 ACS 注释解答第 8 页选 B。第 7–8 页注释在第 8 页给出结论，和盲解一样用 1∶1 的新晶相解释较高且尖锐的熔点。",
+      "checks": [
+        "两个纯组分约 5 °C 熔化，等摩尔样品却在 23.7 °C 尖锐熔化，符合形成独立的苯与六氟苯 1∶1 共结晶固相。"
+      ],
+      "pitfalls": [
+        "只用混合放热预测熔点，解释不了等摩尔样品出现新的尖锐熔点。"
+      ],
+      "teaching": [
+        "比较二元样品的组成、熔化温度与熔程。可在二元相图中识别形成固定组成晶体的证据。"
+      ],
+      "reference_page": 8
+    },
+    "usnco-2022-national-i-q18": {
+      "verdict": "matches",
+      "comparison": "第 18 题 ACS 注释解答第 8 页选 A。两解均以棱中点 C 到棱端 B 的距离确定线形两近邻。",
+      "checks": [
+        "若晶胞边长为 a，沿同一棱的两个 B 距 C 均为 a/2，且分居 C 两侧。体心 A 至该棱中点的距离为 a/√2。"
+      ],
+      "pitfalls": [
+        "以观察图面上球的投影距离代替三维距离，会把体心球或其他棱上的球误判为最近。"
+      ],
+      "teaching": [
+        "把待判断的棱中点和候选近邻写成三维坐标，比较距离后再确定配位形状。"
+      ],
+      "reference_page": 8
+    },
+    "usnco-2022-national-i-q19": {
+      "verdict": "matches",
+      "comparison": "第 19 题 ACS 注释解答第 8 页选 C。两解都指出液氮对冷缩气球做功并从气球吸热，故 I、II 均成立。",
+      "checks": [
+        "以气球为系统，ΔV < 0，故在外压下体积功 w = −PₑₓₜΔV > 0。热量从温度较高的气球传给氮，使氮的熵增加。"
+      ],
+      "pitfalls": [
+        "把失去热量的气球和吸收热量的氮混为同一个系统会把第二条的熵变方向判反。"
+      ],
+      "teaching": [
+        "画出系统边界，分别标热流与边界位移，再用氮一侧的吸热判断其熵变，允许液氮在吸热时汽化。"
+      ],
+      "reference_page": 8
+    },
+    "usnco-2022-national-i-q20": {
+      "verdict": "matches",
+      "comparison": "第 20 题 ACS 注释解答第 9 页选 D。两解按量热关系得 [OH⁻] ≈ 0.0726 M，再用 pK_w ≈ 14 的近似得到与 D 一致的 pH。",
+      "checks": [
+        "取 1.00 L 最终溶液，升温 1.0 K 对应 4.184 kJ。用每摩尔 KOH 释放的 57.6 kJ 换算即 0.0726 mol。"
+      ],
+      "pitfalls": [
+        "将 KOH 的摩尔质量再乘入或除入，容易把已得到的物质的量转换成所求浓度时的单位弄错。"
+      ],
+      "teaching": [
+        "任取一个最终溶液体积，用密度转换为质量。先用热量求 KOH 摩尔数，再判断所问是 pOH 还是 pH。"
+      ],
+      "reference_page": 9
+    },
+    "usnco-2022-national-i-q21": {
+      "verdict": "matches",
+      "comparison": "第 21 题 ACS 注释解答第 9 页选 C。两解都由生成反应的焓和熵算得 ClF₃ 的标准生成自由能 −118.9 kJ mol⁻¹。",
+      "checks": [
+        "标准生成式为 ½Cl₂ + 3/2 F₂ → ClF₃。ΔS° = −134.15 J mol⁻¹ K⁻¹，−TΔS° 约为 +40.0 kJ mol⁻¹。"
+      ],
+      "pitfalls": [
+        "元素单质的标准生成焓为零，其标准摩尔熵有题给的非零数值，漏扣会算错反应熵。"
+      ],
+      "teaching": [
+        "先写恰好生成 1 mol 产物的反应式，再分别按系数处理标准焓与绝对熵，最后统一 J 和 kJ。"
+      ],
+      "reference_page": 9
+    },
+    "usnco-2022-national-i-q22": {
+      "verdict": "matches",
+      "comparison": "第 22 题 ACS 注释解答第 9 页选 D。两解都先由三相点的实际蒸气压换算标准汽化自由能，再得到 30.0 kJ mol⁻¹。",
+      "checks": [
+        "平衡时 ΔG = 0，但 K = p(Br₂)/p° = 0.058。因而 ΔG° ≈ 6.29 kJ mol⁻¹，加上 265.9 × 89.0 J mol⁻¹ 得 30.0 kJ mol⁻¹。"
+      ],
+      "pitfalls": [
+        "把三相点的 ΔG = 0 直接当成 ΔG° = 0，会漏掉低于 1 bar 的压力修正，得到 23.7 kJ mol⁻¹。"
+      ],
+      "teaching": [
+        "先看饱和蒸气压是否与标准压力相同，再用化学势或反应商换回标准态。"
+      ],
+      "reference_page": 9
+    },
+    "usnco-2022-national-i-q23": {
+      "verdict": "matches",
+      "comparison": "第 23 题 ACS 注释解答第 10 页选 A。两解都根据液相中氢键的取向约束，判断伯醇的汽化熵曲线明显高于烷烃，选图 A。",
+      "checks": [
+        "伯醇液相比分子量相近的烷烃多了显著的氢键约束。汽化后分子进入分散程度更高的气相，液相约束的差异体现为较大的汽化熵。"
+      ],
+      "pitfalls": [
+        "把特鲁顿规则当成适用于所有液体的定值，会漏掉缔合液体可有明显较高的汽化熵。"
+      ],
+      "teaching": [
+        "先比较等摩尔质量下不同液体的有序程度，再读候选图的相对位置，区分绝对高低与斜率。"
+      ],
+      "reference_page": 10
+    },
+    "usnco-2022-national-i-q24": {
+      "verdict": "matches",
+      "comparison": "第 24 题 ACS 注释解答第 10 页选 D。两解都把 ln S 的斜率换成 ln K 的斜率，再算得溶解焓 +34.7 kJ mol⁻¹。",
+      "checks": [
+        "NaIO₃·H₂O 溶解给出一份 Na⁺ 与一份 IO₃⁻。在浓度近似与水活度近似为 1 时，K≈S²，故 ΔH° = −2R(−2088 K)。"
+      ],
+      "pitfalls": [
+        "把 ln S 直接代为 ln K 会漏乘 2，得到诱项 17.4 kJ mol⁻¹。"
+      ],
+      "teaching": [
+        "先写溶解计量和活度表达式，再核对图的纵轴，最后用范特霍夫斜率求焓。"
+      ],
+      "reference_page": 10
+    },
+    "usnco-2022-national-i-q25": {
+      "verdict": "source_issue",
+      "comparison": "第 25 题 ACS 注释解答第 11 页选 A。两解均得 29.4 d，选 A。注释在求出总衰变常数 0.0236 d⁻¹ 后，末式分母误写为 0.236 d⁻¹。",
+      "checks": [
+        "λ总 = ln 2 × (1/35.4 + 1/173) ≈ 0.0236 d⁻¹，因此 ln 2/λ总 ≈ 29.4 d。"
+      ],
+      "pitfalls": [
+        "把分支半衰期直接相加或平均，会得到比最短分支还长的半衰期。"
+      ],
+      "teaching": [
+        "分别由半衰期转换为衰变常数，求和后再转换。用新增并行通道使总半衰期缩短作量级检查。"
+      ],
+      "reference_page": 11
+    },
+    "usnco-2022-national-i-q26": {
+      "verdict": "matches",
+      "comparison": "第 26 题 ACS 注释解答第 11 页选 B。两解逐对比较初速数据，均得对 NO₂ 二级、对 CO 零级。",
+      "checks": [
+        "实验 1 到 2 只将 [CO] 加倍，初速不变。实验 2 到 3 只将 [NO₂] 增至三倍，初速变为九倍。"
+      ],
+      "pitfalls": [
+        "由总反应式上的系数直接写成 k[NO₂][CO]，会忽略题表已显示的 CO 零级。"
+      ],
+      "teaching": [
+        "先找仅改变一个初始浓度的数据对，分别写速率倍数与浓度倍数的关系来确定级数。"
+      ],
+      "reference_page": 11
+    },
+    "usnco-2022-national-i-q27": {
+      "verdict": "matches",
+      "comparison": "第 27 题 ACS 注释解答第 11 页选 C。两解都按反应坐标图的能垒模型选 C。盲解另将复杂机理的表观活化能与这一读图定义区分。",
+      "checks": [
+        "中间体位于局部低谷，其邻接过渡态至少一个在更高能量处。以共同的起始反应物为基准，最高过渡态能量差大于形成中间体的能量差。"
+      ],
+      "pitfalls": [
+        "把放热反应的负反应焓直接当作负活化能，会混淆端点能量差和越过过渡态的能垒。"
+      ],
+      "teaching": [
+        "在反应坐标图上标起始物、各极大与极小点，逐一读取相对能量。处理实验表观活化能时再说明机理前提。"
+      ],
+      "reference_page": 11
+    },
+    "usnco-2022-national-i-q28": {
+      "verdict": "matches",
+      "comparison": "第 28 题 ACS 注释解答第 12 页选 A。两解均从吸光度的对数随时间线性下降确定晶紫一级。固定的过量 OH⁻ 只进入表观速率系数。",
+      "checks": [
+        "比尔–朗伯关系使吸光度正比于晶紫浓度，ln(吸光度) 的直线斜率对应固定 OH⁻ 时的表观一级速率。"
+      ],
+      "pitfalls": [
+        "OH⁻ 过量使其浓度近似不变，却不能由这条直线读出它的级数。"
+      ],
+      "teaching": [
+        "先由光谱量还原有色物种的积分速率关系。若要测 OH⁻ 级数，再比较不同初始 OH⁻ 浓度下得到的表观速率系数。"
+      ],
+      "reference_page": 12
+    },
+    "usnco-2022-national-i-q29": {
+      "verdict": "alternative",
+      "comparison": "第 29 题 ACS 注释解答第 12 页选 B。两解均判定 B 最快。注释用能垒和接近平衡的直观图像解释，盲解给出明确的可逆一级弛豫时间 ln 20/(k正 + k逆)。",
+      "checks": [
+        "由纯 R 出发的相对偏差为 exp[−(k正 + k逆)t]。B 与 A 的正向势垒相近且最低，B 的反向势垒更低，因而它的速率常数之和最大。"
+      ],
+      "pitfalls": [
+        "只按产物井更深而选 A，只判断了平衡位置。只比较正向能垒则无法分开 A、B。"
+      ],
+      "teaching": [
+        "把产物平衡浓度和到达给定相对误差所需时间分别列式，再从图中读正、逆两个势垒。"
+      ],
+      "reference_page": 12
+    },
+    "usnco-2022-national-i-q30": {
+      "verdict": "matches",
+      "comparison": "第 30 题 ACS 注释解答第 13 页选 A。两解均用稳态中间体推出 A 的初速曲线。相关主推导在第 13 页，其他选项比较延续到第 14 页。",
+      "checks": [
+        "A 给 r = k₁k₂[A][B]/(k₋₁ + k₂[B])，低 [B] 时近似一次增长，高 [B] 时趋于 k₁[A]。B 的低浓度端则近似二次。"
+      ],
+      "pitfalls": [
+        "看到平台就选任何可饱和方案，会漏掉原点附近的斜率，也可能误把按 [A] 饱和的机制用于固定 [A] 的曲线。"
+      ],
+      "teaching": [
+        "先读图的低浓度幂次和高浓度极限，再对候选机理写中间体生成与消耗项，用稳态消去中间体。"
+      ],
+      "reference_page": 13
+    }
+  },
+  "blind_sha256": "5a4968bf3ecbfafd7e5173992e50cb9d21afa3d83920f0d6b4f405769ff43a37"
+}

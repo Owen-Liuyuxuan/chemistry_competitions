@@ -10,16 +10,16 @@ DATE='2026-11-16'
 # Reuse a rendered crop only when its source bytes, page and geometry are unchanged.
 previous={};old_catalog=R/'catalog/catalog.json'
 if old_catalog.exists():
- old=json.loads(old_catalog.read_text());old_rs={r['id']:r for r in old['resources']}
+ old=json.loads(old_catalog.read_text(encoding='utf-8'));old_rs={r['id']:r for r in old['resources']}
  for q in old['questions']:
   for role in ['problem','solution']:
    b=q.get(role)
    if b:
     for seg in b['segments']:previous[seg['image']]=(old_rs[b['resource_id']]['sha256'],seg['page'],seg['clip'])
 
-def read(p):return json.loads((R/p).read_text())
+def read(p):return json.loads((R/p).read_text(encoding='utf-8'))
 def write(p,data):
- p=R/p;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+ p=R/p;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
 def normalized(text):return re.sub(r'\s+','',unicodedata.normalize('NFKC',text)).lower()
 TAXONOMY={
 '化学计量':['stoichiomet','molar mass','moles','hydration','mass percent','化学计量','摩尔','反应方程式'],
@@ -92,7 +92,7 @@ for p in papers:
     for h in hs:
      with fitz.open(R/rs[h['resource_id']]['local_path']) as src:d.insert_pdf(src)
     d.save(path,deflate=True);d.close()
-   rr=dict(id=rid,competition='IChO',year=2026,stage=p['stage'],kind=role,title=p['title']+' 整卷汇编',source_url=rs[hs[0]['resource_id']]['landing_url'],landing_url=rs[hs[0]['resource_id']]['landing_url'],authority='官方独立单题PDF顺序汇编',local_path=str(path.relative_to(R)),status='downloaded',notes='由官方单题文件按题号合并，单题原件与来源完整保留。',components=[h['resource_id'] for h in hs],checked_at=DATE)
+   rr=dict(id=rid,competition='IChO',year=2026,stage=p['stage'],kind=role,title=p['title']+' 整卷汇编',source_url=rs[hs[0]['resource_id']]['landing_url'],landing_url=rs[hs[0]['resource_id']]['landing_url'],authority='官方独立单题PDF顺序汇编',local_path=path.relative_to(R).as_posix(),status='downloaded',notes='由官方单题文件按题号合并，单题原件与来源完整保留。',components=[h['resource_id'] for h in hs],checked_at=DATE)
    b=path.read_bytes();rr.update(sha256=hashlib.sha256(b).hexdigest(),size_bytes=len(b));rr['pages']=len(fitz.open(path));rs[rid]=rr;p[key]=rid
 questions={};docs={};cache={};audit=[]
 def doc(rid):
@@ -121,16 +121,16 @@ for h in hints:
    pn=seg['page'];clip=fitz.Rect(seg['clip']);page=d[pn-1];assert 1<=pn<=len(d) and not clip.is_empty and (page.rect+(-0.02,-0.02,0.02,0.02)).contains(clip),(rid,n,seg);clip &= page.rect
    target=R/'derived'/rid/f'q{n:02d}-{role}-{j+1:02d}.webp';target.parent.mkdir(parents=True,exist_ok=True)
    spec=(rs[rid]['sha256'],pn,[round(v,3) for v in clip])
-   if not target.exists() or previous.get(str(target.relative_to(R))) != spec:
+   if not target.exists() or previous.get(target.relative_to(R).as_posix()) != spec:
     scale=min(2.2,1600/clip.width);pix=page.get_pixmap(matrix=fitz.Matrix(scale,scale),clip=clip)
     from PIL import Image
     im=Image.frombytes('RGB',(pix.width,pix.height),pix.samples);im.save(target,quality=90,method=4)
-   out.append(dict(page=pn,clip=[round(v,3) for v in clip],image=str(target.relative_to(R)),sha256=hashlib.sha256(target.read_bytes()).hexdigest()))
+   out.append(dict(page=pn,clip=[round(v,3) for v in clip],image=target.relative_to(R).as_posix(),sha256=hashlib.sha256(target.read_bytes()).hexdigest()))
    t=page.get_text(clip=clip)
    if len(t.strip())<20:
     ocr_used=True
     if rid not in cache:
-     cp=R/'catalog/pages'/f'{rid}.json';cache[rid]=read(str(cp.relative_to(R))) if cp.exists() else []
+     cp=R/'catalog/pages'/f'{rid}.json';cache[rid]=read(cp.relative_to(R).as_posix()) if cp.exists() else []
     if cache[rid]:t=' '.join(l['text'] for l in cache[rid][pn-1]['lines'] if clip.intersects(fitz.Rect(l['bbox'])))
    text.append(t)
   assert q[role] is None,(qid,role)

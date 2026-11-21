@@ -18,10 +18,35 @@ FIX={
 'ccho-2025-final-theory-1':[(5,9,362.5,'第5题 水相变中的热力学与动力学')],
 'ccho-2024-final-theory-1':[(1,3,26.5,'第1题 蚯蚓血红蛋白'),(2,3,130,'第2题 多彩的铝配合物'),(3,4,81,'第3题 硅基材料'),(4,5,199.5,'第4题 分光光度法测量平衡常数'),(5,7,20.5,'第5题 过氧乙酸：绿色环保型消毒剂'),(6,9,76,'第6题 IVB族元素化合物'),(7,11,203.5,'第7题 von Richter重排反应'),(8,13,49.5,'第8题 光化学反应与重排'),(9,14,93.5,'第9题 串联环化反应')]
 }
+# Keep the question labels and statements from the annotated exam,
+# ending each crop before its adjacent scoring block.
+PROBLEM_ONLY = {
+ ('ccho-2025-final-theory-1', 1): [
+  dict(page=1, clip=[45,328,553,430]),
+  dict(page=2, clip=[55,87,553,132]),
+  dict(page=2, clip=[55,186,553,232])
+ ],
+ ('ccho-2025-final-theory-1', 2): [
+  dict(page=2, clip=[53,385,555,509]),
+  dict(page=2, clip=[53,604,555,620]),
+  dict(page=2, clip=[53,650,555,709]),
+  dict(page=3, clip=[53,88,555,208]),
+  dict(page=3, clip=[53,237,555,265]),
+  dict(page=3, clip=[53,354,555,397]),
+  dict(page=3, clip=[53,472,555,514]),
+  dict(page=3, clip=[53,601,555,648]),
+  dict(page=4, clip=[53,86,555,143])
+ ]
+}
+
 def hint(rid,role):
  h=detect(rid);by={}
  for x in h:by.setdefault(x['number'],x)
  for n,p,y,t in FIX.get(rid,[]):by[n]=dict(number=n,title=t,page=p,y=y)
+ if role == 'problems':
+  for (resource_id, number), segments in PROBLEM_ONLY.items():
+   if resource_id == rid:
+    by[number]['segments'] = segments
  sections=sorted(by.values(),key=lambda x:(x['page'],x['y']))
  return dict(resource_id=rid,role=role,sections=sections,notes='题号定位经顺序与连续性校验；OCR题名待人工逐字审校。')
 rows=[];papers=[]
@@ -36,7 +61,7 @@ for year in range(2020,2024):
  for n in [1,2]:add(f'ccho-{year}-final-{n}',year,f'决赛理论第{n}场',f'ccho-{year}-juesai-{n}',f'ccho-{year}-juesai-grading-{n}' if year in [2021,2022] else None,'题面为第三方重排版；原分值等须与官方版本核对。')
 add('ccho-2024-final-1',2024,'决赛理论第一场','ccho-2024-final-theory-1','ccho-2024-juesai-1-guide','题卷为扫描原卷；答案来自第三方命题评析，未经官方核验。')
 add('ccho-2024-final-2',2024,'决赛理论第二场','ccho-2024-juesai-2-guide','ccho-2024-juesai-2-guide','暂仅取得第三方题答合编解析，原题页含解析；独立纯题卷待补。')
-add('ccho-2025-final-1',2025,'决赛理论','ccho-2025-final-theory-1','ccho-2025-final-theory-1','题目与参考答案按小问交错排列，题面标签展示题答合编原件。')
+add('ccho-2025-final-1',2025,'决赛理论','ccho-2025-final-theory-1','ccho-2025-final-theory-1','原件题答交错排版。第1–2题的原题分片仅保留题面，其余题目的纯题面待切分。')
 # 2026 scans: 15 pages pure questions followed by 29 pages scoring reference.
 rid='ccho-2026-final-theory';h=detect(rid)
 for role,lo,hi in [('problems',1,15),('solutions',16,44)]:
@@ -62,8 +87,8 @@ for h in rows:
   h['notes']='按原卷1–3题拆分，共享药物结构背景重复附入；第2题另附耗材表。'
 for p in papers:
  if p['id']=='ccho-2026-final-practical':p['notes']='按合成设计、实验操作、核磁谱分析三个顶层任务分切；共享背景与耗材保留。标准答案尚未获取。'
-(R/'research/china/selected_papers.json').write_text(json.dumps(papers,ensure_ascii=False,indent=2))
-(R/'research/china/selected_hints.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+(R/'research/china/selected_papers.json').write_text(json.dumps(papers,ensure_ascii=False,indent=2),encoding='utf-8',newline='\n')
+(R/'research/china/selected_hints.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8',newline='\n')
 for row in rows:
  ns=[s['number'] for s in row['sections']]
  assert ns==list(range(1,len(ns)+1)),(row['resource_id'],ns)
