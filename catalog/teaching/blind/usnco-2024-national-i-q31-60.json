@@ -1,0 +1,557 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-21T14:43:28+00:00",
+  "packet_sha256": "2f38a8b002b0ad543279bbcc9a098329a830b81f4b371b6760fda19fcef74a89",
+  "sources": {
+    "usnco-2024-national-i-q31": [
+      [
+        "derived/usnco-2024-national-i-combined/q31-problem-01.webp",
+        "9c5d2136269fde3178f62a30ac16e9bdd12f7ce2cfa655290884612cfe692cc1",
+        7
+      ]
+    ],
+    "usnco-2024-national-i-q32": [
+      [
+        "derived/usnco-2024-national-i-combined/q32-problem-01.webp",
+        "39d24cacc7404ea515a9052bf2ef65a0841ffe9895a2443ac74f15e43c87424a",
+        7
+      ]
+    ],
+    "usnco-2024-national-i-q33": [
+      [
+        "derived/usnco-2024-national-i-combined/q33-problem-01.webp",
+        "c795c5c5d04d0d2ded73bb6b284b8b2cbd85027e7efa8fee555dd491ede0ef6f",
+        7
+      ]
+    ],
+    "usnco-2024-national-i-q34": [
+      [
+        "derived/usnco-2024-national-i-combined/q34-problem-01.webp",
+        "19b21503a8d19689466bc0ac456ec492cf436c488c64cc125fc0980bbd8a4b66",
+        7
+      ]
+    ],
+    "usnco-2024-national-i-q35": [
+      [
+        "derived/usnco-2024-national-i-combined/q35-problem-01.webp",
+        "54847ece01eb5e36816a303bc6d5f4211031aa07d17c31cebb932926e922bb66",
+        7
+      ]
+    ],
+    "usnco-2024-national-i-q36": [
+      [
+        "derived/usnco-2024-national-i-combined/q36-problem-01.webp",
+        "8a145abaa0854269762a02974580da49c69724e5719d943074d747d1c2333cfa",
+        7
+      ]
+    ],
+    "usnco-2024-national-i-q37": [
+      [
+        "derived/usnco-2024-national-i-combined/q37-problem-01.webp",
+        "91b5be53c0f3357546d97667bbecd0a9304440141dd7ec9a4db9bd6373a357a0",
+        7
+      ]
+    ],
+    "usnco-2024-national-i-q38": [
+      [
+        "derived/usnco-2024-national-i-combined/q38-problem-01.webp",
+        "bdc88acbc426e483cf976f9f4b102c1aa7b39f2064643c10ca3562addf389a2a",
+        7
+      ]
+    ],
+    "usnco-2024-national-i-q39": [
+      [
+        "derived/usnco-2024-national-i-combined/q39-problem-01.webp",
+        "b609b78129b849d61f053131f3174dbba9c3493ba31cdcfd62f0c0ea12cb58d7",
+        7
+      ]
+    ],
+    "usnco-2024-national-i-q40": [
+      [
+        "derived/usnco-2024-national-i-combined/q40-problem-01.webp",
+        "b4c4ca7e609b360fc3ea39ae48844a934353fa038eb16b253c7c05b2e54512f0",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q41": [
+      [
+        "derived/usnco-2024-national-i-combined/q41-problem-01.webp",
+        "7b254d12fc9d6dfca307e5b3ceafded90415aa290776017d7a944571b9fbfdcb",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q42": [
+      [
+        "derived/usnco-2024-national-i-combined/q42-problem-01.webp",
+        "27e86395b4dffd5aec79601bb143db49728d4e2459e59f2797f7028aa85a8362",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q43": [
+      [
+        "derived/usnco-2024-national-i-combined/q43-problem-01.webp",
+        "badb5451e762b9f2fc9e1ddbd2fdc021f946cafcb8d336da67ca4902ed071740",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q44": [
+      [
+        "derived/usnco-2024-national-i-combined/q44-problem-01.webp",
+        "5ff024651606860dc138a1b3faaa06281f180a2fcf7a6daf3aafca6b8b3bca93",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q45": [
+      [
+        "derived/usnco-2024-national-i-combined/q45-problem-01.webp",
+        "a8f25543eaea3706032d6a138d0d1c0121c950abbf2d5f10e63883d441a756aa",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q46": [
+      [
+        "derived/usnco-2024-national-i-combined/q46-problem-01.webp",
+        "138d11f06ec807930057f854700f7031ad8c6580ffe47405a72a7087afd1403b",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q47": [
+      [
+        "derived/usnco-2024-national-i-combined/q47-problem-01.webp",
+        "0f5fd9a4419f62ad2c5370aaaefd4a3629f1a99b64b008866ae2317f94888c07",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q48": [
+      [
+        "derived/usnco-2024-national-i-combined/q48-problem-01.webp",
+        "37b5ecc0b4c68df82e89f63d13f6af0455931ab91e2aa64d98a678112ec9dece",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q49": [
+      [
+        "derived/usnco-2024-national-i-combined/q49-problem-01.webp",
+        "1fa9ccbcac71222ca349d8976b747501a1e6fd57b84f54977610a13ca835e293",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q50": [
+      [
+        "derived/usnco-2024-national-i-combined/q50-problem-01.webp",
+        "d014366112d5e789d18a1ac84f9bd8e35b0e6709fed2fa4bfef7f4af41b742b8",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q51": [
+      [
+        "derived/usnco-2024-national-i-combined/q51-problem-01.webp",
+        "d0b172c67e664fdd27de9a4e4865454b970ba1e916ece4560ff5c1fa492e5c03",
+        8
+      ]
+    ],
+    "usnco-2024-national-i-q52": [
+      [
+        "derived/usnco-2024-national-i-combined/q52-problem-01.webp",
+        "58042bbaf5735edafafab1749b25731fd38be40120c81edcfd99c4bd26666cd9",
+        9
+      ]
+    ],
+    "usnco-2024-national-i-q53": [
+      [
+        "derived/usnco-2024-national-i-combined/q53-problem-01.webp",
+        "4d8a52f822e27412b4e8158965cfcd0d6668a5fd041d3f25328e812ec75f31ec",
+        9
+      ]
+    ],
+    "usnco-2024-national-i-q54": [
+      [
+        "derived/usnco-2024-national-i-combined/q54-problem-01.webp",
+        "a9351bdd7bfec43e07d749b54281216189145be229855dcdc14e1bb6820432c8",
+        9
+      ]
+    ],
+    "usnco-2024-national-i-q55": [
+      [
+        "derived/usnco-2024-national-i-combined/q55-problem-01.webp",
+        "e2a420c73b0c7994f71be7f3af003660d375375c772e635b33879095fd7f76a4",
+        9
+      ]
+    ],
+    "usnco-2024-national-i-q56": [
+      [
+        "derived/usnco-2024-national-i-combined/q56-problem-01.webp",
+        "d75981a1f4a0d42d18606009459910ce6167ff79cf20892a4e13239a617df773",
+        9
+      ]
+    ],
+    "usnco-2024-national-i-q57": [
+      [
+        "derived/usnco-2024-national-i-combined/q57-problem-01.webp",
+        "80782b3f8eec2a88acdd4b642f010a2ae07de252ccd42ca584a3f067f5448546",
+        9
+      ]
+    ],
+    "usnco-2024-national-i-q58": [
+      [
+        "derived/usnco-2024-national-i-combined/q58-problem-01.webp",
+        "942365784aee24d629cbf8d313275bc0540f5eb76fa1e4165d744ae901756434",
+        9
+      ]
+    ],
+    "usnco-2024-national-i-q59": [
+      [
+        "derived/usnco-2024-national-i-combined/q59-problem-01.webp",
+        "5a8259c8f4dcf2f85a2024fa429b9af2d589559c3e11a3f061e64ff87b65f0ad",
+        9
+      ]
+    ],
+    "usnco-2024-national-i-q60": [
+      [
+        "derived/usnco-2024-national-i-combined/q60-problem-01.webp",
+        "6387ce1fe76ba96a78193a58cbca9889a8100662cbf6c84a501dac20dfcaadd6",
+        9
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2024-national-i-q31": {
+      "title": "由电离百分比求弱酸电离常数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "分析浓度为 0.320 M，电离后 [H⁺]=[A⁻]=0.320×0.102=0.03264 M，[HA]=0.320−0.03264。故 Kₐ=0.03264²/0.28736≈3.7×10⁻³，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q32": {
+      "title": "由离子计量数判断溶度积形式",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "若每式量产生 νᵢ 份第 i 种离子，则 Kₛₚ=(∏νᵢ^νᵢ)x^(Σνᵢ)。前三项可分别由计量分组 (2,1)、(2,1,1)、(3,1) 给出。总数为 5 的分组如 (4,1)、(3,2)、(3,1,1)、(2,2,1) 及其余更细分组，常数因子均不为 81，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q33": {
+      "title": "等量磷酸二氢根和磷酸根混合的 pH",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "H₂PO₄⁻ 向 PO₄³⁻ 转移质子，得到两份 HPO₄²⁻。该转移 K≈10^(12.32−7.21)，趋于完全。HPO₄²⁻ 为两性离子，在常用近似下 pH≈(pKₐ₂+pKₐ₃)/2=(7.21+12.32)/2≈9.76，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q34": {
+      "title": "由二氧化氮二聚后的总压求 Kₚ",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "若全为 NO₂，初始压力约为 (5.00/46.01)RT/V=2.80 bar。二聚时每生成一份 N₂O₄ 就少一份气体总压，故 P(N₂O₄)≈2.80−1.71=1.09 bar，P(NO₂)≈0.62 bar。Kₚ≈0.62²/1.09≈0.35，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q35": {
+      "title": "恒压加水蒸气对氢气分压的影响",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "加入水会促进正向反应、使 H₂ 的摩尔数上升，但总气体量也增大。以初始物质的量 a、b、c、d 对应 CO、H₂O、CO₂、H₂，加入水 w、正向进度 x。氢气分压升高的条件为 x/w>d/(a+b+c+d)，而平衡给出的 x 取决于初始组成，题中无法判定，选 D。"
+        }
+      ],
+      "uncertainties": [
+        "同一 K=1 下可取 a=c=u、b=d=v，平衡给 x=uw/[2(u+v)+w]。固定 w 时，令 u 远大于 v 可使氢分压上升，反过来则可使它下降。"
+      ]
+    },
+    "usnco-2024-national-i-q36": {
+      "title": "由酸化与络合平衡确定氯化银初沉点",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "设加入酸 h mol，按题设选项用总体积近似 1.00 L。酸主要质子化游离氨，另约 0.020 mol 氨与银配位，故 [NH₃]≈0.980−h，[Cl⁻]≈h。在初沉点 [Ag⁺]≈0.010/[K_f(0.980−h)²]，代入 Kₛₚ=[Ag⁺]h 得 h≈0.18 mol，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q37": {
+      "title": "含过氧键的盐中氧的氧化数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "NaBO₃ 是过硼酸钠，具有过氧键，过氧基中的氧取 −1。若所有 O 都取 −2，则 B 需为 +5，超出常见的 +3。其余阴离子可按 O 为 −2 赋值，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q38": {
+      "title": "铜和硝酸根反应的酸性半反应配平",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "每个 Cu 被氧化失 2e⁻。每个 NO₃⁻ 还原为 NO 得 3e⁻，其酸性还原半反应需 4H⁺。电子数最小公倍数为 6，需两份硝酸根还原，故总式 H⁺ 系数为 8，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q39": {
+      "title": "铝电解的阴阳极质量计量",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "每生成 1 mol Al 需要 3 mol 电子，每氧化 1 mol 石墨碳为 CO₂ 放出 4 mol 电子。电子守恒给 n(Al)∶n(C)=4∶3，质量比为 (4×26.98)/(3×12.01)≈3.00∶1，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q40": {
+      "title": "竞争还原中铜开始析出的时间",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "在题设的理想能斯特模型下，Cu²⁺ 初始为 1.00 M，铜电势为 0.337 V。铁氰根电对降低到该电势时，氧化态与还原态之比为 10^[(0.337−0.370)/0.05916]≈0.277。故初始 0.100 mol 中约有 0.100/(1+0.277)=0.0783 mol 已单电子还原。由 t=nF/I 得约 252 min，选 C。"
+        }
+      ],
+      "uncertainties": [
+        "采用按平衡电势先后还原、无其他电流损耗且传质充分的题设模型。"
+      ]
+    },
+    "usnco-2024-national-i-q41": {
+      "title": "光激发态的氧化还原能力",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "光激发把分子提升到较高能的电子态。与分别处于相同参照态的氧化态和还原态比较，激发态失电子与得电子的过程都更有驱动力，故激发态既可作更强的还原剂，也可作更强的氧化剂，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q42": {
+      "title": "合并酸碱两套半反应求歧化自由能",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "把 PbO 的还原半反应取两倍，并反向加入 PbO₂ 的还原半反应。各步的自由能合计为 F[4×0.580+4×0.671]≈483 kJ/mol。合式还生成 4 mol H⁺ 和 4 mol OH⁻，补入四份中和，其自由能为 4RT ln K_w≈−320 kJ/mol。净反应 ΔG°≈163 kJ/mol，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q43": {
+      "title": "气相原子得电子的热效应",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Li 的新增电子填入 2s 形成 2s²，得电子放热。N 为半满的 2p³，新增电子须配对，气相得电子略吸热。只有 II，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q44": {
+      "title": "比较 Be、B、Mg、Al 的第一电离能",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "每一周期中，p¹ 的 B 或 Al 的最外电子比同周期 Be 或 Mg 中的 s 电子更易移去。Al 的价电子在更外层的 3p，且屏蔽更强，在四项中最易电离，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q45": {
+      "title": "砷原子中磁量子数为 1 的电子数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "As 的基态排布为 [Ar]3d¹⁰4s²4p³。2p、3p、3d 各有一个 m_l=1 的满占轨道，各给 2 个电子。4p³ 按洪特规则在三个 p 轨道各给一个电子，其中一个有 m_l=1。共 7 个，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q46": {
+      "title": "用径向节点公式比较原子轨道",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "3s 的径向节点数 n−ℓ−1=3−0−1=2。5d 有 n=5、ℓ=2，得 2 个，其余候选不符，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q47": {
+      "title": "镧系元素的常见高氧化态",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "Ce 除常见的 +3 外，也常形成失去 4f 电子、具 4f⁰ 排布的 +4，例如 CeO₂。给出的其他元素以 +3 为典型价态，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q48": {
+      "title": "由同量异位素判断负 β 衰变",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "给定核素中，⁵²V 相对稳定的同量异位素 ⁵²Cr 多一个中子、少一个质子。β⁻ 发射把一个中子变为质子并保持质量数，故选 ⁵²V，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q49": {
+      "title": "硝酸的 Lewis 结构",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "酸性 H 与 O 相连。中心 N 与一个羟基 O 和一个 O⁻ 成单键，与其余 O 成双键，中心 N 带 +1 且具有八隅体。图 C 符合，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q50": {
+      "title": "二氧化碳和羰基衍生物的碳氧键长",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "气相结构中 CO₂ 的 C–O 约为 1.16 Å，COS 的 C–O 约为 1.156 Å，两者接近而 COS 较短，I 不成立。尿素上两个氨基的 N 孤对向羰基共轭，羰基键较光气的更长，II 成立，选 B。"
+        }
+      ],
+      "uncertainties": [
+        "I 的差异很小，需用具体气相键长比较，简单 Lewis 键级无法可靠区分。"
+      ]
+    },
+    "usnco-2024-national-i-q51": {
+      "title": "三氟化硼和三氯化硼的 Lewis 酸性",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "按题目常用的成键解释，F 的 2p 与 B 的 2p 重叠较好，F 对硼的 π 给电子可减弱其接受外来电子对的倾向。BF₃ 的 Lewis 酸性弱于 BCl₃，对应 B，选 B。"
+        }
+      ],
+      "uncertainties": [
+        "所用 π 给电子解释是定性的课程模型。定量酸性排序与给体以及结构畸变代价有关。"
+      ]
+    },
+    "usnco-2024-national-i-q52": {
+      "title": "氨、三氟化氮和磷化氢的键角",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "NH₃ 的 H–N–H 约 107°。F 吸走成键电子密度，使 NF₃ 的 F–N–F 较小，约 102°。PH₃ 的成键更接近由近乎未杂化的 p 轨道形成，角约 93°。两个比较均正确，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q53": {
+      "title": "硼分子与氧分子的顺磁性",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "B₂ 在填完 2s 成键及反键后还有两个价电子。因 π₂p 低于 σ₂p，两个电子分别占简并 π 成键轨道，对应 I。O₂ 的最后两个电子占简并 π*，其能量低于 σ*，对应 II。选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q54": {
+      "title": "八面体三甘氨酸根配合物的异构体",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "每个甘氨酸根用不同的 N、O 端螯合，可看成三个 AB 型二齿配体。三个 N 可占八面体的一面或呈经线排列，分别为 fac 与 mer，每类各有一对镜像异构体。共 4 种，选 D。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q55": {
+      "title": "C₅H₁₂O 的三级醇计数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "羟基中心碳需连三个烷基，分剩余四个碳的唯一方式为 2+1+1，即一个乙基及两个甲基。得到 2-甲基-2-丁醇一种，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q56": {
+      "title": "相邻二氟环己烷的光学活性",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "I 的两个 F 均为赤道位，相邻的两个赤道键朝向相反，故为反式 1,2-二氟环己烷，具有对映体。II 一轴一赤道且同侧，是顺式 1,2-异构体，构型为内消旋。只有 I，选 A。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q57": {
+      "title": "苯甲酸萃取后的物种与液层",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "碳酸氢根使苯甲酸转为苯甲酸根，带电的苯甲酸根主要分配到水相。乙醚密度低于水，故水相为下层，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q58": {
+      "title": "对硝基甲苯环上取代的位置",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "甲基导向邻、对位，硝基导向间位。在对位原来就有硝基的苯环上，两者共同指向相对于甲基的两个等价邻位。图 B 的 Br 在甲基邻位、硝基间位，选 B。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q59": {
+      "title": "亲核加成试剂与四种官能团的反应性",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "A 是酮、B 是内酯、D 是醛，均有可受亲核进攻的羰基。C 为环状烯醚，没有可供这类亲核试剂进攻的羰基，也没有酸性羟基，反应性最低，选 C。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2024-national-i-q60": {
+      "title": "RNA 和 DNA 的碱基类别与主链水解",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "解法",
+          "body": "两者常用碱基各有两种嘌呤和两种嘧啶，RNA 的 U 与 DNA 的 T 都属于嘧啶。RNA 的核糖有 2′-OH，可参与常规主链断裂并形成 2′,3′-环状磷酸中间体。DNA 缺少相应的 2′-OH，不能走这一路径。按题意只有 II，选 B。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

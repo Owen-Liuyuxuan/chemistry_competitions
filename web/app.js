@@ -36,7 +36,11 @@
   const pageSize = 24;
   const statusLabel = (value) => labels[value] || value || '待核验';
   const competitionName = (id) => competitions.get(id)?.name || id || '化学竞赛';
-  const hasAnswer = (row) => view === 'papers' ? Boolean(row.solution_resource_id) : Boolean(row.solution);
+  const onlineAnswer = (id) => teaching[id]?.review?.reference;
+  const paperOnlineAnswer = (paper) => (paper.question_ids || []).map(onlineAnswer).find(Boolean);
+  const hasAnswer = (row) => view === 'papers'
+    ? Boolean(row.solution_resource_id || paperOnlineAnswer(row))
+    : Boolean(row.solution || onlineAnswer(row.id));
   const resourceLink = (resource, label, className = '') => {
     const url = safeUrl(resource?.local_path);
     return url ? `<a class="button-link ${className}" href="${url}" target="_blank" rel="noopener">${escape(label)} ↗</a>` : '';
@@ -58,7 +62,7 @@
     $('#tag').innerHTML += tags.map((tag) => `<option value="${escape(tag)}">${escape(tag)}</option>`).join('');
     const archived = data.resources.filter((row) => row.local_path).length;
     const paired = data.questions.filter((row) => row.solution).length;
-    $('#stats').innerHTML = [[data.papers.length,'份卷与任务','整卷与开放项目独立建档'],[data.questions.length,'道题目','保留原页与题答关联'],[archived,'份原件','含题卷、答案和赛事资料'],[ids.length,'类竞赛',`${paired} 道题已关联参考答案`]].map(([number,label,note]) => `<div class="stat"><strong>${number.toLocaleString('zh-CN')}</strong><span>${label}</span><small>${escape(note)}</small></div>`).join('');
+    $('#stats').innerHTML = [[data.papers.length,'份卷与任务','整卷与开放项目独立建档'],[data.questions.length,'道题目','保留原页与题答关联'],[archived,'份原件','含题卷、答案和赛事资料'],[ids.length,'类竞赛',`${paired} 道题已关联答案原件`]].map(([number,label,note]) => `<div class="stat"><strong>${number.toLocaleString('zh-CN')}</strong><span>${label}</span><small>${escape(note)}</small></div>`).join('');
     for (const name of ['papers','questions','coverage']) $(`#${name}-count`).textContent = data[name].length.toLocaleString('zh-CN');
   }
 
@@ -91,14 +95,24 @@
     const problem = resources.get(paper.problem_resource_id), solution = resources.get(paper.solution_resource_id);
     const tags = getQuestionTags(paper).slice(0,5);
     const count = (paper.question_ids || []).length;
-    return `<article class="paper-card"><div class="paper-year">${escape(paper.year)}<small>ARCHIVE</small></div><div><p class="card-kicker">${escape(competitionName(paper.competition))} · ${escape(paper.stage)}</p><h3>${escape(paper.title)}</h3><div class="paper-meta"><span>${count ? `${count} 道独立题目` : '逐题切分待补充'}</span><span>${problem?.pages ? `${problem.pages} 页原卷` : statusLabel(problem?.status)}</span><span>${paper.solution_resource_id ? '已关联参考答案' : (paper.format === 'open_project' ? '开放任务，无唯一答案' : '参考答案待补充')}</span></div>${tags.length ? `<div class="tags">${tags.map((tag) => tagHtml(tag,true)).join('')}</div>` : ''}${paper.notes ? `<p class="card-note">${escape(paper.notes)}</p>` : ''}</div><div class="paper-actions">${resourceLink(problem,'打开试题原卷','primary')}${solution && solution.id !== problem?.id ? resourceLink(solution,'参考答案原卷') : ''}${count ? `<button type="button" data-paper="${escape(paper.id)}">浏览本卷 ${count} 道题 →</button>` : ''}<div class="source-links">${sourceLink(problem?.landing_url || problem?.source_url)}${solution && solution.id !== problem?.id ? sourceLink(solution.landing_url || solution.source_url,'答案来源') : ''}</div></div></article>`;
+    const online = paperOnlineAnswer(paper);
+    let answerLabel = '参考答案待补充';
+    if (paper.format === 'open_project') answerLabel = '开放任务，无唯一答案';
+    if (online) answerLabel = '有在线注释解答';
+    if (paper.solution_resource_id) answerLabel = '已关联参考答案';
+    return `<article class="paper-card"><div class="paper-year">${escape(paper.year)}<small>ARCHIVE</small></div><div><p class="card-kicker">${escape(competitionName(paper.competition))} · ${escape(paper.stage)}</p><h3>${escape(paper.title)}</h3><div class="paper-meta"><span>${count ? `${count} 道独立题目` : '逐题切分待补充'}</span><span>${problem?.pages ? `${problem.pages} 页原卷` : statusLabel(problem?.status)}</span><span>${answerLabel}</span></div>${tags.length ? `<div class="tags">${tags.map((tag) => tagHtml(tag,true)).join('')}</div>` : ''}${paper.notes ? `<p class="card-note">${escape(paper.notes)}</p>` : ''}</div><div class="paper-actions">${resourceLink(problem,'打开试题原卷','primary')}${solution && solution.id !== problem?.id ? resourceLink(solution,'参考答案原卷') : ''}${count ? `<button type="button" data-paper="${escape(paper.id)}">浏览本卷 ${count} 道题 →</button>` : ''}<div class="source-links">${sourceLink(problem?.landing_url || problem?.source_url)}${solution && solution.id !== problem?.id ? sourceLink(solution.landing_url || solution.source_url,'答案来源') : ''}${online ? sourceLink(online.url, online.label) : ''}</div></div></article>`;
   }
 
   function questionCard(question) {
     const lesson = teaching[question.id];
     const title = lesson?.title || question.title || `第 ${question.number} 题`;
     const lessonStatus = lesson?.review ? '教学拆解已整理' : lesson?.blind ? '已有盲解' : '';
-    return `<article class="question-card"><div class="question-top"><span>${escape(question.competition)} / ${escape(question.year)} / ${escape(question.stage)}</span><span class="question-number">${escape(question.number)}</span></div><h3><button type="button" data-question="${escape(question.id)}">${escape(title)}</button></h3>${question.excerpt_method === 'ocr' ? '<p class="excerpt">题面以原卷图像展示 · OCR 文本用于辅助检索</p>' : question.text_excerpt ? `<p class="excerpt">${escape(question.text_excerpt)}</p>` : ''}<div class="tags">${(question.tags || []).map((tag) => tagHtml(tag,true)).join('')}</div>${lessonStatus ? `<p class="question-lesson">${lessonStatus}</p>` : ''}<div class="question-bottom"><span class="answer-status ${question.solution ? 'paired' : ''}">${question.solution ? '● 已关联答案' : question.format === 'open_project' ? '◇ 开放任务，无唯一答案' : '○ 答案待补充'}</span><button type="button" class="read-button" data-question="${escape(question.id)}">阅读原题 ↗</button></div></article>`;
+    let answerLabel = '○ 答案待补充';
+    if (question.format === 'open_project') answerLabel = '◇ 开放任务，无唯一答案';
+    if (lesson?.review?.verdict === 'withdrawn') answerLabel = '原卷撤题';
+    if (onlineAnswer(question.id)) answerLabel = '有在线注释解答';
+    if (question.solution) answerLabel = '● 已关联答案';
+    return `<article class="question-card"><div class="question-top"><span>${escape(question.competition)} / ${escape(question.year)} / ${escape(question.stage)}</span><span class="question-number">${escape(question.number)}</span></div><h3><button type="button" data-question="${escape(question.id)}">${escape(title)}</button></h3>${question.excerpt_method === 'ocr' ? '<p class="excerpt">题面以原卷图像展示 · OCR 文本用于辅助检索</p>' : question.text_excerpt ? `<p class="excerpt">${escape(question.text_excerpt)}</p>` : ''}<div class="tags">${(question.tags || []).map((tag) => tagHtml(tag,true)).join('')}</div>${lessonStatus ? `<p class="question-lesson">${lessonStatus}</p>` : ''}<div class="question-bottom"><span class="answer-status ${hasAnswer(question) ? 'paired' : ''}">${answerLabel}</span><button type="button" class="read-button" data-question="${escape(question.id)}">阅读原题 ↗</button></div></article>`;
   }
 
   function coverageCard(row) {
@@ -190,8 +204,13 @@
     }
     const block = question[readerTab], resource = resources.get(block?.resource_id);
     const segments = block?.segments || [];
+    const online = onlineAnswer(question.id);
     if (readerTab === 'teaching') {
       $('#reader-body').innerHTML = renderTeaching(question);
+    } else if (readerTab === 'solution' && !block && online) {
+      $('#reader-body').innerHTML = `<section class="lesson-panel"><h3>在线注释解答</h3><p>${sourceLink(online.url, online.label)}</p></section>`;
+    } else if (readerTab === 'solution' && teaching[question.id]?.review?.verdict === 'withdrawn') {
+      $('#reader-body').innerHTML = '<div class="empty"><h3>原卷撤题</h3><p>撤题说明可在教学拆解中查阅。</p></div>';
     } else if (!block) {
       $('#reader-body').innerHTML = '<div class="empty"><h3>尚未关联参考答案</h3><p>可先查阅本卷原件与来源记录，后续补充的答案将在此处关联。</p></div>';
     } else {

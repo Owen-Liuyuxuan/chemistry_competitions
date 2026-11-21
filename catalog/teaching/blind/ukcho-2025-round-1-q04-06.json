@@ -1,0 +1,204 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-21T14:42:46+00:00",
+  "packet_sha256": "d922df0d8168aff6025efae9d76acfe83d8b1e3e6fe36c2ccaf82d3a6a5642f3",
+  "sources": {
+    "ukcho-2025-round-1-q4": [
+      [
+        "derived/ukcho-2025-round-1-problems/q04-problem-01.webp",
+        "9129ba7f97b70366b7302e81c5d0faa1f3470c42bf7154109d3060c3806808de",
+        7
+      ],
+      [
+        "derived/ukcho-2025-round-1-problems/q04-problem-02.webp",
+        "557221fe04e97d926950aadc58ef1d7e1e427e2d0bb88cd6b600884d5e2cb972",
+        8
+      ]
+    ],
+    "ukcho-2025-round-1-q5": [
+      [
+        "derived/ukcho-2025-round-1-problems/q05-problem-01.webp",
+        "fb1d1d9c313434afe3755630c74bd92c667dba57b26191882163a6b1ffad981e",
+        9
+      ],
+      [
+        "derived/ukcho-2025-round-1-problems/q05-problem-02.webp",
+        "f4d038e09f2e0ab4335b96327a4d0deb0249c894a3ad3e6b063c59b5b4a4a1c7",
+        10
+      ]
+    ],
+    "ukcho-2025-round-1-q6": [
+      [
+        "derived/ukcho-2025-round-1-problems/q06-problem-01.webp",
+        "efa39e372eb23c5767dae1f9626f184779aea730a3f0c1ea5a6f75c7952805c4",
+        11
+      ],
+      [
+        "derived/ukcho-2025-round-1-problems/q06-problem-02.webp",
+        "1e85bc98f48c0a0830bee544637972a2a26de2c947b5f744fae95c83a3f0a508",
+        12
+      ],
+      [
+        "derived/ukcho-2025-round-1-problems/q06-problem-03.webp",
+        "5ed728a0600539d8b1563128d8330cf894d641d0f85233a9ec9cbd7680ad117d",
+        13
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2025-round-1-q4": {
+      "title": "乙炔反应与碳纳米管拉曼光谱",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "4(a) 乙炔不完全燃烧生成纳米管碳",
+          "body": "(n/2)C₂H₂ + (n/4)O₂ → Cₙ + (n/2)H₂O。每摩尔乙炔贡献 2 mol 碳原子，两个 H 进入一分子水。"
+        },
+        {
+          "label": "4(b) 纳米管占原料碳的质量百分数",
+          "body": "取 1 atm＝101325 Pa，40.00 dm³＝0.04000 m³。n(C₂H₂)＝pV/(RT)≈1.636 mol，原料中碳的质量为 2×1.636×12.011≈39.30 g。纳米管碳为 0.242 g，所占份额 0.242/39.30×100%＝0.616%。"
+        },
+        {
+          "label": "4(c) 乙炔环三聚",
+          "body": "A 为苯 C₆H₆。画六个碳构成的环，交替单双键或芳香圆，每个顶点带一个 H。"
+        },
+        {
+          "label": "4(d) 聚乙炔重复单元",
+          "body": "B 的结构单元为 [–CH=CH–]ₙ。将两端单键伸出重复括号，所得碳链单双键交替。"
+        },
+        {
+          "label": "4(e)(i) 线 1 的频率差",
+          "body": "按 λ 用米、1 Å＝10⁻¹⁰ m，频率 ν＝c/λ。线 1 较红，故 νX−ν₁＝c(1/λX−1/λ₁)＝9.171×10¹³ Hz，约 9.17×10¹³ Hz。"
+        },
+        {
+          "label": "4(e)(ii) 线 2 的波数差",
+          "body": "1 Å＝10⁻⁸ cm，故 σX−σ₂＝10⁸(1/4358.3−1/4683.9) cm⁻¹≈1595.0 cm⁻¹。"
+        },
+        {
+          "label": "4(f) 用拉曼位移指认振动",
+          "body": "线 1 的频率差除以光速 2.9979×10¹⁰ cm s⁻¹，得约 3059 cm⁻¹，选 C–H stretching。线 2 的位移约 1595 cm⁻¹，选共轭 C=C stretching。两项分别对应题面所说的苯在略高于 3000 及约 1600 cm⁻¹ 的谱区。"
+        },
+        {
+          "label": "4(g)(i) 从散射波数回归 A",
+          "body": "直径 d＝2r。使用斯托克斯支，散射波数 σs＝σ₀−A/d，故 σs 对 1/d 的斜率为 −A、截距为入射波数 σ₀。用首末点得 A＝(9327.1−9302.2)/(1/2.32−1/3.12)≈225.3 cm⁻¹·nm，四点回归约 225.1 cm⁻¹·nm。"
+        },
+        {
+          "label": "4(g)(ii) 还原入射激光波长",
+          "body": "将 A 与任一个 d、σs 代入 σ₀＝σs＋A/d，或直接读四点回归截距，得 σ₀≈9399.2 cm⁻¹。λ₀＝10⁷/9399.2 nm≈1063.9 nm，约 1064 nm。"
+        },
+        {
+          "label": "4(g)(iii) 预测历史入射线下的散射波长",
+          "body": "4358.3 Å 对应 σX＝22944.73 cm⁻¹。d＝2.4 nm 的位移约 225.1/2.4＝93.8 cm⁻¹，故 σs≈22850.9 cm⁻¹。于是 λs＝10⁸/22850.9 Å≈4376.2 Å，比线 X 长。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2025-round-1-q5": {
+      "title": "沉香螺醇合成中的成环、缩合与异构化",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "5(a) 三个立体中心",
+          "body": "圈螺接碳、六元环中与螺碳直接相连且带甲基的饱和碳，以及五元环中带 C(OH)(CH₃)₂ 侧基的碳。螺碳沿两个环各自向两边走得到四条不同路径。羟基直接相连的三级醇碳带两个相同甲基，无须圈出。"
+        },
+        {
+          "label": "5(b) A 的两个羧酸端基",
+          "body": "起始环己酮的两条 –CH₂CH₂CN 侧链各水解成 –CH₂CH₂COOH，保留原环酮和环上甲基。题给中性分子式 C₁₃H₂₀O₅与二酸对应。A 的无立体 SMILES 为 CC1CCCC(=O)C1(CCC(=O)O)CCC(=O)O。"
+        },
+        {
+          "label": "5(b) B 的两个甲酯端基",
+          "body": "将 A 的两个羧酸各换成甲酯，得到 B。SMILES 为 CC1CCCC(=O)C1(CCC(=O)OC)CCC(=O)OC。"
+        },
+        {
+          "label": "5(b) C 的六元环与 β-酮酯",
+          "body": "一条链的酯 α-碳进攻另一条链的酯羰基，得到与原环共用一个碳的新六元环。四面体中间体失 MeO⁻还原羰基。C 的右环由螺碳起沿一方向依次为 –CH₂–CH₂–C(=O)–CH(CO₂Me)–CH₂–，末端接回螺碳。SMILES 为 CC1CCCC(=O)C12CCC(=O)C(C(=O)OC)C2。"
+        },
+        {
+          "label": "5(b) D 的脱甲基产物",
+          "body": "I⁻取代羧酸甲酯的甲基并生成 CH₃I，D 为同一骨架的 β-酮羧酸根，可带 Li⁺作反离子。其 SMILES 为 CC1CCCC(=O)C12CCC(=O)C(C(=O)[O-])C2.[Li+]。脱羧及相应质子转移后去掉右环的羧基侧链，留下题图二酮。"
+        },
+        {
+          "label": "5(c) E 的醛、酮两条侧链",
+          "body": "以 S 表示中央螺碳。缩酮保护的左环保留，右侧环内双键还原性臭氧裂解。带 H 的烯碳成为醛，带 Me 的烯碳成为酮，所以 S 的两条链为 S–CH₂–CHO 和 S–CH₂–CH₂–C(=O)–CH₃。E 的 SMILES 为 CC1CCCC2(OCCO2)C1(CC=O)CCC(=O)C，符合 C₁₅H₂₄O₄。"
+        },
+        {
+          "label": "5(c) F⁻ 的成环烯醇盐",
+          "body": "在酮羰基靠 S 一侧的 α-CH₂ 去质子，保留另一条醛链。碳负离子式为 S–CH₂–CH⁻–C(=O)–CH₃，其 SMILES 为 CC1CCCC2(OCCO2)C1(CC=O)C[CH-]C(=O)C。等价的共振式是 S–CH₂–CH=C(O⁻)–CH₃。此 α-碳与醛羰基碳成键，形成包含 S 的五元环。"
+        },
+        {
+          "label": "5(c) G 的 α,β-不饱和甲基酮",
+          "body": "分子内羟醛加成后脱水，使原醛碳与原酮 α-碳之间成双键。由 S 绕新五元环可写 S–CH₂–CH=C[C(=O)CH₃]–CH₂–S，两端 S 是同一个原子。G 的 SMILES 为 CC1CCCC2(OCCO2)C13CC=C(C(=O)C)C3。式为 C₁₅H₂₂O₃，环内双键加一当量 H₂ 给图示饱和五元环。"
+        },
+        {
+          "label": "5(d) H 的羧酸",
+          "body": "卤仿反应把五元环上 –C(=O)CH₃ 换成 –CO₂H，其他骨架与缩酮保留。碱中相应形态为羧酸根，题给 C₁₄H₂₂O₄ 对应取出的中性酸 H。SMILES 为 CC1CCCC2(OCCO2)C13CCC(C(=O)O)C3。"
+        },
+        {
+          "label": "5(d) I 的羧酸甲酯",
+          "body": "重氮甲烷将 H 的 –CO₂H 转成 –CO₂CH₃并放 N₂。I 的 SMILES 为 CC1CCCC2(OCCO2)C13CCC(C(=O)OC)C3。"
+        },
+        {
+          "label": "5(d) J 的六元环酮",
+          "body": "酸水解乙二醇缩酮，六元环中原保护位恢复 C=O。五元环侧链仍为 –CO₂CH₃。J 的 SMILES 为 CC1CCCC(=O)C12CCC(C(=O)OC)C2。"
+        },
+        {
+          "label": "5(d) K 的环外亚甲基",
+          "body": "Wittig 反应把 J 的六元环酮 C=O 换成 C=CH₂，保存甲酯。K 的 SMILES 为 CC1CCCC(=C)C12CCC(C(=O)OC)C2，式为 C₁₄H₂₂O₂。"
+        },
+        {
+          "label": "5(d) L⁺ 在原羰基碳上的三级碳正离子",
+          "body": "将 K 的环外末端 CH₂质子化成 CH₃，正电荷留在与螺碳相邻的六元环碳。L⁺ 的 SMILES 为 CC1CCC[C+](C)C12CCC(C(=O)OC)C2。"
+        },
+        {
+          "label": "5(d) M 的环内双键及终产物校验",
+          "body": "L⁺ 的螺碳邻位无氢，从另一侧相邻的环上 CH₂ 脱 H⁺，在原羰基碳和该相邻环碳之间形成环内 C=C。原环外 CH₂ 此时作为甲基连在双键上。M 的 SMILES 为 CC1CCC=C(C)C12CCC(C(=O)OC)C2，分子式保持 C₁₄H₂₂O₂。甲酯先后接受两个甲基，所得醇盐经水质子化后，五元环侧链成为 –C(OH)(CH₃)₂，与题图沉香螺醇吻合。"
+        }
+      ],
+      "uncertainties": [
+        "5(b) D 按 LiI 脱甲基并放出 CH₃I 的直接产物表示为锂羧酸盐，题面没有另外标注 D 的质子化状态。",
+        "5(d) H 按题给分子式取中性酸，图中碱性反应阶段的羧基可处于阴离子形态。"
+      ]
+    },
+    "ukcho-2025-round-1-q6": {
+      "title": "酮碘代的限速、预平衡与竞争支路",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "6(a) 高碘浓度时的速率变量",
+          "body": "只选 A。步骤 1 是 A 单分子烯醇化，生成的 B 立即由 I₂ 捕获，C 的生成速度由供应 B 的速度决定。"
+        },
+        {
+          "label": "6(b)(i) 高碘浓度的速率式",
+          "body": "vC＝k₁[A]，也可写成 k₁[A][I₂]⁰。"
+        },
+        {
+          "label": "6(b)(ii) 由图中斜率求 k₁",
+          "body": "由原点与约 (14 mol dm⁻³, 600 μmol dm⁻³ s⁻¹) 两点取斜率。k₁≈600×10⁻⁶/14 s⁻¹≈4.29×10⁻⁵ s⁻¹。"
+        },
+        {
+          "label": "6(c) 快速预平衡给 [B]",
+          "body": "A⇌B 中正、逆速率相同，k₁[A]＝k₂[B]，故 [B]＝(k₁/k₂)[A]。"
+        },
+        {
+          "label": "6(d) 低碘浓度的速率式",
+          "body": "将预平衡的 [B] 代入步骤 3，vC＝k₃[B][I₂]＝(k₁k₃/k₂)[A][I₂]。"
+        },
+        {
+          "label": "6(e) 在中间浓度使用烯醇稳态浓度",
+          "body": "vC＝k₁k₃[A][I₂]/(k₂＋k₃[I₂])。分母两项都是 s⁻¹，分别对应 B 回到 A 和 B 被碘捕获。高碘极限下回到 6(b)(i)，低碘极限下回到 6(d)。"
+        },
+        {
+          "label": "6(f) 两条支路的优势随浓度改变",
+          "body": "四行依次选 C、C、E、E。C 路径的 k₁≈4.29×10⁻⁵ s⁻¹ 大于 E 路径的 k₄＝2.9×10⁻⁶ s⁻¹，所以 C 在高碘浓度占优势。C 路径的 k₁/k₂≈5.16×10⁻⁶ 小于 E 路径的 k₄/k₅≈1.38×10⁻⁴，且 k₃＝k₆，因此 E 在低碘浓度占优势。"
+        },
+        {
+          "label": "6(g) 解非零等速点",
+          "body": "令 x＝[I₂]＞0，E 的速率为 k₄k₆[A]x/(k₅＋k₆x)。令其等于 6(e) 的 vC。由于 k₆＝k₃，可约去共同的 k₃[A]x，得 k₁/(k₂＋k₃x)＝k₄/(k₅＋k₃x)。所以 x＝(k₄k₂−k₁k₅)/(k₃(k₁−k₄))≈1.11×10⁻⁶ mol dm⁻³，按数据精度约 1.1×10⁻⁶ mol dm⁻³。"
+        }
+      ],
+      "uncertainties": [
+        "6(b)(ii) 的 k₁ 来自图读，6(g) 可随斜率读法在末位略有变化。"
+      ]
+    }
+  }
+}
