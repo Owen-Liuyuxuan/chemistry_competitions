@@ -1,0 +1,136 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-22T03:05:48+00:00",
+  "packet_sha256": "7205535a18860324d05aa65e1e54bdf16cb2341856c649aa1bd9b7280cf71722",
+  "sources": {
+    "usnco-2025-national-ii-q4": [
+      [
+        "derived/usnco-2025-national-ii-combined/q04-problem-01.webp",
+        "7767e5f2bf77d52dfe2bab8ad7370b2b5452c3cdf2cb8736e76c62d6827851d4",
+        9
+      ],
+      [
+        "derived/usnco-2025-national-ii-combined/q04-problem-02.webp",
+        "4b78ebcf82f590289f3c68d9cf46edcb9c228a9a2db373b808d5ef1130b3fe67",
+        10
+      ]
+    ],
+    "usnco-2025-national-ii-q5": [
+      [
+        "derived/usnco-2025-national-ii-combined/q05-problem-01.webp",
+        "522d660b38130d8506fc12295bc903d3dc37daad17eeafe07446ee84f460ae46",
+        11
+      ],
+      [
+        "derived/usnco-2025-national-ii-combined/q05-problem-02.webp",
+        "1e0a3bb978e54f58ff86bbcb7b4f1ff090fc7fd9ec2608e7a80359ee9c71d178",
+        12
+      ]
+    ],
+    "usnco-2025-national-ii-q6": [
+      [
+        "derived/usnco-2025-national-ii-combined/q06-problem-01.webp",
+        "462190ab161ac533ac0ff5fbe0ba45a2e6615910db746127ea237084dc98de52",
+        13
+      ],
+      [
+        "derived/usnco-2025-national-ii-combined/q06-problem-02.webp",
+        "7bedb3e38163d8418eef62e1778c30119c60cf4bed85945bd5c2be9426ecd126",
+        14
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2025-national-ii-q4": {
+      "title": "锌铅电池的电势、热力学和浓度效应",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 电极辨认",
+          "body": "Zn 为阳极，Zn(s)→Zn²⁺+2e⁻。Pb 为阴极，Pb²⁺+2e⁻→Pb(s)。二者相加得到 (c) 所列自发总反应。"
+        },
+        {
+          "label": "(b) 铅的标准还原电势",
+          "body": "题图 E°cell=0.7887−0.000515T。298 K 时为 0.63523 V。按 E°cell=E°(Pb²⁺/Pb)−E°(Zn²⁺/Zn)，E°(Pb²⁺/Pb)=0.63523−0.762=−0.12677 V，取 −0.127 V。"
+        },
+        {
+          "label": "(c) 反应的 ΔG°、ΔH°、ΔS°",
+          "body": "每个反应式单位转移 2 mol 电子。∆G°(298 K)=−2F×0.63523=−122.6 kJ/mol。由 −2FE°=∆H°−T∆S°，得 ∆S°=2F(dE°/dT)≈−99.4 J mol⁻¹ K⁻¹，∆H°=∆G°+T∆S°≈−152.2 kJ/mol。等价地，截距为 −∆H°/(2F)。"
+        },
+        {
+          "label": "(d) 熵变符号",
+          "body": "反应以 Zn²⁺(aq) 替换 Pb²⁺(aq)，离子数和电荷数不变。Zn²⁺ 较小、局部电荷密度高，使水合水分子的取向约束更强。水合环境熵降低是净负熵的主要定性解释。"
+        },
+        {
+          "label": "(e) 0.100 M Pb²⁺ 的电势直线",
+          "body": "用 Zn+Pb²⁺→Zn²⁺+Pb 的反应商 Q≈1.00/0.100=10。E(T)=E°(T)−RT ln10/(2F)≈0.7887−0.0006142T。在原图画通过 (280 K,0.6167 V)、(300 K,0.6044 V)、(320 K,0.5922 V)、(340 K,0.5799 V) 的直线。它全程在标准线下方，斜率更负，二者差值随 T 增加。"
+        }
+      ],
+      "uncertainties": [
+        "(b)(c)(e) 按题意以浓度近似离子活度，并用图示线性拟合描述该温度区间。"
+      ]
+    },
+    "usnco-2025-national-ii-q5": {
+      "title": "六组净反应与正电子衰变",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) CO₂ 与饱和氢氧化钡",
+          "body": "CO₂+Ba²⁺+2OH⁻→BaCO₃(s)+H₂O。碱将二氧化碳转为碳酸根，继而沉淀钡离子。"
+        },
+        {
+          "label": "(b) 酸性高锰酸根氧化 Fe²⁺",
+          "body": "MnO₄⁻+8H⁺+5Fe²⁺→Mn²⁺+4H₂O+5Fe³⁺。酸性下 Mn 由 +7 降到 +2，Fe 由 +2 升到 +3。"
+        },
+        {
+          "label": "(c) 氨中氯化银溶解",
+          "body": "AgCl(s)+2NH₃⇌[Ag(NH₃)₂]⁺+Cl⁻。银转为可溶二氨合银(I)离子。"
+        },
+        {
+          "label": "(d) 三氯化磷与氯酸根",
+          "body": "3PCl₃+ClO₃⁻→3POCl₃+Cl⁻。每个 P 由 +3 氧化到 +5，氯酸根的 Cl 由 +5 还原到 −1，三个 PCl₃ 对应一个 ClO₃⁻。"
+        },
+        {
+          "label": "(e) 对二甲苯的芳环硝化",
+          "body": "(1,4-(CH₃)₂)C₆H₄+HNO₃→(1,4-(CH₃)₂,2-NO₂)C₆H₃+H₂O。第一次芳环硝化时，两个相同的对位甲基使 2、3、5、6 位互相等效，只得到一个单硝化的构造异构体。"
+        },
+        {
+          "label": "(f) ¹⁸F 的核反应",
+          "body": "¹⁸₉F→¹⁸₈O+⁰₊₁e+νₑ。发射正电子使原子序数减一，质量数不变，并伴随电子中微子。"
+        }
+      ],
+      "uncertainties": [
+        "(a) 假定写开始通入 CO₂ 时的沉淀反应，若 CO₂ 大量过量会进一步生成 HCO₃⁻。(e) 按一次取代写净反应，题面不指定更深取代。"
+      ]
+    },
+    "usnco-2025-national-ii-q6": {
+      "title": "氧的自旋、光谱和氧氧键距",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 二氧分子的沸点比较",
+          "body": "N₂、O₂、F₂ 都没有永久偶极，沸腾差别来自凝聚态的分子间作用。相对 N₂，O₂ 可在较小的有效接触距离互相接近，有利于距离衰减很快的色散相互作用。F 的高有效核电荷收紧价电子云，抵消 F₂ 电子数较多的影响。O₂ 的开壳层还使近接分子间有自旋相关的相互作用。综合起来，不能只按分子量或电子数排序。"
+        },
+        {
+          "label": "(b) 两种氧各有两个未成对电子",
+          "body": "O 原子的 2p⁴ 按洪特规则填成一个 2p 轨道成对、另外两个各单占。O₂ 的基态分子轨道中最高的两个简并 π*₂p 轨道分别单占，故同为两个未成对电子。"
+        },
+        {
+          "label": "(c) 1270 nm 的能量差",
+          "body": "每光子 ∆E=hc/λ。乘 N_A 得 ∆Eₘ=(6.626×10⁻³⁴)(2.998×10⁸)(6.022×10²³)/(1270×10⁻⁹)≈94.2 kJ/mol。"
+        },
+        {
+          "label": "(d) 红外吸收",
+          "body": "常规振动电偶极吸收要求振动改变分子偶极矩。O₂ 的 O–O 伸缩始终保留同核双原子的对称性，偶极矩不变。弯曲的 O₃ 有会改变偶极矩的振动模式，因此可表现红外吸收。"
+        },
+        {
+          "label": "(e) 逐一配键长",
+          "body": "O₂⁺ 112 pm，O₂ 121 pm，O₂⁻ 128 pm，O₂²⁻ 154 pm，O₃ 127 pm，O₃⁻ 135 pm。O₂ 失去 π* 电子的键级从 2 升到 2.5，键缩短。依次得到一和两个电子则键级为 1.5 和 1，键变长。O₃ 的两个共振等价键平均约 1.5，与 O₂⁻ 的键长相近。O₃⁻ 新增电子削弱离域成键，因而更长。127 与 128 pm 依题意可对换。"
+        }
+      ],
+      "uncertainties": [
+        "(a) 给出的趋势属于凝聚态有效作用的定性比较，单凭电子计数、静态极化率或磁性本身不足以严格推出沸点顺序。(d) 指通常的电偶极振动吸收。"
+      ]
+    }
+  }
+}

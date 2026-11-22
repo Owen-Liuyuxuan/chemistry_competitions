@@ -1,0 +1,161 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-22T03:08:17+00:00",
+  "packet_sha256": "4bfdb6af0df0afeb907c9706b30a36574b7e68c064e15a0a0b496b528b493d51",
+  "sources": {
+    "icho-2022-theoretical-q7": [
+      [
+        "derived/icho-2022-theoretical-combined/q07-problem-01.webp",
+        "43d4983ba9bbf3ca637d7327a90cfaab3b152e477fe9f6bfbe081694385c4002",
+        58
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q07-problem-02.webp",
+        "8c41bdf9ebd548e79666c77835744cceea3ff4682a6de5440f60d59229340505",
+        59
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q07-problem-03.webp",
+        "76e78a00b4768f75c9f68d97c6dec29295ba2d8eecedaa11fd22ea8e107ba139",
+        60
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q07-problem-04.webp",
+        "544205dc7b9e9dcd621f8dd34acedd2bf00e4f31fc3b15ec066d04cf20dd2363",
+        61
+      ]
+    ],
+    "icho-2022-theoretical-q8": [
+      [
+        "derived/icho-2022-theoretical-combined/q08-problem-01.webp",
+        "82c12dd69221f5c526f4ae953330b61a54e3199d318daac741e75a44a01aaa28",
+        64
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q08-problem-02.webp",
+        "97098c689d05efb2cee0e8740e5116b190a06aeb282dac3416478e91553b893d",
+        65
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q08-problem-03.webp",
+        "c9171a138c1fc4ca7581447208a459b57ad0b737197b22130d3aa976a758ff2c",
+        66
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q08-problem-04.webp",
+        "4874dd1197bb2ee3663db14f64497728269c59553aea97a14a345d2c9667349d",
+        67
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q08-problem-05.webp",
+        "7f3cbb53e3cc6f7f49d8f9b9dfebd682cbe2cc75882348a368ddfd7af41b4db8",
+        68
+      ]
+    ],
+    "icho-2022-theoretical-q9": [
+      [
+        "derived/icho-2022-theoretical-combined/q09-problem-01.webp",
+        "2ea9667288e92cb2ff2c632622a4d887e484c3a395adbcf3f34d0bd7f6c0fc86",
+        71
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q09-problem-02.webp",
+        "d4fd0a308903219fe6263be96337567e1a01f0d7792c8dc039237a442f18519e",
+        72
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q09-problem-03.webp",
+        "d9ebe0a7632ca419f0c7931c9421de3a70f5bf2ae81a574c37ffa26c6ff99a59",
+        73
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q09-problem-04.webp",
+        "5c817eac9918062101d9b905afa711a3ce1db2d6e54c664e818fdff350a22821",
+        74
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2022-theoretical-q7": {
+      "title": "羧酸活化、肽键形成与硫醇加成",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "7.1 炔酰胺的共振式、活化酯与副产物",
+          "body": "7 为 ⁻CH＝C＝N⁺(Me)Ts。N 的孤对与相邻炔键形成 C＝N⁺，原末端碳带负电，保留 N–Ts 和 N–Me。羧酸 8 的质子转移到末端碳，使其成为 CH₂，羧酸根的 O 与累积双键中心碳成键，得到活化酯 9：Fmoc–NH–CH(CH₂OᵗBu)–C(＝O)–O–C(＝CH₂)–N(Me)Ts。氨基酸 α 碳保持题图 8 的构型，画 FmocNH 向左下、酰基向右下时，CH₂OᵗBu 用向上实楔（S）。10 在氨基酸的酰基羰基取代烯醇酯 O，得到题示二肽 11。脱离的含该 O 的烯醇片段互变为 12：CH₃–C(＝O)–N(Me)Ts，无手性中心。"
+        },
+        {
+          "label": "7.2 酰基叠氮化物与脱保护肽",
+          "body": "15 的连接为 P1–C(＝O)–N＝N⁺＝N⁻，即酰基叠氮化物，可由 13 的酰肼经亚硝化转化。16 为 H₂N–P2，Cbz 脱保护后由三乙胺释放游离氨基。17 的新键是 15 羰基碳与 16 氨基 N 之间的酰胺键。"
+        },
+        {
+          "label": "7.3 硫醇加成和环链互变",
+          "body": "令 R 表示任意一份蛋白 P3，–SR 表示原硫醇去 H 后连接到该碳的硫。为核对 19 至 22 的原子来源，沿五元环依次编号 N1–C2(＝O)–C3(Br)＝C4–C5–N1，C5 初始外接＝C6H₂。硫在外烯末端 C6 成键，长程共轭转移双键，C3 质子化得到中性 21：闭环顺序 Ph–N1–C2(＝O)–CH(Br)–CH＝C5(CH₂SR)–N1。OH⁻ 接到 C5，并由烯丙式取代移走 C3 的 Br，将双键移回 C3＝C4，得到题示 22。23 可写为 PhNH–C(＝O)–CH＝CH–C(＝O)–CH₂SR。以酮羰基为参照，另一份硫醇向该烯酮的 β 碳（挨着酰胺羰基的碳）加成，得 24：PhNH–C(＝O)–CH(SR′)–CH₂–C(＝O)–CH₂SR，R′ 是另一份 P3。24 以酰胺 N 与酮羰基闭合成环状半缩醛胺，25 为闭环 N(Ph)–C(＝O)–CH(SR′)–CH₂–C(OH)(CH₂SR)–N(Ph)，两端的 N(Ph) 指同一原子。三式按题设省略立体化学。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2022-theoretical-q8": {
+      "title": "手性螺环配体与萜类骨架合成",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "8.1 双羟醛缩合、氢化与螺二茚构建",
+          "body": "记 An 为 3-MeOC₆H₄，1 是 An–CH＝CH–C(＝O)–CH＝CH–An。丙酮两端各与一分子间甲氧基苯甲醛缩合并脱水，产物式为 C₁₉H₁₈O₃。2 是 An–CH₂–CH₂–C(＝O)–CH₂–CH₂–An，两条非芳香 C＝C 被还原，酮保留，随后发生图示芳环溴化。给 3 的每个芳环定同样编号：与 –CH₂CH₂C(＝O)– 相连的是 C1，Br 在 C2，OMe 在 C5。4 的原羰基碳是螺碳 K，每个芳环通过另一邻位 C6 与 K 新成键。两个闭环均是 K–CH₂–CH₂–芳环 C1–芳环 C6–K，各保留芳环 C2 的 Br 与 C5 的 OMe，故为二溴二甲氧基螺二茚。5 保留同样的螺骨架与两个 OMe，两个 Br 经锂卤交换、乙醇质子化后都变为 H。BBr₃ 将 5 的两个 OMe 去甲基，恢复 6 的两个酚 OH。"
+        },
+        {
+          "label": "8.2 含氮官能团的还原试剂",
+          "body": "选 (c) NH₂NH₂、NaOH。8 的伯胺与醛先缩合成亚胺，还原 C＝N 后得到 9 的仲胺。其余三个选项均可在适当阶段用作亚胺或亚胺鎓的氢化物还原剂。"
+        },
+        {
+          "label": "8.3 手性拆分中的异构关系",
+          "body": "选 (b)，非对映异构体。11a、11b 的螺环来源构型相反，但都带相同绝对构型的薄荷基，因此整个分子不能互为镜像。"
+        },
+        {
+          "label": "8.4 Ir 的氧化数",
+          "body": "Ir 为 +3。图示为中性配合物，SpiroPAP 的膦、仲胺及吡啶以中性供体配位，两个金属氢各为 H⁻，另有一个 Cl⁻。"
+        },
+        {
+          "label": "8.5 Ir 的 d 电子数",
+          "body": "Ir 属第 9 族，Ir(III) 的 d 电子数为 9−3＝6，即 d⁶。"
+        },
+        {
+          "label": "8.6 环戊酮烷基化与分子内芳环成环",
+          "body": "沿题图 14 的五元环顺序定义 K–A–B–D–E–K，K 为酮羰基碳，A 带 CO₂Et，B 带 iPr，D、E 是 CH₂。15 保留羰基与 CO₂Et，在 A 的 α 位接上 –CH₂CH₂–(3-MeOC₆H₄)。同 14 的五元环视向画时，B–iPr 仍为实楔，A–CO₂Et 为实楔，新引入的 A–CH₂ 为虚楔。该 A 构型由 17 的桥头乙酯与邻位 iPr 同面确定，A 是连四个碳的中心。给新芳环编号，C1 连乙烷链，C3 带 OMe。酸活化 K 的羰基后，芳环 C6（与 C1 邻位、与 OMe 对位）进攻 K，形成新六元环 K–A–CH₂–CH₂–芳环 C1–芳环 C6–K。随后 K 的原羰基 O 脱为水，K＝E，即在原五元环的羰基位置与另一邻位 CH₂ 之间形成烯键，得到 16（C₂₀H₂₆O₃）。A 的 CO₂Et 与 B 的 iPr 在与 17 相同的三环投影中均为向前实楔，K 此时为平面烯碳，氢化后才成为 17 中带背向 H 的新手性中心。"
+        },
+        {
+          "label": "8.7 18 到 19 的甲基化试剂",
+          "body": "选 (b) MeLi/CuI。有机铜试剂对 18 的 α,β-不饱和酮作 1,4-加成，甲基接到 β 碳，原 C＝C 消失，同时酮羰基保留。"
+        },
+        {
+          "label": "8.8 20 到 21 的甲基化试剂",
+          "body": "选 (a) MeLi/CeCl₃。有机铈甲基化物优先对 20 的酮羰基作 1,2-加成，21 的原羰基碳同时带新增 Me 与 OH，原 C＝C 和乙酯在题图保留。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2022-theoretical-q9": {
+      "title": "Capitulactone 合成中的芳基偶联、环氧开环和手性传递",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "9.1 结构 3–5、8、9、11 与手性传递",
+          "body": "以图示 6 中芳基连 Li 的碳为 C1，沿图示相邻 Br 方向编号。3 为芳环 C1–I、C2–Br、C4 与 C5–OMe，C3、C6 各 H。该 C–I 位点由 6 的选择性碘锂交换反推。4 在原 C4、C5 把两个 OMe 去甲基为 OH，5 将两个 OH 保护为 OTBS，I、Br 始终保持原位。记 Ar 为通过 C1 连接侧链的 2-Br-4,5-(OTBS)₂C₆H₂，Ar′ 为 4-MeOC₆H₄。6 的芳基 C1 攻击 (R)-7 环氧环上无取代 CH₂，得到 8：Ar–CH₂–CH(OH)–CH₂Cl。中心几何保持，O＞CH₂Cl＞CH₂Ar＞H，故 8 为 R。8 的烷氧基在 CH₂Cl 上分子内取代，9 为 2-(Ar–CH₂) 取代环氧乙烷，中心几何保持且环内 CH₂ 比 CH₂Ar 优先，故 9 为 R。10 的炔负离子从 9 的无取代环氧 CH₂ 处开环，11 为 Ar–CH₂–CH(OH)–CH₂–C≡C–Ar′。为明确 11 的构型，可画中心碳至左上 CH₂Ar 和右上 CH₂C≡CAr′ 的两个键均在纸面，OH 用朝下的虚楔，H 朝前。相同画法中 8 的右上支链是 CH₂Cl。另从 12 保留的手性回推，11 中的 O 用于连接芳环 C2，连 OH 的中心在该步骤保持几何，闭合五元环 O–CH*–CH₂–芳环 C1–芳环 C2–O。"
+        },
+        {
+          "label": "9.2 甘露醇两端缩酮化条件",
+          "body": "选 (d) 无水 ZnCl₂。ZnCl₂ 作为 Lewis 酸活化丙酮的羰基，使两端各一组邻二醇形成五元异丙叉缩酮，水少的条件有利于缩酮形成。"
+        },
+        {
+          "label": "9.3 手性环氧氯丙烷路线的 15、16、18、19",
+          "body": "NaIO₄ 断开 14 中间未保护的相邻二醇键，两侧因此给同一种单醛 15：(R)-2,2-二甲基-1,3-二氧戊环-4-甲醛。环连接可写 O–C(Me)₂–O–CH(CHO)–CH₂–O，首尾写的是同一个 O。NaBH₄ 把 15 的 CHO 还原为 CH₂OH，得到 16：(S)-(2,2-二甲基-1,3-二氧戊环-4-基)甲醇。两者都可照题图 17 的投影，把环内 CH₂ 画于手性碳左上，侧链 CHO 或 CH₂OH 画右上，手性碳到缩酮环 O 的向下键用虚楔。中心的空间构型保持，R→S 来自 CHO 被还原后与环内 CH₂O 的优先序互换。17 的缩酮水解得 18：HOCH₂–CH(OH)–CH₂OTs，中央构型 R。其 CH₂OTs 含 O–S，比 CH₂OH 优先。18 的仲羟基形成烷氧基，进攻原 CH₂OTs，使其进入环氧环，得 19：(R)-缩水甘油，结构为有 CH₂OH 取代的环氧乙烷。中心未断键，保持构型。随后甲磺酰化发生在环外伯羟基，并不改变空间构型。"
+        },
+        {
+          "label": "9.4 由烯醚形成五元缩酮的顺序",
+          "body": "选 (b)，III → II → I → V → IV。先质子化 23 的烯端得到由甲氧基稳定的碳正离子共振式 III。乙二醇一个羟基加成，得到新接入 O 带 H 和正电的 II。经质子转移把正电移到甲氧基氧得 I，再脱去甲醇生成 V。另一个羟基分子内进攻 V 得环状质子化中间体 IV，去质子给 24。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

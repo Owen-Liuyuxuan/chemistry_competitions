@@ -6442,7 +6442,7 @@
     "sections": [
       {
         "number": 1,
-        "title": "实验 1 · Using the provided materials, determine the buffer capacity, concentrations of the conjugate acid and bas",
+        "title": "实验 1 · 测定未知缓冲溶液的容量、组成和酸度常数",
         "page": 3,
         "y": 160.38,
         "x0": 35,
@@ -6503,13 +6503,21 @@
               578,
               741.06
             ]
+          },
+          {
+            "page": 13,
+            "clip": [
+              30,
+              120,
+              588,
+              343
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       },
       {
         "number": 2,
-        "title": "实验 2 · P t f ACS USNCO N t f USNCO N ti l E ft A il 14 2025 P 3 Lab Problem 2 Question: You have been given four",
+        "title": "实验 2 · 鉴别四份未知盐溶液",
         "page": 3,
         "y": 160.38,
         "x0": 35,
@@ -6552,11 +6560,29 @@
               578,
               741.06
             ]
+          },
+          {
+            "page": 17,
+            "clip": [
+              30,
+              673,
+              588,
+              721
+            ]
+          },
+          {
+            "page": 18,
+            "clip": [
+              30,
+              49,
+              588,
+              220
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       }
-    ]
+    ],
+    "notes": "含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。"
   },
   {
     "resource_id": "usnco-2025-national-iii-combined",

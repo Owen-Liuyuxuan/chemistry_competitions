@@ -39053,9 +39053,11 @@
     "year": 2025,
     "stage": "national-iii",
     "number": 1,
-    "title": "实验 1 · Using the provided materials, determine the buffer capacity, concentrations of the conjugate acid and b",
+    "title": "实验 1 · 测定未知缓冲溶液的容量、组成和酸度常数",
     "tags": [
+      "气体与物态",
       "酸碱平衡",
+      "分析化学",
       "实验操作",
       "材料化学"
     ],
@@ -39128,9 +39130,20 @@
           ],
           "image": "derived/usnco-2025-national-iii-combined/q01-problem-06.webp",
           "sha256": "cd266942aa117c8e87d786c87f47b89390b5c17a475c0ecc6b4e9409ce43e60c"
+        },
+        {
+          "page": 13,
+          "clip": [
+            30.0,
+            120.0,
+            588.0,
+            343.0
+          ],
+          "image": "derived/usnco-2025-national-iii-combined/q01-problem-07.webp",
+          "sha256": "38d0744f95f89ea3005730b820ede6a67932b12d1ef2718ba785819c780eeeef"
         }
       ],
-      "notes": ""
+      "notes": "含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。"
     },
     "solution": {
       "resource_id": "usnco-2025-national-iii-combined",
@@ -39183,7 +39196,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "ocr"
   },
@@ -39194,8 +39207,10 @@
     "year": 2025,
     "stage": "national-iii",
     "number": 2,
-    "title": "实验 2 · P t f ACS USNCO N t f USNCO N ti l E ft A il 14 2025 P 3 Lab Problem 2 Question: You have been given fo",
+    "title": "实验 2 · 鉴别四份未知盐溶液",
     "tags": [
+      "气体与物态",
+      "酸碱平衡",
       "实验操作",
       "材料化学"
     ],
@@ -39246,9 +39261,31 @@
           ],
           "image": "derived/usnco-2025-national-iii-combined/q02-problem-04.webp",
           "sha256": "d6c25ee9522ac31c596be5125a0b1af0d37af77841a5769f6d1962258670b3e0"
+        },
+        {
+          "page": 17,
+          "clip": [
+            30.0,
+            673.0,
+            588.0,
+            721.0
+          ],
+          "image": "derived/usnco-2025-national-iii-combined/q02-problem-05.webp",
+          "sha256": "e669f61e1b35d0351922fd11a6ef9e705ecfa3668967e1a7cd2de296d941a14d"
+        },
+        {
+          "page": 18,
+          "clip": [
+            30.0,
+            49.0,
+            588.0,
+            220.0
+          ],
+          "image": "derived/usnco-2025-national-iii-combined/q02-problem-06.webp",
+          "sha256": "8ec1a07189dadb6817f78a83aed946785eb73c0835309028079f5f60e76e9dc4"
         }
       ],
-      "notes": ""
+      "notes": "含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。"
     },
     "solution": {
       "resource_id": "usnco-2025-national-iii-combined",
@@ -39290,7 +39327,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
