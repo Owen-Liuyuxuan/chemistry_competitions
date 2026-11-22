@@ -1,0 +1,210 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-22T02:52:00+00:00",
+  "packet_sha256": "82b4467d0b9d07c5311497e84e4cd7145581231a7b7661aaa9ca19b9f33096d3",
+  "sources": {
+    "icho-2022-theoretical-q1": [
+      [
+        "derived/icho-2022-theoretical-combined/q01-problem-01.webp",
+        "2aedd0bff2df973a80af679f3245125dd67e79c9f0507764af09e279ea2e4b7d",
+        10
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q01-problem-02.webp",
+        "4d032a1d56a844021573aa27e24e85a933346d97c47e46d1c210ff0647f40e26",
+        11
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q01-problem-03.webp",
+        "5789bfa8e2e5379aae54eafe37bdaa7f69223bbce7934ccb2f41c74898caa8c7",
+        9
+      ]
+    ],
+    "icho-2022-theoretical-q2": [
+      [
+        "derived/icho-2022-theoretical-combined/q02-problem-01.webp",
+        "96f370d635c219702d98d35a7da31a0c122d1a8992dad65c6a6419c47bf2787a",
+        14
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q02-problem-02.webp",
+        "c4a7f693d25643fe283df73f567118ff02e6abf27049e620e9c8c4134736036d",
+        15
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q02-problem-03.webp",
+        "11c7807dcde4c914dc5b576a7d726c550f18526dd0328611fa95685cc34a1889",
+        16
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q02-problem-04.webp",
+        "922a436143f1d8041a60f1482fe51d3b419d2cb969e777317e810e8cbd652569",
+        17
+      ]
+    ],
+    "icho-2022-theoretical-q3": [
+      [
+        "derived/icho-2022-theoretical-combined/q03-problem-01.webp",
+        "804458af2a94b6d4301624d90ce97e5a7e0b9cf58c142da22e13fb748fa6c91b",
+        21
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q03-problem-02.webp",
+        "e001fa4757e776ccfc01b2a2c80d98dea19baba77bda938c30d69d274034deca",
+        22
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q03-problem-03.webp",
+        "e6078fc616d1222109ed4157d069101525cbdf554391eb7a22e69a666795923c",
+        23
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q03-problem-04.webp",
+        "aac8473b81b5e49b61eb5d19dc83c0e41707f7c626eca06bbe7795777b5deadb",
+        24
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q03-problem-05.webp",
+        "0f463fd8651c779d99093aaaf686df36f7456d9a393ca2ab06e63e7b4cd2bb56",
+        25
+      ],
+      [
+        "derived/icho-2022-theoretical-combined/q03-problem-06.webp",
+        "01e5be4fe3b8308ca181ded43c9e8a7c014e3b8f3f43a47a88d80f480a814992",
+        26
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2022-theoretical-q1": {
+      "title": "金纳米粒子的吸收与标准加入法",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "1.1 分散金纳米粒子的吸收色区",
+          "body": "选色轮 d，即绿区 490–560 nm。分散液呈红色，在色轮上与红色相对的区域为绿色。后文在 530 nm 测分散液吸光度，也落在 d 区内。"
+        },
+        {
+          "label": "1.2 聚集前后的吸收波长",
+          "body": "选 (a)，吸收波长变长。聚集液呈蓝色，蓝色的互补色是橙色。由外观红变蓝可判断主要吸收由绿区移向波长较长的橙区。"
+        },
+        {
+          "label": "1.3 每粒金纳米球所含的金原子数",
+          "body": "半径为 15.0 nm＝1.50×10⁻⁶ cm。V＝4πr³/3＝1.4137×10⁻¹⁷ cm³，m＝ρV＝2.7285×10⁻¹⁶ g。由 N＝mNₐ/M(Au)，取 M(Au)＝196.97 g mol⁻¹，得 N≈8.34×10⁵ 个。"
+        },
+        {
+          "label": "1.4 按每摩尔粒子计的摩尔吸光系数",
+          "body": "5.2 mg 前体含 0.0052/394＝1.3198×10⁻⁵ mol Au。每个粒子含 N 个 Au 原子，故粒子的摩尔浓度为 (1.3198×10⁻⁵)/(N×0.1000)＝1.582×10⁻¹⁰ mol L⁻¹。由 A＝εlc 得 ε＝0.800/[(1 cm)(1.582×10⁻¹⁰ mol L⁻¹)]≈5.06×10⁹ L mol⁻¹ cm⁻¹。若用题给 N＝1.00×10⁵，则只在备用分支得 6.06×10⁸ L mol⁻¹ cm⁻¹。"
+        },
+        {
+          "label": "1.5 从两次标准加入反算原样浓度",
+          "body": "设原样浓度为 c₀，两份测量液定容均为 1.00 mL，取样均为 0.10 mL。按题设线性响应，0.400＝k(0.10c₀/1.00)，0.900＝k[(0.10c₀＋0.10×2.0)/1.00]。相减得 k×0.20＝0.500，回代得 c₀＝1.6 μg mL⁻¹。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2022-theoretical-q2": {
+      "title": "尖晶石阳离子分布与铬的价态、颜色",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "2.1 尖晶石的 A、B 位点数",
+          "body": "图中八个小立方体各有四个 O²⁻，合计 32 个。立方最密堆积中四面体孔和八面体孔分别是 O 数目的两倍和一倍，故有 64 和 32 个孔。A 占 1/8 得 8 个，B 占 1/2 得 16 个，符合 8 个 AB₂O₄。"
+        },
+        {
+          "label": "2.2 还原反应中的元素",
+          "body": "Fe 被还原。原料的 Fe 与 Cr 均为 +3。尖晶石中八面体位为 +3 阳离子，则每个 AB₂O₄ 的 A 位为 +2，补足四个 O²⁻ 的电荷。A 位全为 Fe，因此有 Fe³⁺还原为 Fe²⁺。"
+        },
+        {
+          "label": "2.3 两种三价离子的晶胞数目",
+          "body": "Fe:Cr 的总摩尔比为 (2×63.6/159.69):(2×36.4/151.99)≈5:3。每晶胞有 24 个金属位，共约 15 Fe、9 Cr。8 个四面体 A 位均为 Fe²⁺，所以 B 位 Fe³⁺有 15−8＝7 个，Cr³⁺有 9 个。电荷检验 8×2＋(7＋9)×3＝32×2。"
+        },
+        {
+          "label": "2.4 黄色 E",
+          "body": "E＝Na₂CrO₄。起始碱性钠盐体系中，过氧化氢把 Cr(III) 氧化为黄色 CrO₄²⁻。"
+        },
+        {
+          "label": "2.5 橙色 F 到红色 G 的方程",
+          "body": "酸化铬酸根给橙色重铬酸根，浓酸环境下生成红色 CrO₃。以钠盐写 Na₂Cr₂O₇＋H₂SO₄ → 2 CrO₃＋Na₂SO₄＋H₂O。若把过量酸中的钠盐写为 NaHSO₄，则需 2 H₂SO₄、生成 2 NaHSO₄。净离子式为 Cr₂O₇²⁻＋2 H⁺ → 2 CrO₃＋H₂O。"
+        },
+        {
+          "label": "2.6 还原 F 所需的试剂",
+          "body": "选 (A) FeSO₄。Fe²⁺能给出电子变 Fe³⁺，使重铬酸根中 Cr(VI) 还原成 Cr³⁺。"
+        },
+        {
+          "label": "2.7 两种铬催化物种的外观色",
+          "body": "λ/nm＝10⁷/(波数/cm⁻¹)，两吸收约 465 nm 和 599 nm，分别落在蓝、橙区。外观取互补色，故依次为橙、蓝，选 (B)。"
+        },
+        {
+          "label": "2.8 Cr(II) 的八面体排布与 CFSE",
+          "body": "Cr²⁺为 d⁴。P＝23500 cm⁻¹＞Δₒ＝16000 cm⁻¹，选高自旋 t₂g³e_g¹。轨道图可写成低三格 [↑][↑][↑]，高两格 [↑][ ]。相对重心的能量为 3(−0.4Δₒ)＋0.6Δₒ＝−0.6Δₒ＝−9600 cm⁻¹。若以稳定化能的正值表示，其大小为 9600 cm⁻¹。作比较，低自旋 t₂g⁴ 多一个配对，总能量 −1.6Δₒ＋P＝−2100 cm⁻¹，较高。"
+        },
+        {
+          "label": "2.9 Cr(II) 的自旋磁矩",
+          "body": "四个 d 电子均未成对，μ＝√[4(4＋2)] μ_B＝√24 μ_B≈4.90 μ_B。"
+        }
+      ],
+      "uncertainties": [
+        "2.8 晶场能按相对重心能量写 −9600 cm⁻¹，并另注明稳定化大小，以区分两种符号约定。"
+      ]
+    },
+    "icho-2022-theoretical-q3": {
+      "title": "二氧化碳捕集、电化学释放与 ZIF-8 孔结构",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "3.1 白色产物 A 和 B",
+          "body": "A＝CaCO₃，B＝CaO。前者释放 CO₂ 后成为氧化钙，后者遇水转回 Ca(OH)₂。"
+        },
+        {
+          "label": "3.2 碱吸收、苛化与煅烧的方程",
+          "body": "步骤 1：CO₂＋2 NaOH → Na₂CO₃＋H₂O；CO₂＋NaOH → NaHCO₃。后者也可通过 Na₂CO₃＋CO₂＋H₂O → 2 NaHCO₃ 表示进一步吸收。步骤 2：Na₂CO₃＋Ca(OH)₂ → CaCO₃↓＋2 NaOH；NaHCO₃＋Ca(OH)₂ → CaCO₃↓＋NaOH＋H₂O。若把碳酸氢盐的苛化分开写，先有 2 NaHCO₃＋Ca(OH)₂ → CaCO₃↓＋Na₂CO₃＋2 H₂O，余下碳酸钠再按前式苛化。步骤 3：CaCO₃ → CaO＋CO₂。"
+        },
+        {
+          "label": "3.3 阳极和阴极半反应",
+          "body": "A 阳极 H₂ → 2 H⁺＋2 e⁻。C 阴极 2 H₂O＋2 e⁻ → H₂＋2 OH⁻。H₂ 按图回到阳极，阴极水相生成可回用的碱。"
+        },
+        {
+          "label": "3.4 酸化区内的三个反应",
+          "body": "反应 1：CO₃²⁻＋H⁺ → HCO₃⁻。反应 2：HCO₃⁻＋H⁺ → H₂CO₃。反应 3：H₂CO₃ → CO₂(g)＋H₂O；溶液达到溶解 CO₂ 的饱和浓度后，超出的部分以气相释放。"
+        },
+        {
+          "label": "3.5 跨膜阳离子的方向",
+          "body": "按题图的工作模型，选 (a)、(d)。阳极生成的 H⁺经 M1 从 A 进 B 酸化碳酸盐。B 内释放出的 Na⁺经 M2 从 B 进 C，补偿阴极生成的 OH⁻，使回用溶液含 NaOH。"
+        },
+        {
+          "label": "3.6 稳态 CO₂ 气体释放速率",
+          "body": "由 3.3 每 mol 电子生成 1 mol H⁺。稳态按图将生成的 H⁺计入 B，速率 2.00×60/96485＝1.244×10⁻³ mol min⁻¹，即 1.244 mmol min⁻¹。进料 CO₃²⁻ 和 HCO₃⁻ 分别为 0.500 和 1.00 mmol min⁻¹。先耗 0.500 mmol min⁻¹ H⁺使碳酸根转为碳酸氢根，余下 0.744 mmol min⁻¹ H⁺形成 CO₂。以题设 0.033 mol L⁻¹ 溶解浓度随 10.0 mL min⁻¹ 液体流出，带走 0.330 mmol min⁻¹。故产气净速率约 0.414 mmol min⁻¹。检验该模型时，残余 HCO₃⁻约 0.0756 mol L⁻¹。和题给 Kₐ₁及 CO₂ 饱和值联用得 B 区 [H⁺] 约 2.0×10⁻⁷ mol L⁻¹，由 Kₐ₂ 得残余 CO₃²⁻约 1.8×10⁻⁵ mol L⁻¹，两者修正量不足以改变上述三位有效数字。"
+        },
+        {
+          "label": "3.7 单个 SOD 笼的组成",
+          "body": "截角八面体有 6 个四边面、8 个六边面。每条边共享于两个面，边数 (6×4＋8×6)/2＝36，由欧拉关系得顶点 36−14＋2＝24。一个顶点为一 Zn，笼边为一桥接 mIm⁻，故按单个笼边界计为 Zn₂₄(mIm)₃₆。该边界片段与相邻笼共享顶点和边，独立计数给形式电荷 +12，不等同于周期晶体组成。"
+        },
+        {
+          "label": "3.8 ZIF-8 常规晶胞",
+          "body": "图 3.2(c,d) 的孔中心按体心型排列，一个常规晶胞有八角各 1/8 个笼中心及体心一个，共 2 个。截角八面体铺砌中每个顶点由 4 笼共享、每个边由 3 笼共享，因此晶胞中 Zn＝2×24/4＝12，mIm⁻＝2×36/3＝24。组成 Zn₁₂(mIm)₂₄，亦可写 Zn₁₂C₉₆H₁₂₀N₄₈。该比例也可由每 Zn 四配位、每 mIm 桥接两 Zn 独立校验。"
+        },
+        {
+          "label": "3.9 每克材料的模型孔内表面积",
+          "body": "孔球半径 r＝0.580 nm，每晶胞两球，面积为 2×4πr²＝8.455 nm²＝8.455×10⁻¹⁸ m²。mIm⁻ 为 C₄H₅N₂⁻，M胞≈2730.9 g mol⁻¹，所以 1 g 包含 Nₐ/M胞 个晶胞，得 S≈1.86×10³ m²。以 3500 g mol⁻¹ 为备用式量，得约 1.45×10³ m²。"
+        },
+        {
+          "label": "3.10 孔隙率和每克孔体积",
+          "body": "每胞总体积 a³＝1.632³＝4.3467 nm³，两球孔合计 2×4πr³/3＝1.6346 nm³。R＝1.6346/4.3467＝0.3760，即 37.6%。1 nm³＝10⁻²¹ cm³，故每克孔体积 Vp＝(Nₐ/2730.9)×1.6346×10⁻²¹≈0.360 cm³。若沿用备用式量 3500，则 Vp≈0.281 cm³，几何孔隙率仍为 37.6%。"
+        },
+        {
+          "label": "3.11 酸位点催化的两个中间体",
+          "body": "I 选 (b)，II 选 (d)。酸位点先接受环氧 O 的孤电子对，活化环氧环，CO₂ 保留在旁。随后 CO₂ 的 O 与环氧环较少取代的碳成键、环氧开环，原环氧 O 保持在酸位点上，形成图 (d) 的连结。之后该 O 与来自 CO₂ 的中心 C 成键可形成五元环碳酸酯。"
+        },
+        {
+          "label": "3.12 湿 CO₂ 使骨架分解",
+          "body": "Zn(mIm)₂＋CO₂＋H₂O → ZnCO₃＋2 HmIm。一份 CO₂ 加一份水给碳酸盐需要的三个 O，并净提供两个可质子化 mIm⁻ 的 H。"
+        }
+      ],
+      "uncertainties": [
+        "3.6 使用题图的理想离子传输及饱和出液模型，题给 pH＝1 是阳极 A 的 pH，不能当成酸化区 B 的 pH。",
+        "3.7 单笼式按图中完整笼边界计，3.8 则按周期铺砌中的归属计数，两者的顶点和桥联分摊口径不同。"
+      ]
+    }
+  }
+}

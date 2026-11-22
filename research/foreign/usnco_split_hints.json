@@ -3120,7 +3120,7 @@
     "sections": [
       {
         "number": 1,
-        "title": "实验 1 · You are given three mixtures that include compounds containing various forms of the carbonate ion. Using ",
+        "title": "实验 1 · 碳酸盐混合样品排序",
         "page": 3,
         "y": 166.63,
         "x0": 35,
@@ -3163,13 +3163,21 @@
               578,
               741.1
             ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              30,
+              334,
+              587,
+              639.4
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       },
       {
         "number": 2,
-        "title": "实验 2 · P t f ACS USNCO N t f USNCO L l S ti E ft A il 19 2026 P 3 Lab Problem 2 Question: Unknown solutions A an",
+        "title": "实验 2 · 测定两份未知铜离子溶液的浓度",
         "page": 3,
         "y": 166.63,
         "x0": 35,
@@ -3212,11 +3220,38 @@
               578,
               741.1
             ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              66,
+              639.7,
+              587,
+              716
+            ]
+          },
+          {
+            "page": 12,
+            "clip": [
+              66,
+              49,
+              587,
+              185
+            ]
+          },
+          {
+            "page": 12,
+            "clip": [
+              66,
+              329,
+              587,
+              478
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       }
-    ]
+    ],
+    "notes": "含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。"
   },
   {
     "resource_id": "usnco-2026-national-iii-combined",

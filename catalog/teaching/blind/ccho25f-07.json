@@ -1,0 +1,261 @@
+{
+  "agent": "ccho",
+  "frozen_at": "2026-11-22T02:56:53+00:00",
+  "packet_sha256": "fc02c7a00d8649309c5e7e73e9725bc5fa1db0794fd71a4168e4e91006988c17",
+  "sources": {
+    "ccho-2025-final-1-q9": [
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-01.webp",
+        "b2facc7c04372061fd0dfd94ebc18097702709197bd35824ad8df27eacf8f933",
+        19
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-02.webp",
+        "7434ede029fba0cfc9b6b1bdb5a166e1c55b5a7132d63c8caf2b9a3788803b92",
+        19
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-03.webp",
+        "a7705ed6b183131ccd86785d1a942b217cc4f59ff0a56eba5f54d533fd2a1bb3",
+        20
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-04.webp",
+        "3ab82b2594c551e5cee9ed3ff6ea7f219ddac6d9db12aad0ae5e33a945104232",
+        20
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-05.webp",
+        "dd7cba40d423e6378eb37e558838318a478e28b1887c50ad7d1bebd39e9eb803",
+        20
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-06.webp",
+        "bf00d30859718a38a2bb025f46c462162ef7c91803c61b0e820078e29cb337a3",
+        21
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-07.webp",
+        "b32463080fedae14d7e94dddff267b93f26f59a845f585c737877e947fc1d9ab",
+        21
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-08.webp",
+        "9939bd3ec297b050113dd836ea2d5ba25fd381c99da50c56af6e6d40ab9313a5",
+        21
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-09.webp",
+        "106f6a29e42956a427afedf851fe14feaaac5802a8fe4bf26aa65a7c3ac98c24",
+        21
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q09-problem-10.webp",
+        "0701701752142e64e5fa5c27c07ca553ef4b3fff5efcfe742ccae4f3c6de6da7",
+        22
+      ]
+    ],
+    "ccho-2025-final-1-q10": [
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-01.webp",
+        "43d5c1f51e883672935aef455cec0edecd0175839aeeab89b6e0f65b940595aa",
+        22
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-02.webp",
+        "708b8bcf7231303ff78cc26e6e5434a30ea49ca09f2f68c052d8eb9c2f4c4ffb",
+        22
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-03.webp",
+        "44803f16fd0bf56e646ce1e480a73a21fa8f0da9177e6b460632318901463d11",
+        23
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-04.webp",
+        "0e77db0aab77f4a787e40aa62d575078b672bd2406b96e6adcee46e3b7469aa4",
+        23
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-05.webp",
+        "d1f687b02c22cce1c46ca079ac7a2ccc5774550e203bd2b769f653ede9b6c92c",
+        23
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-06.webp",
+        "a05506865c8a86d23c39a1068b4e209b8f0cacb7277964ac50046e0cb5346be7",
+        23
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-07.webp",
+        "debcf4efbf35427aec0241d898d536e639be2ec4defc5813b7089cefe4eb3a71",
+        23
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-08.webp",
+        "ee625281591b0aa2ec76c93f930af550abe7f9145d9ba990362afa9b40e48123",
+        23
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-09.webp",
+        "3a38800997c5334b8a99428c0a672812eb3ee66f4d45834e653b231c63e03b9b",
+        24
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-10.webp",
+        "4051c242d43ea32691e15618c62c355c791550dc4f8a2799ce6b0df7ca81468e",
+        24
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-11.webp",
+        "a21159e7c5fd5597381d38a6f460be46cf4eebda84845e25e1da8c27a5c27e06",
+        24
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-12.webp",
+        "41b971cc2d876ee1c544e5ea6232fb9cce3bfe5a4abbd8da95ac7cc9196774b7",
+        24
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-13.webp",
+        "a976dceb5da7a6aab7d8eab8fcc7c695427aa6c13915bcdfbb93686462526e62",
+        25
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-14.webp",
+        "65fd8e56446bafe5e819479e8d60e874c0f513f5e3bcd48507cb30ed274b5b7d",
+        25
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q10-problem-15.webp",
+        "b1a5e9a643711581be8ddd31b2b497ffe7f0e5e51040c8ad9b0a46a23a91e524",
+        25
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2025-final-1-q9": {
+      "title": "四级碳立体专一取代与半频哪醇重排",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "9.1 分子内开环与绝对构型",
+          "body": "记原环丙烷上方的 C(Me)(CH₂OMe) 为 A，左下的 C(Me)(n-Bu) 为 B，右下的 CH 为 C，C 外接的醇碳为 D。题给等键反应能量表明，正电荷转到带烃链中心比在带 –CH₂OMe 的中心更有利，故断 B–C，在 B 方向发展正电、同时形成 C=D。D 上 Ph 的一个邻位取代原 B–C 键，B 处保持构型。新六环顺序为 B–A–C=D–Ph_ipso–Ph_ortho–B，与原芳环共边，SiMe₃ 保留在 D。局部立体关系：保留原 A 的楔 CH₂OMe 与虚 Me；B 的楔 Me 与虚 n-Bu 保留原相对空间方向，将原朝 C 的键替为 B–Ph_ortho。CIP：A 点 CH₂OMe>B>C>Me，B 点 A>Ph_ortho>n-Bu>Me（A、芳碳第一层同为 C,C,C，下一层 A 的 CH₂OMe 有 O），按原图楔线和该保留关系得 A(S)、B(S)。"
+        },
+        {
+          "label": "9.2.1 烷基转移",
+          "body": "套用题图把原环左下高取代碳记 B、上方记 A、右下记 C、外接磷酸酯碳记 D。断 B–C，C=D 末端烯，三甲基铝提供 Me，B 处反转。产物 Ph–C_B(Et)(Me)–CH_A(Et)–CH=CH₂。按题示锯齿画，平面 Ph 从 B 向左上、A 从 B 向右上，Me 画在 B 的左下虚楔、Et 在右下实楔；A 连 B、烯基的键在纸面，Et 向上实楔、H 向上侧的背面。"
+        },
+        {
+          "label": "9.2.2 硫氰酸根捕获",
+          "body": "模板记号中 R=n-C₆H₁₃，R²=Me，R¹=CH₂CH=CH₂，R³=Me。预计主产物为 n-C₆H₁₃–C_B(Me)(SCN)–CH_A(CH₂CH=CH₂)–CH=CH–Me，新产生的主链双键按题图为 E。将 n-C₆H₁₃、A 分别放 B 左上和右上平面，SCN 在左下虚楔，Me 在右下实楔；A 的烯丙基自平面向前（实楔），H 向后。按硫氰酸酯口径 SCN 为硫端相连，即 C–S–C≡N。"
+        },
+        {
+          "label": "9.3.1.1 溴化",
+          "body": "把原醇碳记 L，邻位四取代碳记 Q，原烯基近端碳记 V。照题给图，L–Q 保留，Q–V 由 L–V 替代，Br 连 Q，烯烃几何保留。产物连接为 n-C₆H₁₃–C_Q(Br)(Et)–CH_L(n-Bu)–CH=CH–Ph，E 烯。按产物示例的锯齿画，Q 从左到右的平面键接 n-C₆H₁₃ 和 L，Br 为左下虚楔，Et 为右下实楔；L 上 n-Bu 用向上实楔。"
+        },
+        {
+          "label": "9.3.1.2 氟化",
+          "body": "对应 R¹=Me、R²=n-Bu、R³=n-Pr、R⁴=4-MeOC₆H₄、R⁵=H。产物连接为 Me–C_Q(F)(n-Bu)–CH_L(n-Pr)–CH=CH–(4-MeOC₆H₄)，双键 E。沿题图相同方向，Q 平面左上连 Me、右上连 L，左下 F 为虚楔、右下 n-Bu 为实楔，L 上 n-Pr 向上实楔。"
+        },
+        {
+          "label": "9.3.1.3 硫氰酸酯",
+          "body": "R¹=n-C₆H₁₃、R²=Et、R³=n-Bu、R⁴=Ph、R⁵=H，磷酸酯为离去基。产物连接 n-C₆H₁₃–C_Q(SCN)(Et)–CH_L(n-Bu)–CH=CH–Ph，双键 E。Q 平面左上连 n-C₆H₁₃、右上连 L，左下 SCN 为虚楔、右下 Et 为实楔；L 上 n-Bu 向上实楔。"
+        },
+        {
+          "label": "9.3.2 Newman 图及关环中间体",
+          "body": "沿 L→Q 看，前端取 OH 在 6 点、R³ 在 2 点、H 在 10 点；后端烯基 Q–V 在 12 点、R¹ 在 4 点、R² 在 8 点。该交错构象使烯基与 OH 反式共平面，并保持题图两个局部手性。OH 活化离去时，原烯基的 V 背面成 L–V 新键，先得到 L–Q–V 环丙烷及与 V 相连的 W⁺(R⁴)(R⁵)，V、W 为原双键两端。作为可手画的候选：Q 居左、L 居上、V 居右，Q 的 R² 实楔、R¹ 虚楔，L 的 R³ 实楔、H 虚楔，V 的 H 虚楔、W⁺ 在纸面右上。也可把实际离域中间体描述为有环丙基甲基正离子与开环极限式。Cl⁻ 在 Q 捕获、断 Q–V，同时恢复 V=W。"
+        },
+        {
+          "label": "9.4 HCl 路径的 B",
+          "body": "按图将有 MeO 的左边记 L，右边记 R，每个吲哚片段的靠氮相接碳记 C2，接螺环方向或侧链的碳为 C3。A 的 L-C3–OH 和 L-C2=N 是半频哪醇重排单元。质子化亚胺后，L-C3 上虚楔 –CH₂CH₂NHR 侧链向 L-C2 迁移，同时 L-C3–OH 变成 C=O，L 环氮为 NH。故 B 保持 L-C2 与右吲哚 R-C2 相连，左片段为 3-氧代吲哚啉，原左氨乙链移至 L-C2，右氨乙链仍在 R-C3。从原面作同面迁移，画 L-C3 羰碳向左上、左 NH 向左下、R-C2 向右，把迁来的氨乙链画为虚楔。CIP 顺序 NH > 羰基侧 > 右吲哚 C2 > 氨乙链；该楔线给 L-C2 为 R。"
+        },
+        {
+          "label": "9.5 Sc(OTf)₃ 路径的中间体候选",
+          "body": "由 C 验证右片段的 R-C3 成羰基，右氨乙链移到 R-C2，左片段则恢复芳香吲哚且左侧链未移。可用互换氧化位置的羟基吲哚亚胺中间体 A′ 解释：L 是原侧链仍在 L-C3 的 MeO 吲哚，R-C3 具有 OH 与原右氨乙链，R-C2 为右环亚胺端，然后在右环发生与 9.4 对应的 1,2 迁移。一种内转移候选是原 L-C3–O 在两个 C3 间短暂搭桥，形成 O–L-C3–L-C2=R-C2–R-C3–O 五环，二氮可写 NH；断开左 C3–O 并恢复左吲哚得到 A′。此氧桥及 A′ 的具体立体面尚未由题面约束。"
+        }
+      ],
+      "uncertainties": [
+        "9.2.2 与 9.3.1.3 用题干给出的硫氰酸酯类选择 S 端连接，TMSNCS 的分子写法本身不能排除 N 端连接。",
+        "9.3.2 Newman 图通过楔线奇偶与反式共平面独立构造，环丙基甲基中间体 V 的面向按题图开环模板给出，具体是否应画非经典桥式仍需核对。",
+        "9.4 的绝对构型按同面 1,2 迁移模型；9.5 的 O 桥与互换后 A′ 属依据骨架与原子守恒构造的候选，无法由题面唯一确定中间体。"
+      ]
+    },
+    "ccho-2025-final-1-q10": {
+      "title": "氮丙啶开裂、Rh 卡宾扩环与氧化氨化",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "10.1.1 N 构型互变",
+          "body": "2 和 3 的两个环碳上的甲基彼此都顺式；区别是 3 的 N–Cl 与两个 Me 同面，2 的 N–Cl 与两个 Me 异面。室温下 N 的三角锥发生翻转，使 Cl 改侧而不改变两个环碳的构型。2 的 Cl–Me 位阻较小，于是 3 可向 2 转化。"
+        },
+        {
+          "label": "10.1.2.1 甲基对水解的加速",
+          "body": "一个可解释裂解产物的模型是，N–Cl 离解与 C–C 三元环开裂相耦合，形成亚氮质子化累积亚胺型正离子 [R¹R²C=N⁺=CR³R⁴] 的极限结构，随后水解给羰基物。形成过渡态时有正电发展并可沿 N 与两个 C 离域；C 上甲基通过供电子与超共轭稳定部分正电，开小环也可缓解取代基拥挤，所以 1、2 反应快于母体。"
+        },
+        {
+          "label": "10.1.2.2 水与甲醇",
+          "body": "水的电离溶剂化能力、介电常数及对离去 Cl⁻ 的氢键稳定更强，有利于形成离子型过渡态或中间体，因此该离解—开环过程在水中快于甲醇。两者的后续亲核捕获物种也可不同。"
+        },
+        {
+          "label": "10.1.2.3 顺、反式衍生物的速率",
+          "body": "1 与 2 的甲基数相同，但 2 的两个 Me 彼此同面，C–C 开环可释放较多的 Me/Me 拥挤；相对 N–Cl，一个 Me 在同面一个在异面的是 1，两个均异面的是 2，离解路径的立体电子几何也有差别。按已有速率可用这两种因素为合理候选，单靠表中数据不能确定哪一种主导。"
+        },
+        {
+          "label": "10.2.1 环己烯产物 A",
+          "body": "记原烯碳 U、V，与它们共同环丙烷化的重氮碳 D 另带 CO₂Et。D 的高价碘离去基走后，原 U–V 键裂解，形成以 D 为中央的 U–D–V 烯丙基正离子，也即原六环扩为含 D 的七元环。以 D=V 的共振式表示，Br 接到 U（与 D 邻接、在双键的另一侧）。A 可写 SMILES CCOC(=O)C1=CCCCCC1Br；核对为 C₁₀H₁₅BrO₂。未给手性催化剂，出现手性中心时用外消旋连接表示。"
+        },
+        {
+          "label": "10.2.2 链内氧捕获",
+          "body": "底物为 TBSO–(CH₂)₃–U=V，V=CH₂，烯丙基正离子可写 (TBSO–(CH₂)₃–U⁺)–D(CO₂Et)=V。内侧 U 可给较稳定的正电并在氧攻击后形成五元环 O–CH₂–CH₂–CH₂–U，随后去 TBS。预测产物乙基 2-(四氢呋喃-2-基)丙烯酸酯，连接 CCOC(=O)C(=C)C1CCCO1。"
+        },
+        {
+          "label": "10.2.3 稠合六元醚候选",
+          "body": "记原环 OTBS 碳为 A，与之相邻且带异丙烯基的原环碳为 B，侧链内烯碳为 U(带 Me)、末端为 V(CH₂)，新插入 D(CO₂Et)。保留 A–O、A–B、B–U，断原 U–V，引入 U=D–V。O 从已系在 A 的一侧内攻 V 并去 TBS，给新六环 O–A–B–U=D–V–O，共用 A–B，原 A、B 与环上原有 Me 的手性保持；D 仍连 CO₂Et、U 仍连 Me。这条路径比 O 向 U 闭合一个稠合四元醚环更可行。"
+        },
+        {
+          "label": "10.2.4 桥醚候选",
+          "body": "记原连 –CH₂OTBS 的环碳为 X，原双键端里经一碳 Y 与 X 相连的为 U，另一端为 V。先断 U–V 并插入 D(CO₂Et) 扩成七元环。O 进攻较近的 U，在去 TBS 后新增 O–U，并形成 O–CH₂–X–Y–U 五元环；另一外侧双键留作 D=V。若 O 攻 V 则会形成六元邻近回路，题图没有独立的区域选择证据，当前按有利五环作候选。"
+        },
+        {
+          "label": "10.3.1 从氮丙啶到开链含氮中间体",
+          "body": "令 1-癸烯 R–CH=CH₂ 中 R=n-C₈H₁₇。氨源与 I(III) 氧化剂可形成亲电的含 N 转移物，一种候选写 PhI=NH。加到双键后得到氮丙啶，原烯碳为 R–CH 与 CH₂ 并同连一个 N；其 N 进一步连易离去基 X，形成 N–X 氮丙啶。参照前问 N–Cl 断裂与 C–C 开环，一条可能的开链结构是 R–CH=N⁺=CH₂。后续氨／溶剂对含氮中间体捕获及片段氧化断裂，可使 R–CH 端最终成为 R–C≡N，外侧 CH₂ 不留在题示主产物。X 的精确结构及到腈的全部瞬态尚未从题面唯一确定。"
+        },
+        {
+          "label": "10.3.2 氟代醇的溶剂效应",
+          "body": "TFE 与 HFIP 是给氢键能力强而亲核性较弱的溶剂，可通过氢键和离子溶剂化促进 I(III) 的活化、离去或高电荷的含氮中间体形成，并减少溶剂本身竞争亲核捕获。甲醇的溶剂性质与亲核性不同，不能据‘都是质子性醇’推断有同等的氮转移和离解效率。"
+        },
+        {
+          "label": "10.3.3.1 环己烯的 A、B",
+          "body": "若将原双键打开并使两端均转为腈，A 为 NC–(CH₂)₄–CN（己二腈，C₆H₈N₂）。KOtBu 使一端 CN 的 α-CH₂ 去质子，负碳攻另一端腈碳，形成含四个原 CH₂ 碳和一个原羰式腈碳的五元环亚胺，质子互变为 1-氨基环戊-1-烯-2-甲腈 B。B 的连接可写 NC1=C(C#N)CCC1，分子式仍 C₆H₈N₂。"
+        },
+        {
+          "label": "10.3.3.2 C 的候选与边界",
+          "body": "底物为 Ph–CH₂–CH₂–C(Me)=CH₂（十一碳），C 的给定式 C₁₀H₉N 要求净少一碳。只把终端 CH₂ 删掉并把取代烯碳写成腈，会使腈碳同时连 Me 与苯乙基，不满足价态。一种合式候选是 2-甲基喹啉：若内部取代端形成 Ph–CH₂–CH₂–C(Me)=NH，N 与苯环邻位成键并经氧化芳构化，即满足骨架与分子式。然而题包证据不足以确认是否走这一路，C 尚未可靠确定。"
+        },
+        {
+          "label": "10.3.4.1 邻位醇底物",
+          "body": "外侧异丙烯基可先与 N 形成氮丙啶。原 OH 和异丙烯基在相邻环碳且反面，若让 OH 直接攻击较多取代的原烯端，将形成位阻和环张力很大的稠合四元醚。需考虑开裂后的其它捕获，未确定最终产物。"
+        },
+        {
+          "label": "10.3.4.2 隔位顺式醇底物",
+          "body": "原 OH 与异丙烯基之间隔一个环碳，且两者同面。若开环发生在带 Me 的原烯端，而 O 捕获该中心，O–原载 OH 碳–间隔环碳–原载异丙烯基碳–原多取代烯碳可成五元环。这个几何与 10.3.4.1 不同，但题给线索尚不足以确认成键对象、N 所在位置与骨架是否还会裂解。"
+        },
+        {
+          "label": "10.3.4.3 酮底物",
+          "body": "烯基仍是异丙烯基，邻近官能团为环酮的羰基氧，与可直接转移 OH 质子的醇不同。能做局域推断的是优先考虑活化烯烃和羰基参与捕获；未确定羰基在主产物保留、成环还是发生后续反应。"
+        },
+        {
+          "label": "10.3.4.4 环氧底物",
+          "body": "外侧异丙烯基与环氧为不同位点，环氧氧的参与也可能驱动开环。仅根据给出的 1-癸烯结果无法指定环氧的断键位置、N 的归属及主产物。"
+        }
+      ],
+      "uncertainties": [
+        "10.1.2.3 两个立体异构体速率差的具体过渡态来源，尚不能从数据区分。",
+        "10.2.3、10.2.4 拟用闭环几何估计进攻位点；没有直接实验区分两端的进攻，也未为新形成的立体中心断言唯一构型。",
+        "10.3.1 对 N–X 与开环后含 N 片段给的是候选，未确认 X 及全部氧化步骤。",
+        "10.3.3.2 的 2-甲基喹啉只为合式候选，10.3.4.1–10.3.4.4 均未确定主要最终产物。"
+      ]
+    }
+  }
+}

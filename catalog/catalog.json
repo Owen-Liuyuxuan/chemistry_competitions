@@ -40871,10 +40871,11 @@
       "year": 2026,
       "stage": "national-iii",
       "number": 1,
-      "title": "实验 1 · You are given three mixtures that include compounds containing various forms of the carbonate ion. Usin",
+      "title": "实验 1 · 碳酸盐混合样品排序",
       "tags": [
         "化学计量",
         "气体与物态",
+        "酸碱平衡",
         "实验操作",
         "材料化学"
       ],
@@ -40925,9 +40926,20 @@
             ],
             "image": "derived/usnco-2026-national-iii-combined/q01-problem-04.webp",
             "sha256": "f810db994d24540d74b7acb981b8bceb328d935b9a6eece9ef0c0606fde356d6"
+          },
+          {
+            "page": 11,
+            "clip": [
+              30.0,
+              334.0,
+              587.0,
+              639.4
+            ],
+            "image": "derived/usnco-2026-national-iii-combined/q01-problem-05.webp",
+            "sha256": "75bd09a6eb82f6f30f40f6adc4d53247497f8806a8b60be490ff1ade7aa2a173"
           }
         ],
-        "notes": ""
+        "notes": "含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。"
       },
       "solution": {
         "resource_id": "usnco-2026-national-iii-combined",
@@ -40958,7 +40970,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "native"
     },
@@ -40969,8 +40981,12 @@
       "year": 2026,
       "stage": "national-iii",
       "number": 2,
-      "title": "实验 2 · P t f ACS USNCO N t f USNCO L l S ti E ft A il 19 2026 P 3 Lab Problem 2 Question: Unknown solutions A ",
+      "title": "实验 2 · 测定两份未知铜离子溶液的浓度",
       "tags": [
+        "气体与物态",
+        "酸碱平衡",
+        "无机化学",
+        "分析化学",
         "电化学",
         "实验操作",
         "材料化学"
@@ -41022,9 +41038,42 @@
             ],
             "image": "derived/usnco-2026-national-iii-combined/q02-problem-04.webp",
             "sha256": "4c87e38c570edb7a07f158c2b63751a68962a2d10da9cacdafa69e2afa444067"
+          },
+          {
+            "page": 11,
+            "clip": [
+              66.0,
+              639.7,
+              587.0,
+              716.0
+            ],
+            "image": "derived/usnco-2026-national-iii-combined/q02-problem-05.webp",
+            "sha256": "26fddcc2f8ff05240ea39d7743223fc9d6871729e8e93b85b4a97d765ca12378"
+          },
+          {
+            "page": 12,
+            "clip": [
+              66.0,
+              49.0,
+              587.0,
+              185.0
+            ],
+            "image": "derived/usnco-2026-national-iii-combined/q02-problem-06.webp",
+            "sha256": "8af3c73abd1d642283854e75ed104f7113a5294146788069a65577616693eadb"
+          },
+          {
+            "page": 12,
+            "clip": [
+              66.0,
+              329.0,
+              587.0,
+              478.0
+            ],
+            "image": "derived/usnco-2026-national-iii-combined/q02-problem-07.webp",
+            "sha256": "903410d2125464d0ae9dcf6627e1f5773d1babf4a5b9556797a2cd5651629e39"
           }
         ],
-        "notes": ""
+        "notes": "含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。"
       },
       "solution": {
         "resource_id": "usnco-2026-national-iii-combined",
@@ -41055,7 +41104,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 含学生题面与答题纸，以及考位实物清单的对应切片。样品配制与评分内容另存。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "native"
     },
