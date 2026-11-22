@@ -22319,76 +22319,98 @@
     ],
     "text_excerpt": "IChO Q6-1 English (Official) The Solid-State Chemistry of Transition Metals 13 % of the total Question A.1 A.2 A.3 B.1 B.2 B.3 B.4 C.1 C.2 C.3 Total Points 6 3 3 6 4 4 4 5 5 5 45 Score Volcano at Sakurajima island Part A Japan is one of the countries with the highest numbers of volcanos worldwide. When silicate minerals crystallize from magma, a part of the transition-metal ions (Mn+) in the magma is incorporated int",
     "problem": {
-      "resource_id": "icho-2021-theoretical-host-problems",
+      "resource_id": "icho-2021-theoretical-host-figures-problems",
       "segments": [
         {
-          "page": 26,
+          "page": 1,
           "clip": [
             0.0,
             0.0,
             595.28,
             841.89
           ],
-          "image": "derived/icho-2021-theoretical-host-problems/q06-problem-01.webp",
-          "sha256": "cfcf60d47441f03e9edfade5466f057def8413f0bdad41d1265be595cd7b7f05"
+          "image": "derived/icho-2021-theoretical-host-figures-problems/q06-problem-01.webp",
+          "sha256": "9c038e48cbd980e576aa8d4ff36c89ce80e301884624e44a90eee886d43e8e25"
         },
         {
-          "page": 27,
+          "page": 2,
           "clip": [
             0.0,
             0.0,
             595.28,
             841.89
           ],
-          "image": "derived/icho-2021-theoretical-host-problems/q06-problem-02.webp",
-          "sha256": "ee142df2175e69a44a29d6269f2373cbb6ee53b34c2e1a84479b1305d841a5bb"
+          "image": "derived/icho-2021-theoretical-host-figures-problems/q06-problem-02.webp",
+          "sha256": "18f5629bd8fdb555a6c46ffa381bc7f93c08a17f98f723101a5359da551f29da"
         },
         {
-          "page": 28,
+          "page": 3,
           "clip": [
             0.0,
             0.0,
             595.28,
             841.89
           ],
-          "image": "derived/icho-2021-theoretical-host-problems/q06-problem-03.webp",
-          "sha256": "55d4a44adf9528c08edbf90f414b53f0e2a26fc68298b57a7ce6020484f00eb4"
+          "image": "derived/icho-2021-theoretical-host-figures-problems/q06-problem-03.webp",
+          "sha256": "f504e0fdd35faaaac1e6ea67f0573bde2e9e2a75e93b2095933324c08981bd32"
         },
         {
-          "page": 29,
+          "page": 4,
           "clip": [
             0.0,
             0.0,
             595.28,
             841.89
           ],
-          "image": "derived/icho-2021-theoretical-host-problems/q06-problem-04.webp",
-          "sha256": "d707eee00f1ce040bd680cd2195c23f4fddc63c9893252d3fcd1e27a7637d26b"
+          "image": "derived/icho-2021-theoretical-host-figures-problems/q06-problem-04.webp",
+          "sha256": "0df2519363b46926954edb48378eab2617c35b2d14dc7054d32b18a76a84f79f"
         },
         {
-          "page": 30,
+          "page": 5,
           "clip": [
             0.0,
             0.0,
             595.28,
             841.89
           ],
-          "image": "derived/icho-2021-theoretical-host-problems/q06-problem-05.webp",
-          "sha256": "fa3aca1359a45df3c59de88d9267f1270584e7814a90fea21d3af4625767ab77"
+          "image": "derived/icho-2021-theoretical-host-figures-problems/q06-problem-05.webp",
+          "sha256": "36ae28b5b8033a8e5f38e3a2d0317504681827cb19ab754304db586cfc978ffc"
         },
         {
-          "page": 31,
+          "page": 6,
           "clip": [
             0.0,
             0.0,
             595.28,
             841.89
           ],
-          "image": "derived/icho-2021-theoretical-host-problems/q06-problem-06.webp",
-          "sha256": "4d9d5559edc2600a2ec24cc35b579b47c41646dbda7aeb9690b52f2fd1008779"
+          "image": "derived/icho-2021-theoretical-host-figures-problems/q06-problem-06.webp",
+          "sha256": "c2d782e4d1acb6bde6f52fcd8a3dff7001b30fe7d87e59291dadb2b4b39a2444"
+        },
+        {
+          "page": 7,
+          "clip": [
+            0.0,
+            0.0,
+            489.0,
+            480.0
+          ],
+          "image": "derived/icho-2021-theoretical-host-figures-problems/q06-problem-07.webp",
+          "sha256": "b9e8acdf3a4fa63dc9af6b0ab7aea2316bd9e0fa68994afac55c87e29d5574ac"
+        },
+        {
+          "page": 8,
+          "clip": [
+            0.0,
+            0.0,
+            489.0,
+            208.0
+          ],
+          "image": "derived/icho-2021-theoretical-host-figures-problems/q06-problem-08.webp",
+          "sha256": "540ecbd3ca59bdeeee7b84e4caf36f39f3b40d940332cc10437b0a50ff0f3305"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "前六页是主办方英文题面，末两页分别是 A.2 空白坐标框和 B.3 空白能级框。"
     },
     "solution": {
       "resource_id": "icho-2021-theoretical-host-combined",
@@ -22507,7 +22529,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 前六页是主办方英文题面，末两页分别是 A.2 空白坐标框和 B.3 空白能级框。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },

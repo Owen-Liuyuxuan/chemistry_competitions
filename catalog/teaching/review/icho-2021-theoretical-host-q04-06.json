@@ -1,0 +1,201 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-22T09:02:21+00:00",
+  "packet_sha256": "4a21d6f2a64c091d44c817d585b209b48a492879eb1d12b7a322be62d0392fa0",
+  "sources": {
+    "icho-2021-theoretical-host-q4": [
+      [
+        "derived/icho-2021-theoretical-host-combined/q04-solution-01.webp",
+        "a937a8cb6af82d593b0f812a3c7ea09dd103caae3f123753b6073fec9b8afe76",
+        27
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q04-solution-02.webp",
+        "797eeec33db91b649100fea33aa466a3a86be5f785b18c91ab2d9e5a713994e9",
+        28
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q04-solution-03.webp",
+        "cbc47fc056dd577f79dd16a4bf0f08c4763d1d733882d55d0f55ab31a36a7a4a",
+        29
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q04-solution-04.webp",
+        "be3ffac7f927917e5fdcd57fecdcee9c385818a1bbe6eeda3f6dab19194ae6e4",
+        30
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q04-solution-05.webp",
+        "e1835c8f111d23e059f8346b02b02b17183a1ff1102d3ea093eb93e0cfdce9ef",
+        31
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q04-solution-06.webp",
+        "777a49548712035b491da05b3d5f6304faeb5092d8884a0cb8a206a9ff482cf0",
+        32
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q04-solution-07.webp",
+        "17435269a23db32db5e43314b0ea1aad3f1087f265dd7f37f489be8b6d245a58",
+        33
+      ]
+    ],
+    "icho-2021-theoretical-host-q5": [
+      [
+        "derived/icho-2021-theoretical-host-combined/q05-solution-01.webp",
+        "2917d61e22bdc74b47b5b4023a40a57ab6d7fb7d71411c1f0719614b3169e1fb",
+        34
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q05-solution-02.webp",
+        "46dda27ce3f4472109f3fb66097321a6c61568c61d3ac5c003a2c0067a3b5c5f",
+        35
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q05-solution-03.webp",
+        "9288b7173ee4c6b80894eae04dcca2b3ed2176bc97baf38997b42a01efe38479",
+        36
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q05-solution-04.webp",
+        "017b8d454f0d099bb901fac3a089a6ad306e9c89d38e3578fa7ef1463fbd4e43",
+        37
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q05-solution-05.webp",
+        "5343ef5b9341ab14eab0d57fbc8b92ffddb55bd2e48386654fa5e5bd04df9702",
+        38
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q05-solution-06.webp",
+        "396d9643d9293f0640d55121fc9c86d8bfde9f4b99e9c0ccaa4d7e1999a08e55",
+        39
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q05-solution-07.webp",
+        "69175409d27d00f1cd47881c401a0728f6d4bed86a9ef57aee72959c45da0bb1",
+        40
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q05-solution-08.webp",
+        "a8fb4b83e50715d244c2ce4544a76d1347a7c0f81938146b3b816a0d5456f651",
+        41
+      ]
+    ],
+    "icho-2021-theoretical-host-q6": [
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-01.webp",
+        "cfcf60d47441f03e9edfade5466f057def8413f0bdad41d1265be595cd7b7f05",
+        42
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-02.webp",
+        "4a4fe9b1c8b4bd3e3a65066a44aaa408ea87eef69143e72539315a0e383ba000",
+        43
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-03.webp",
+        "8246af500ee3fed3cf605eaf33ebaf632ed1de91e04edb0c2ba37bbf04331e9e",
+        44
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-04.webp",
+        "052a1210bab6b6904fc7ba126fada7d651cdaaae418caec3c54d9551e11c24ea",
+        45
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-05.webp",
+        "7eca3731dded17643e791244315ea80313b075b21bcf24a84c0fc315bf5fec56",
+        46
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-06.webp",
+        "fce0a34c5d85fda147b74f608190cfc6923cbebc9aa3c107b7b8f848848be375",
+        47
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-07.webp",
+        "da9e41cb7d0f4f2f41280dc2659e726dcd4874dfd44273bf1ca496fb7a5edcea",
+        48
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-08.webp",
+        "ec4ef76f615187123054c3e4edd720bc37ad9eded5c7cb1c7a0811187d41b150",
+        49
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-09.webp",
+        "198990864bc4b84cc9971e5d5dd34a4e5d6765a45b21f673ad1689e55c48e13c",
+        50
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q06-solution-10.webp",
+        "71eb72e9edb06028c1591d063a04172ad0f7023a26785f76311a9656290e9e51",
+        51
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2021-theoretical-host-q4": {
+      "verdict": "matches",
+      "comparison": "A.1（评分包第 28 页，Q4-2）：严格优势区间 8.41＜pH＜11.80，评分为 8.4＜pH＜11.8。评分接受直接列浓度不等式及先取对数两种方法。两端各 3 分，相关正确不等式各有 2 分部分分。\nA.2（第 29 页，Q4-3）：盲解总溶解度 S₇＝1.74262×10⁻³、S₁₂＝9.09×10⁻⁶ mol L⁻¹，析出率 99.48%。评分先舍入对数，得 99.5%，允许省略在对应 pH 下可忽略的分量。\nB.1（第 29–30 页，Q4-3～Q4-4）：反应标准自由能 +70.0 kJ mol⁻¹，K＝p(H₂O)/p(H₂)，在 1 bar H₂ 下水压上限约 4.17×10⁻⁷ bar。评分算 4.14×10⁻⁷ bar，对应采用 R＝8.31 的精度差。上限处接近平衡，低于它才热力学有利。\nB.2（第 30 页，Q4-4）：负极增重 +0.143 g，评分保留两位有效数字 0.14 g。评分文字把负极氧化说成耗电子，Zn→ZnO 的正确方向是每 mol Zn 放出 2 mol e⁻，印刷说明不改变其质量计算。\nB.3（第 31–32 页，Q4-5～Q4-6）：给定高度和气温代入式 (9)，P＝0.6011 bar，p(O₂)≈0.126 bar。相对于该低温下的标准电势 1.6894 V，能斯特校正为 −0.01048 V，得 1.68 V。先修正 ΔG 再求 E 的评分路线也等效。\nB.4（第 32–33 页，Q4-6～Q4-7）：盲解的 Hess 循环得 +3.38 kJ mol⁻¹。评分把两条半反应分开计算，并接受 +3.0～+3.4 kJ mol⁻¹ 的数值范围，差异反映相近的大项相减及中间精度。",
+      "checks": [
+        "A.1 在两个边界各代入一个竞争物种的浓度等式。碱度增加时 Zn²⁺ 随 w⁻² 减少，而 Zn(OH)₄²⁻ 随 w² 增多，两式共同限定中间区间。",
+        "B.2 1728 C 对应约 0.01791 mol e⁻。除以 2 后乘 16.00 g mol⁻¹，验证负极增重约 0.143 g。",
+        "B.3 由 Q＝(p(O₂)/p°)⁻¹ᐟ²＞1 可判低氧分压使 ΔG 上升、电势下降。",
+        "B.4 把循环的标准自由能按顺序写成约 +95.66、−159.82、+385.94、−318.40 kJ mol⁻¹。相加后只剩 Zn(OH)₂(s)→ZnO(s)＋H₂O(l)，并得到约 +3.38 kJ mol⁻¹。"
+      ],
+      "pitfalls": [
+        "A.2 在 pH 12，Zn(OH)₄²⁻ 比中性 Zn(OH)₂(aq) 还多。只留中性形态会低估终态溶解度。",
+        "B.2 题设把形成的 ZnO 留在负极质量内。用消耗的金属 Zn 质量直接当电极减重，会遗漏保留在电极中的 ZnO。",
+        "B.3 气压经验式输入摄氏温度，能斯特式用绝对温度。校正项用氧的分压与标准压力之比。"
+      ],
+      "teaching": [
+        "把三种锌形态的 log 浓度画在同一 pH 横轴上，先读两次交点，再让学生在 pH 7 和 12 分别组成总溶解度。",
+        "把 B.1 与 B.3 的反应商放在一起，根据气体计量数判断压力校正方向，再用 B.4 的循环展示标准自由能可加。"
+      ]
+    },
+    "icho-2021-theoretical-host-q5": {
+      "verdict": "matches",
+      "comparison": "A.1（评分包第 35 页，Q5-2）：A 的四元环按 Si＝Si–C＝C 闭合，B 为 1,2-二硅苯，C 为 1,4-二硅苯。各 Si 连 R¹，各 C 连 R²。三式各 3 分，评分接受共振画法，并为正确环骨架、错放的二硅苯区域异构体给不同部分分。\nA.2（第 35–36 页，Q5-2～Q5-3）：苯为 232 kJ mol⁻¹，1,4-二硅苯为 172 kJ mol⁻¹，按题意取正。评分允许沿用 A.1 的 C 结构。若前问写 1,2-二硅苯，则相应氢化基准给 150 或 235 kJ mol⁻¹，若写 1,3，则给 193 kJ mol⁻¹。这些是续算分支。\nA.3（第 36–37 页，Q5-3～Q5-4）：D→E 时 K[323.15 K]＝40、K[393.15 K]＝20，ΔH≈−10.5 kJ mol⁻¹。评分列 393.15 K 的 1/(RT) 时有 0.3095 的数字倒置，代入行的 0.3059 mol kJ⁻¹ 与标准计算一致。\nA.4（第 37–38 页，Q5-4～Q5-5）：以两个 Si 为 1、4，盲解的 D 新增 Si₁–Si₄ 弦，双键为 2＝3 和 5＝6。E 新增 1–3 和 2–4 两弦，三角形 1–2–3、2–3–4 共用 C₂–C₃，剩余双键为 5＝6。评分图把 E 的共边画在另一侧，沿 Si₁–Si₄ 方向交换两侧的碳编号后同构。每式 5 分。取代基错但骨架正确给 4 分，仅符合图示的 NMR 候选给 3 分，其他符合或不符合 NMR 的 Si 区域异构体分别给 2 或 1 分。D 的其他 Dewar 骨架和 E 的其他 benzvalene 骨架各有 2 分。\nB.1（第 38–39 页，Q5-5～Q5-6）：盐对盐 1:1，生成 2 CeF₃ 和 Si(OH)₄，盲解分子方程与评分一致，也可用离子表达可溶物。图中的 [Ce³⁺] 错印为 1.207×10⁻² mol L⁻¹，6.034×10⁻² mol L⁻¹ 的 Ce₂(SO₄)₃ 每份有两个 Ce，故应为 1.207×10⁻¹ mol L⁻¹。评分随后仍正确调用了盐浓度。\nB.2（第 40 页，Q5-7）：以 G 的配制浓度得到反应盐 0.5576 mol、残留盐 0.2679 mol，NaCl 为 65.2 g，投料 Na₂SiF₆ 为 155 g（保留未舍入数约 155.2 g）。评分按两个 F 置换两个 Cl 计 NaCl，盲解按 Na 守恒得到同一比例。用 F 的实测终点回标 G 的 65.3 g、155.5 g 是另一种数据处理，评分图列的是配制浓度分支。\nB.3（第 41 页，Q5-8）：积分除以每分子 F 数得摩尔比 90:65:12:1，CF₃Cl 为约 0.0515 mol、5.38 g。评分对正确摩尔比给 4 分，正确摩尔量而未换质量给 6 分。",
+      "checks": [
+        "A.1 与 A.4 分别以保留 Si/C 原子类型和键级的对称操作找碳等价组。B 为两组，C 和 D 各一组，E 为两桥头碳与两烯碳两组。",
+        "A.3 升温后 E/D 下降。按放热方向增温平衡常数应减小，校验负号。",
+        "B.1 对净离子式核对电荷，左边 2×(+3)−2＝+4，右边为 4H⁺。F 全进入 2 CeF₃，Si(OH)₄ 的四个 O 来自四份水。",
+        "B.2 每 1 mol 反应 Na₂SiF₆ 对应 1 mol SiF₄，两份 F 进入卤代碳产物，同时两份 Na⁺ 对应 2 mol NaCl。氟、钠两条衡算独立得同一系数。"
+      ],
+      "pitfalls": [
+        "A.4 只凭 NMR 信号个数会保留多个候选，还须检查是否含三元环及它们是否共边。",
+        "B.2 应用水解反应的 3:2 化学计量与两个不同取样的放大倍数。J 代表 10 mL 的 H，K 滴定的是 10.0 L 中的 100 mL。",
+        "B.3 ¹⁹F 积分按氟核数计。直接用 CF₃Cl 信号面积除以积分总面积，会高估其分子比例。"
+      ],
+      "teaching": [
+        "将 A.1 的六环骨架固定编号，在边表中只添加跨环单键并调整双键。依次检查价数、碳等价组及所含三元环。",
+        "把硅守恒、钠守恒和氟核积分分别列成三条计量关系，再用氟转移数复核 NaCl 产量。"
+      ]
+    },
+    "icho-2021-theoretical-host-q6": {
+      "verdict": "matches",
+      "comparison": "A.1（评分包第 43 页，Q6-2）：Cr²⁺、Mn²⁺、Co²⁺ 依次为 19/45 Δ_O、0、4/15 Δ_O，对应评分 0.42Δ_O、0、0.27Δ_O。评分正文把八面体 Co²⁺ 误印为 t₂g⁴e_g³。正确高自旋排布 t₂g⁵e_g² 给 −0.80Δ_O，与评分的能量值一致。\nA.2（第 43–44 页，Q6-2～Q6-3）：横轴 ΔCFSE/Δ_O，纵轴 ln D。用未舍入两点内插得 Co²⁺ 的 ln D≈1.282、D≈3.60，评分用约 y＝4.46x＋0.100、x＝0.27 得 3.68（约 3.7）。评分接受读图或代数，允许零截距近似，正确得到 ln D 但没取指数有 2 分，按 A.1 自己的点正确续算不重复扣分。\nA.3（第 45 页，Q6-4）：选 (a)。先比较 Ca²⁺、Mn²⁺ 半径，再比较 Ti²⁺、V²⁺ 与 Co²⁺ 的半径和八面体稳定化。评分 (c) 给 2 分、(b) 给 1 分。\nB.1（第 46 页，Q6-5）：每胞 La₄Cu₂O₈，简式 A＝La₂CuO₄。B＝La₂Cu(C₄O₄)₄·18H₂O，A、B 分别 2、4 分。评分接受二倍晶胞式及等价元素式，水数正确可给 B 部分分。\nB.2（第 46–47 页，Q6-5～Q6-6）：面内 x 轴沿底边，l_x＝0.3833/2≈0.1917 nm。纵向 z 轴沿高边，两段 0.2520 nm 与四段轴向 Cu–O 组成 c，l_z＝(1.3313−2×0.2520)/4≈0.2068 nm。两值各 2 分。\nB.3（第 47 页，Q6-6）：空白框上层 (i) 是 d_(x²−y²)，一个电子。下层 (ii) 是 d_z²，两个电子。评分接受箭头、线条或圆点显示电子数，省略箭头的自旋方向也可获满分。\nB.4（第 47 页，Q6-6）：盲解数得每胞 0.401 个空穴和四个 La 位，取代率约 10%。评分接受写或不写取代反应，误用两个 La 位得 20% 仅给 1 分。评分正文一处把空穴浓度误印为 2.05×10⁻²⁷ m⁻³，题面及同页换算 2.05 nm⁻³ 均指 2.05×10²⁷ m⁻³。\nC.1（第 48–49 页，Q6-7～Q6-8）：n＝m＝12。盲解在六个立方体面布置六个 Cu₂ 桨轮、十二条棱布置十二个 L2，与评分结构图一致。只有 n:m＝1:1 的错误组合或 n＝6、m＝12 的组合获 2 分。\nC.2（第 50 页，Q6-9）：一个晶胞有八个 Zn₄O(L3)₃ 单位，每单位约 770 g mol⁻¹。晶胞边长 a≈2.585×10⁻⁷ cm，评分列 2.6×10⁻⁷ cm。\nC.3（第 50–51 页，Q6-9～Q6-10）：每化学式单位对应一个孔，1 g 含约 0.00130 mol 孔，题给气体体积含约 0.0121 mol CO₂。两数相除得约 9.3 个 CO₂ 分子每孔。",
+      "checks": [
+        "A.1 检查 Co²⁺ 的七电子总数及高自旋三未成对电子。t₂g⁵e_g² 得 5(−0.4)＋2(0.6)＝−0.8，误印的 t₂g⁴e_g³ 会给 +0.2。",
+        "A.2 用 D_Co＝D_Mn^(7/19) D_Cr^(12/19) 独立检查对数内插，得 3.60，位于 1.1 与 7.2 之间。",
+        "B.2–B.3 代回 4l_z＋2×0.2520＝1.3313 nm。实测轴向长度较大，向 z 的 d_z² 受斥较小，故在分裂后双占。",
+        "B.4 将孔密度换算为 2.05 nm⁻³，La 位密度为 4/0.1956≈20.45 nm⁻³，直接得到约 10.0%。",
+        "C.1–C.3 验证笼的两端计数 6×4＝12×2。对于周期锌骨架则分别数八个 Zn₄O 单位与八个孔，因此分子数可用每摩尔 Zn₄O 框架式作基准独立复核。"
+      ],
+      "pitfalls": [
+        "A.2 读图纵轴得到的是 ln D，必须再取指数，不能把 CFSE 的绝对能量直接放在横轴。",
+        "B.2 0.2520 nm 的标线连接两个氧高度平面，其中一端与 La 同高。它并非 Cu–O 键长本身。",
+        "B.3 评分框只画 e_g 的两个分裂能级。Cu²⁺ 的其余六个 d 电子位于三条更低的 t₂g 派生轨道。",
+        "C.1 电荷中性只给 n:m＝1:1。最小实体的大小还需使用四向桨轮与 90° 配体的闭合几何。"
+      ],
+      "teaching": [
+        "把八面体和四面体各画五格，先标能量和高自旋排布，再将差值用于两点内插和取指数。",
+        "在图 1 上沿 x、z 各画一条实际计量路径，并用沿 z 的两段间隙与四段键长验证晶胞高。再用实测伸长决定 e_g 上、下层。",
+        "把分立铜笼的立方体面、棱与周期锌骨架的晶胞节点、孔分别标出来，逐个核对两种几何所需的计数边界。"
+      ]
+    }
+  },
+  "blind_sha256": "0d37c217ba9df71fb9c8f5fcd2cf82ea01d2b3d169ad32c773bff3de75da7816"
+}

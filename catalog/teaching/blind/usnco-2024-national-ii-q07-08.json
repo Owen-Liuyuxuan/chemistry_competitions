@@ -1,0 +1,95 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-22T08:56:16+00:00",
+  "packet_sha256": "8687b163e399dac1b4c20499c19ac69f90622642b25054f811af4fc07784b885",
+  "sources": {
+    "usnco-2024-national-ii-q7": [
+      [
+        "derived/usnco-2024-national-ii-combined/q07-problem-01.webp",
+        "c9795678fd5f7d3f47d2b09d8463e75aba91e1a127f45129a315632dbaad31b5",
+        15
+      ],
+      [
+        "derived/usnco-2024-national-ii-combined/q07-problem-02.webp",
+        "632429a7a3c64b1dcb20ae760713de7da2f40a7a312c54b7258a03d47d3cd09a",
+        16
+      ]
+    ],
+    "usnco-2024-national-ii-q8": [
+      [
+        "derived/usnco-2024-national-ii-combined/q08-problem-01.webp",
+        "89dbaec24622714fdffc56fe8dac14ef94efe8e6a07a146588d9bd437b8ebc0b",
+        17
+      ],
+      [
+        "derived/usnco-2024-national-ii-combined/q08-problem-02.webp",
+        "6552367e12412cab34707fcdf7d0ef58490971d95329f6f9c616472449d500d1",
+        18
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2024-national-ii-q7": {
+      "title": "羰基叠氮化合物的 Lewis 结构和异构体焓",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 画键级、孤电子对及形式电荷",
+          "body": "羰基叠氮化物可画 O=C(–N=N⁺=N⁻)₂。羰基 O 有两对孤电子，C 无。各叠氮侧的近 C 氮有一对孤电子，中央 N⁺ 无，末端 N⁻ 有两对。二氮杂环丙烯酮画为 O=C1N=N1，C 以两个单键连环内两个 N，环内 N=N。O 两对孤电子，两个 N 各一对，全体形式电荷为零。"
+        },
+        {
+          "label": "(b) 以 BDE 估算环状物分解焓",
+          "body": "从一个环状 CON₂ 生成一个 CO 和一个 N₂。反应物键焓总和为 741+2×290+418=1739 kJ/mol，产物成键焓为 1080+949=2029 kJ/mol。按断键减成键，ΔH°估≈1739−2029=−290 kJ/mol。"
+        },
+        {
+          "label": "(c) 与给定数据比较",
+          "body": "给定实际 ΔH°=−347 kJ/mol，比估算更负 57 kJ/mol。三元环迫使 C、N 的局部键角偏离舒适值，提高反应物焓。平均键焓把环内键当成普通键处理，会高估达到自由原子所需的总能量，进而低估分解放热量。"
+        },
+        {
+          "label": "(d) 298 K 的 ΔG° 与 ΔH°",
+          "body": "一个气态分子变两个气态分子，通常有更多平动微观状态，ΔS°>0。因此 ΔG°=ΔH°−298ΔS°，代数值比 ΔH° 更低。"
+        },
+        {
+          "label": "(e) 链式 NCNO 的 Lewis 结构与几何",
+          "body": "写 N≡C–N=O，四原子均无形式电荷。末端腈 N 一对孤电子，C 无，内侧 N 一对，末端 O 两对。C 周围两个电子域，N–C–N 为线形。靠 O 的 N 有两个成键域与一孤对，C–N–O 为弯曲形，键角接近或小于 120°。整个四原子骨架共面。"
+        },
+        {
+          "label": "(f) 相对稳定性估计",
+          "body": "用题表估计，链式 NCNO 的键焓总和为 891+290+480=1661 kJ/mol，低于环式平均键焓估计的 1739 kJ/mol。还可用实际环状物的 ΔH°=−347 kJ/mol 修正其对应的原子化焓估计为 2029−347=1682 kJ/mol，仍比链式估计高约 21 kJ/mol。按本题 BDE 模型，链式焓较高，预计热力学上稍不稳定。无环张力对链式有利，但这不是唯一差别。"
+        }
+      ],
+      "uncertainties": [
+        "(f) 两异构体比较依赖表中平均键焓，约 21 kJ/mol 的差距与模型误差可能相当。这里比较的是相对焓和对同一分解产物的焓差，无法从中直接判定寿命或速率。"
+      ]
+    },
+    "usnco-2024-national-ii-q8": {
+      "title": "含氮异构体的碱性与芳环亲电取代",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 三个异构体的碱性",
+          "body": "II 最强碱。它的末端伯胺 N 是 sp³，N 孤对可结合 H⁺，与远处酯羰基不直接共轭。I 的酰胺 N 孤对与羰基离域。III 的肟 N 为 sp²，且连吸电子 O，结合 H⁺ 比普通脂肪胺不利。"
+        },
+        {
+          "label": "(b) 三个共轭酸",
+          "body": "I 在酰胺的羰基 O 上质子化，CH₃OCH₂CH₂C(=OH⁺)NH₂，与 CH₃OCH₂CH₂C(OH)=NH₂⁺ 共振。II 在伯胺 N 质子化，⁺H₃NCH₂CH₂C(=O)OCH₃。III 在肟 N 上质子化，HOCH₂CH₂CH₂CH=N⁺(H)–OH，保留原碳骨架及 N–O 键。"
+        },
+        {
+          "label": "(c) 手性 C₄H₉NO₂ 示例",
+          "body": "(S)-2-氨基丙酸甲酯，CH₃–CH(NH₂)–C(=O)OCH₃。α 碳连 NH₂、酯羰基侧、甲基和 H，四者不同。画楔线时让 H 指向纸内，使 NH₂→C(=O)OCH₃→CH₃ 转向逆时针为 S。"
+        },
+        {
+          "label": "(d) 两个芳杂环的碱性",
+          "body": "V（1-甲基咪唑）更强碱。未接甲基的 N 是吡啶型，其平面内孤对可以结合 H⁺ 并保留环的 6π 芳香性。共轭酸为在该 N 上加 H 的 1-甲基咪唑鎓，可写芳香 SMILES Cn1cc[nH+]c1。IV 的 N 孤对参与吡咯的芳香六电子。"
+        },
+        {
+          "label": "(e) 与 Br₂ 的相对反应性",
+          "body": "IV（N-甲基吡咯）对亲电溴化更活泼。唯一的吡咯型 N 向 π 环供电子，反应中稳定 σ 配合物。V 额外有吡啶型 N，降低环碳的亲核性。IV 的两个 α 碳等效，α 位进攻的 σ 配合物离域较充分。单溴主要结构为 2-溴-1-甲基吡咯，即在紧邻 N–CH₃ 的一个环碳用 Br 替换 H，可写 Cn1c(Br)ccc1。"
+        }
+      ],
+      "uncertainties": [
+        "(b) 写通常优先的单质子化位点。(e) 题面未给 Br₂ 当量，所画为亲电取代时的 α-单溴产物，多次取代的分布需另有反应条件。"
+      ]
+    }
+  }
+}

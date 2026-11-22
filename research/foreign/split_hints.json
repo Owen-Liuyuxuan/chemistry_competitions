@@ -1725,15 +1725,30 @@
         "segments": [
           {
             "page": 10,
-            "clip": [0.0, 0.0, 595.28, 841.89]
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
           },
           {
             "page": 11,
-            "clip": [0.0, 0.0, 595.28, 841.89]
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
           },
           {
             "page": 9,
-            "clip": [48.0, 156.0, 550.0, 501.0]
+            "clip": [
+              48.0,
+              156.0,
+              550.0,
+              501.0
+            ]
           }
         ]
       },
@@ -2005,15 +2020,99 @@
         "y": 0.0,
         "end_page": 25,
         "end_y": 841.89
-      },
+      }
+    ],
+    "notes": "Printed section headers; excludes interleaved blank answer booklets."
+  },
+  {
+    "resource_id": "icho-2021-theoretical-host-figures-problems",
+    "role": "problems",
+    "sections": [
       {
         "number": 6,
         "title": "The Solid-State Chemistry of Transition Metals 13 % of the total",
-        "page": 26,
-        "y": 0.0,
-        "end_page": 31,
-        "end_y": 841.89
-      },
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 5,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0,
+              0,
+              489.0,
+              480.0
+            ]
+          },
+          {
+            "page": 8,
+            "clip": [
+              0,
+              0,
+              489.0,
+              208.0
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "前六页是主办方英文题面，末两页分别是 A.2 空白坐标框和 B.3 空白能级框。"
+  },
+  {
+    "resource_id": "icho-2021-theoretical-host-problems",
+    "role": "problems",
+    "sections": [
       {
         "number": 7,
         "title": "Playing with Non-benzenoid Aromaticity 13 % of the total",

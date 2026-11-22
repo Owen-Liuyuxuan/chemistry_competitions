@@ -46,7 +46,7 @@ for p in ['research/china/resources.json','research/china/official.json','resear
  resources.extend(read(p))
 rs={}
 for r in resources:
- r['status']=r.get('status','source_only').replace('-','_');r['checked_at']=DATE
+ r['status']=r.get('status','source_only').replace('-','_');r.setdefault('checked_at',DATE)
  if r.get('local_path'):
   p=R/r['local_path'];raw=p.read_bytes();r['sha256']=hashlib.sha256(raw).hexdigest();r['size_bytes']=len(raw)
   with fitz.open(p) as d:r['pages']=len(d)

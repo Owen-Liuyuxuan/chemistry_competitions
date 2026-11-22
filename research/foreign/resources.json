@@ -1962,5 +1962,51 @@
     "status": "not-held",
     "notes": "Remote-access IChO edition; final competition consisted of theoretical examination only. Practical preparatory problems are distinct from an actual practical examination.",
     "accessed_at": "2026-11-16"
+  },
+  {
+    "id": "icho-2021-theoretical-host-figures-problems",
+    "competition": "IChO",
+    "year": 2021,
+    "stage": "theoretical-host",
+    "kind": "problems",
+    "title": "IChO 2021 第 6 题原题与空白作答图",
+    "source_url": "https://www.icho2021.org/pdf/Official English version.pdf",
+    "landing_url": "https://www.icho2021.org/problems/icho2021/",
+    "authority": "主办方英文题卷与英文空白答题纸汇编",
+    "local_path": "originals/foreign/icho-2021-theoretical-host-figures-problems.pdf",
+    "status": "downloaded",
+    "checked_at": "2026-11-22",
+    "language": "en",
+    "notes": "英文题卷第 26–31 页附英文空白答题纸 A6-2 的 A.2 坐标框、A6-4 的 B.3 能级框。",
+    "source_materials": [
+      {
+        "url": "https://www.icho2021.org/pdf/Official English version.pdf",
+        "pages": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "sha256": "ae49a684d76dc689f97c846611ea430d8ca5f142b2f74aafee5fb8623d3e541b"
+      },
+      {
+        "url": "https://www.icho2021.org/pdf/EST/exams-docs_EST-4_print_exam-4.pdf",
+        "pages": [
+          61,
+          63
+        ],
+        "printed_pages": [
+          "A6-2",
+          "A6-4"
+        ],
+        "clips": [
+          [53, 168, 542, 648],
+          [53, 168, 542, 376]
+        ],
+        "sha256": "f3607095047e1439b021ed9a0cbcd9ba38871b13b27a13d94011339dc8add462"
+      }
+    ]
   }
 ]
