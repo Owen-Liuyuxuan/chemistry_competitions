@@ -1,0 +1,130 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-22T14:57:31+00:00",
+  "packet_sha256": "c5e4cdb560161e1c06a431461975e60d1ccbaa6b0f95a9b0f1e25f686a4df0f1",
+  "sources": {
+    "usnco-2023-national-ii-q4": [
+      [
+        "derived/usnco-2023-national-ii-combined/q04-problem-01.webp",
+        "62e61dd4ada7c36fbcc2ec010e2109c8f7b09d8e266f3fb6dfa6c1a257e0c298",
+        9
+      ],
+      [
+        "derived/usnco-2023-national-ii-combined/q04-problem-02.webp",
+        "9ec16c39102df10ff075015ddc155ce55a9d0a7d3d46e64cd6dbeb6330789c3b",
+        10
+      ]
+    ],
+    "usnco-2023-national-ii-q5": [
+      [
+        "derived/usnco-2023-national-ii-combined/q05-problem-01.webp",
+        "18cd9035eba8bf1ba4ef7e730c66c77b73378eca667726b8df2932d02c7529c0",
+        11
+      ],
+      [
+        "derived/usnco-2023-national-ii-combined/q05-problem-02.webp",
+        "3f4e8bfc978c33fad9059429934c6ad8f49e2e4970f1c2edde579a46942d0747",
+        12
+      ]
+    ],
+    "usnco-2023-national-ii-q6": [
+      [
+        "derived/usnco-2023-national-ii-combined/q06-problem-01.webp",
+        "33939ab9623f055e49261475d97f7ea85b0097d89e3062f1de21c67290d0e446",
+        13
+      ],
+      [
+        "derived/usnco-2023-national-ii-combined/q06-problem-02.webp",
+        "42de5a2c4cae377f566923a042f159b99a6e97b8a2dcf78d66522b1017b1d946",
+        14
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2023-national-ii-q4": {
+      "title": "水溶液的蒸气压与冰点降低",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 氯化镁降低水蒸气压",
+          "body": "取理想溶液和 MgCl₂ 完全解离，水有 1000/18.015=55.51 mol，溶质粒子共 3×0.880=2.640 mol。水的摩尔分数 x_w=55.51/(55.51+2.640)=0.95460。Raoult 定律给 p_sol(273.15 K)=x_w×611≈583 Pa。"
+        },
+        {
+          "label": "(b) 纯冰达到固定蒸气压的温度",
+          "body": "以 p_0=611 Pa、T_0=273.15 K 为纯冰基准，ln(583.26/611)=−(51100/R)(1/T−1/T_0)。算得 T≈272.59 K，即 −0.56 ℃。这里溶液的蒸气压固定为它在 0.0 ℃ 的值。"
+        },
+        {
+          "label": "(c) 为什么冰点蒸气压相等",
+          "body": "冰点时纯冰与溶液中的水处于相平衡，μ_ice=μ_water,liq。任一相与同温水蒸气平衡时，水蒸气的 μ 也等于其值。同一温度下，水蒸气化学势随分压单调变，所以两相各自的平衡水蒸气压相同。"
+        },
+        {
+          "label": "(d) 同温比较冰与溶液",
+          "body": "两条曲线都要随温度变化。溶液曲线为 ln(p_sol/p_0)=ln x_w−(45100/R)(1/T−1/T_0)，冰曲线为 ln(p_ice/p_0)=−(51100/R)(1/T−1/T_0)。令两者相等，1/T−1/T_0=−R ln x_w/(51100−45100)，故 T≈268.43 K，即 −4.72 ℃。"
+        },
+        {
+          "label": "(e) 继续结冰的趋势",
+          "body": "在首先析出近似纯冰的区间，结冰把水从液相移走，剩余溶液盐度升高，x_w 降低。由 (d) 的关系，此时继续保持冰与液相平衡需要更低温度，故温度继续下降。"
+        }
+      ],
+      "uncertainties": [
+        "用理想完全解离及恒定相变焓估算。实际浓溶液应用水活度，继续冻结至有其他固相出现时相平衡路径会改变。"
+      ]
+    },
+    "usnco-2023-national-ii-q5": {
+      "title": "六种反应的净方程式",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 酸化次氯酸盐",
+          "body": "ClO⁻+Cl⁻+2H⁺→Cl₂+H₂O。ClO⁻ 中氯与 Cl⁻ 归中到 Cl₂，HCl 的 Cl⁻ 参与反应。"
+        },
+        {
+          "label": "(b) 铝在强碱中反应",
+          "body": "2Al+2OH⁻+6H₂O→2[Al(OH)₄]⁻+3H₂。强碱条件下铝(III) 用羟基合铝酸根表示。"
+        },
+        {
+          "label": "(c) 液氨中钠生成氨基钠",
+          "body": "2Na+2NH₃→2Na⁺+2NH₂⁻+H₂。痕量铁盐有催化作用，净方程略去。"
+        },
+        {
+          "label": "(d) Pt(II) 的顺式配体取代",
+          "body": "[PtCl₄]²⁻+2NH₃→cis-[PtCl₂(NH₃)₂]+2Cl⁻。Pt(II) 为平面正方形，产物的两个 NH₃ 相邻，两个 Cl 相邻。首次取代后，Cl 的反位效应比 NH₃ 强，使下一次优先取代与 Cl 反位的 Cl，得到顺式。"
+        },
+        {
+          "label": "(e) E2 消除",
+          "body": "(CH₃CH₂)₃C–Br+(CH₃)₃C–O⁻→(CH₃CH₂)₂C=CH–CH₃+(CH₃)₃C–OH+Br⁻。中心碳的三组乙基等价，取任一 β-H 都给 3-乙基戊-2-烯。双键一端带两组相同乙基，无 E/Z。"
+        },
+        {
+          "label": "(f) 电子俘获",
+          "body": "⁵⁷₂₇Co+⁰₋₁e→⁵⁷₂₆Fe+νₑ。核内质子俘获电子后转成中子，质量数 57 不变、原子序数减一。若形成激发态 Fe 核，可再经 γ 跃迁。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2023-national-ii-q6": {
+      "title": "铂氯络离子、电极电势与电解",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 四氯合铂(II) 的生成常数",
+          "body": "Pt²⁺+4Cl⁻⇌[PtCl₄]²⁻ 可由 Pt²⁺ 还原与配合物还原的逆反应相加，ΔG°=−2F(1.188−0.758)。故 log₁₀ K_f≈2×0.430/0.0591=14.54，K_f≈3.5×10¹⁴。"
+        },
+        {
+          "label": "(b) Pt(IV) 到金属的标准电势",
+          "body": "按 ΔG° 相加，两段各转移 2e⁻。E°=(2×0.726+2×0.758)/4=+0.742 V。"
+        },
+        {
+          "label": "(c) 开始电解的外加电压",
+          "body": "按图 [Cl⁻]=0.10 M、[PtCl₄²⁻]=0.0010 M、[Ag⁺]=0.10 M。Nernst 式给 Pt 还原电势 0.758−(0.0591/2)log₁₀(0.10⁴/0.0010)=0.7876 V，Ag 还原电势 0.799+0.0591 log₁₀(0.10)=0.7399 V。所需 Pt 为正极、Ag 为负极，理想起始外加电压约 0.0477 V，实际为推动净反应需超过此差值。"
+        },
+        {
+          "label": "(d) 阳极能否显著形成 Pt(IV)",
+          "body": "能。用 [PtCl₄²⁻]+2Cl⁻⇌[PtCl₆²⁻]+2e⁻ 的逆反应作还原读数。当两种铂络离子活度相同且 [Cl⁻]≈0.10 M 时，E_red=0.726−(0.0591/2)log₁₀(0.10²)≈0.785 V，略低于 Pt 溶解起始的阳极电位 0.788 V。在该阳极电位，Pt(IV) 与 Pt(II) 的平衡活度比约为 10^[2(0.7876−0.7851)/0.0591]≈1.2，因此热力学上能达到相当比例。等价地可让 2[PtCl₄]²⁻ 歧化为 Pt+[PtCl₆]²⁻+2Cl⁻，E°_cell=0.032 V，K≈12。"
+        }
+      ],
+      "uncertainties": [
+        "按图初始浓度并用浓度代活度。未给电流、过电位与界面传质，(c) 为可逆阈值，(d) 为热力学可行而非速率预测。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-22T15:01:08+00:00",
+  "packet_sha256": "ed745f3540666f46c613e88f01ccb3bdc68442be15d54cd3734668ab26039a74",
+  "sources": {
+    "icho-2021-theoretical-host-q7": [
+      [
+        "derived/icho-2021-theoretical-host-combined/q07-solution-01.webp",
+        "f125845d5baf940fe685195f41fdcebfbeaa446b3cb180ec388d1980afd28253",
+        52
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q07-solution-02.webp",
+        "23a2899cf2ba3b3749eae983d8a49742e3e5d4062e249ac48ad0fe085d82bfc3",
+        53
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q07-solution-03.webp",
+        "8b0e4ef87ee1ee673c592952e5e68e8a903840a52fd54c2c6490b2685ed9fd38",
+        54
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q07-solution-04.webp",
+        "d908a37a31b158e2c9cf374e3e1c3375b9bd7860e511402ed8234fcd3f555d19",
+        55
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q07-solution-05.webp",
+        "44f517ca6a99356f1ee9df131cc562ef8b6b81aace13d7e9b60000bd5d35d2c4",
+        56
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q07-solution-06.webp",
+        "b2fc83b8299a80e571348f5afd1e4d3d3dba5aaa13930c04dd8b889d712225d2",
+        57
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q07-solution-07.webp",
+        "16dfe9dd7423f8106b87efb11f4f02e9ad9b3ce83fc5b49074404767ae2cac07",
+        58
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q07-solution-08.webp",
+        "a46b6220ee527c836d826b9a73cdff84aa9d5761e54cbb9aa7a08c7bfd066666",
+        59
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q07-solution-09.webp",
+        "05fb34ea03c7d1c36b4f50b3a57ca30073e197594a784016754654c0ed13ff9b",
+        60
+      ]
+    ],
+    "icho-2021-theoretical-host-q8": [
+      [
+        "derived/icho-2021-theoretical-host-combined/q08-solution-01.webp",
+        "5c966c3ba6c2003a87f7a09a324d679b9763fca1e85a3141ecde1153dd8cf355",
+        61
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q08-solution-02.webp",
+        "76e4f42a4f59dc179a6d6aa5120e28e349ca57c669f1967f81b26455d1cfa9ad",
+        62
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q08-solution-03.webp",
+        "ba56024638d40f502daa149d245cc9a3b2071ea2ec0fc6e8982153e91021ba55",
+        63
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q08-solution-04.webp",
+        "d0b2c3c5a957f31df9e1a214913b5399c6135d2c2a235a399b0db01970ddc09b",
+        64
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q08-solution-05.webp",
+        "09ed8ccd31ff28d7676c36355c5d5f66aee04d6cd3c7a7102646b1276d09b3da",
+        65
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q08-solution-06.webp",
+        "e37f54433943a93c12a5bedc6a23855d6866e4875e14c7b6f4ca3d10b3a2319b",
+        66
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q08-solution-07.webp",
+        "3af6c03cbbfa908942287cc1dea30ddb70ab5de57ec983cd389f3a6a67498166",
+        67
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q08-solution-08.webp",
+        "7f2f290abd9997f6c009d27e0df9397a2abc0b363d7fb5ce8d8504ce858b1804",
+        68
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q08-solution-09.webp",
+        "a879fda3d3e6f515d1f68b3b536e6ee13325f3bfa59ddfd702573f039c872c4a",
+        69
+      ]
+    ],
+    "icho-2021-theoretical-host-q9": [
+      [
+        "derived/icho-2021-theoretical-host-combined/q09-solution-01.webp",
+        "a018e72fa91292e28f9f2e3f2e185e340ac7516910be40ed6231282f53927c49",
+        70
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q09-solution-02.webp",
+        "a7cf330ca39a0f80a50e3c9d366201ed4f6ba55c1ea50ab907f373ce0a207b0a",
+        71
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q09-solution-03.webp",
+        "5e965f117c2f4df321dbf9db425988beee483af1ea85aff3829d0c718c37e52a",
+        72
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q09-solution-04.webp",
+        "f34b64a53b5684aaf66adafeffc3e96883a5d62d2a27d664e2103e9d270e21d1",
+        73
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q09-solution-05.webp",
+        "edeb3309adfea173e6ef709e44a7622df9eced2c3ab91965f12ec66b86209f86",
+        74
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q09-solution-06.webp",
+        "320bec1d7114076be6dbad6045893173b9edebd7741683cb0577ac9933d4dcb5",
+        75
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q09-solution-07.webp",
+        "437c224bb8595b2441162fc9511d26b0313f3ccd94461ab6a43d0878b0ad1cdb",
+        76
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2021-theoretical-host-q7": {
+      "verdict": "matches",
+      "comparison": "A.1（评分包第 53–54 页，Q7-2～Q7-3）：2、6 都保留左环双键，右侧变成乙酰基。在统一投影下，2 的两个 Me 与右侧 H 都用虚楔，6 的两个 Me 用实楔、右侧 H 用虚楔，和评分图一致。2、6 分别满分 2、3 分，漏双键各扣 1 分，立体错误分别扣 1、2 分。\nA.2（第 55–56 页，Q7-4～Q7-5）：选 III，PhN(SO₂CF₃)₂。评分还指出 I、II、IV 有酸性质子，会消耗钾烯醇盐。\nA.3（第 57–58 页，Q7-6～Q7-7）：8 的末端炔、环内烯键和三个原有中心与评分图一致。9 的环氧 O 向前，10 的向后，11、12 各在同一侧链炔上加 CF₂ 成环丙烯，同时保留各自环氧面。13、14 均为反式二醇，环丙烯酮羰基 O 均来自 H₂¹⁸O。13 的非桥头羟基为 ¹⁸O，14 的桥头羟基为 ¹⁸O，另一羟基的 ¹⁶O 来自原环氧。评分允许同时交换 9→11→13 与 10→12→14 整支编号。8 为 3 分，9 至 12 各 2 分，13、14 各有 3 分结构与二醇标签和 1 分羰基标签。漏 O 或 F、错立体、标错羟基及只完成羰基或二醇转化均有相应扣分。\nB.1（第 59–60 页，Q7-8～Q7-9）：17 的两侧 α-溴代式、18 的二苯基环丙烯酮、19 的 1,1-二氯式、21 的 O-苯乙基环丙烯鎓氯化物都对应评分图。17 还接受两 Br 位于同一个 α 碳的 PhCBr₂C(＝O)CH₂Ph，忽略立体，芳环溴代无分。19 可写 C1 连 Cl 的环丙烯鎓与 Cl⁻，亦给全分。21 中 Cl⁻ 为独立对离子，漏写 Cl⁻、将它画成共价 C–Cl 或将体系画成分离的烷氧负离子和氯环丙烯鎓时，各按评分扣 1 分。",
+      "checks": [
+        "A.1 固定两个甲基中心，从 1、5 各自生成的平面烯醇盐重新比对，两个中间体互为镜像，同样非手性条件下 6 与 4 的三个构型均相反。",
+        "A.3 将 13、14 的 ¹⁸O 一律视为普通 O，得到同一反式二醇和同一环丙烯酮。每一路酸开环中，原含 ¹⁶O 的桥环键在未受进攻的碳上保留，新羟基在受进攻碳处与原环氧键反向。",
+        "B.1 21 的 15 个芳香氢来自三个 Ph，另有两个 CH₂ 各两个氢，并保留 O–CH₂。将醇侧 O–CH₂ 断开后，原醇 O 恢复为 18 的羰基，另一片段得到 22。"
+      ],
+      "pitfalls": [
+        "A.1 要追踪右侧 H 在生成烯醇盐前后的状态。2 的烯键断裂保留中心，6 的烯醇盐步骤重新建立中心。",
+        "A.3 交换某一个中间体编号时必须同步交换它的整个支路。两产物各有两个 ¹⁸O，只交换的是带标签的羟基位置，不能漏掉两个羰基标签。",
+        "B.1 19 可用共价式或离子式表达，21 的氯必须按相应评分画成对离子。"
+      ],
+      "teaching": [
+        "为原环氧 O 和水中的 O 分别做标记，画两列平行支路。每列用逆向开环规则连到同一二醇几何，再标哪一个羟基用 ¹⁸O。",
+        "从 21 的芳香氢和两个亚甲基信号反推哪些连接保留，再画出环丙烯鎓稳定的离去片段和亲核取代位置。"
+      ]
+    },
+    "icho-2021-theoretical-host-q8": {
+      "verdict": "corrected",
+      "comparison": "A.1（评分包第 62 页，Q8-2）：A 为萘-2-甲醛，B、C 为相同 2-苯乙烯基萘的 E、Z 异构体，和评分逐键一致。各 3 分，B、C 互换各给 1 分。若 B 留空而 C 写 E 异构体，则 C 给 2 分。全题用交替单双键，每处以圆代键按评分扣 1 分。\nA.2（第 62–63 页，Q8-2～Q8-3）：D 为苯并[ghi]苝，C₂₂H₁₂。盲解的中心环外连续稠合五环与评分图同构，Kekulé 式有 11 个双键。评分图另列两种连错闭环端点的 D′、D″，各给 1 分。\nA.3（第 65–66 页，Q8-5～Q8-6）：三个原有外侧螺旋和三个新生内侧螺旋，盲解的 16 环 C₆₆H₃₆ 图、六条路径与评分的外三内三编号对应。原来三个 P 保留，内侧位点按 120° 旋转循环去重后剩 (P,P,P)、(M,P,P)、(M,M,P)、(M,M,M) 四组，前面都补固定的 (P,P,P)。盲稿以坐标、逐键 Kekulé 式及各路径前端表示全 P 代表。正式作答要把这份表示画成带编号和前后端的完整结构图。评分为代表骨架 2 分、外侧和内侧手性各 1 分，其余三个代表各 1 分。重复每项扣 1 分，最多扣四次。省略完整代表图给 0 分。\nB.1（第 67–68 页，Q8-7～Q8-8）：I 有三个保持原桥甲撑的五元环，复分解把三个原外烯改接到相邻臂，形成各有一条新双键的外六元环。中央芳环维持，盲解的 C₂₁H₁₈ 连接和键级与图一致。把外侧双键全部饱和或改碳架均无分。\nB.2（第 69 页，Q8-9）：盲解沿 J 追踪的三个 Me 在 a₁、a₃、a₅，三重对称骨架与评分一致。盲解在这个投影里把三个桥甲撑都标为朝前，和评分的碗手性相反。订正是保留该平面取代顺序，将三个桥甲撑都画为背向观察者。可以翻转视向并重画平面取代顺序，得到评分框的加粗朝前画法。以一个外六环置于正上方为对照，带加粗朝前桥甲撑的正确图，其上方外六环的 Me 在外边的右端。正式评分正确 K 为 4 分，对映体 2 分，未画立体 1 分，任何一个 Me 放错位而降低对称性给 0 分。",
+      "checks": [
+        "A.2 用 [5] 碳螺烯保留 22 个碳，新增一条键并失去两个 H，得到 12 个边缘 H。同一个反射操作使它们两两成组，对应六条 2H 信号。",
+        "A.3 将三个新螺旋的 2³ 个赋值按三位置的循环作用分成大小 1、3、3、1 的轨道，恰好有四组。旋转中原有三 P 整体保持，可与评分的四个例图逐一对上。",
+        "B.1 外周新双键的两端各来自一个不同原臂，而三个桥甲撑仍各连接同臂的两个桥头。用中央六个无 H 碳、十二个外周 CH 和三个 CH₂ 复核 C₂₁H₁₈。",
+        "B.2 比较评分图 Q8-9 的两幅等效 K。下方虚楔向后的画法中，上方外六环的 Me 在外边左端。翻面成为框内加粗朝前画法时，该 Me 必到右端。盲解保留左端取代却改用前向，故画成了镜像碗。"
+      ],
+      "pitfalls": [
+        "A.1 C 要手动画出两个芳基位于同侧，才能看出可闭环的两个末端相邻。",
+        "A.3 需画一幅真正的完整代表图，普通 SMILES 本身不表达螺旋的前后端。再按同号列出其余异构体，切勿把一个 M 放在 4、5、6 的三个位置分别计数。",
+        "B.2 原桥头碳在复分解时保持构型，后续氧化使之平面化，最终手性由碗面相对于甲基的方位决定。平面取代顺序固定时单独反转碗向会得到另一个对映体。"
+      ],
+      "teaching": [
+        "把三支原有螺旋和三个间隔中的新增螺旋分两种颜色标号。先固定原有 P，再对内侧的八个标法执行 120° 旋转去重。",
+        "从 J 把三个原外烯碳上的 Me 携带到 I，辨认复分解后六个桥头各自的 H。从相同视向消掉这些 H 做芳构化，先画背向的三个残留桥甲撑，再将全图翻面校对加粗朝前的画法。"
+      ]
+    },
+    "icho-2021-theoretical-host-q9": {
+      "verdict": "matches",
+      "comparison": "A.1（评分包第 72–73 页，Q9-3～Q9-4）：4 是炔二羧酸二 PMB 酯，5 是保留两个烯键和氧桥的第一次环加成产物，6 仅氢化呋喃来源的双键。7、8、9 共享双环[2.2.2]二烯，每次保留两对相邻取代位置，四个取代依次为 CO₂PMB、CO₂H、COCl。逐键与评分图一致。5 给 3 分，其余各 2 分，6 还原错双键给 1 分，PMB 画全也可满分。\nA.2（第 74 页，Q9-5）：在分子 1 圈出左右两组脲各两个羰基 O，共四个，与评分圈法一致。\nA.3（第 74 页，Q9-5）：每个分子有四个 NH 作供体，二聚胶囊共八条 N–H···O 氢键。\nA.4（第 75 页，Q9-6）：按 (C₆D₆,C₆D₅F) 计，4.60、4.71、4.82 ppm 的三种填充分别为 (2,0)、(0,2)、(1,1)，每种计 1 分。\nA.5（第 76 页，Q9-7）：依次 A、A、A、A、B。II 的负斜率与正截距给 ΔH＞0、ΔS＞0，其有利项为 −TΔS，归属于 2₂ 包裹 AdA 同时释放两个 C₆D₆。I 归属于 1₂ 与 CH₄。前三项共 2 分、后两项共 1 分，若前三项错误则后两项不能单独得分。",
+      "checks": [
+        "A.1 把 6 氧桥两端与酯取代双键组为下一步的共轭二烯。反推题图二烯中两 CO₂PMB 位于中心单键两端，确定被先还原的是另一条双键。",
+        "A.1 将 9 的 C₁₂H₆O₄Cl₄ 反算质量百分比，C 约 40.5%、H 约 1.7%、O 约 18.0%，与题面相符。",
+        "A.4 两种纯溶剂各有一条峰，混合物多一条峰。在题给满占据、每种组分对应一条峰的模型中，两个位置恰给两种纯组合与一种混合组合。",
+        "A.5 从 ln K_a＝(−ΔH/R)(1/T)＋ΔS/R 独立读线 I 为负焓、负熵，线 II 为正焓、正熵。"
+      ],
+      "pitfalls": [
+        "A.1 6 仍有氧桥。先脱去氧桥形成单环共轭二烯，第二次 Diels–Alder 才建成双环[2.2.2]主架。",
+        "A.2–A.3 在单体图上需圈四处受体 O，二聚体数的是八个供体对应的氢键。",
+        "A.5 读取横轴 1/T 的斜率时，ΔH 前有负号。将斜率符号直接当成焓变符号会交换两线归属。"
+      ],
+      "teaching": [
+        "把两个外加炔各自标成一对碳，在 5 和 7 的三条桥路中找到它们，借元素分析反查 9 的四个酰氯。",
+        "先用两个纯溶剂峰定归属，再把混合占据的一对溶剂画到胶囊里。随后观察 AdA 从溶剂中进入时有两个原客体释放，结合图中的焓、熵符号解释两个封装过程。"
+      ]
+    }
+  },
+  "blind_sha256": "53352587cb536b72777b4c58dd63660050e8b924760622b569617431dc7d3cc3"
+}

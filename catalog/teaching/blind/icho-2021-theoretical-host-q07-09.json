@@ -1,0 +1,171 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-22T14:57:31+00:00",
+  "packet_sha256": "e7bb4a5409baa4a34d147babd9aac6f659e979100c6f2fa463f3b843ec9e6c57",
+  "sources": {
+    "icho-2021-theoretical-host-q7": [
+      [
+        "derived/icho-2021-theoretical-host-problems/q07-problem-01.webp",
+        "f125845d5baf940fe685195f41fdcebfbeaa446b3cb180ec388d1980afd28253",
+        32
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q07-problem-02.webp",
+        "618599f83e2c63acc34103b8cbc018ee1999f5a57cedb304f2e6e790a1afba4a",
+        33
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q07-problem-03.webp",
+        "ccfed62d8d3183afcd644b25d9a3ed28adf91384abd4d5d6e33cbe1bfbda7735",
+        34
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q07-problem-04.webp",
+        "382ff122290d19c79f486fb5cf3bf1a7e89526cf2d24afdf01c5546453a8513a",
+        35
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q07-problem-05.webp",
+        "3b685093069ba70cf82e3942f2955b143ac6b5088f18761d57cf02af6c372e42",
+        36
+      ]
+    ],
+    "icho-2021-theoretical-host-q8": [
+      [
+        "derived/icho-2021-theoretical-host-problems/q08-problem-01.webp",
+        "5c966c3ba6c2003a87f7a09a324d679b9763fca1e85a3141ecde1153dd8cf355",
+        37
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q08-problem-02.webp",
+        "07ab2ad6064d939893f2da5ad7cfa1a822c54ce4df6f73c878536e594bbf541d",
+        38
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q08-problem-03.webp",
+        "bd17e1950abdc7389c8e0470918afb21ecba50aae4eb0e52c9f8ca87e689c5eb",
+        39
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q08-problem-04.webp",
+        "e92d62b515169c5b0e5f88adc6b1a90534242a1adc6681c769eeb6a5b395bc02",
+        40
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q08-problem-05.webp",
+        "ab3e9bf595c6cf5825063f850d1a58aad3c8e33889a64dee5f9d1d30bd2f5355",
+        41
+      ]
+    ],
+    "icho-2021-theoretical-host-q9": [
+      [
+        "derived/icho-2021-theoretical-host-problems/q09-problem-01.webp",
+        "a018e72fa91292e28f9f2e3f2e185e340ac7516910be40ed6231282f53927c49",
+        42
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q09-problem-02.webp",
+        "a7cf330ca39a0f80a50e3c9d366201ed4f6ba55c1ea50ab907f373ce0a207b0a",
+        43
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q09-problem-03.webp",
+        "139665052a8f324f7e08e5f85ea3167e3e0a49b4798a80347ca5e5d44fb5fbc4",
+        44
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q09-problem-04.webp",
+        "31adb3abf299513f8cf49a86a702673e4c04c1d1b78353dcbdcec2c0226b97e0",
+        45
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q09-problem-05.webp",
+        "fea8b267b596653593eda6af85b2fad0d8fa04baf1e35ea449f9e0d2ab3da157",
+        46
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2021-theoretical-host-q7": {
+      "title": "萜类氧同位素追踪与环丙烯鎓活化",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "A.1 末端烯烃断裂与酮的构型",
+          "body": "保持题图 1、4、5 中稠合双六元环的投影。2 是把 1 右侧 –C(Me)＝CH₂ 换成 –C(＝O)Me 所得的 C₁₄H₂₂O。断裂的是末端双键，内部双键保留。2 中左下相邻两 Me 仍为虚楔，右侧连乙酰基的环碳上的 H 仍为虚楔。经过生成区域明确的烯醇盐 3 再质子化，这个右侧中心才重新建立，成为 4 中的实楔 H。5 经同一路得到 6，连接和 4 相同，但 6 左下两 Me 为实楔、右侧 H 为虚楔。理由是右侧中心在形成烯醇盐时消失，来自 1 和 5 的两个烯醇盐在仅有的两个保留中心上互为镜像，在同样非手性的条件下重建右侧中心，给对映的酮。"
+        },
+        {
+          "label": "A.2 烯醇盐的三氟甲磺酰化",
+          "body": "选 III，即 PhN(SO₂CF₃)₂。KHMDS 由甲基端生成动力学烯醇盐，随后其 O 捕获一个 Tf，形成 7 中 –C(OTf)＝CH₂。III 的 N 连两个 Tf，转移一个后离去基有另一个磺酰基稳定。"
+        },
+        {
+          "label": "A.3 8–14 的结构、开环面和氧标签",
+          "body": "沿用题图 7、15 的投影。令 X 为左环原双键上非稠合的上方碳，Y 为同一双键上的上方稠合桥头。左下两 Me 为虚楔，右侧侧链环碳上的 H 为实楔，这三处在 8–14 保持。\n8 由 LDA 使侧链烯醇三氟甲磺酸酯消除为 –C≡CH，环内 X＝Y 保持。式为 C₁₄H₂₀，式量约 188。\n9、10 由过酸在 X＝Y 给两面环氧化物。以 9 表示 X–O、Y–O 均向前的环氧化物，10 表示两键均向后的环氧化物。两者 X–Y 为单键，侧链 –C≡CH 仍在。\n11、12 来自 9、10 的环氧化物保持原立体结构，侧链炔键捕获 CF₂。令 U 为连双环基的炔碳，V 为带 H 的端炔碳，W 为新来的 CF₂ 碳。侧链三元环的闭环为 U＝V–W–U，W 连两个 F。\n13、14 的形成始于水解，水解把 W(F)₂ 换成 W(＝¹⁸O)，仍为 U＝V–W–U 的环丙烯酮。水从原环氧 O 的对面进攻。13 来自前面的 11，水从背面进攻 X，故 X–¹⁸OH 为虚楔、Y–¹⁶OH 为实楔。14 来自后面的 12，水从正面进攻 Y，故 X–¹⁶OH 为虚楔、Y–¹⁸OH 为实楔。13、14 都含一个环丙烯酮 ¹⁸O 和一个羟基 ¹⁸O，即 n＝2，但羟基的标签互换。去标签后两者的反式二醇、三个保留中心及环丙烯酮连接相同。与甲醇反应可把三元环开成 15 的侧链 –C(＝CH₂)–CO₂Me。两支路可同时互换 9↔10、11↔12、13↔14，标签必须随相应环氧面一同交换。"
+        },
+        {
+          "label": "B.1 环丙烯酮、活化剂与离子对",
+          "body": "17 是 Ph–CH(Br)–C(＝O)–CH(Br)–Ph，16 的两侧 α 碳各取代一个 H 为 Br。Et₃N 后净失两份 HBr，得到环丙烯酮 18。定义三元环 C1–C2＝C3–C1，C1＝O、C2 和 C3 各连 Ph。19 保留相同三元环，把 C1＝O 写为 C1(Cl)₂，即 1,1-二氯-2,3-二苯基环丙烯。也可用一个外侧 Cl⁻ 与在 C1 连 Cl 的 2,3-二苯基环丙烯鎓表达离子化。21 是在 C1 接 O–CH₂CH₂Ph 的 2,3-二苯基环丙烯鎓正离子与 Cl⁻：可在同一闭环写 C2＝C3，正电标在 C1。它合有 15 个芳环氢，O–CH₂ 仍在且因正离子骨架而下场。Cl⁻ 取代 O–CH₂ 处，得到 PhCH₂CH₂Cl，原 O 在离去片段上回到环丙烯酮 18 的羰基。"
+        }
+      ],
+      "uncertainties": [
+        "A.3 题图不标定两种环氧面分别编号 9 或 10，以上沿一组明确编号给出整条支路的立体和同位素位置。"
+      ]
+    },
+    "icho-2021-theoretical-host-q8": {
+      "title": "碳螺烯的成环与手性碗状分子",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "A.1 Wittig 产物与光闭环前体",
+          "body": "A＝萘-2-甲醛，Kekulé SMILES 为 O=CC1=CC2=CC=CC=C2C=C1。B 为 (E)-2-苯乙烯基萘，C 为 (Z)-2-苯乙烯基萘，连接均为 2-萘基–CH＝CH–苯基。B 中两芳基在烯键两侧，C 中两芳基同侧。由题图 Int. 逆推，萘的进攻位置是邻接乙烯基的 α 碳，产物中饱和的另一个端碳来自苯基邻位。只有同侧异构体 C 能先使两个成键端点相邻进行光电环合，随后 I₂ 氧化为 [4]C。"
+        },
+        {
+          "label": "A.2 [5] 碳螺烯的氧化闭合副产物",
+          "body": "D 是用一个新 C–C 键连接 [5] 碳螺烯两个相对的湾区端碳、净失 2 H 后形成的 C₂₂H₁₂，连接为苯并[ghi]苝。可画成中心一个六元环，五个外周六元环连续稠合在中心的五条边上，留一条边无外环。一个明示交替双键的 Kekulé SMILES 为 C1=2C3=C4C=5C6=C1C(C=CC2C=CC3=CC=C4)=CC=C6C=CC5。中央闭合后骨架有能两两对应的 12 个氢，符合六个 2H 信号。"
+        },
+        {
+          "label": "A.3 三聚体 G 的成键与六个螺旋的编号",
+          "body": "G 的完整碳图可逐环复画。用轴坐标 (q,r) 定六元环中心，实际平面中心为 (2q＋r,√3r)，以中心间距为 2。每个环依时针使用顶点偏移 (0,2/√3)、(1,1/√3)、(1,−1/√3)、(0,−2/√3)、(−1,−1/√3)、(−1,1/√3)，重合边稠合。新苯环 O 在 (0,0)。以背离新环的方向为基准，第一支 F 的五环依序为 A′₁=(2,1)、A₁=(1,1)、Q₁=(1,0)、B₁=(2,−1)、B′₁=(3,−1)。Q₁ 以原来两个带 Br 的相邻碳作为共享边稠合到 O。第二、第三支将五个中心分别绕 O 逆时针旋转 120°、240°，轴坐标变换 R(q,r)＝(−q−r,q)。因此三支均保留 F 原有五个环，形成一个 16 环、66 C、36 H 的骨架。一个交替单双键表示为 C=12C3=C(C=4C(C1C5=C(C6=C2C=CC7=C6C=CC=C7)C8=C(C=C5)C=CC=C8)=C9C(=C%10C4C=CC%11=C%10C=CC=C%11)C=%12C(C=C9)=CC=CC%12)C%13=C(C%14=C3C=CC%15=C%14C=CC=C%15)C%16=C(C=C%13)C=CC=C%16。\n手性编号 1、2、3 分别沿第 i 支的原路径 A′ᵢ–Aᵢ–Qᵢ–Bᵢ–B′ᵢ。4、5、6 分别沿第 i 与第 i＋1 支之间的新路径 Aᵢ–Qᵢ–O–Qᵢ₊₁–Bᵢ₊₁，i 按 1、2、3 循环。参照异构体 (1,2,3,4,5,6)＝(P,P,P,P,P,P) 可在以上碳图沿原路径用 B′ᵢ 作前端、沿新路径用 Aᵢ 作前端，并从靠前端绕向靠后端画顺时针弧，和题示 P 一致。\n母体的 1、2、3 固定为 P。新的 4、5、6 可分别取 P 或 M，同时旋转 120° 只循环置换编号，故留下 (P,P,P,P,P,P)、(P,P,P,M,P,P)、(P,P,P,M,M,P)、(P,P,P,M,M,M) 四个代表。"
+        },
+        {
+          "label": "B.1 开闭环复分解中间体 I",
+          "body": "按题图中央苯环在右上顶点起顺时针编号 c₀…c₅，以下下标模 6。每个 cⱼ 向外连桥头 bⱼ，而每个 bⱼ 向外连一端烯碳 aⱼ。保留三个桥甲撑 mᵢ（i＝0、1、2），分别连接 b₂ᵢ 与 b₂ᵢ₊₁。因此三个五元环为 c₂ᵢ–b₂ᵢ–mᵢ–b₂ᵢ₊₁–c₂ᵢ₊₁–c₂ᵢ。环开复分解拆开 H 中三个 a₂ᵢ＝a₂ᵢ₊₁ 的原配对，闭环改与邻臂成三个 a₂ᵢ₊₁＝a₂ᵢ₊₂。新六元环为 c₂ᵢ₊₁–b₂ᵢ₊₁–a₂ᵢ₊₁＝a₂ᵢ₊₂–b₂ᵢ₊₂–c₂ᵢ₊₂–c₂ᵢ₊₁。中央苯环可画 c₁＝c₂、c₃＝c₄、c₅＝c₀，其余中央边单键。外周 b、a 各六个 CH，m 三个 CH₂，中央六 C 无 H，合为 C₂₁H₁₈。"
+        },
+        {
+          "label": "B.2 甲基取向和碗手性的保留",
+          "body": "在 B.1 的同一编号中，J 的 Me 位于原开环烯烃的 a₁、a₃、a₅，即原图右下、左下和顶端的三个外烯碳。复分解后 Me 仍在原碳。氧化时六个 bⱼ 变成 sp²；可用六个 bⱼ＝aⱼ、三个中央 c₁＝c₂、c₃＝c₄、c₅＝c₀ 表示 K 的交替双键，I 的 aⱼ＝aⱼ₊₁ 变为单键。此时三个外六环芳构化，三个五元环保留各自的 mᵢ＝CH₂。以题图 J 同一方向看，画右侧、左下、左上三个 mᵢ 处的桥甲撑向观察者突起（相邻的外环边加粗），与三个原甲撑桥位于同一面的方向一致。K 因而是具有上述 Me 顺序与碗向的三甲基 sumanene，式为 C₂₄H₁₈。"
+        }
+      ],
+      "uncertainties": [
+        "A.3 以中央稠合顺序、逐环坐标和六条带前后端的螺旋路径表示图形，并按三聚体的三重旋转去重。B.2 的碗手性以编号视向和向前的三个桥甲撑表示。"
+      ]
+    },
+    "icho-2021-theoretical-host-q9": {
+      "title": "桥环胶囊的合成与主客体热力学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "A.1 4–9 的桥环构造",
+          "body": "4 为 PMBO₂C–C≡C–CO₂PMB，由炔二羧酸两端酯化生成。\n对 5，用 T、W 表示来自呋喃的两个桥头，U、V 表示剩余两个呋喃碳，A、B 表示 4 的两个炔碳。Diels–Alder 产物的三条桥路是 T–O–W、T–U＝V–W、T–A＝B–W，A、B 各带 CO₂PMB。\n制备 6 时只把 5 的 U＝V 还原为 U–V，U、V 成 CH₂，保留带两个酯的 A＝B 及氧桥。Ti⁰ 随后去掉 T–O–W 桥，形成 T＝A–B＝W 的共轭二烯，仍由 T–U–V–W 另一条路闭合成六元环。题图二烯的两个酯位于中央 A–B 单键两端。\n7 来自该二烯与 4 的环加成，令新炔碳为 C、D。形成的双环[2.2.2]骨架有三条桥路 T–U–V–W、T–A＝B–W、T–C＝D–W，A、B、C、D 各带 CO₂PMB。\n8 与 7 骨架相同，把四个 CO₂PMB 均换为 CO₂H。离去的四份 PMB 在苯甲醚对位被捕获，符合题图四份二芳甲烷副产物。\n9 保留 8 的双环[2.2.2]二烯骨架，将四个 CO₂H 全改为 C(＝O)Cl。按 C、H、O 的质量分数补出 Cl 约 39.83%，再除以各原子量可得原子比 C:H:O:Cl 约 12:6:4:4。C₁₂H₆O₄Cl₄ 与四酰氯相符，可分别用相邻成对酰氯与题图二胺端缩合出两侧的环。"
+        },
+        {
+          "label": "A.2 氢键受体 X",
+          "body": "圈出分子 1 四个脲羰基的 O，左右各两个。脲 N 的孤对共轭，题图的四个 NH 则是供体。"
+        },
+        {
+          "label": "A.3 二聚胶囊的氢键数",
+          "body": "每个 1 有四个 NH，各与另一分子的一处羰基 O 配对。两分子共有 2×4＝8 个 N–H···O＝C 氢键。"
+        },
+        {
+          "label": "A.4 三个填充胶囊对应的客体",
+          "body": "按题设满占据与每种组成一条峰的模型，两种相近大小的溶剂产生两个纯占据和一个混合占据，故每个胶囊可装两个分子。按 (C₆D₆,C₆D₅F) 写，4.60 ppm 对应 (2,0)，4.71 ppm 对应 (0,2)，4.82 ppm 对应 (1,1)。前两个归属由各自纯溶剂峰确定。"
+        },
+        {
+          "label": "A.5 van ’t Hoff 图上的能量与熵驱动",
+          "body": "(1)–(5) 依次 A、A、A、A、B。ln K_a＝−ΔH/(RT)＋ΔS/R。线 II 的斜率为负、截距为正，因此 ΔH＞0、ΔS＞0， 有利项为 −TΔS，属熵驱动。2₂ 装入 AdA 时排出原在空腔中的苯溶剂，有利于正熵变，故是线 II。1₂ 原来没有苯溶剂，包裹 CH₄ 会降低自由度，依赖有利相互作用的负焓，对应线 I。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}
