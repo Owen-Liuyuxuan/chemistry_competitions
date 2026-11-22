@@ -52,6 +52,18 @@
     const safe = safeUrl(url);
     return safe ? `<a href="${safe}" target="_blank" rel="noopener noreferrer">${escape(label)} ↗</a>` : '';
   };
+  const lessonText = (value) => {
+    const text = String(value ?? '');
+    const citations = /\[([^\]\r\n]+)\]\((https?:\/\/[^\s()]+)\)/gi;
+    let markup = '';
+    let offset = 0;
+    for (const match of text.matchAll(citations)) {
+      markup += escape(text.slice(offset, match.index));
+      markup += sourceLink(match[2], match[1]) || escape(match[0]);
+      offset = match.index + match[0].length;
+    }
+    return markup + escape(text.slice(offset));
+  };
   const tagHtml = (tag, interactive = false) => interactive ? `<button class="tag tag-button" type="button" data-tag="${escape(tag)}">${escape(tag)}</button>` : `<span class="tag">${escape(tag)}</span>`;
   const getQuestionTags = (paper) => [...new Set((paper.question_ids || []).flatMap((id) => questionMap.get(id)?.tags || []))];
   let questionMap = new Map();
@@ -169,7 +181,7 @@
   }
 
   const noteList = (title, items) => items?.length
-    ? `<section class="lesson-notes"><h4>${escape(title)}</h4><ul>${items.map((item) => `<li>${escape(item)}</li>`).join('')}</ul></section>`
+    ? `<section class="lesson-notes"><h4>${escape(title)}</h4><ul>${items.map((item) => `<li>${lessonText(item)}</li>`).join('')}</ul></section>`
     : '';
 
   function renderTeaching(question) {
@@ -189,7 +201,7 @@
       `<section class="lesson-step"><h4>${escape(label)}</h4><p>${escape(body)}</p></section>`).join('');
     const analysis = review ? `<section class="lesson-panel">
       <h3>对照与教学</h3><p class="lesson-status">${escape(verdictLabels[review.verdict])}</p>
-      <p class="lesson-text">${escape(review.comparison)}</p>
+      <p class="lesson-text">${lessonText(review.comparison)}</p>
       ${review.reference ? `<p>${sourceLink(review.reference.url, review.reference.label)}</p>` : ''}
       ${noteList('核查依据', review.checks)}
       ${noteList('易错点', review.pitfalls)}
