@@ -1,0 +1,40 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-22T08:49:46+00:00",
+  "packet_sha256": "3cdf564627af8bacbaf1b31fda6c53d8fab80773c1d277461e20e9d9b9960d05",
+  "sources": {
+    "icho-2021-theoretical-host-q3": [
+      [
+        "derived/icho-2021-theoretical-host-problems/q03-problem-01.webp",
+        "3cb15ff5ff2478cf4dda4432b83f65914ec219a9b5605ccc182079033cf67422",
+        17
+      ],
+      [
+        "derived/icho-2021-theoretical-host-problems/q03-problem-02.webp",
+        "ad3030a65fdfcef44c646e30d629e9a0fb647a7762fb4410fd37c6a7fe8447a2",
+        18
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2021-theoretical-host-q3": {
+      "title": "化学平衡、比耳定律与测量光程",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "A.1 稀释后重新平衡的吸收系数比",
+          "body": "初态 K＝(0.0100)(0.000100)/(0.00100)＝1.00×10⁻³ mol L⁻¹。稀释后总酸浓度 C_T＝0.00550 mol L⁻¹。按题设唯一化学平衡和电中性，初液的 [Na⁺]＝[A⁻]−[H⁺]＝0.00990 mol L⁻¹。混合后 [Na⁺]＝0.004950 mol L⁻¹，[Cl⁻]＝10⁻²⋅⁵⁰⁰/2＝0.00158114 mol L⁻¹。令 h＝[H⁺]，s＝[Na⁺]−[Cl⁻]＝0.00336886 mol L⁻¹，则 [A⁻]′＝s＋h，[HA]′＝C_T−s−h。代入 K＝h(s＋h)/(C_T−s−h) 并取正根，得 h＝4.42902×10⁻⁴ mol L⁻¹，[A⁻]′＝0.00381176，[HA]′＝0.00168824 mol L⁻¹。相同光程 l 在同一波长的吸光度相等，故 ε_HA/ε_A⁻＝([A⁻]₀−[A⁻]′)/([HA]′−[HA]₀)＝8.991≈8.99。"
+        },
+        {
+          "label": "B.1 恒定横向光程下的比值",
+          "body": "x 方向光程 l_x 不随移动壁变化。限于题给理想气体，初始 A_B1＝l_xε_DP/(RT)，平衡 A_B1＝l_x(ε_Dp_D＋ε_Mp_M)/(RT)。由 p_D＋p_M＝P，两式相减得 (ε_D−ε_M)p_M＝0。平衡有 M，故 ε_D/ε_M＝1。"
+        },
+        {
+          "label": "B.2 随活塞长度变化的纵向光程",
+          "body": "y 方向沿移动壁位移，l_y0＝V₀/S，l_y＝V/S，因此 A_B2 初态为 ε_Dn₀/S，末态为 (ε_Dn_D＋ε_Mn_M)/S。吸光度相等给 ε_D(n₀−n_D)＝ε_Mn_M。按 D ⇌ 2M，n_M＝2(n₀−n_D)，有 ε_D/ε_M＝2。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

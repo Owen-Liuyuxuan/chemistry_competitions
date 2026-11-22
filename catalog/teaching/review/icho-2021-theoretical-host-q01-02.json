@@ -1,0 +1,121 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-22T08:52:38+00:00",
+  "packet_sha256": "19a290d80c5b039c2ab2afdabd8c41b422b4f9f0257fb02bc0b8bcc05de4eaad",
+  "sources": {
+    "icho-2021-theoretical-host-q1": [
+      [
+        "derived/icho-2021-theoretical-host-combined/q01-solution-01.webp",
+        "d4cec226a6b91161b28b8a716af6684909df260ba2710bf46365ea83cf4f0f8e",
+        8
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q01-solution-02.webp",
+        "0eed9c669e5053d1be0bf6042886018159449bd043975808177404544d1b721d",
+        9
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q01-solution-03.webp",
+        "8a6c31f0043fc41c6d768430dccd0d543b70efc893ee15b0f91fcf989c7e6219",
+        10
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q01-solution-04.webp",
+        "74ba06b218593a3a21b9a93d90897c7a4269b9e0d3f585449ab713550d459943",
+        11
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q01-solution-05.webp",
+        "d104ad594abb75054085cfd00175f73537e2e8130cb4923f83b3e93fe9fa75bb",
+        12
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q01-solution-06.webp",
+        "3f780620e89bcb95f5cd202f3d980ba32491397c2984bc4f69fb07445825414a",
+        13
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q01-solution-07.webp",
+        "6cd0582257dabee210961d81288f4557f16942c559d53bda7bb1d8435a6da581",
+        14
+      ]
+    ],
+    "icho-2021-theoretical-host-q2": [
+      [
+        "derived/icho-2021-theoretical-host-combined/q02-solution-01.webp",
+        "6e12373defa80f04c4c6ef8017d33da252596ec5189b6f9fee8a65f86a6add36",
+        15
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q02-solution-02.webp",
+        "093d1283f73077953cf3c8fbe5f5b6c249fb605cdfec1b186900bd5df478e3d9",
+        16
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q02-solution-03.webp",
+        "e25d2671b985400e430298d4200c092eb02bc83798a93b4aee714ec4c20eb01f",
+        17
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q02-solution-04.webp",
+        "3167ac65894445d249f004c3f62d5ff986837072557fcad0726fd1bef70dc662",
+        18
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q02-solution-05.webp",
+        "1d004f3856918a355eca18c990ffc92e9da8380a825fb76a2bab14f71d0a0d08",
+        19
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q02-solution-06.webp",
+        "2e0f6eaf4a3ce7f56dc96142d93bbff27783a1e57b7c9e528fe84369d4ef3b0a",
+        20
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q02-solution-07.webp",
+        "e914cb2a38a20e09e83454012d0b35587f0ec909f3c19cc5ee7bc56d72683398",
+        21
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2021-theoretical-host-q1": {
+      "verdict": "matches",
+      "comparison": "A.1（评分包第 10 页，Q1-3）：三项依次 B、F、A，各 2 分，对应 d_gas≈0.07 nm、d_M≈0.23 nm、h_ad≈0.03 nm。\nA.2（第 10 页，Q1-3）：两项 H、D，各 2 分。气相解离需约 400 kJ mol⁻¹，从气相分子到吸附势阱释放约 100 kJ mol⁻¹，均按 1 mol H₂ 计。\nB.1（第 11 页，Q1-4）：C＝k₁/k₂，与评分一致。评分简写稳态为 r₁＝r₂＋r₃。盲解把 r₁、r₂ 按每次交换一个 H₂ 的反应进度计，写 H 原子收支 2r₁−2r₂＝r₃。在题给快吸脱附的极限中，两种归一化均给 r₁≈r₂。正确最终值给全分，评分也对准平衡式和覆盖度表达式各设 2 分。\nB.2（第 12 页，Q1-5）：A＝2.4×10⁻⁷ mol s⁻¹ m⁻²，盲解保留中间精度为 2.405×10⁻⁷。一个气相 H₂ 消失对应两个 H 原子进入体相，漏系数 2 按评分扣 1 分。\nB.3（第 13 页，Q1-6）：正常分支 k₃＝1.1×10⁻¹ s⁻¹，题给备用 A＝3.6×10⁻⁷ 时为 1.7×10⁻¹ s⁻¹。评分接受按 θ＝1/1.01 精算，也接受在 PC≫1 时取 θ≈1。\nB.4（第 14 页，Q1-7）：选 (b)。盲解用两个压力点的精确 r₃ 值检验，评分用 r₃≈k₃√(CP)，即约 2.4√(P/Pa) s⁻¹，两种处理给同一选项。",
+      "checks": [
+        "A.1 结合几何和等势图确认 d 的含义。末态两个 H 的水平距离对应两个相邻间隙间距，h_ad 则是该势阱的纵坐标。",
+        "B.2–B.3 用 A×S 把按单位面积给出的体相吸收通量换算为总 H 原子流，再除以 2 换回气相 H₂。代回 v＝RT(AS/2)/V，得约 4.0×10⁻⁴ Pa s⁻¹。",
+        "B.4 在 P＝1.0×10⁻⁶ Pa 处，低压近似得 2.4×10⁻³ s⁻¹，精确式得 2.29×10⁻³ s⁻¹。两者均落在同一条候选曲线的读图范围。"
+      ],
+      "pitfalls": [
+        "A.1 图 1 为示意图，长度值应在图 2 读出。比较气相和表面吸附态时，分别找高 z 通道和低 z 的闭合势阱。",
+        "B.2 气相压强追踪的是分子 H₂，题目问吸收的原子 H。B.3 再从每平方米每秒的摩尔量换成每位点每秒的个数。",
+        "B.4 必须连同横轴标示的 10⁻⁶ Pa 一起代入。压力直接代 1 会错误进入近饱和区。"
+      ],
+      "teaching": [
+        "在势能图上先沿高 z 平移求纯气相解离能，再定位表面势阱，用坐标和等势线同时读出 A.1 和 A.2。",
+        "把 B.3 的 PC＝10⁴ 与 B.4 的 PC≪1 代到同一个覆盖度式。由同一模型得到高压趋于 k₃、低压随 √P 增长的两个极限。"
+      ]
+    },
+    "icho-2021-theoretical-host-q2": {
+      "verdict": "matches",
+      "comparison": "A.1（评分包第 16 页，Q2-2）：官方给低温 K→0（3 分）和高温 K→2（5 分）。盲解采用同一物理极限，并用随机分布再验高温一端。H₂＋DI⇌HD＋HI 中只有 HD 的两个同位素位置贡献因子 2。高温时有限反应焓除以 RT 趋零，K 的极限由同位素简并度决定。低温结果取有限正的反应焓极限，且反应熵项不抵消焓项的发散。若把题面的正焓仅理解为所有 T＞0 处的符号约束，数学上仍需说明低温焓如何趋近，这个边界在盲解中已注明。\nA.2（第 17 页，Q2-3）：HD、D₂ 波数分别为 3603.5、2942.3 cm⁻¹，2HD→H₂＋D₂ 的零点焓差为 −621 J mol⁻¹。评分检查两个波数、从 cm⁻¹ 到 J mol⁻¹ 的换算与带符号的零点能差。\nA.3（第 18–19 页，Q2-4～Q2-5）：Δ_D₂＝0.200。盲解直接用氘原子守恒求最终分子比例，评分以高温随机分布为起点求移动量 x＝4.8504×10⁻⁹，同样得 x_D₂≈2.9112×10⁻⁸。评分也接受稀丰度近似 Δ_D₂≈0.300/0.250−1＝0.200。公式中的 0.250 属于反应 2HD⇌H₂＋D₂ 的高温极限。\nA.4（第 20–21 页，Q2-6～Q2-7）：最常见的 47 同位素分子是 ¹³C¹⁶O¹⁸O，计入两个氧排列。盲解直接保留丰度位数得 R*≈4.505464×10⁻⁵，T≈295.3 K。评分采用 R*≈4.50547×10⁻⁵、Δ₄₇≈7.06×10⁻⁴，末值写 296 K。约 0.7 K 的差值来自用接近的 R₄₇ 与 R* 求小差时放大中间舍入。",
+      "checks": [
+        "A.1 在随机模型下，[HD]/[H₂]＝2q/p、[HI]/[DI]＝p/q，相乘给 2。由 van ’t Hoff 关系，低温 ln K 的变化取决于 ∫[T,T₀] ΔH°(u)/(Ru²) du。正的非零低温焓极限使积分发散并令 K→0，而仅设 ΔH°＝aT²、a＞0 时该积分可有限。",
+        "A.2 波数的带符号零点差约 −51.9 cm⁻¹，乘 1 cm⁻¹ 对应的 11.963 J mol⁻¹，得约 −621 J mol⁻¹。",
+        "A.3 将 x(H₂)＝0.999688509、x(HD)＝0.0003114618、x(D₂)＝2.91116×10⁻⁸ 回代，得 K≈0.300 和 (x(HD)＋2x(D₂))/2＝1.5576×10⁻⁴，两条条件同时成立。",
+        "A.4 代 T＝295.3 K 回经验式得 Δ₄₇≈7.071×10⁻⁴，用未提早舍入的 R* 恢复 4.50865×10⁻⁵。"
+      ],
+      "pitfalls": [
+        "A.1 高温焓项趋零后仍有熵项。H₂＋DI⇌HD＋HI 只生成一个 HD，不能直接移用题引 ¹²C¹⁶O₂＋¹²C¹⁸O₂⇌2¹²C¹⁶O¹⁸O 的因子 4。",
+        "A.2 先用每个振子的 ½hν，再按 2HD 的反应计量相减。单分子到每摩尔的换算还要乘 Nₐ。",
+        "A.3 氘天然丰度是原子比例，D₂ 的高温概率为其平方。A.4 的两个混合同位素氧位置贡献因子 2，Δ 对舍入敏感。"
+      ],
+      "teaching": [
+        "先用两格同位素排列图得 HD 的因子 2 和 D₂ 的平方概率，再用 ΔG° 在温度极限保留相应项。",
+        "并排写 A.3 的氘守恒精确解和 K/K_high−1 近似，解释为什么极少的氘可以支撑近似，随后讨论 A.4 因差值小而需要保留的有效数字。"
+      ]
+    }
+  },
+  "blind_sha256": "cb0983c8fd42e4ccacb3f1d00f8901d94044adfc93eb5aa2220b26fd27118c52"
+}

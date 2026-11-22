@@ -42955,9 +42955,10 @@
     "year": 2024,
     "stage": "national-iii",
     "number": 1,
-    "title": "实验 1 · Using the provided materials, determine the enthalpy of (heat of) solution, in kJ/mol, for the three un",
+    "title": "实验 1 · 测定三种未知固体的溶解焓",
     "tags": [
       "物理化学",
+      "分析化学",
       "实验操作",
       "材料化学"
     ],
@@ -43008,9 +43009,20 @@
           ],
           "image": "derived/usnco-2024-national-iii-combined/q01-problem-04.webp",
           "sha256": "6b64a34ff4f880c017633c4f5980e9ef715df777605aee957945c34fe18d6df0"
+        },
+        {
+          "page": 11,
+          "clip": [
+            30.0,
+            76.0,
+            588.0,
+            292.0
+          ],
+          "image": "derived/usnco-2024-national-iii-combined/q01-problem-05.webp",
+          "sha256": "d33ae83ed04da7ce6a10102584833c39a35d28334dcdedb068da384b7b87be8d"
         }
       ],
-      "notes": ""
+      "notes": "含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。"
     },
     "solution": {
       "resource_id": "usnco-2024-national-iii-combined",
@@ -43041,7 +43053,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -43052,7 +43064,7 @@
     "year": 2024,
     "stage": "national-iii",
     "number": 2,
-    "title": "实验 2 · P t f ACS USNCO N t f USNCO L l S ti E ft A il 21 2024 P 3 Lab Problem 2 Question: Surface tension in a",
+    "title": "实验 2 · 用玻璃毛细管区分五种液体",
     "tags": [
       "酸碱平衡",
       "实验操作",
@@ -43105,13 +43117,35 @@
           ],
           "image": "derived/usnco-2024-national-iii-combined/q02-problem-04.webp",
           "sha256": "64ec44be58e722751afce7f7627b8efa97ab7a459d4eeb035436bd4f9603f517"
+        },
+        {
+          "page": 11,
+          "clip": [
+            30.0,
+            239.5,
+            588.0,
+            290.4
+          ],
+          "image": "derived/usnco-2024-national-iii-combined/q02-problem-05.webp",
+          "sha256": "c7fb16e8b66939a07bc49e12ec1d2cb69ac0e1a05629cc375e5f711f71c7064f"
+        },
+        {
+          "page": 11,
+          "clip": [
+            30.0,
+            349.0,
+            588.0,
+            411.0
+          ],
+          "image": "derived/usnco-2024-national-iii-combined/q02-problem-06.webp",
+          "sha256": "7189022128e9db4af29d2a34a564ed9176dae77096cb67a1c555c9015584b496"
         }
       ],
-      "notes": ""
+      "notes": "含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。"
     },
     "solution": null,
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -46719,11 +46753,13 @@
     "year": 2023,
     "stage": "national-iii",
     "number": 1,
-    "title": "实验 1 · Using the provided materials, determine the molar mass and pKa of an unknown monoprotic weak acid.",
+    "title": "实验 1 · 测定未知一元弱酸的摩尔质量和酸度常数",
     "tags": [
       "化学计量",
       "酸碱平衡",
+      "分析化学",
       "实验操作",
+      "生物化学",
       "材料化学"
     ],
     "text_excerpt": "Safety Considerations You are required to wear approved eye protection at all times during this laboratory practical. You also must follow all directions given by your examiner for dealing with spills and with disposal of wastes. Lab Problem 1 Question: Using the provided materials, determine the molar mass and pKa of an unknown monoprotic weak acid. Answer Sheet for Laboratory Practical Problem 1 Examinor's Name: __",
@@ -46773,9 +46809,42 @@
           ],
           "image": "derived/usnco-2023-national-iii-combined/q01-problem-04.webp",
           "sha256": "9334cdd883b5ffdaa329dce35ee2f365fa0251f2f238a92abca1d5b735fad4f4"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            51.0,
+            588.0,
+            333.0
+          ],
+          "image": "derived/usnco-2023-national-iii-combined/q01-problem-05.webp",
+          "sha256": "6a7e2757668c96e047f9ccf913a4ea7daf22bc393198c7be8a80c31827dd1541"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            404.6,
+            588.0,
+            472.0
+          ],
+          "image": "derived/usnco-2023-national-iii-combined/q01-problem-06.webp",
+          "sha256": "725487489c41a9c66d290e1d535c70d3f1c558e84e7f7147a48abcc56b065a47"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            485.6,
+            588.0,
+            512.2
+          ],
+          "image": "derived/usnco-2023-national-iii-combined/q01-problem-07.webp",
+          "sha256": "c90319084ff525ad99e7f7cf5cd1d44cf33d2b335daa0c964cdab53132059ade"
         }
       ],
-      "notes": ""
+      "notes": "含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。"
     },
     "solution": {
       "resource_id": "usnco-2023-national-iii-combined",
@@ -46806,7 +46875,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -46817,7 +46886,7 @@
     "year": 2023,
     "stage": "national-iii",
     "number": 2,
-    "title": "实验 2 · P t f ACS USNCO N t f USNCO L l S ti E ft A il 23 2023 P 3 Lab Problem 2 Question: Sodium alginate is i",
+    "title": "实验 2 · 比较三种阳离子对海藻酸盐的交联",
     "tags": [
       "酸碱平衡",
       "结构化学",
@@ -46871,9 +46940,64 @@
           ],
           "image": "derived/usnco-2023-national-iii-combined/q02-problem-04.webp",
           "sha256": "b65ac99b1801a41394c0f3a539c04e3d35f693cf0bccd7d4e5f73a6ec2af16fd"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            51.0,
+            588.0,
+            333.0
+          ],
+          "image": "derived/usnco-2023-national-iii-combined/q02-problem-05.webp",
+          "sha256": "6a7e2757668c96e047f9ccf913a4ea7daf22bc393198c7be8a80c31827dd1541"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            525.8,
+            588.0,
+            565.9
+          ],
+          "image": "derived/usnco-2023-national-iii-combined/q02-problem-06.webp",
+          "sha256": "e9d15263f4e13ea9624420cbe0ce3f7ef7a79db3b8f6a26b59d5d70c38603af9"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            606.0,
+            588.0,
+            632.7
+          ],
+          "image": "derived/usnco-2023-national-iii-combined/q02-problem-07.webp",
+          "sha256": "ca91d8223f94f6fe178b4fab73f789eb6b10d8a074e547c6fc26e306e8c635ed"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            646.8,
+            588.0,
+            673.4
+          ],
+          "image": "derived/usnco-2023-national-iii-combined/q02-problem-08.webp",
+          "sha256": "fe7b04907686a684810a0086242b5b67118ddbe0551892695b53c7acbc71a321"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            686.7,
+            588.0,
+            700.5
+          ],
+          "image": "derived/usnco-2023-national-iii-combined/q02-problem-09.webp",
+          "sha256": "e8615a9b2867fb3f8723d7e940317bac84d90711cc2ced33bb52c3baeda9f31a"
         }
       ],
-      "notes": ""
+      "notes": "含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。"
     },
     "solution": {
       "resource_id": "usnco-2023-national-iii-combined",
@@ -46904,7 +47028,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -49545,11 +49669,14 @@
     "year": 2022,
     "stage": "national-iii",
     "number": 1,
-    "title": "实验 1 · Antacids are a class of medications that neutralize acid in the stomach. Determine the moles of HCl, si",
+    "title": "实验 1 · 测定一片抗酸药的中和容量",
     "tags": [
       "化学计量",
       "酸碱平衡",
-      "实验操作"
+      "分析化学",
+      "实验操作",
+      "生物化学",
+      "材料化学"
     ],
     "text_excerpt": "Safety Considerations You are required to wear approved eye protection at all times during this laboratory practical. You also must follow all directions given by your examiner for dealing with spills and with disposal of wastes. Lab Problem 1 Question: Antacids are a class of medications that neutralize acid in the stomach. Determine the moles of HCl, simulating stomach acid that can be neutralized by a tablet of co",
     "problem": {
@@ -49598,9 +49725,42 @@
           ],
           "image": "derived/usnco-2022-national-iii-combined/q01-problem-04.webp",
           "sha256": "6e74f61030ebaf4e0f5142dfb3521cf8549b127b03728a76495670bfd81e4fe5"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            75.0,
+            588.0,
+            292.0
+          ],
+          "image": "derived/usnco-2022-national-iii-combined/q01-problem-05.webp",
+          "sha256": "bba9a6e6f1f6c617b305ab21634406a143e1726ae05afa2bd7f58ae433a4bf4f"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            300.0,
+            588.0,
+            338.8
+          ],
+          "image": "derived/usnco-2022-national-iii-combined/q01-problem-06.webp",
+          "sha256": "b20709b56d64d5fb5bd44b1599850b7c0c758e827b3e3b96921464e5ee848dd9"
+        },
+        {
+          "page": 10,
+          "clip": [
+            30.0,
+            364.0,
+            588.0,
+            392.0
+          ],
+          "image": "derived/usnco-2022-national-iii-combined/q01-problem-07.webp",
+          "sha256": "b96f3de2189126a7131ced51b31315fbbe7d44e136d37b492eee05a1bbe7d234"
         }
       ],
-      "notes": ""
+      "notes": "含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。"
     },
     "solution": {
       "resource_id": "usnco-2022-national-iii-combined",
@@ -49642,7 +49802,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -49653,7 +49813,7 @@
     "year": 2022,
     "stage": "national-iii",
     "number": 2,
-    "title": "实验 2 · Property of ACS USNCO – Not for use as USNCO National Exam after May 1, 2022 Page 3 Lab Problem 2 Quest",
+    "title": "实验 2 · 鉴别六种粉末",
     "tags": [
       "酸碱平衡",
       "实验操作",
@@ -49706,9 +49866,20 @@
           ],
           "image": "derived/usnco-2022-national-iii-combined/q02-problem-04.webp",
           "sha256": "f7ee63aca3f34f38060456d06b6538314cec8501932ca2dea9e265144c9f27af"
+        },
+        {
+          "page": 11,
+          "clip": [
+            30.0,
+            132.0,
+            588.0,
+            350.1
+          ],
+          "image": "derived/usnco-2022-national-iii-combined/q02-problem-05.webp",
+          "sha256": "048f12bcbac4df7f8e705aa0300d2d52fa5ddf2b1fb665a4f7c78c350d13da64"
         }
       ],
-      "notes": ""
+      "notes": "含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。"
     },
     "solution": {
       "resource_id": "usnco-2022-national-iii-combined",
@@ -49750,7 +49921,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },

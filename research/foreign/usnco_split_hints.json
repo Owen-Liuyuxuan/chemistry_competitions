@@ -9791,7 +9791,7 @@
     "sections": [
       {
         "number": 1,
-        "title": "实验 1 · Using the provided materials, determine the enthalpy of (heat of) solution, in kJ/mol, for the three unkn",
+        "title": "实验 1 · 测定三种未知固体的溶解焓",
         "page": 3,
         "y": 160.38,
         "x0": 35,
@@ -9834,13 +9834,21 @@
               578,
               741.08
             ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              30,
+              76,
+              588,
+              292
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       },
       {
         "number": 2,
-        "title": "实验 2 · P t f ACS USNCO N t f USNCO L l S ti E ft A il 21 2024 P 3 Lab Problem 2 Question: Surface tension in a h",
+        "title": "实验 2 · 用玻璃毛细管区分五种液体",
         "page": 3,
         "y": 160.38,
         "x0": 35,
@@ -9883,11 +9891,29 @@
               578,
               741.08
             ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              30,
+              239.5,
+              588,
+              290.4
+            ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              30,
+              349,
+              588,
+              411
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       }
-    ]
+    ],
+    "notes": "含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。"
   },
   {
     "resource_id": "usnco-2024-national-iii-combined",
@@ -13029,7 +13055,7 @@
     "sections": [
       {
         "number": 1,
-        "title": "实验 1 · Using the provided materials, determine the molar mass and pKa of an unknown monoprotic weak acid.",
+        "title": "实验 1 · 测定未知一元弱酸的摩尔质量和酸度常数",
         "page": 3,
         "y": 161.91,
         "x0": 35,
@@ -13072,13 +13098,39 @@
               578,
               740.96
             ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              51,
+              588,
+              333
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              404.6,
+              588,
+              472
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              485.6,
+              588,
+              512.2
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       },
       {
         "number": 2,
-        "title": "实验 2 · P t f ACS USNCO N t f USNCO L l S ti E ft A il 23 2023 P 3 Lab Problem 2 Question: Sodium alginate is iso",
+        "title": "实验 2 · 比较三种阳离子对海藻酸盐的交联",
         "page": 3,
         "y": 161.91,
         "x0": 35,
@@ -13121,11 +13173,56 @@
               578,
               740.96
             ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              51,
+              588,
+              333
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              525.8,
+              588,
+              565.9
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              606,
+              588,
+              632.7
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              646.8,
+              588,
+              673.4
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              686.7,
+              588,
+              700.5
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       }
-    ]
+    ],
+    "notes": "含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。"
   },
   {
     "resource_id": "usnco-2023-national-iii-combined",
@@ -14955,7 +15052,7 @@
     "sections": [
       {
         "number": 1,
-        "title": "实验 1 · Antacids are a class of medications that neutralize acid in the stomach. Determine the moles of HCl, simu",
+        "title": "实验 1 · 测定一片抗酸药的中和容量",
         "page": 3,
         "y": 146.25,
         "x0": 35,
@@ -14998,13 +15095,39 @@
               578,
               727.64
             ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              75,
+              588,
+              292
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              300,
+              588,
+              338.8
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              30,
+              364,
+              588,
+              392
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       },
       {
         "number": 2,
-        "title": "实验 2 · Property of ACS USNCO – Not for use as USNCO National Exam after May 1, 2022 Page 3 Lab Problem 2 Questio",
+        "title": "实验 2 · 鉴别六种粉末",
         "page": 3,
         "y": 146.25,
         "x0": 35,
@@ -15047,11 +15170,20 @@
               578,
               727.64
             ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              30,
+              132,
+              588,
+              350.1
+            ]
           }
-        ],
-        "notes": "含共同安全要求、对应题干与该题答题纸；不包含考官材料。"
+        ]
       }
-    ]
+    ],
+    "notes": "含学生题面、答题纸及考位器材和试剂清单。未知样品保留考场编号。"
   },
   {
     "resource_id": "usnco-2022-national-iii-combined",

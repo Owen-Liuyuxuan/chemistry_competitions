@@ -1,0 +1,54 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-22T08:52:39+00:00",
+  "packet_sha256": "5b47149ad4a71710318165acb2342f62d08d70b8afb3fd93b2c6cc0b9109308f",
+  "sources": {
+    "icho-2021-theoretical-host-q3": [
+      [
+        "derived/icho-2021-theoretical-host-combined/q03-solution-01.webp",
+        "74f34ad108969913d7da1cb348b7036d2aa52e1d1d84da784b2cce00c37c54d5",
+        22
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q03-solution-02.webp",
+        "7f21740c4d61b12c5bf52de1763ddf295eadb8d7209eb28cac6b96e1e4a6196f",
+        23
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q03-solution-03.webp",
+        "a80b41b6731d0a1632fbdc682e368fc49f5e6b184446b7a2e48ca8c3df97342f",
+        24
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q03-solution-04.webp",
+        "7e37f71f2449f87416ab275f76927373eb58388c774a95d9308732b3a4677138",
+        25
+      ],
+      [
+        "derived/icho-2021-theoretical-host-combined/q03-solution-05.webp",
+        "f64a4993d13c345a0ddc43c0dda427f70aaa2a9e0668af068188a5df04419b81",
+        26
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2021-theoretical-host-q3": {
+      "verdict": "matches",
+      "comparison": "A.1（评分包第 23 页，Q3-2）：ε_HA/ε_A⁻＝8.99，评分写 9.0。盲解由电荷守恒和总酸物料衡算直接求稀释后平衡。评分先列等体积混合的名义浓度 [HA]＝0.500、[A⁻]＝5.00、[H⁺]＝1.63 mmol L⁻¹，再以 x≈1.19 mmol L⁻¹ 表示 A⁻ 和 H⁺ 转为 HA。两路均得平衡 [A⁻]≈3.81、[HA]≈1.69 mmol L⁻¹，再以同光程的物种吸光度求和。评分的 10 分分配给 K、稀释后平衡式、两浓度、两系数关系式及比值。\nB.1（第 24–25 页，Q3-3～Q3-4）：横向 x 的光程固定，在恒压恒温下气体总摩尔浓度不变，得到 ε_D/ε_M＝1。盲解使用评分列出的分压路线，另一条以 (n_D＋n_M)/V＝P/(RT) 代入，同样成立。\nB.2（第 24、26 页，Q3-3、Q3-5）：纵向 y 的光程随活塞移动变为 V/S，吸光度随各组分物质的量加权，故由 n_M＝2(n₀−n_D) 得 ε_D/ε_M＝2。另一官方路线写 l_y/l_y0＝V/V₀，等效消去体积。B.1 和 B.2 都允许直接给正确关系获全分，两个结果分别属于 λ_B1 和 λ_B2。",
+      "checks": [
+        "A.1 依评分路线，从混合名义 [A⁻]＝0.00500、[H⁺]＝0.00163114 mol L⁻¹ 同时扣 x＝0.00118824 mol L⁻¹，所得 [A⁻]＝0.00381176、[H⁺]＝0.00044290，与盲解直接电荷法一致。用 [HA]＝0.00168824 回代 K，恢复 0.00100 mol L⁻¹。",
+        "B.1 令 D 解离 ξ mol，则 V/V₀＝(n₀＋ξ)/n₀。定长光路前后吸收相等化为 ε_D(n₀＋ξ)＝ε_D(n₀−ξ)＋2ε_Mξ，ξ＞0 时得两系数相同。",
+        "B.2 用同一解离量 ξ 且 l_y/V 恒为 1/S，前后相等化为 ε_Dn₀＝ε_D(n₀−ξ)＋2ε_Mξ，故得因子 2。"
+      ],
+      "pitfalls": [
+        "A.1 pH＝2.500 只给所加盐酸的初始质子浓度。混合后该浓度先因稀释变化，又因 A⁻ 质子化而变化。",
+        "B.1 恒压恒温使总浓度 n/V 恒定，容器体积与总摩尔数可同时增大。B.2 还需同步换算光程，以 l_y＝V/S 消去体积。"
+      ],
+      "teaching": [
+        "把 A.1 的浓度写成混合前、混合后名义值、平衡后三列，再用 Na⁺ 与 Cl⁻ 的电荷守恒独立检查最后一列。",
+        "用一幅活塞示意图标横向固定距离和纵向可变长度。让学生对同一个 ξ 分别写吸光度，找出因子 2 在哪种几何下保留。"
+      ]
+    }
+  },
+  "blind_sha256": "75f3669c662a3c15ed287d0d9889ff1511df4413d98d980903c8f02cfc8a45d7"
+}
