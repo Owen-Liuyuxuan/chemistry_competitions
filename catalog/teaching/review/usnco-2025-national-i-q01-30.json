@@ -1,0 +1,610 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-22T02:22:10+00:00",
+  "packet_sha256": "c8bc37b2a66754bdd416fab454f4ecee7e7e70b6b269e4625c38f2922f96656d",
+  "sources": {
+    "usnco-2025-national-i-q1": [
+      [
+        "derived/usnco-2025-national-i-combined/q01-solution-01.webp",
+        "4a63c32337789d741a6f089883146bff35dfe492428901cfb4e04e55b804df07",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q2": [
+      [
+        "derived/usnco-2025-national-i-combined/q02-solution-01.webp",
+        "23c36b512fd2d9863a9f7a0ddbc30f023e9eb8aa731a37d4af387993a063b5ec",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q3": [
+      [
+        "derived/usnco-2025-national-i-combined/q03-solution-01.webp",
+        "9aa392532ad7bf431b59847587203f568fe881036dbc8bd9de94bc0f4364fb83",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q4": [
+      [
+        "derived/usnco-2025-national-i-combined/q04-solution-01.webp",
+        "c759696fa39b4d69a045872ac68166480a815f4177d808a1b31df44378680e2c",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q5": [
+      [
+        "derived/usnco-2025-national-i-combined/q05-solution-01.webp",
+        "ef6e3c47f8b478d4d5c3be8ae739ce2c43d83aadee0797c70b0fd359db1bb2d4",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q6": [
+      [
+        "derived/usnco-2025-national-i-combined/q06-solution-01.webp",
+        "aafed7d692531d7e0820064b006b81b7bbd2bc13788f0b35f0bc40cabe5786fd",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q7": [
+      [
+        "derived/usnco-2025-national-i-combined/q07-solution-01.webp",
+        "8a3ce758ef804d83547953ecb2d341f71f86aa4249b2ade2ab4d9bc54eef1223",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q8": [
+      [
+        "derived/usnco-2025-national-i-combined/q08-solution-01.webp",
+        "a5b71b05a0231438ba17ba5bfac4fe79675f303c8bf8cdd5c8c5b43c30e3666a",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q9": [
+      [
+        "derived/usnco-2025-national-i-combined/q09-solution-01.webp",
+        "afd87703ced622c3b5272b4cae4501c1f70fe8426a4abe4f1b049807f7add7aa",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q10": [
+      [
+        "derived/usnco-2025-national-i-combined/q10-solution-01.webp",
+        "c47d84b1b6c1aba03c4c1718e1585d179263291c152e6f4040058dd3306871ac",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q11": [
+      [
+        "derived/usnco-2025-national-i-combined/q11-solution-01.webp",
+        "b369d5d55722070b45e994f2fb157043b517973267e44f367ce9e2a52bbe1dea",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q12": [
+      [
+        "derived/usnco-2025-national-i-combined/q12-solution-01.webp",
+        "4f427711d88bade8532d0b8939895108393a3229c2203714dbc701eec97bc818",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q13": [
+      [
+        "derived/usnco-2025-national-i-combined/q13-solution-01.webp",
+        "e878e5355543e8396fc5854af413d63773761e62bb7547bf2f15c6e85cb80158",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q14": [
+      [
+        "derived/usnco-2025-national-i-combined/q14-solution-01.webp",
+        "f953c05161b3da505ab3f42d3ee72d89793ca7df6e45a7e09cca6ee2de510d84",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q15": [
+      [
+        "derived/usnco-2025-national-i-combined/q15-solution-01.webp",
+        "a6f296dd8119097f3fe8f855f2ea261d025bd49b4f746f2fbf622ab4542f7b46",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q16": [
+      [
+        "derived/usnco-2025-national-i-combined/q16-solution-01.webp",
+        "35393fa0cbc8b14792da356620775dcb31c299536a26341f8ad4fed8f41eb29d",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q17": [
+      [
+        "derived/usnco-2025-national-i-combined/q17-solution-01.webp",
+        "fff095f61dc240fe58b7e922cc4e91a1abbf7441facafda1733b3b497135c07d",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q18": [
+      [
+        "derived/usnco-2025-national-i-combined/q18-solution-01.webp",
+        "88a1e5ffa6e4530ccce050e4aea67bd7314bf656094bc4cf6f509b90901131ec",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q19": [
+      [
+        "derived/usnco-2025-national-i-combined/q19-solution-01.webp",
+        "84d9a0083e6a1ec2eac08fa962ae6f97a9e7a5be3bd1a3f343fd66c3e10abc6a",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q20": [
+      [
+        "derived/usnco-2025-national-i-combined/q20-solution-01.webp",
+        "cb41bf7cd44698fb6f003fd11eeebe7839c5d30c2c2c53822c0234296e5d6453",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q21": [
+      [
+        "derived/usnco-2025-national-i-combined/q21-solution-01.webp",
+        "7232ce3e838b4d5233d40d680ed781bee5445cd31a82d356b644634fef101b1c",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q22": [
+      [
+        "derived/usnco-2025-national-i-combined/q22-solution-01.webp",
+        "824618cd21fef53605a8d075a403027a5c7a05d58887db04a83566d8e326271f",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q23": [
+      [
+        "derived/usnco-2025-national-i-combined/q23-solution-01.webp",
+        "57b263fe678d1e69e133d57968f677270bb82987e197e68022b2cbd4ccb8f058",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q24": [
+      [
+        "derived/usnco-2025-national-i-combined/q24-solution-01.webp",
+        "5045ce515bee2b9fa488b36714b954c88c7e27208b9f223bd39ac4ed78406349",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q25": [
+      [
+        "derived/usnco-2025-national-i-combined/q25-solution-01.webp",
+        "34e72e9550164f815e0311701169dbd2c45cd2e4b01fada09199097c56be82f8",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q26": [
+      [
+        "derived/usnco-2025-national-i-combined/q26-solution-01.webp",
+        "f2e1d87fb9dc3942e9fff727e77e3a0e92d6c4661258689cdadf118cde3bc7bd",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q27": [
+      [
+        "derived/usnco-2025-national-i-combined/q27-solution-01.webp",
+        "c80dff502adccc3c061f50202c01fbad265970cc9b5b7b7bfc23656d567a2834",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q28": [
+      [
+        "derived/usnco-2025-national-i-combined/q28-solution-01.webp",
+        "db7c15f7cc6319c7234630e5151354e3d74190d2d8c598bb1de0f2d1776f4ba1",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q29": [
+      [
+        "derived/usnco-2025-national-i-combined/q29-solution-01.webp",
+        "2aae0ad9783369b5607242cc40dffa86eec467d4a4ac75b59fdc9d928f7f18c8",
+        10
+      ]
+    ],
+    "usnco-2025-national-i-q30": [
+      [
+        "derived/usnco-2025-national-i-combined/q30-solution-01.webp",
+        "18d1ed97532a221b53749ee7490b0b8eb3966068ef0bbc1f6643b60b1ca5d348",
+        10
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2025-national-i-q1": {
+      "verdict": "matches",
+      "comparison": "第 1 题官方答案第 10 页为 D。盲解按环己烷与己二酸的 1∶1 计量得到产率 77.2%。",
+      "checks": [
+        "理论质量为 (25.0/84.16)×146.15≈43.4 g，产率为 33.5/43.4。"
+      ],
+      "pitfalls": [
+        "用产物质量直接除以原料质量，会忽略两者摩尔质量不同。"
+      ],
+      "teaching": [
+        "先由限量物求最大产物摩尔数，再以实际质量除以理论质量。"
+      ]
+    },
+    "usnco-2025-national-i-q2": {
+      "verdict": "matches",
+      "comparison": "第 2 题官方答案第 10 页为 B。盲解用钴量守恒求两次残渣的 O/Co 比，得到 CoO 与 Co₃O₄。",
+      "checks": [
+        "钴约 0.00841 mol、0.4955 g。两份残渣中氧分别约 0.1345 和 0.1795 g，O/Co 比约 1 和 4/3。"
+      ],
+      "pitfalls": [
+        "将暴露空气后的增重直接当第二氧化物的全部氧，会忽略第一次残渣已经含氧。"
+      ],
+      "teaching": [
+        "固定钴质量并分别求两次残渣中的氧，再用最简整数比写化学式。"
+      ]
+    },
+    "usnco-2025-national-i-q3": {
+      "verdict": "matches",
+      "comparison": "第 3 题官方答案第 10 页为 C。盲解先用燃烧数据保留 A、C，再按普通稳定闭壳层化合物选择 C。",
+      "checks": [
+        "CO₂ 与 H₂O 分别对应约 0.04160 mol C 和 0.08324 mol H，C∶H≈1∶2。C₃H₆NO 含奇数个电子，C₆H₁₂N₂O₂ 与闭壳层结构相容。"
+      ],
+      "pitfalls": [
+        "只凭碳氢比例不能区分 A 与 C，二者甚至给出相同的元素质量百分数。"
+      ],
+      "teaching": [
+        "用燃烧结果确认比例，再明确普通分子价态的假设。若无磁性或分子量证据，燃烧数值本身只给组成。"
+      ]
+    },
+    "usnco-2025-national-i-q4": {
+      "verdict": "matches",
+      "comparison": "第 4 题官方答案第 10 页为 B。盲解扣除 AgCl 所消耗的 Cl⁻，得到剩余浓度 0.075 M。",
+      "checks": [
+        "CaCl₂ 提供 2.00 mmol Cl⁻，Ag⁺ 沉淀消耗 0.500 mmol。余下 1.50 mmol 溶于 20.0 mL。"
+      ],
+      "pitfalls": [
+        "仅将起始氯离子按混合体积稀释会得到 0.100 M，漏掉生成的沉淀。"
+      ],
+      "teaching": [
+        "先算各盐提供的离子，再按沉淀计量求剩余量，最后用混合体积求浓度。"
+      ]
+    },
+    "usnco-2025-national-i-q5": {
+      "verdict": "matches",
+      "comparison": "第 5 题官方答案第 10 页为 B。盲解由十个结晶水和水的质量分数得到无水硫酸盐式量约 392.1，对应 Cr。",
+      "checks": [
+        "180.15/0.3148−180.15≈392.1 g/mol，约等于 Cr₂(SO₄)₃ 的 392.2 g/mol。"
+      ],
+      "pitfalls": [
+        "用水占水合物的比例直接换成水占无水盐的比例，会得到错误的盐式量。"
+      ],
+      "teaching": [
+        "先从已知的水质量反推水合物总式量，再扣除水并检查金属常见的电荷与计量。"
+      ]
+    },
+    "usnco-2025-national-i-q6": {
+      "verdict": "matches",
+      "comparison": "第 6 题官方答案第 10 页为 D。盲解确认两项都未得到恰好 1.000 mol/kg 的乙酸钠。",
+      "checks": [
+        "定容 I 固定的是最终溶液体积。II 的中和额外生成 1.000 mol 水，最终溶剂约 1.018 kg。"
+      ],
+      "pitfalls": [
+        "只按最初加了一千克水判断 II，会漏掉反应生成水也计入溶剂。"
+      ],
+      "teaching": [
+        "分别列溶质摩尔数与最终溶剂质量，再比较 m 和按溶液体积定义的 M。"
+      ]
+    },
+    "usnco-2025-national-i-q7": {
+      "verdict": "matches",
+      "comparison": "第 7 题官方答案第 10 页为 A。盲解用遇酸是否有明显气泡区分碳酸盐与硫酸盐。",
+      "checks": [
+        "碳酸根质子化后形成 CO₂ 和水。钡离子与两个候选阴离子均可形成白色沉淀。"
+      ],
+      "pitfalls": [
+        "仅用钡盐检验得到白色沉淀，无法区分两种白色固体。"
+      ],
+      "teaching": [
+        "先为每种候选试剂预测双方的可见现象，再挑产生不同结果的方法。"
+      ]
+    },
+    "usnco-2025-national-i-q8": {
+      "verdict": "matches",
+      "comparison": "第 8 题官方答案第 10 页为 D。盲解在给定 LED 中选了蓝色样品吸收较强的 635 nm。",
+      "checks": [
+        "从观察到的蓝色推知蓝光较多透过。在给定选项中，红光测量的吸光度响应通常更大。"
+      ],
+      "pitfalls": [
+        "选择与溶液同色的 LED 会混淆透射色与吸收色，降低灵敏度。"
+      ],
+      "teaching": [
+        "先区分透过和吸收，再以比尔–朗伯式判断哪个可用波段对浓度变化响应更大。"
+      ]
+    },
+    "usnco-2025-national-i-q9": {
+      "verdict": "matches",
+      "comparison": "第 9 题官方答案第 10 页为 A。盲解选纸色谱来分开黑墨水的有色组分。",
+      "checks": [
+        "不同染料在固定相和流动相之间的分配不同，充分分离时能形成多个有色斑点。"
+      ],
+      "pitfalls": [
+        "用单张整体吸收光谱数峰会误将一个染料的多个吸收带当成多个染料。"
+      ],
+      "teaching": [
+        "先选能实际分离色素的技术，再在充分分辨的条件下用斑点计数。"
+      ]
+    },
+    "usnco-2025-national-i-q10": {
+      "verdict": "matches",
+      "comparison": "第 10 题官方答案第 10 页为 D。盲解把鲜红色焰色归于锶。",
+      "checks": [
+        "本题四项中的典型颜色为锶红、钠黄、钾淡紫、铜蓝绿。"
+      ],
+      "pitfalls": [
+        "把焰色的强弱当成色别会误将亮度较高的钠焰识别为红焰。"
+      ],
+      "teaching": [
+        "将候选金属与特征发射颜色配对，区分焰色和盐溶液本身的颜色。"
+      ]
+    },
+    "usnco-2025-national-i-q11": {
+      "verdict": "matches",
+      "comparison": "第 11 题官方答案第 10 页为 A。盲解以空气氧化 Cr²⁺ 解释颜色变化。",
+      "checks": [
+        "Cr²⁺ 可被 O₂ 氧化为 Cr³⁺，价态改变使水合或配位电子结构与可见吸收不同。"
+      ],
+      "pitfalls": [
+        "只选颜色最显著的离子会漏掉题目问的是通氧后是否改变价态和颜色。"
+      ],
+      "teaching": [
+        "先筛选能被 O₂ 氧化的低价离子，再把价态变化连到光谱观察。"
+      ]
+    },
+    "usnco-2025-national-i-q12": {
+      "verdict": "matches",
+      "comparison": "第 12 题官方答案第 10 页为 B。盲解确认只有少加抗坏血酸使按原投料量推算的 k 偏大。",
+      "checks": [
+        "在短时间速率近似下，达到蓝色的时间与抗坏血酸初始量成正比，与初始酸度和其它速率因素有关。计入总体积约 4.0→3.5 mL，少加半份酸仍使终点推迟，少加半份抗坏血酸使终点提前。"
+      ],
+      "pitfalls": [
+        "以为少加任何试剂都只会减慢反应，漏掉抗坏血酸控制的是需要达到的碘累积阈值。"
+      ],
+      "teaching": [
+        "先区分哪些物种进入速率律、哪些决定终点需要的反应量，再按实际时间反推估计误差。"
+      ]
+    },
+    "usnco-2025-national-i-q13": {
+      "verdict": "matches",
+      "comparison": "第 13 题官方答案第 10 页为 B。盲解用正常沸点处 1 atm 的饱和蒸气压求气相量，液态溴余约 2.95 g。",
+      "checks": [
+        "1.00 L、331.95 K 时，n气≈1/(0.08206×331.95)=0.0367 mol，质量约 5.87 g。初始 8.82 g 足以留下液相。"
+      ],
+      "pitfalls": [
+        "把达到正常沸点直接等同于定容容器中样品全部汽化，会忘记量有限时的两相平衡。"
+      ],
+      "teaching": [
+        "先以气相饱和所需的物质的量检查是否有液相，再计算两相各自质量。"
+      ]
+    },
+    "usnco-2025-national-i-q14": {
+      "verdict": "matches",
+      "comparison": "第 14 题官方答案第 10 页为 A。盲解以加一个氯原子使电子云易极化解释 CHCl₃ 的较高沸点。",
+      "checks": [
+        "CHCl₃ 比 CH₂Cl₂ 的电子云更大，伦敦色散作用更强。比较的是分子间作用和沸腾。"
+      ],
+      "pitfalls": [
+        "只按卤素数推断偶极矩必然增大，会漏掉分子各键偶极也要矢量相加。"
+      ],
+      "teaching": [
+        "比较同系列物质的可极化性，并区分色散作用与永久偶极作用。"
+      ]
+    },
+    "usnco-2025-national-i-q15": {
+      "verdict": "matches",
+      "comparison": "第 15 题官方答案第 10 页为 B。盲解选择具有强二价离子晶格且实际熔点最高的 CaO。",
+      "checks": [
+        "CaO 中 Ca²⁺ 与 O²⁻ 的电荷绝对值都较大，较 K₂O 或 Cu₂O 的一价阳离子晶格可产生更强的静电作用。"
+      ],
+      "pitfalls": [
+        "认为某种网络氧化物一定比任何离子固体熔点高，会把晶格特征泛化成绝对排序。"
+      ],
+      "teaching": [
+        "先检查键合和晶格类型，对同类离子氧化物比较价态与尺度，再核对具体物质。"
+      ]
+    },
+    "usnco-2025-national-i-q16": {
+      "verdict": "matches",
+      "comparison": "第 16 题官方答案第 10 页为 D。盲解依面心立方晶胞内四个 Pt 算得密度约 21.3 g/cm³。",
+      "checks": [
+        "面对角线为 4r，a=4r/√2≈393 pm。用 ρ=4M/(Nₐa³)，并先换算长度单位。"
+      ],
+      "pitfalls": [
+        "将晶胞棱长写成 2r 会把面心立方沿面对角线的接触误当成沿棱接触。"
+      ],
+      "teaching": [
+        "画出同一面上的两个角和面心，先定 a/r 与每胞原子数，再求密度。"
+      ]
+    },
+    "usnco-2025-national-i-q17": {
+      "verdict": "matches",
+      "comparison": "第 17 题官方答案第 10 页为 D。盲解按相图确认同压下由单斜硫冷却转成正交硫是放热过程。",
+      "checks": [
+        "加热可从正交硫进入单斜硫区，表明单斜硫的共存熵较高。逆转为正交硫时 ΔS<0，故共存相变焓为负。"
+      ],
+      "pitfalls": [
+        "把 119.6 °C 当作所有压力下的稳定上限会忽略高压时图上的单斜区可延伸到更高温。"
+      ],
+      "teaching": [
+        "从同一压力的水平线判断相态顺序，再结合边界两侧的熵与相变焓。"
+      ]
+    },
+    "usnco-2025-national-i-q18": {
+      "verdict": "matches",
+      "comparison": "第 18 题官方答案第 10 页为 D。盲解从晶胞计数与近邻配位识别每个小实圆有八个大空圆近邻。",
+      "checks": [
+        "小实圆占面心立方位置，每胞计 4 个 Ca²⁺。大空圆为 8 个 F⁻，在各 Ca²⁺ 周围排成立方的八个顶点。"
+      ],
+      "pitfalls": [
+        "凭图画的圆大小直接判断元素或只看二维投影，会错认 Ca²⁺ 与 F⁻ 的位置。"
+      ],
+      "teaching": [
+        "先按计数和化学计量识别两类圆，再从一个 Ca²⁺ 向空间中列最近的 F⁻。"
+      ]
+    },
+    "usnco-2025-national-i-q19": {
+      "verdict": "matches",
+      "comparison": "第 19 题官方答案第 10 页为 A。盲解用反应焓和反应熵换算到 450 K，得到 Kₚ≈19.8。",
+      "checks": [
+        "ΔH°≈−87.9 kJ/mol，ΔS°≈−170.5 J/(mol·K)，在常用温区近似下 ΔG°₄₅₀≈−11.18 kJ/mol。"
+      ],
+      "pitfalls": [
+        "把 298 K 的生成自由能直接代入 450 K 的指数，会漏掉反应自由能所需的温度变化。"
+      ],
+      "teaching": [
+        "先从表求 ΔH°、ΔS°，再用目标温度算 ΔG° 并进而求 K。"
+      ]
+    },
+    "usnco-2025-national-i-q20": {
+      "verdict": "matches",
+      "comparison": "第 20 题官方答案第 10 页为 B。盲解先算 PCl₃ 与 Cl₂ 合成 PCl₅ 的反应自由能，再得 PCl₅ 的生成自由能约 −304.9 kJ/mol。",
+      "checks": [
+        "298 K 时 ΔG°反应≈−87.9−298(−0.1705)≈−37.1 kJ/mol。加到 PCl₃ 的 ΔG°_f=−267.8 kJ/mol。"
+      ],
+      "pitfalls": [
+        "直接拿 PCl₅ 的绝对熵代入 ΔG°=ΔH°−TΔS° 会漏掉元素和参照反应物的熵贡献。"
+      ],
+      "teaching": [
+        "用已有生成自由能的数据连成盖斯循环，并标出每条反应的方向。"
+      ]
+    },
+    "usnco-2025-national-i-q21": {
+      "verdict": "matches",
+      "comparison": "第 21 题官方答案第 10 页为 A。盲解在仅有体积功且外压恒定的模型下认定 I 由初末态确定，II 不具该性质。",
+      "checks": [
+        "恒外压下 w=−P_ext(V_f−V_i)。普通膨胀的 q 仍可随路径改变，同初末态只约束总的能量变化。"
+      ],
+      "pitfalls": [
+        "看到功是路径量就立刻排除 I，会漏掉题目限定了一类恒压过程。"
+      ],
+      "teaching": [
+        "分别写出一般功表达式和恒外压特例，对比途径是否还有未指定的自由度。"
+      ]
+    },
+    "usnco-2025-national-i-q22": {
+      "verdict": "matches",
+      "comparison": "第 22 题官方答案第 10 页为 B。盲解通过丙烯燃烧的断键与成键计量得到 C=C 键能 606 kJ/mol。",
+      "checks": [
+        "断开 6 C–H、1 C–C、1 C=C、4.5 O=O，形成 6 C=O、6 O–H。用断键能减成键能等于 −1926 kJ/mol。"
+      ],
+      "pitfalls": [
+        "一分子 CO₂ 含两条 C=O，一分子水也含两条 O–H，漏乘 2 会显著改变量级。"
+      ],
+      "teaching": [
+        "先逐分子数化学键，再按方程系数累加，最后对唯一未知的键能解方程。"
+      ]
+    },
+    "usnco-2025-national-i-q23": {
+      "verdict": "matches",
+      "comparison": "第 23 题官方答案第 10 页为 D。盲解用标准熵比较和离子水合变化确认 D 的 ΔS° 为正。",
+      "checks": [
+        "D 的标准摩尔熵相加约为产物 181、反应物 103 J/(mol·K)。离子转向中性产物时，溶剂受水合限制的程度也可减小。"
+      ],
+      "pitfalls": [
+        "仅数可见的溶质粒子会误判 D；也不能仅因固态物质溶解就断定熵一定增加。"
+      ],
+      "teaching": [
+        "先列标准熵的产物减反应物式，再用溶剂的有序程度辅助理解水溶液中的方向。"
+      ]
+    },
+    "usnco-2025-national-i-q24": {
+      "verdict": "matches",
+      "comparison": "第 24 题官方答案第 10 页为 D。盲解用降温反推硝酸铵溶解吸热，得到约 +25 kJ/mol。",
+      "checks": [
+        "110 g 溶液的显热变化约为 −3.18 kJ。溶解约 0.1248 mol 硝酸铵吸收对应热量。"
+      ],
+      "pitfalls": [
+        "直接把温度降低带来的负号赋给溶解焓，会把溶液显热与反应热混淆。"
+      ],
+      "teaching": [
+        "先从量热介质写 q=mcΔT，再用绝热能量守恒取反，并除以实际溶质摩尔数。"
+      ]
+    },
+    "usnco-2025-national-i-q25": {
+      "verdict": "matches",
+      "comparison": "第 25 题官方答案第 10 页为 B。盲解从各组碘钟终点时间比较，得到对 H₂O₂、I⁻ 各一级、对 H⁺ 近零级。",
+      "checks": [
+        "固定 NaOH 时乙酸体积变化几乎不改变时间。KI 或 H₂O₂ 各自倍增时，终点时间约减半，固定端点近似下速率约加倍。"
+      ],
+      "pitfalls": [
+        "把乙酸体积翻倍当成游离 [H⁺] 精确翻倍，会忽略弱酸及缓冲平衡。"
+      ],
+      "teaching": [
+        "用固定终点的 1/t 近似初速，找单独改变一个储液用量的行，并区分储液用量和游离离子浓度。"
+      ]
+    },
+    "usnco-2025-national-i-q26": {
+      "verdict": "matches",
+      "comparison": "第 26 题官方答案第 10 页为 B。盲解对给定慢步和两个快平衡作代数消元，得到对三种自由反应离子各一级。",
+      "checks": [
+        "慢步含中间体浓度与 [OH⁻]。第二快平衡令中间体表达式含 1/[OH⁻]，相消后第一快平衡给出 [OI⁻][H⁺] 因子。"
+      ],
+      "pitfalls": [
+        "直接将慢步骤里的 OH⁻ 留在最终速率律，会漏掉其在前置快平衡中处于分母。"
+      ],
+      "teaching": [
+        "先用符号写慢步速率，再从临近快平衡向前逐一消去中间体。"
+      ]
+    },
+    "usnco-2025-national-i-q27": {
+      "verdict": "matches",
+      "comparison": "第 27 题官方答案第 10 页为 A。盲解在中间体质量最大时令生成为衰变所抵消，读图得到 ⁸⁶Br 半衰期约 55 s。",
+      "checks": [
+        "峰点同一时刻 Br、Se 约为 62、16 mg。同质量数可按质量比近似核数比，t½(Br)≈14.3×62/16。"
+      ],
+      "pitfalls": [
+        "从 Br 初生到峰后减半的时间直接读半衰期，会忽略 Br 仍由 Se 持续生成。"
+      ],
+      "teaching": [
+        "先找中间体曲线的水平切线，再在同一时刻比较母体与中间体两个衰变通量。"
+      ]
+    },
+    "usnco-2025-national-i-q28": {
+      "verdict": "matches",
+      "comparison": "第 28 题官方答案第 10 页为 C。盲解由活化能差算出升温后 X 的产率约 60.6%。",
+      "checks": [
+        "起始 k_X/k_Y=1，升温后比值为 exp[(20000/R)(1/323.15−1/343.15)]≈1.54，相应产物分数为 1.54/(1+1.54)。"
+      ],
+      "pitfalls": [
+        "把速率比 1.54 直接乘原来 50% 会得到 77%，忘记产物分数须用两个速率的和归一。"
+      ],
+      "teaching": [
+        "用初温产率确定两路径相对速率，再用 Arrhenius 比值消去未知指前因子。"
+      ]
+    },
+    "usnco-2025-national-i-q29": {
+      "verdict": "matches",
+      "comparison": "第 29 题官方答案第 10 页为 C。盲解用较低极性使电离能垒和带电中间体相对升高，得到图 C。",
+      "checks": [
+        "溶剂稳定离子化过渡态和碳正离子中间体。较低极性时形成这些状态需更高的相对自由能，符合 C 的虚线。"
+      ],
+      "pitfalls": [
+        "看到较低反应速率只把产物能级上移，忽略应比较初态到关键过渡态的势垒。"
+      ],
+      "teaching": [
+        "先在图上标电荷分离主要出现在哪些状态，再判断各相对能量与速率如何变化。"
+      ]
+    },
+    "usnco-2025-national-i-q30": {
+      "verdict": "matches",
+      "comparison": "第 30 题官方答案第 10 页为 B。盲解认定正常碳同位素速率效应源于较重同位素参与振动时能量较低。",
+      "checks": [
+        "同位素主要改变约化质量，振动频率随其增大而下降，反应物与过渡态的零点振动能差因此改变。"
+      ],
+      "pitfalls": [
+        "按核稳定性或原子尺寸解释速率差，会漏掉题中替换的是同一元素的同位素。"
+      ],
+      "teaching": [
+        "先确认同位素替换主要改变质量，再把质量连接到振动频率、零点能及有效能垒。"
+      ]
+    }
+  },
+  "blind_sha256": "e89f2660870a585ae8f552afc51d7e59470a6f13a29c6738e68c5b64c15f2e1f"
+}

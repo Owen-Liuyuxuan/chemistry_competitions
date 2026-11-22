@@ -1,0 +1,164 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-21T14:55:28+00:00",
+  "packet_sha256": "91c9ea90f44538f75153dfcb0a669f7e59dfd05f6a2ff28ec0f84665e7d62433",
+  "sources": {
+    "ukcho-2024-round-1-q4": [
+      [
+        "derived/ukcho-2024-round-1-problems/q04-problem-01.webp",
+        "4a6f660697446cb972af0886e51fba9d5ccd34abda6b67a8f140aaff131f652e",
+        9
+      ],
+      [
+        "derived/ukcho-2024-round-1-problems/q04-problem-02.webp",
+        "adf1450f5ece67dc7c6c76c8c97f332f7daf31d66f8b17a6376d223d610149f0",
+        10
+      ],
+      [
+        "derived/ukcho-2024-round-1-problems/q04-problem-03.webp",
+        "8720eee09fd3aa0d0bb24ddb77f053506e5895580270d7788e89a564ee67c97b",
+        11
+      ],
+      [
+        "derived/ukcho-2024-round-1-problems/q04-problem-04.webp",
+        "843bfb8a0713057ce7ed860ba1922f03e210d82fb9fd2532e384b6968e984dcb",
+        12
+      ]
+    ],
+    "ukcho-2024-round-1-q5": [
+      [
+        "derived/ukcho-2024-round-1-problems/q05-problem-01.webp",
+        "38949648ce90da35182efa1d63a06a77bfb0a8d05dc4c5bd19b4b72a2546ee36",
+        13
+      ],
+      [
+        "derived/ukcho-2024-round-1-problems/q05-problem-02.webp",
+        "0159de5f554c0791118a77147b3cd9114f018fbd2ceb2ece5445cace173f8e29",
+        14
+      ],
+      [
+        "derived/ukcho-2024-round-1-problems/q05-problem-03.webp",
+        "1af18a39cf12f5d543d4050086f58f30554693cd7cfc0330081cac8965f26150",
+        15
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2024-round-1-q4": {
+      "title": "钆对比剂的配体结构与弛豫时间",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "4(a) A 的两个酰氯",
+          "body": "保留链中与羰基相邻的 C–Br，将两端羧酸的 OH 都换为 Cl。A＝ClC(=O)–CH₂–CH₂–CH(Br)–C(=O)Cl，符合 C₅H₅BrCl₂O₂。"
+        },
+        {
+          "label": "4(a) B 的两个乙酯",
+          "body": "乙醇把 A 的两个酰氯转成两个乙酯，保留 C–Br。B＝EtO–C(=O)–CH₂–CH₂–CH(Br)–C(=O)–OEt，即 2-溴戊二酸二乙酯。"
+        },
+        {
+          "label": "4(a) C 的两个羟甲基",
+          "body": "C₇H₉NO₂ 对应将吡啶 2、6 位上的 –COOH 各换为 –CH₂OH。C 为 2,6-二(羟甲基)吡啶，SMILES 为 OCc1cccc(CO)n1。"
+        },
+        {
+          "label": "4(a) D 的两个溴甲基",
+          "body": "C 由 PBr₃ 转化时，两个 –CH₂OH 都变成 –CH₂Br。D 为 2,6-二(溴甲基)吡啶，SMILES 为 BrCc1cccc(CBr)n1，符合 C₇H₇Br₂N。"
+        },
+        {
+          "label": "4(b) H 中的立体中心",
+          "body": "共圈三处。每条臂中与脂肪族 N 直接相连的 CH 都接 H、N、–COOH、–CH₂CH₂COOH 四种基团，因此三个这样的 CH 都是立体中心。"
+        },
+        {
+          "label": "4(c) E 的三个磺酰基",
+          "body": "用 Ts 表示 p-CH₃C₆H₄S(=O)₂–。二乙烯三胺的三个 N 各连一个 Ts，故 E＝TsNH–CH₂CH₂–N(Ts)–CH₂CH₂–NHTs。两端 N 各留一个 H，中央 N 无 H，与 C₂₅H₃₁N₃O₆S₃ 一致。"
+        },
+        {
+          "label": "4(c) F 的闭环方式",
+          "body": "E 的两个末端 N 各连到 D 的一个 –CH₂Br 碳，形成吡啶 2、6 位间的大环。沿大环的额外通路为 Py(2)–CH₂–N(Ts)–CH₂CH₂–N(Ts)–CH₂CH₂–N(Ts)–CH₂–Py(6)，并由同一吡啶环闭合。三个脂肪族 N 都保留 Ts。"
+        },
+        {
+          "label": "4(c) G 的三条二酯侧链",
+          "body": "脱去 Ts 后的三个 NH 各在 B 的 CH(Br) 处形成一个 C–N 键。G 保留 F 的大环连接，将三个 N(Ts) 改为 N[CH(CO₂Et)–CH₂–CH₂–CO₂Et]。吡啶 N 保留原连接。共六处乙酯，均水解并质子化即得题图 H。"
+        },
+        {
+          "label": "4(d) 按题给溶液数据求元素钆的质量",
+          "body": "给定用量含复合物 0.00600 dm³×485.05 g dm⁻³＝2.9103 g。M(C₃₅H₅₄GdN₇O₁₅)≈970.10 g mol⁻¹，每摩尔复合物对应一摩尔 Gd。钆的质量为 2.9103×157.25/970.10 g＝0.47175 g，约 472 mg。"
+        },
+        {
+          "label": "4(e) 核自旋跃迁的电磁波",
+          "body": "选择 radiowave（无线电波）。MRI 用射频脉冲在磁场中激发氢核的自旋跃迁。"
+        },
+        {
+          "label": "4(f) 3τ 后净磁化恢复的百分比",
+          "body": "M/M₀＝1−e^(−3)＝0.95021，净磁化恢复至约 95.0%。"
+        },
+        {
+          "label": "4(g) 按题设定义计算 χ",
+          "body": "取相同的 1 dm³ 体积，含 0.0500 mol 对比剂和约 1000 g/18.015 g mol⁻¹＝55.51 mol 水。χ＝0.0500/55.51≈9.01×10⁻⁴，无量纲。"
+        },
+        {
+          "label": "4(h) 从两个磁场强度消去比例常数",
+          "body": "写 τᵢ＝τc＋K/Bᵢ²。各乘 Bᵢ² 后相减，B₁²τ₁−B₂²τ₂＝(B₁²−B₂²)τc。故 τc＝(B₁²τ₁−B₂²τ₂)/(B₁²−B₂²)。"
+        },
+        {
+          "label": "4(i) 温度关系的线性化",
+          "body": "τc＝e^(ΔH/RT)/(AqχT)。取 y＝ln(τcT)，得到 y＝(ΔH/R)/T−ln(Aqχ)，所以 a＝ΔH/R、b＝−ln(Aqχ)。这里对数内使用指定的 K、s 单位下的数值。"
+        },
+        {
+          "label": "4(j) 从两温度解 Aqχ",
+          "body": "将 (275 K, 4.775×10⁻⁴ s) 和 (280 K, 3.326×10⁻⁴ s) 各换成坐标 (1/T, ln(Tτc))。两点斜率约 5291.5 K，截距  b≈−21.2721，故 Aqχ＝e^(−b)≈1.731×10⁹ K⁻¹ s⁻¹。"
+        },
+        {
+          "label": "4(k) 由两个组合量解配位水数",
+          "body": "两组合量相除得 (qχ)²＝(Aqχ)/[A/(qχ)]。取正根，以 Aqχ＝1.731×10⁹ K⁻¹ s⁻¹、A/(qχ)＝6.618×10¹⁴ K⁻¹ s⁻¹、χ＝9.01×10⁻⁴ 得 q≈1.80，平均约 1.8 个，接近 2。若两个前问数值均取题给备用数据，q＝√(2.00×10⁹/(6.618×10¹⁴))/0.00100≈1.74。"
+        }
+      ],
+      "uncertainties": [
+        "4(k) 两套数据分别给 q≈1.80 与 q≈1.74。q 是平均配位数，保留非整数结果，同时给出接近两个水分子的量级。"
+      ]
+    },
+    "ukcho-2024-round-1-q5": {
+      "title": "大气含硫物种的氧化数与气相反应动力学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "5(a) B、C、E 的硫氧化数",
+          "body": "按 O＞S＞C 分配成键电子。每条 S–C 单键使 S 的氧化数相对形式电荷减 1，每条 S–O 单键使其加 1，S=O 加 2。B 的 S 带形式 +1、连三 C 和一个双键 O，得 +1−3＋2＝0。C 的 S 中性、连两个 C，得 −2。E 的 S 中性、连一个 C、一个双键 O 和一个 OH 的 O，得 −1＋2＋1＝+2。"
+        },
+        {
+          "label": "5(b)(i) C 被氧化为 D 的计量",
+          "body": "2 (CH₃)₂S＋O₂ → 2 (CH₃)₂SO。每个 C 保留两个甲基和一个 S，增加一个 O。"
+        },
+        {
+          "label": "5(b)(ii) D 的结构",
+          "body": "D 为二甲基亚砜，画 CH₃–S(=O)–CH₃。S 与两个甲基各成单键，与 O 画双键的 Lewis 表示，也可用 (CH₃)₂S⁺–O⁻ 表示极性。"
+        },
+        {
+          "label": "5(c) 易溶于水生成二元酸的 G",
+          "body": "G＝SO₃。三氧化硫与水生成 H₂SO₄，与图中 SO₂ 作为另一支路的产物相区分。"
+        },
+        {
+          "label": "5(d) 由气体物质的量求 pH",
+          "body": "V＝13.4×10⁻⁶ m³、p＝1.00×10⁵ Pa。n(SO₃)＝pV/(RT)≈4.990×10⁻⁴ mol，得到相同物质的量的 H₂SO₄。按题设完全二级解离，1.000 dm³ 中 [H⁺]≈9.980×10⁻⁴ mol dm⁻³。pH≈3.001，取最近整数为 3。"
+        },
+        {
+          "label": "5(e) 分辨加成与抽氢",
+          "body": "形成 J• 勾 oxidation of sulfur 和 radical addition。J• 新增一条 S–O 单键，读图 S 上留一个未成对电子。S 的氧化数由 C 中的 −2 变为 J• 中的 −1。形成 N• 勾 loss of a H•。N• 在一个甲基碳上少一个 H，未成对电子留在该碳，S 仍只连两个碳、氧化数仍为 −2。"
+        },
+        {
+          "label": "5(f) L• 的分子式",
+          "body": "L•＝HO•（也写 •OH）。C 形成 J• 时增加一整个 OH，而形成 N• 时 •OH 可接受一个 H 原子生成水。"
+        },
+        {
+          "label": "5(g) 用两条衰减曲线判定反应级数",
+          "body": "各实验内 C 的浓度变化不到 1%，视作定值。表中 L• 的减少量等于 J• 的生成量。实验 1 的 [L•] 每 10 s 从 1.00 变 0.50 再变 0.25，恒定半衰期说明对 L• 为一级，即 b＝1。实验 2 的 [L•] 在 20 s 从 2.00 变 1.00，10 s 的 1.42 也接近 2.00/√2。两个实验的表观一级常数 ln2/t₁/₂ 比为 2，C 的初始浓度比为 1000/500＝2，所以 a＝1。"
+        },
+        {
+          "label": "5(h) 从表观二级系数换算三级系数",
+          "body": "X 可为任何气体分子，取总粒子浓度。[X]＝0.0404 mol dm⁻³×(6.022×10²³ 个 mol⁻¹)/(1000 cm³ dm⁻³)≈2.433×10¹⁹ molecule cm⁻³。由 k₂＝k₃[X]，得 k₃＝5.7×10⁻¹²/(2.433×10¹⁹)≈2.34×10⁻³¹ cm⁶ molecule⁻² s⁻¹，按两位有效数字约 2.3×10⁻³¹。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}
