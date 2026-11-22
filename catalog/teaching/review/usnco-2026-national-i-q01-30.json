@@ -1,0 +1,610 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-22T02:32:30+00:00",
+  "packet_sha256": "0cc865b8c7ee5f07573713274ec2d16da1ec2129c86d7b55ff052e091044c815",
+  "sources": {
+    "usnco-2026-national-i-q1": [
+      [
+        "derived/usnco-2026-national-i-combined/q01-solution-01.webp",
+        "c1be94bb66a0b58cb7f6acad654210f53491c87d8c2c82e1a201bbc493b2bfef",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q2": [
+      [
+        "derived/usnco-2026-national-i-combined/q02-solution-01.webp",
+        "96b03480f854c51cd3bf7d53aff5ed4fc34bfa45e8635385f990a84337307c20",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q3": [
+      [
+        "derived/usnco-2026-national-i-combined/q03-solution-01.webp",
+        "9be0dc8349f5f473ed2e34bfd97759f0dc371740473aca5c9981dd985bdb3f37",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q4": [
+      [
+        "derived/usnco-2026-national-i-combined/q04-solution-01.webp",
+        "9c89a7a018e211dfe33e6b1a954a4b7b6e8466460f4a0c393b8884324b5a5e6c",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q5": [
+      [
+        "derived/usnco-2026-national-i-combined/q05-solution-01.webp",
+        "23be50de5de9f49d4cc492a922187348a4da41dfa4e2b93e18f7f9d22f5e7b9e",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q6": [
+      [
+        "derived/usnco-2026-national-i-combined/q06-solution-01.webp",
+        "ca4a2e87ed28380716ae5f76598e9c8fef3df634e852c8a6611efa2eee7cae37",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q7": [
+      [
+        "derived/usnco-2026-national-i-combined/q07-solution-01.webp",
+        "518abf3bdaf588e34bbc522a63bc9ba73668efeeba72dc4386048bd633e29223",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q8": [
+      [
+        "derived/usnco-2026-national-i-combined/q08-solution-01.webp",
+        "3d2e3c4795f04990db20f0266ed309ebe79cb8e6306ad078eaf475eb5a239ee7",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q9": [
+      [
+        "derived/usnco-2026-national-i-combined/q09-solution-01.webp",
+        "f2229c282ebfbf65cf881f4b53652bc2be75b55c4967d8f08506dec98c22a3e5",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q10": [
+      [
+        "derived/usnco-2026-national-i-combined/q10-solution-01.webp",
+        "4917aacc3f8ab03943ea2f6910fb50be628afe473ca09b746bdf4d5d9cd661e5",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q11": [
+      [
+        "derived/usnco-2026-national-i-combined/q11-solution-01.webp",
+        "367aa1adb2703fbfb696a82dfb0d0e297c02c03bfc18fc3c972b8c30f3aede37",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q12": [
+      [
+        "derived/usnco-2026-national-i-combined/q12-solution-01.webp",
+        "e6c621af2bf8b7c2173d5562f65bbc6ba40bd7fda33c4e78273a1d8cde2a80e1",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q13": [
+      [
+        "derived/usnco-2026-national-i-combined/q13-solution-01.webp",
+        "f3609aa1c2204278916dbedef83c41c0a398fbc8527235e8a1af2a7fb30f6e84",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q14": [
+      [
+        "derived/usnco-2026-national-i-combined/q14-solution-01.webp",
+        "aebd8d321819ab57043c58c4a6e61878994b695dfe977215f6c59ae6be2b80c7",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q15": [
+      [
+        "derived/usnco-2026-national-i-combined/q15-solution-01.webp",
+        "e558aa8af6007d8e376ae1a9c76a83d5eb4b05e8128b8f269b11e2223ed7715d",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q16": [
+      [
+        "derived/usnco-2026-national-i-combined/q16-solution-01.webp",
+        "0360f85c608526424b7d85f659c146284a8511d80d913dae6fa2ae41a68f079e",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q17": [
+      [
+        "derived/usnco-2026-national-i-combined/q17-solution-01.webp",
+        "4208183b81f25d461f86bb0c7bb82971a5d73097c4ee49ae86d147accda2729f",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q18": [
+      [
+        "derived/usnco-2026-national-i-combined/q18-solution-01.webp",
+        "83f646b3a99b22e214fd2ebadf64d04a1ec1673b830514d7c171ef5046036ea3",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q19": [
+      [
+        "derived/usnco-2026-national-i-combined/q19-solution-01.webp",
+        "93b0228a0f9bd21777815b98ba2cd37653998553f477bf862894e90625ac7f4f",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q20": [
+      [
+        "derived/usnco-2026-national-i-combined/q20-solution-01.webp",
+        "aaafabb268b6626ad3e172f0ca853fac95481cb65823adac4b7a46df26502c1a",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q21": [
+      [
+        "derived/usnco-2026-national-i-combined/q21-solution-01.webp",
+        "7ebbb81b051230ba58408bdb0c720048c5d9982d8fac9cdd6f71ad6c5ae0d151",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q22": [
+      [
+        "derived/usnco-2026-national-i-combined/q22-solution-01.webp",
+        "aec33c71e7b5c7f6f360e94e2f83f9f7dffe8294467e682b61aa3346d3819aaa",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q23": [
+      [
+        "derived/usnco-2026-national-i-combined/q23-solution-01.webp",
+        "4b1041e81ab69203a71542f68c984d2b52c1da7fe6936e337ef73912257e6f12",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q24": [
+      [
+        "derived/usnco-2026-national-i-combined/q24-solution-01.webp",
+        "74e4959e44d2ed5d7f2970794e253bdcf99255fa996be675370aed28a1289f79",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q25": [
+      [
+        "derived/usnco-2026-national-i-combined/q25-solution-01.webp",
+        "857093badf4385f510e79c4a5b239a3529069b523efc38d7cb9d15366806c989",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q26": [
+      [
+        "derived/usnco-2026-national-i-combined/q26-solution-01.webp",
+        "2c14821fa4c985ec5a9a9a2be04122cc0d008e6197546eb05ec34a6ff8588e43",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q27": [
+      [
+        "derived/usnco-2026-national-i-combined/q27-solution-01.webp",
+        "0a6417f140800090eb3048a13ed93b909d2b132d8377e6bb0ee3b61757c4d9cd",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q28": [
+      [
+        "derived/usnco-2026-national-i-combined/q28-solution-01.webp",
+        "3fb8255ca21c7809cb010ffeb6f00d6164b1ee0841ed9ded14b180ef7465a2f3",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q29": [
+      [
+        "derived/usnco-2026-national-i-combined/q29-solution-01.webp",
+        "460d10247d2bb1eaeef17a818accfc4e2027af984b51850669d564f1e0d7a141",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q30": [
+      [
+        "derived/usnco-2026-national-i-combined/q30-solution-01.webp",
+        "99af20cec460b1943819d82518d78934832ceb4ceb7176801f463bf269ebfe99",
+        10
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2026-national-i-q1": {
+      "verdict": "matches",
+      "comparison": "第 1 题官方答案第 10 页为 C。盲解按同摩尔数的无水物与五水合物之比得到 6.39 g。",
+      "checks": [
+        "CuSO₄·5H₂O 为 249.69 g/mol，CuSO₄ 为 159.61 g/mol，保留质量比例约 0.639。"
+      ],
+      "pitfalls": [
+        "计算结晶水的质量可得 3.61 g，但所求是加热后剩余的无水盐。"
+      ],
+      "teaching": [
+        "先按化学式区分加热前后保留与去除的成分，再比较两种固体的摩尔质量。"
+      ]
+    },
+    "usnco-2026-national-i-q2": {
+      "verdict": "matches",
+      "comparison": "第 2 题官方答案第 10 页为 D。给定体积只锁定反应掉的乙烷，盲解列出的两组起始组成均可行。",
+      "checks": [
+        "水为液态。气相每反应 1 mol 乙烷净少 2.5 mol，消耗乙烷 0.200 mol。初始乙烷 0.200 或 0.300 mol 分别对应乙烷限量或氧气限量，都使剩余气体为 0.500 mol。"
+      ],
+      "pitfalls": [
+        "将 0.200 mol 直接当作投料乙烷，默认了乙烷限量。"
+      ],
+      "teaching": [
+        "先由气相体积差求反应进度，再分别检验两种限量物。"
+      ]
+    },
+    "usnco-2026-national-i-q3": {
+      "verdict": "matches",
+      "comparison": "第 3 题官方答案第 10 页为 C。盲解测得酸的当量质量约为 45.0 g/mol，与草酸相符。",
+      "checks": [
+        "NaOH 消耗 32.70 mL×0.1834 M=5.997 mmol。草酸在酚酞终点计两个酸性质子，90.0 g/mol÷2=45.0 g/mol。"
+      ],
+      "pitfalls": [
+        "把 45.0 g/mol 当作分子摩尔质量会诱使选择质量接近的 CHO₂。"
+      ],
+      "teaching": [
+        "先将滴定剂换算为酸碱当量，再用每个分子可中和的质子数复核化学式。"
+      ]
+    },
+    "usnco-2026-national-i-q4": {
+      "verdict": "matches",
+      "comparison": "第 4 题官方答案第 10 页为 C。两次的分子态 CO₂ 终态溶解量可抵消，得新 NaOH 浓度约 0.169 M。",
+      "checks": [
+        "按题设成 HCO₃⁻ 时 CO₂ 与 OH⁻ 为 1∶1。额外消耗的 CO₂ 为 0.17 atm×10.00 L/(RT)≈0.0695 mol。体积仍为 1.00 L，故浓度增加 0.0695 M。"
+      ],
+      "pitfalls": [
+        "以两次总压降 0.33 与 0.50 atm 的比例直接缩放 NaOH，会把共同的物理溶解量也按比例缩放。"
+      ],
+      "teaching": [
+        "比较两次终态，先消去相同的物理溶解量，再做反应物料守恒。"
+      ]
+    },
+    "usnco-2026-national-i-q5": {
+      "verdict": "matches",
+      "comparison": "第 5 题官方答案第 10 页为 D。盲解先合计 0.360 mol 氯离子，再除以 0.600 L。",
+      "checks": [
+        "三种溶液分别提供 0.010、0.080 和 0.270 mol Cl⁻，总浓度为 0.600 M。"
+      ],
+      "pitfalls": [
+        "把三个盐的物质的量直接相加会遗漏 BaCl₂ 与 CeCl₃ 的氯离子系数。"
+      ],
+      "teaching": [
+        "先把各盐换算成目标离子的物质的量，再用混合后的总体积求浓度。"
+      ]
+    },
+    "usnco-2026-national-i-q6": {
+      "verdict": "matches",
+      "comparison": "第 6 题官方答案第 10 页为 A。盲解预期 NaCl 一侧适度升高，与题图 A 相符。",
+      "checks": [
+        "忽略非理想性时，两侧初始约为 0.20 与 0.30 osmol/L。无液柱压差近似给 8 mL 与 12 mL，有压差后高低差略小。"
+      ],
+      "pitfalls": [
+        "仅比较盐的式量浓度 0.15 M 与蔗糖 0.20 M，会反转水的转移方向。C 则夸大了液位差。"
+      ],
+      "teaching": [
+        "用有效溶质粒子数定方向，再用两侧溶质守恒估计液位差。"
+      ]
+    },
+    "usnco-2026-national-i-q7": {
+      "verdict": "matches",
+      "comparison": "第 7 题官方答案第 10 页为 D。按题设的常规定性检验，混合物没有检测到可使灼热木条复燃的 O₂ 或使石灰水浑浊的 CO₂。",
+      "checks": [
+        "灼热木条复燃是富氧阳性现象，石灰水浑浊对应生成 CaCO₃。题中两项阳性现象均未出现。"
+      ],
+      "pitfalls": [
+        "把‘木条熄灭’单独当作 CO₂ 的证据，会忽略许多其他气体也不支持燃烧。阴性结果只能支持常规检验下未检出。"
+      ],
+      "teaching": [
+        "区分阳性反应的特征与阴性结果的检测限，并说明选择 D 所用的定性检验约定。"
+      ]
+    },
+    "usnco-2026-national-i-q8": {
+      "verdict": "matches",
+      "comparison": "第 8 题官方答案第 10 页为 B。盲解认出题图 B 是用于熔点测定的 Thiele 管。",
+      "checks": [
+        "玻璃管侧臂连回主管，可形成浴液对流。A 的侧接头和螺旋结构是冷凝管，C、D 分别为量筒和滴定管。"
+      ],
+      "pitfalls": [
+        "A 和 B 都有侧部结构，但 A 的接口是供冷却介质流经冷凝管使用。"
+      ],
+      "teaching": [
+        "先认侧臂如何连接，再将各器皿的结构对应到加热、冷凝或量液功能。"
+      ]
+    },
+    "usnco-2026-national-i-q9": {
+      "verdict": "matches",
+      "comparison": "第 9 题官方答案第 10 页为 D。臭氧呈蓝色液态，与盲解一致。",
+      "checks": [
+        "O₃ 凝聚为深蓝色液体。CO₂ 与 H₂ 的凝聚相没有这种蓝色，NO₂/N₂O₄ 体系通常呈棕或浅色。"
+      ],
+      "pitfalls": [
+        "仅凭 NO₂ 气体有颜色便选它，会忽视题目给出了蓝色这一具体特征。"
+      ],
+      "teaching": [
+        "把分子的可见光吸收与物态一并核查，按题目指定的液态颜色作答。"
+      ]
+    },
+    "usnco-2026-national-i-q10": {
+      "verdict": "matches",
+      "comparison": "第 10 题官方答案第 10 页为 B。盲解确认水和丙酮可按任意比例互溶。",
+      "checks": [
+        "丙酮羰基氧可接受水的氢键，小分子中的非极性部分不足以造成分层。其他组合在某些比例下会分相。"
+      ],
+      "pitfalls": [
+        "把‘在水中略有溶解’当成‘任意比例互溶’，会误选二氯甲烷。"
+      ],
+      "teaching": [
+        "区分部分溶解和全过程互溶，再用分子结构比较极性和氢键。"
+      ]
+    },
+    "usnco-2026-national-i-q11": {
+      "verdict": "matches",
+      "comparison": "第 11 题官方答案第 10 页为 B。给定选项中 B 更好地处理稀释放热。锥形瓶刻度所得 0.5 L 和 1 M 只能理解为近似目标。",
+      "checks": [
+        "浓硫酸稀释放热，B 让水先作为连续相吸热。普通锥形瓶刻度的容积准确度低于经校准的容量器皿。"
+      ],
+      "pitfalls": [
+        "A 用了容量瓶，但这一点无法抵消其浓酸先入容器、随后加水的混合问题。"
+      ],
+      "teaching": [
+        "分开评估稀释时的热管理与最终体积的准确度，按题目选项判断最佳方案。"
+      ]
+    },
+    "usnco-2026-national-i-q12": {
+      "verdict": "matches",
+      "comparison": "第 12 题官方答案第 10 页为 D。盲解认为大气泡令 HCl 实际加入量偏低，却按名义值计算，因而高估生成的 NH₃。",
+      "checks": [
+        "nₐₚₚ(NH₃)=nₙₒₘ(HCl)−nᵣₑₘ(HCl)，而剩余量为实际起始酸量减去真消耗量。名义起始量高于实际起始量便给正偏差。"
+      ],
+      "pitfalls": [
+        "把‘少加 HCl’直接判作 NH₃ 低估，漏掉计算用的 HCl 名义初始量固定。"
+      ],
+      "teaching": [
+        "用初始酸减剩余酸画出回滴计算，再把误差单独代入真正受影响的一项。"
+      ]
+    },
+    "usnco-2026-national-i-q13": {
+      "verdict": "matches",
+      "comparison": "第 13 题官方答案第 10 页为 D。水能建立更多氢键连接，与盲解的沸点解释一致。",
+      "checks": [
+        "每个水可作两个氢键的给体，并通过 O 的受体位点建立扩展网络。HF 虽有强氢键，但每个分子只有一个 H 可作给体。"
+      ],
+      "pitfalls": [
+        "用单条氢键强弱解释液体沸点，会漏掉每摩尔的连接数量与网络结构。"
+      ],
+      "teaching": [
+        "先数分子的氢键给体和受体，再用网络结构解释分子从液体逸出的代价。"
+      ]
+    },
+    "usnco-2026-national-i-q14": {
+      "verdict": "corrected",
+      "comparison": "第 14 题官方答案第 10 页为 D。盲解选 C，取的是过冷后复温的最高读数约 4.88 ℃。原溶液凝固点应由结晶前、结晶后两段冷却趋势线的交点估计，订正为 D。",
+      "checks": [
+        "按题图格线标定，拟合成核前近直线段及复温后缓慢冷却段并外推，交于 t≈3.48 min、T≈4.98 ℃。多组截取的拟合给出约 4.976–4.978 ℃。"
+      ],
+      "pitfalls": [
+        "约 4.38 ℃ 是成核前的过冷低点。约 4.88 ℃ 是释放潜热后的回升峰，此时已发生结晶，剩余溶液组成已经变化。"
+      ],
+      "teaching": [
+        "先区分过冷、复温及其后的缓冷三个时段，再在图上外推两段冷却趋势，求原组成对应的凝固点。"
+      ]
+    },
+    "usnco-2026-national-i-q15": {
+      "verdict": "matches",
+      "comparison": "第 15 题官方答案第 10 页为 A。盲解同时考虑绝热降温和气液平衡，只有 I 正确。",
+      "checks": [
+        "0 ℃ 若全汽化，按 nRT/V 得约 0.996 atm，与 1 atm 饱和压仅差约 0.4%。汽化带来的降温使饱和压比固定气相量的 nRT/V 下降更快，尚有液相时即可达到饱和。"
+      ],
+      "pitfalls": [
+        "0.996 atm 小于 1 atm 只是在设定 0 ℃ 不变的比较，容器绝热时不能维持该温度。"
+      ],
+      "teaching": [
+        "把能量约束和饱和条件结合，在假定全汽化后检查实际温度下能否维持纯气相。"
+      ]
+    },
+    "usnco-2026-national-i-q16": {
+      "verdict": "matches",
+      "comparison": "第 16 题官方答案第 10 页为 B。在三相点压强下冷却到 90 K，题示条件落在固相区。",
+      "checks": [
+        "低于 116 K，Kr 的升华压低于 0.73 bar，在 90 K、0.73 bar 下压强高于固–气共存线的压强，固相稳定。"
+      ],
+      "pitfalls": [
+        "三相点的压强本身不能证明两相共存，仍需同时检查温度。"
+      ],
+      "teaching": [
+        "在 P–T 相图上从已知三相点作恒压线，再判断降温进入的相区。"
+      ]
+    },
+    "usnco-2026-national-i-q17": {
+      "verdict": "matches",
+      "comparison": "第 17 题官方答案第 10 页为 D。盲解判断两种支化异构体的正常沸点都低于对应直链物。",
+      "checks": [
+        "2-甲基丙烷的沸点低于正丁烷。两个醇均保留相同的羟基，2-甲基-1-丙醇仍低于 1-丁醇。"
+      ],
+      "pitfalls": [
+        "含羟基只说明两种醇都可氢键缔合，不能用它推断支化醇必然更难挥发。"
+      ],
+      "teaching": [
+        "在同式异构体之间固定官能团，单独比较骨架支化对分子接触和沸点的影响。"
+      ]
+    },
+    "usnco-2026-national-i-q18": {
+      "verdict": "matches",
+      "comparison": "第 18 题官方答案第 10 页为 A。盲解由 fcc 晶胞密度得金原子半径约 144.1 pm。",
+      "checks": [
+        "每晶胞有 4 个 Au，a≈4.075 Å。面对角线 √2a=4r，得 r≈1.441 Å=144.1 pm。"
+      ],
+      "pitfalls": [
+        "沿立方体边取 2r=a 会得到约 203.8 pm，沿错了 fcc 的接触方向。"
+      ],
+      "teaching": [
+        "先数晶胞中的原子并求边长，再画出相切原子列确定半径。"
+      ]
+    },
+    "usnco-2026-national-i-q19": {
+      "verdict": "matches",
+      "comparison": "第 19 题官方答案第 10 页为 B。两项陈述中，只有 P₁ 的平衡质量小于 P₂ 正确。",
+      "checks": [
+        "R→P 的标准自由能为 −150 J/mol，K≈1.06，R 留有可观的平衡量。P₁ 比 P₂ 高 100 J/mol，平衡摩尔比为 exp[−100/(RT)]<1，异构体摩尔质量相同。"
+      ],
+      "pitfalls": [
+        "负 ΔG° 蕴含 K>1。把自发方向和反应完全进行混为一谈会误判 I。"
+      ],
+      "teaching": [
+        "用 K 判断有限平衡量，再用两异构体间的标准自由能差直接求比例。"
+      ]
+    },
+    "usnco-2026-national-i-q20": {
+      "verdict": "matches",
+      "comparison": "第 20 题官方答案第 10 页为 D。盲解用放热量除以限制试剂 0.0320 mol，得 −77 kJ/mol。",
+      "checks": [
+        "混合液约 100 g，升温 5.9 K，吸收约 2.47 kJ。按 1∶1 反应，0.0320 mol 甲胺比 0.0360 mol 甲酸少。"
+      ],
+      "pitfalls": [
+        "把溶液吸热写成正反应焓，或用较多的甲酸投料量作分母，都会得到错误结果。"
+      ],
+      "teaching": [
+        "用总溶液质量做热量衡算，用限量物对应的反应进度做摩尔归一。"
+      ]
+    },
+    "usnco-2026-national-i-q21": {
+      "verdict": "matches",
+      "comparison": "第 21 题官方答案第 10 页为 B。盲解相减得 H₂O₂ 分解的 ΔS°，再从化学计量中求出 O₂ 的标准熵。",
+      "checks": [
+        "H₂O₂→H₂O+½O₂ 的 ΔH°=−100、ΔG°=−120 kJ/mol，ΔS°≈67.1 J/(mol·K)。70+½S°(O₂)−110=67.1，给约 214 J/(mol·K)，最接近 210。"
+      ],
+      "pitfalls": [
+        "标准态元素的生成焓、生成自由能为零，但 O₂ 气体的绝对标准熵仍为正。"
+      ],
+      "teaching": [
+        "先选能消去未知 H₂ 熵的反应，再分别用 ΔH°−ΔG° 与熵系数反推。"
+      ]
+    },
+    "usnco-2026-national-i-q22": {
+      "verdict": "matches",
+      "comparison": "第 22 题官方答案第 10 页为 A。盲解读出热容陡降对应升温曲线变陡，题图 A 符合。",
+      "checks": [
+        "纵轴是 T，横轴为所加热量，局部斜率 dT/dq=1/(nCₚ)。295 K 附近 Cₚ 从约 60 降到约 45 J/(mol·K)，斜率应升高。"
+      ],
+      "pitfalls": [
+        "把热容曲线的正斜率画到 T–q 图上，会遗漏斜率与热容成反比。"
+      ],
+      "teaching": [
+        "先写纵横轴微分关系，再比较转变前后每同样的热量带来的温升。"
+      ]
+    },
+    "usnco-2026-national-i-q23": {
+      "verdict": "matches",
+      "comparison": "第 23 题官方答案第 10 页为 C。Cl₂ 的标准摩尔熵在四个气体中最大。",
+      "checks": [
+        "Cl₂ 既比 H₂ 重，低间距的转动态也多。Xe 虽重且平动态丰富，单原子气体没有分子转动和振动自由度。"
+      ],
+      "pitfalls": [
+        "只按摩尔质量排序会选 Xe，遗漏双原子分子的转动熵贡献。"
+      ],
+      "teaching": [
+        "把质量对平动的影响和分子内部自由度分开比较。"
+      ]
+    },
+    "usnco-2026-national-i-q24": {
+      "verdict": "matches",
+      "comparison": "第 24 题官方答案第 10 页为 B。盲解支持仅 II，任何可逆绝热过程的熵变为零。",
+      "checks": [
+        "dS=δqrev/T，绝热使 δqrev=0。理想气体可逆绝热膨胀会对外做功并降温，ΔH 可以小于零。"
+      ],
+      "pitfalls": [
+        "绝热过程的 q=0 并不能排除功，也不能直接用恒压热量关系推出 ΔH=0。"
+      ],
+      "teaching": [
+        "用过程条件先判断熵交换和生成，再用一个可逆绝热膨胀检验其他状态量是否必定不变。"
+      ]
+    },
+    "usnco-2026-national-i-q25": {
+      "verdict": "matches",
+      "comparison": "第 25 题官方答案第 10 页为 B。当反应物半衰期独立于初始浓度时，盲解判为一级。",
+      "checks": [
+        "n=1 时 t₁/₂=ln2/k。一般幂级反应在 n≠1 时 t₁/₂ 正比于 [A]₀^(1−n)，故会随初始浓度变。"
+      ],
+      "pitfalls": [
+        "将反应级数与零时刻或反应物半衰期的数值直接对应，会忽略浓度依赖关系。"
+      ],
+      "teaching": [
+        "把积分式中的终态浓度设成初值一半，再检查初始浓度能否约掉。"
+      ]
+    },
+    "usnco-2026-national-i-q26": {
+      "verdict": "matches",
+      "comparison": "第 26 题官方答案第 10 页为 A。pH 升高半个单位使 [H⁺] 降低至 0.316 倍，速率变为约 1.6×10⁻⁶ M/s。",
+      "checks": [
+        "酸项一级，r₂/r₁=10^(−5.5)/10^(−5.0)=10^(−0.5)。其余反应物浓度不变。"
+      ],
+      "pitfalls": [
+        "将 0.5 个 pH 单位当作 0.5 倍浓度，或者反转 [H⁺] 比值，都会算错。"
+      ],
+      "teaching": [
+        "将两个 pH 先变换为浓度比，再按题给级数改变速率。"
+      ]
+    },
+    "usnco-2026-national-i-q27": {
+      "verdict": "matches",
+      "comparison": "第 27 题官方答案第 10 页为 B。I⁻ 是催化剂，在题给模型中以近恒定浓度处理，得到 0.0621 M。",
+      "checks": [
+        "表观 k′=1.05×0.300=0.315 min⁻¹。5.00 min 后 [H₂O₂]=0.300exp(−1.575)=0.0621 M。"
+      ],
+      "pitfalls": [
+        "起始浓度相等不代表二者随反应同步减少。把 I⁻ 当作计量消耗的反应物会误用二级积分式。"
+      ],
+      "teaching": [
+        "先用净反应认定谁被消耗，再将近恒定浓度参数并入表观速率常数。"
+      ]
+    },
+    "usnco-2026-national-i-q28": {
+      "verdict": "matches",
+      "comparison": "第 28 题官方答案第 10 页为 B。题图中的指数 −1190/T 给出活化能 9.89 kJ/mol。",
+      "checks": [
+        "按 k=Aexp[−Eₐ/(RT)] 比较得 Eₐ/R=1190 K，乘 R=8.314 J/(mol·K) 得 9.89 kJ/mol。"
+      ],
+      "pitfalls": [
+        "把指数里的 1190 直接当成 J/mol 会得到 1.19 kJ/mol，遗漏气体常数。"
+      ],
+      "teaching": [
+        "先检查指数的量纲，从 1/T 的系数恢复活化能。"
+      ]
+    },
+    "usnco-2026-national-i-q29": {
+      "verdict": "matches",
+      "comparison": "第 29 题官方答案第 10 页为 B。盲解用快速质子化平衡消去慢步中间体，得到 Rate=k[HCO₂CH₃][H⁺]。",
+      "checks": [
+        "质子化酯浓度与酯和 H⁺ 浓度乘积成正比，慢步与该中间体和水的活度成正比。水为溶剂并入常数。"
+      ],
+      "pitfalls": [
+        "H⁺ 在总反应中再生，却仍参与形成慢步的反应物。仅看总反应会把酸项漏掉。"
+      ],
+      "teaching": [
+        "先按慢步写速率，再用最近的快速平衡替换中间体并处理溶剂活度。"
+      ]
+    },
+    "usnco-2026-national-i-q30": {
+      "verdict": "matches",
+      "comparison": "第 30 题官方答案第 10 页为 C。盲解同时核对了四个步骤、首步上坡、第二步的较高能垒及末步下坡。",
+      "checks": [
+        "C 从反应物谷到第一中间体谷上升，第二步位垒较大，末态能量低于前一中间体。D 的末步由更低的中间体谷走向较高产物谷，与题意冲突。"
+      ],
+      "pitfalls": [
+        "只挑绝对最高峰来认定慢步，会忽略每步的能垒从该步起始谷计起。"
+      ],
+      "teaching": [
+        "先标记每个峰与相邻谷所对应的物种和过渡态，再分别用速率、平衡方向筛图。"
+      ]
+    }
+  },
+  "blind_sha256": "7798dab3b663f6fe2f519eb152718c90243ed4490944eae3d767a899a3c79261"
+}

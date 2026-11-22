@@ -16,6 +16,7 @@
 
 `catalog/teaching/blind/` 与 `catalog/teaching/review/` 保存阶段快照。阶段间的订正记在对照记录中。图像切片调整后，构建会指出关联快照，以便复核受影响的推导。
 
+切分题面时保留完整小问，卷末文献、致谢和评分材料只随原卷存档。若盲包透露解答，应停用该包并记录影响范围。修复后，由未接触相关解答的代理重做受影响题目。
 
 用 `python scripts/teaching_progress.py` 查看各竞赛的已冻结盲解、已冻结对照和按卷待办。在线补充答案登记在 `catalog/teaching/external-references.json`，逐题对照写入对应页码，原卷撤题记录其状态。
 

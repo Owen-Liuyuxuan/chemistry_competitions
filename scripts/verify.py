@@ -3,6 +3,7 @@ from pathlib import Path
 import collections,hashlib,json,fitz
 from PIL import Image
 from teaching import assemble, read_json
+from teaching_packets import check_blind_fragment, crop_text, resource_pages
 R=Path(__file__).resolve().parents[1];data=json.loads((R/'catalog/catalog.json').read_text(encoding='utf-8'));resources={r['id']:r for r in data['resources']};papers={p['id']:p for p in data['papers']};questions={q['id']:q for q in data['questions']};docs={};images=0
 assert len(resources)==len(data['resources']);assert len(papers)==len(data['papers']);assert len(questions)==len(data['questions'])
 for r in resources.values():
@@ -29,6 +30,9 @@ for q in questions.values():
   for s in block['segments']:
    assert 1<=s['page']<=len(d);clip=fitz.Rect(s['clip']);assert clip.width>0 and clip.height>0 and (d[s['page']-1].rect+(-0.02,-0.02,0.02,0.02)).contains(clip),(q['id'],s)
    path=R/s['image'];assert path.is_file();assert hashlib.sha256(path.read_bytes()).hexdigest()==s['sha256'];im=Image.open(path);assert im.width>5 and im.height>3;images+=1
+   if role=='problem':
+    page=resource_pages(r['id']).get(s['page'],{})
+    check_blind_fragment(q['id'], {'page':s['page'],'text':crop_text(page,s['clip'])})
   if q['competition']=='USNCO' and q['year']==2022 and q['stage']=='national-i':assert role!='solution'
 for p in papers.values():
  nums=sorted(questions[id]['number'] for id in p['question_ids']);assert nums==list(range(1,len(nums)+1)),(p['id'],nums)

@@ -1,0 +1,610 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-22T02:35:00+00:00",
+  "packet_sha256": "f596cbb008f667816508c7a7a0086d24481b9ebaaba50c0aebc655c590cad575",
+  "sources": {
+    "usnco-2026-national-i-q31": [
+      [
+        "derived/usnco-2026-national-i-combined/q31-solution-01.webp",
+        "bdd07ab2645d2b5dd0489ae1dec1873460ad54686218d02d65ad494943d7fdad",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q32": [
+      [
+        "derived/usnco-2026-national-i-combined/q32-solution-01.webp",
+        "bb72e18624fbd352b60eb7115b1ba812c9b1b67a378d5914d1cc45c3199afae9",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q33": [
+      [
+        "derived/usnco-2026-national-i-combined/q33-solution-01.webp",
+        "dc7206a8d669eb4f67d626d174bc3ac855a55761016fdf9df0a19494d6835d26",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q34": [
+      [
+        "derived/usnco-2026-national-i-combined/q34-solution-01.webp",
+        "4faa970d43ba8d190ef53037331b1015442121314e9b602027913c74a430114c",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q35": [
+      [
+        "derived/usnco-2026-national-i-combined/q35-solution-01.webp",
+        "12aac7e1cb9df3710893ec393f313c55cc117abe46212269ecdc8f8ba5871ee2",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q36": [
+      [
+        "derived/usnco-2026-national-i-combined/q36-solution-01.webp",
+        "a23a7e0660a6887bcdbf43cf3ad978c708a82522a3895dadc2295819ea71eafc",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q37": [
+      [
+        "derived/usnco-2026-national-i-combined/q37-solution-01.webp",
+        "e5a79388d8dacde512f1cd047bc347783220411ae63f2e3c0b41cedd12ccbc42",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q38": [
+      [
+        "derived/usnco-2026-national-i-combined/q38-solution-01.webp",
+        "e70e9945990d9eaaac288c1ee176b204e1bc481abf70cf80060897b599138eff",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q39": [
+      [
+        "derived/usnco-2026-national-i-combined/q39-solution-01.webp",
+        "ae5f103457bdd6b7337200abf1ca87f8cc7e2c46bce82d49a24c66f16b376cd9",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q40": [
+      [
+        "derived/usnco-2026-national-i-combined/q40-solution-01.webp",
+        "eb8de901eb7a0ac40d78860ccaf6d0c458d2b2441488ca70007bcdecc5883966",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q41": [
+      [
+        "derived/usnco-2026-national-i-combined/q41-solution-01.webp",
+        "2baf4fe4a14c7e50e1b7ba6809e33ee1fb1c06a3e55dc63cd7df8de39c2a0de0",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q42": [
+      [
+        "derived/usnco-2026-national-i-combined/q42-solution-01.webp",
+        "855d9383062ebb69984afe15b0b52fb6121d16f8d01aaf5e49bcea3209c4f32a",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q43": [
+      [
+        "derived/usnco-2026-national-i-combined/q43-solution-01.webp",
+        "aefd81ca17aaa0b8b9fe4f0266bac6bafa577c334ff99d63dc01f7b7eab2d4da",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q44": [
+      [
+        "derived/usnco-2026-national-i-combined/q44-solution-01.webp",
+        "601346f82c67a8d8959f31c6ef20a7f07d6c29c9bc819b156b4bbce2455430d5",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q45": [
+      [
+        "derived/usnco-2026-national-i-combined/q45-solution-01.webp",
+        "31ab61d294848aeec2105b6358ee549ddb90327017cff74e1f66a6a7c743ee2f",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q46": [
+      [
+        "derived/usnco-2026-national-i-combined/q46-solution-01.webp",
+        "f159b40863f19cc7bd0f9e60ad4c8174b17d4b419e2943f2329915ace8922c10",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q47": [
+      [
+        "derived/usnco-2026-national-i-combined/q47-solution-01.webp",
+        "000aaa220d9b1dff3e30fcd1e2108abeeca0eccfc94379125fa3644f9855a690",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q48": [
+      [
+        "derived/usnco-2026-national-i-combined/q48-solution-01.webp",
+        "e53b45ea501f9427790539483dfd44521dcfcf43f22c3f3609794a721dd491fd",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q49": [
+      [
+        "derived/usnco-2026-national-i-combined/q49-solution-01.webp",
+        "022b0bd2c3b5424e04ec3207bf78eea054d801c953095db9cbe104e976a83b75",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q50": [
+      [
+        "derived/usnco-2026-national-i-combined/q50-solution-01.webp",
+        "bf3aaa72238712ca8e3c1473b69ae83cf088544ca549507c68d194623a9c2cbf",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q51": [
+      [
+        "derived/usnco-2026-national-i-combined/q51-solution-01.webp",
+        "65c8a69b0e8a9c7abcef0fa1e23de91817a658aa9b39be02e5f4aab50aeb1bad",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q52": [
+      [
+        "derived/usnco-2026-national-i-combined/q52-solution-01.webp",
+        "995cb385b0b00021c68c6e6fc73d5f876db68114e74745f37034e501fcb4c294",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q53": [
+      [
+        "derived/usnco-2026-national-i-combined/q53-solution-01.webp",
+        "778d87cae50ed41a7a829755cec030b08a2560bd4bbcec61da79094ffed755c2",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q54": [
+      [
+        "derived/usnco-2026-national-i-combined/q54-solution-01.webp",
+        "d973da19ac9331c08066388ea89a266f5fe8cad4fbe16d3019c949b9763658b8",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q55": [
+      [
+        "derived/usnco-2026-national-i-combined/q55-solution-01.webp",
+        "b612ea0053309d6d748f6ab1c5fb0ca7b87bf351f83105abb3994d63eec6fd12",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q56": [
+      [
+        "derived/usnco-2026-national-i-combined/q56-solution-01.webp",
+        "d68a801706a8162c6d49cca6b36af17a12bf1a4195f9ee974c8efaf40ac90a54",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q57": [
+      [
+        "derived/usnco-2026-national-i-combined/q57-solution-01.webp",
+        "56a7e17a57bacfbce6d9001ec27a75b256eef2e39a5aa37c6919d364cc0bf9d3",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q58": [
+      [
+        "derived/usnco-2026-national-i-combined/q58-solution-01.webp",
+        "f087221cf044ef4f5af6e8df66487ea22a3385704a82e2b15687cf0d182c130c",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q59": [
+      [
+        "derived/usnco-2026-national-i-combined/q59-solution-01.webp",
+        "c01e89cef276cedc45d3336b245332a35de325288b9bb1206b06eece5f3276fa",
+        10
+      ]
+    ],
+    "usnco-2026-national-i-q60": [
+      [
+        "derived/usnco-2026-national-i-combined/q60-solution-01.webp",
+        "a0439e28a97504b416a38ae9e3298177a5682b4d746fb03fa0c23065670b8848",
+        10
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2026-national-i-q31": {
+      "verdict": "matches",
+      "comparison": "第 31 题官方答案第 10 页为 C。盲解用第一级共轭酸碱对的形式量近似得到 0.121 mol。计入游离 H⁺ 的理想溶液修正后，C 仍为最接近的选项。",
+      "checks": [
+        "R=[H₂PO₄⁻]/[H₃PO₄]=10^0.18≈1.514，起始 H₃PO₄ 为 0.0800 mol。定容近似下 n(H⁺)≈0.00200 mol，令盐加量为 x，电荷与磷守恒给 R≈(x+0.00200)/(0.0800−0.00200)，故 x≈0.116 mol。"
+      ],
+      "pitfalls": [
+        "用第二级 pKₐ 会选错缓冲对。把形式量比直接写成平衡量比也是一个近似，pH 2.30 时仍有有限的游离 H⁺。"
+      ],
+      "teaching": [
+        "先用与目标 pH 最近的 pKₐ 定位缓冲对，再比较平衡游离 H⁺ 与形式酸量，决定是否需修正。"
+      ]
+    },
+    "usnco-2026-national-i-q32": {
+      "verdict": "matches",
+      "comparison": "第 32 题官方答案第 10 页为 D。在给定温度下将解离度从 20.0% 提至 50.0%，体积应乘 10.0。",
+      "checks": [
+        "两种产物各为 αn₀，剩余 PCl₅ 为 (1−α)n₀。Kₚ 正比于 α²n₀RT/[(1−α)V]，故体积比为 (0.25/0.50)/(0.04/0.80)=10。"
+      ],
+      "pitfalls": [
+        "直接以解离度之比乘体积，会遗漏平衡式中的两个生成物分压以及未反应物分压。"
+      ],
+      "teaching": [
+        "先用解离度写各物种分压，再在恒温恒 K 的条件下求所需体积比。"
+      ]
+    },
+    "usnco-2026-national-i-q33": {
+      "verdict": "matches",
+      "comparison": "第 33 题官方答案第 10 页为 A。盲解确认压强先恒为 0.12 bar，随后随体积增加按 1/V 下降。",
+      "checks": [
+        "在两固相共存时 p(CO₂)=0.12 bar。1.00 g 样品可供 0.00999 mol CO₂，在该压强下能填充约 8.31 L。更大体积时 CaCO₃ 耗尽，气量固定。"
+      ],
+      "pitfalls": [
+        "把固体活度视为 1 时还要确认该相存在。忽略耗尽边界会误选全程水平的 C。"
+      ],
+      "teaching": [
+        "先求有固体共存时的压强，再用投料给出气体总量上限和曲线转折点。"
+      ]
+    },
+    "usnco-2026-national-i-q34": {
+      "verdict": "matches",
+      "comparison": "第 34 题官方答案第 10 页为 A。曲线两突跃给出原混合物的盐∶酸为 2∶1。",
+      "checks": [
+        "第一突跃约 2.0 mL，耗用 2.0 mmol OH⁻ 对应原有 H₂A。第二突跃约 8.0 mL，两突跃间 6.0 mmol 对应全部 H₂A 与 HA⁻，所以原有 HA⁻ 为 4.0 mmol。"
+      ],
+      "pitfalls": [
+        "用第二当量点处的累计 8.0 mmol 代表酸物种总量，会把原有 H₂A 的第一步中和再数一次。"
+      ],
+      "teaching": [
+        "把滴定拆成当量点前和两当量点之间的用量，分别关联初始 H₂A 与酸物种总量。"
+      ]
+    },
+    "usnco-2026-national-i-q35": {
+      "verdict": "matches",
+      "comparison": "第 35 题官方答案第 10 页为 B。盲解在 AgCl 与 AgBr 两种固体共存的条件下得到 [Ag⁺]≈1.8×10⁻⁹ M。",
+      "checks": [
+        "两 Ksp 相除得 [Br⁻]/[Cl⁻]≈0.00272。电荷守恒给 [Cl⁻]+[Br⁻]=0.100+[Ag⁺]，故 [Cl⁻]≈0.0997 M。0.50 mol AgCl 足以支持约 0.100 mol 的交换并仍有固体剩余。"
+      ],
+      "pitfalls": [
+        "取 [Br⁻] 恒等于初值 0.100 M 来套 AgBr 的 Ksp 会忽视 Br⁻ 被大量转为沉淀。"
+      ],
+      "teaching": [
+        "先确定有哪些固相共存，再用共享离子消去一个未知数，以电荷守恒关闭方程。"
+      ]
+    },
+    "usnco-2026-national-i-q36": {
+      "verdict": "matches",
+      "comparison": "第 36 题官方答案第 10 页为 B。Cd²⁺ 定量沉淀而 Tl⁺ 保持全在溶液中的 pH 窗口约为 2.0–3.9。",
+      "checks": [
+        "CdS 超过 99.9% 沉淀需 [Cd²⁺]<10⁻⁴ M，故 [S²⁻]>10⁻²³ M。0.10 M Tl⁺ 不析出需 [S²⁻]≤6×10⁻²⁰ M。由 [S²⁻]=8.9×10⁻²⁸/[H⁺]² 换算，边界约为 2.025 和 3.914。"
+      ],
+      "pitfalls": [
+        "比较两盐 Ksp 的大小还不足以定界，Tl₂S 的溶度积含 [Tl⁺]²，CdS 一端使用的是残余浓度阈值。"
+      ],
+      "teaching": [
+        "将‘定量沉淀’与‘不析出’各改写成一个游离硫化物浓度界限，再用题给酸解离模型换算。"
+      ]
+    },
+    "usnco-2026-national-i-q37": {
+      "verdict": "matches",
+      "comparison": "第 37 题官方答案第 10 页为 C。NO 歧化的最小整数系数为 4。",
+      "checks": [
+        "N 由 +2 分到 N₂O 的平均 +1 和 NO₂⁻ 的 +3。每形成 1 mol N₂O 需 2 mol N 被还原，另有 2 mol N 被氧化。式为 4NO+2OH⁻→N₂O+2NO₂⁻+H₂O。"
+      ],
+      "pitfalls": [
+        "将 N₂O 的平均氧化数变化按一个 N 原子算，会少计 N₂O 还原消耗的电子数。"
+      ],
+      "teaching": [
+        "按每一产物的 N 原子数做电子守恒，再核查碱性配平后的氧、氢和电荷。"
+      ]
+    },
+    "usnco-2026-national-i-q38": {
+      "verdict": "matches",
+      "comparison": "第 38 题官方答案第 10 页为 C。盲解按电子数加权得到 MnO₄²⁻/MnO₂ 的 E°=0.621 V。",
+      "checks": [
+        "总过程 Mn(+7)→Mn(+4) 为 3 e⁻，先到 Mn(+6) 为 1 e⁻。因此 3×0.595=0.543+2E°，得 0.621 V。"
+      ],
+      "pitfalls": [
+        "直接相减得到 0.052 V 会把标准电势当成可加的量。"
+      ],
+      "teaching": [
+        "先由氧化态定每段电子数，再用 ΔG°=−nFE° 做串联计算。"
+      ]
+    },
+    "usnco-2026-national-i-q39": {
+      "verdict": "matches",
+      "comparison": "第 39 题官方答案第 10 页为 B。加氨使游离 Ag⁺ 减少，反应商增大，电池电势下降。",
+      "checks": [
+        "Cr+3Ag⁺→Cr³⁺+3Ag，Q=a(Cr³⁺)/a(Ag⁺)³。Ag⁺ 络合降低其活度。向铬半电池加水反而使 Q 降低，体相固态 Ag 的面积也未进入 Q。"
+      ],
+      "pitfalls": [
+        "用溶液中银的总浓度代替游离 Ag⁺，会漏掉络合对电势的影响。"
+      ],
+      "teaching": [
+        "先写电池总反应的 Q，再逐选项判断受影响的是哪一种物种的活度。"
+      ]
+    },
+    "usnco-2026-national-i-q40": {
+      "verdict": "matches",
+      "comparison": "第 40 题官方答案第 10 页为 D。盲解将两半反应合成溶解反应，算得溶解度约 1.14×10⁻⁴ mol/L。",
+      "checks": [
+        "E°=−0.359−(−0.126)=−0.233 V。log₁₀Ksp=2E°/0.05916，Ksp≈1.31×10⁻⁸。按 1∶1 解离且以浓度近似活度，s≈√Ksp。"
+      ],
+      "pitfalls": [
+        "选 1.31×10⁻⁸ 会把溶度积的数值直接当成摩尔溶解度。"
+      ],
+      "teaching": [
+        "用电势先求溶解平衡常数，再用离子计量关系换算为溶解度。"
+      ]
+    },
+    "usnco-2026-national-i-q41": {
+      "verdict": "matches",
+      "comparison": "第 41 题官方答案第 10 页为 B。阳极产氧对应的电量使阴极金属的当量质量约为 31.7 g/mol 电子，吻合铜。",
+      "checks": [
+        "按题设 STP 取 22.4 L/mol，O₂ 为约 0.0118 mol。每 mol O₂ 对应 4 mol e⁻，金属为 1.50/(4×0.265/22.4)≈31.7 g/mol e⁻，即 Cu²⁺ 的约 63.55/2。"
+      ],
+      "pitfalls": [
+        "把每 mol O₂ 当作对应 2 mol e⁻，会把电量误减半。"
+      ],
+      "teaching": [
+        "先由产生的气体算共同电量，再按每摩尔金属可接受的电子数来匹配。"
+      ]
+    },
+    "usnco-2026-national-i-q42": {
+      "verdict": "matches",
+      "comparison": "第 42 题官方答案第 10 页为 A。X 为 Hg(I) 的二聚离子 Hg₂²⁺，与盲解一致。",
+      "checks": [
+        "X 与上方 Hg²⁺ 以及下方 Hg 的边界在低 pH 区均水平，说明两半反应的质子系数为零且涉及电子。2Hg²⁺+2e⁻⇌Hg₂²⁺ 及 Hg₂²⁺+2e⁻⇌2Hg 都符合。"
+      ],
+      "pitfalls": [
+        "只看图中物种位于 HgO 附近便选择另一氧化物，会忽略低 pH 氧化还原边界的水平形状。"
+      ],
+      "teaching": [
+        "先用边界有没有 pH 斜率判断 H⁺ 是否参与，再由高、低电势相邻物种判断中间氧化态。"
+      ]
+    },
+    "usnco-2026-national-i-q43": {
+      "verdict": "matches",
+      "comparison": "第 43 题官方答案第 10 页为 D。第一电离能从小到大为 S<P<O<N。",
+      "checks": [
+        "P 与 N 的价层 p³ 半充满。相邻 S 与 O 标为 p⁴，有一个成对轨道较易失电子。第三周期的该两元素均比第二周期该两元素易电离。"
+      ],
+      "pitfalls": [
+        "仅用横向‘向右增大’会把 P/S 与 N/O 两对次序都写反。"
+      ],
+      "teaching": [
+        "将跨周期主趋势和同周期 p³/p⁴ 的成对效应分两步比较。"
+      ]
+    },
+    "usnco-2026-national-i-q44": {
+      "verdict": "matches",
+      "comparison": "第 44 题官方答案第 10 页为 D。545 nm 介于 n=3 和 n=4 的相邻 Balmer 线之间，无法对应整数初始 n。",
+      "checks": [
+        "取 656 nm 对应 n=3，代 1/λ=R(1/4−1/n²) 可得 n=4、5、6 时约 486、434、410 nm。"
+      ],
+      "pitfalls": [
+        "把相邻谱线的间隔当成固定值，可能会误留 545 nm。"
+      ],
+      "teaching": [
+        "先根据跃迁到 n=2 列出 n=3 起的离散谱线，再比对待检波长。"
+      ]
+    },
+    "usnco-2026-national-i-q45": {
+      "verdict": "source_issue",
+      "comparison": "第 45 题官方答案第 10 页为 B。官方计分为 B。冻结盲解选 A，着眼于较强的金属–金属成键，但熔点顺序本身也不能验证 A。B 的‘部分正电荷增加’在题面中没有定义或数据支持，题面还将以 K 表示的三个熔点数值误标为 ℃。",
+      "checks": [
+        "纯元素 Cr、Mo、W 的常压晶体均为 bcc。若 B 指对称等价晶格位点上的净原子电荷，电中性约束其均为零。若指电子海模型中的有效离子芯电荷，则需明确该模型及其变化证据。数值 2180、2896、3695 对应 K，约为 1907、2623、3422 ℃。"
+      ],
+      "pitfalls": [
+        "把金属键模型的正离子芯当成晶体中可直接比较的部分电荷，或仅据熔点变化倒推唯一成键机制，都超出题给证据。"
+      ],
+      "teaching": [
+        "先辨认计分选项，再检验模型中的量是否定义清楚。讨论跨 Cr、Mo、W 的趋势时，可比较 d 轨道重叠与内聚作用，同时保留熔化熵的影响。"
+      ]
+    },
+    "usnco-2026-national-i-q46": {
+      "verdict": "matches",
+      "comparison": "第 46 题官方答案第 10 页为 C。C 以同一 2p² 组态中的反向自旋示意较低能的激发电子项，吻合官方的轨道框图读法。",
+      "checks": [
+        "碳基态项是 2p² ³P，高于基态项的最低电子项是同组态的 ¹D。A、B 都把 2s 电子提升到 2p，D 有 7 个电子。C 的单个反平行自旋行列式并非纯单重态，需要线性组合才能严格表述。"
+      ],
+      "pitfalls": [
+        "把所有激发都当成从一个副层跃迁到另一副层，会漏掉同一组态内的不同电子项。四个框图也无法分辨 ³P 项内的精细结构能级。"
+      ],
+      "teaching": [
+        "先数电子并比较组态，再区分洪特规则的入门箭头图、严格的总自旋态和精细结构。"
+      ]
+    },
+    "usnco-2026-national-i-q47": {
+      "verdict": "matches",
+      "comparison": "第 47 题官方答案第 10 页为 B。只有 II 正确，与冻结盲解一致。",
+      "checks": [
+        "以常见标准物态比较，E°=[ΔG°f(XO₂)−2ΔG°f(H₂O)]/(4F)。SiO₂ 的生成自由能比 CO₂ 的更负，因此 E°(Si)<E°(C)。PbO₂ 的生成自由能比 SnO₂ 较少负，故 E°(Pb)>E°(Sn)。"
+      ],
+      "pitfalls": [
+        "将二氧化物越稳定理解为越容易接受电子，会颠倒它还原为单质的电势趋势。"
+      ],
+      "teaching": [
+        "先写相同计量的标准反应自由能，再把氧化态稳定性趋势用于验证电势排序。"
+      ]
+    },
+    "usnco-2026-national-i-q48": {
+      "verdict": "matches",
+      "comparison": "第 48 题官方答案第 10 页为 D。⁹²Tc 在列出的衰变中应选正电子发射。",
+      "checks": [
+        "⁹²Tc（Z=43）相对稳定的同质量数 ⁹²Mo（Z=42）富质子。β⁺ 衰变使质子变中子，A 不变、Z 减 1。"
+      ],
+      "pitfalls": [
+        "β⁻ 衰变使 Z 加 1，会将富质子的母核推向更高的 Z。"
+      ],
+      "teaching": [
+        "先把母核在等质量数链上的位置和邻近稳定核比较，再选能按正确方向改变 Z 的衰变。"
+      ]
+    },
+    "usnco-2026-national-i-q49": {
+      "verdict": "matches",
+      "comparison": "第 49 题官方答案第 10 页为 A。气相 CO₂ 线形，ClO₂ 折线形，因此只有 I。",
+      "checks": [
+        "CO₂ 的中心碳有两个成键方向且无孤对。ClO₂ 存在奇数个价电子，中心氯有非键电子，实际 O–Cl–O 夹角小于 180°。"
+      ],
+      "pitfalls": [
+        "看到两个配位原子就认定线形，会漏掉中心原子的孤对或非键电子。"
+      ],
+      "teaching": [
+        "先数中心原子周围的非键与成键区域，再区分电子区域排列和实际分子构型。"
+      ]
+    },
+    "usnco-2026-national-i-q50": {
+      "verdict": "matches",
+      "comparison": "第 50 题官方答案第 10 页为 A。两个主要共振结构中的 N 形式电荷均为 0。",
+      "checks": [
+        "每个八隅体共振式中，N 有 2 个非键电子和单、双两键，FC(N)=5−2−(2+4)/2=0。负电荷位于单键 O，随共振交换。"
+      ],
+      "pitfalls": [
+        "把离子总电荷 −1 自动放到中心 N，忽略了氧上的非键电子数。"
+      ],
+      "teaching": [
+        "先用八隅体约束画出主要贡献式，再逐原子用形式电荷式计算。"
+      ]
+    },
+    "usnco-2026-national-i-q51": {
+      "verdict": "matches",
+      "comparison": "第 51 题官方答案第 10 页为 C。CO 和 CN⁻ 均具三键，支持盲解的两项均正确。",
+      "checks": [
+        "CO 与 CN⁻ 各有 10 个价电子，均与 N₂ 等电子，能画出三键且两端满足八隅体的主要结构，形式键级为 3。"
+      ],
+      "pitfalls": [
+        "计算 CN⁻ 的价电子若漏加负电荷的一电子，就会错判其与 N₂ 的关系。"
+      ],
+      "teaching": [
+        "先核对价电子总数和离子电荷，再用等电子关系与八隅体互证键级。"
+      ]
+    },
+    "usnco-2026-national-i-q52": {
+      "verdict": "matches",
+      "comparison": "第 52 题官方答案第 10 页为 D。丙二烯含 6 根 σ 键、2 根 π 键。",
+      "checks": [
+        "H₂C=C=CH₂ 的四个 C–H 单键都是 σ，两根 C=C 双键各有一根 σ 和一根 π。"
+      ],
+      "pitfalls": [
+        "把双键全部计作 π 键会漏计连接三碳主链的两根 σ 键。"
+      ],
+      "teaching": [
+        "先按连接的原子对数 σ，再对每个双键加一根 π。"
+      ]
+    },
+    "usnco-2026-national-i-q53": {
+      "verdict": "matches",
+      "comparison": "第 53 题官方答案第 10 页为 D。D 的 F–S–SF₃ 骨架同时满足中性形式电荷和两硫的局部构型。",
+      "checks": [
+        "总价电子 40，四个端 F 的孤对占 24、五根单键占 10，余 6 个电子给两 S 作三孤对。D 将两对给 FS–，一对给 –SF₃，形式电荷均为零，局部分别为弯曲形及跷跷板形。C 若保持全单键，则两硫最小为一正一负。"
+      ],
+      "pitfalls": [
+        "总分子式 S₂F₄ 不要求每个 S 各带两个 F。先强加对称分配会制造形式电荷。"
+      ],
+      "teaching": [
+        "逐个候选先用价电子和形式电荷比较可行的连接关系，再分别对两个硫用 VSEPR 核查。"
+      ]
+    },
+    "usnco-2026-national-i-q54": {
+      "verdict": "matches",
+      "comparison": "第 54 题官方答案第 10 页为 A。W(CO)₆ 为八面体，XeF₆ 偏离规则八面体，因此只有 I。",
+      "checks": [
+        "六个 CO 围绕 W 作八面体配位。XeF₆ 可描述为 AX₆E，有一对中心非键电子，产生偏离规则八面体的构型。"
+      ],
+      "pitfalls": [
+        "仅凭两个分子都有六个配体就选择两者，遗漏 Xe 的非键电子。"
+      ],
+      "teaching": [
+        "先数配体，再核对中心是否有会改变局部几何的孤对。"
+      ]
+    },
+    "usnco-2026-national-i-q55": {
+      "verdict": "matches",
+      "comparison": "第 55 题官方答案第 10 页为 B。从 1、2、3 位 Cl 的八种上下记录出发，按同一结构的旋转归并后有 4 种。",
+      "checks": [
+        "把五边形参考骨架绕经过 C2 及对边中点的轴转 180°。C1/C3 对换且上下翻转，因此 (a,b,c) 与 (−c,−b,−a) 等价。中间符号必翻转，故所有记录恰好两两相合，给两种非手性及一对对映体。"
+      ],
+      "pitfalls": [
+        "直接用 2³ 会重复计数。只交换 C1/C3 而不翻转上下，是把镜像变换当成空间旋转。"
+      ],
+      "teaching": [
+        "先列取代基的上下记录，用允许的空间旋转归并，再检查互为镜像的类别是否能重合。"
+      ]
+    },
+    "usnco-2026-national-i-q56": {
+      "verdict": "matches",
+      "comparison": "第 56 题官方答案第 10 页为 A。吡咯最弱碱，与盲解一致。",
+      "checks": [
+        "其 N 孤对为芳香六 π 电子体系的一部分。咪唑另有吡啶型 N 可受质子，哌啶和吡啶的氮也各有可受质子的孤对。"
+      ],
+      "pitfalls": [
+        "看见 N–H 就把吡咯当成普通仲胺，忽略了孤对参与维持芳香性。"
+      ],
+      "teaching": [
+        "逐个检查 N 孤对属于 π 芳香轨道还是可用于成键的局域轨道。"
+      ]
+    },
+    "usnco-2026-national-i-q57": {
+      "verdict": "matches",
+      "comparison": "第 57 题官方答案第 10 页为 A。普通 HBr 加成环己烯经过碳正离子。",
+      "checks": [
+        "先质子化烯烃形成碳正离子，继而由 Br⁻ 捕获。过氧化物引发的路线涉及自由基，Br₂ 在甲醇中的加成经桥式溴鎓离子。"
+      ],
+      "pitfalls": [
+        "把桥式溴鎓离子视同无桥的碳正离子，会误选 Br₂ 的亲电加成。"
+      ],
+      "teaching": [
+        "按选项条件区分质子化、卤鎓离子和自由基三类机理。"
+      ]
+    },
+    "usnco-2026-national-i-q58": {
+      "verdict": "matches",
+      "comparison": "第 58 题官方答案第 10 页为 C。C 兼有易背面进攻的一级碳和较优的溴离去基，故盲解选它。",
+      "checks": [
+        "A 为一级氯化物，B 有新戊基的高邻位位阻。D 的溴连在环丙基环碳上，环上几何不利于标准 SN2 背面进攻。"
+      ],
+      "pitfalls": [
+        "只按离去基选最优的 Br 会无法在 C 与 D 之间辨别，还要比较底物几何。"
+      ],
+      "teaching": [
+        "先由反应类型限定进攻几何，再综合反应中心位阻与离去基。"
+      ]
+    },
+    "usnco-2026-national-i-q59": {
+      "verdict": "matches",
+      "comparison": "第 59 题官方答案第 10 页为 C。最稳定椅式的 6 个 OH 中有 5 个在赤道位。",
+      "checks": [
+        "从顶端顺时针的上下顺序为下、上、下、下、下、上。其中一个椅式的赤道方向为下、上、下、上、下、上，只有一处不符。另一椅式翻转后只有一个赤道 OH。"
+      ],
+      "pitfalls": [
+        "把纸面上实楔或虚楔直接当成轴向或赤道向，会把环的上下构型与椅式中的相对方向混淆。"
+      ],
+      "teaching": [
+        "先从平面图记录每个 OH 的上下，再把记录与两种椅式的交替赤道方向逐位对照。"
+      ]
+    },
+    "usnco-2026-national-i-q60": {
+      "verdict": "matches",
+      "comparison": "第 60 题官方答案第 10 页为 D。Met 的中性疏水侧链最可能埋入球状蛋白质内部。",
+      "checks": [
+        "pH 7 时 Arg 的胍鎓和 Lys 的铵侧链多带正电，Glu 的羧酸根多带负电。Met 的硫醚侧链不带电，且以烃链为主。"
+      ],
+      "pitfalls": [
+        "把主链末端的两性离子性质套用到所有残基，会忽略题目比较的是侧链及其在蛋白中的环境。"
+      ],
+      "teaching": [
+        "逐一判断侧链在指定 pH 的电荷和亲水性，再比较暴露于水与埋藏的倾向。"
+      ]
+    }
+  },
+  "blind_sha256": "f2107f942065d197d7d575a35ea0f3b8073129916b1fbf4d07ac506cb9786ce8"
+}

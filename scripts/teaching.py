@@ -4,7 +4,7 @@ import hashlib
 from datetime import datetime, timezone
 from functools import cache
 
-from teaching_packets import PACKETS, ROOT, read_json, write_json
+from teaching_packets import PACKETS, ROOT, check_blind_fragment, read_json, write_json
 
 TEACHING = ROOT / "catalog" / "teaching"
 BLIND_STATES = {"solved", "partial", "blocked"}
@@ -125,6 +125,9 @@ def freeze(batch, stage, questions, papers, agent):
     if stage == "blind":
         require(not (PACKETS / batch / "review" / "input.json").exists(),
                 "Reference packet already existed before the blind freeze")
+        for qid, record in manifest.items():
+            for fragment in record["fragments"]:
+                check_blind_fragment(qid, fragment)
         for qid, row in submission.items():
             validate_blind(qid, row)
     else:
@@ -151,7 +154,11 @@ def assemble(questions, papers):
         for qid, blind in batch["entries"].items():
             require(qid not in result, f"{qid}: duplicate blind record")
             validate_blind(qid, blind)
-            result[qid] = {"title": blind["title"], "blind": blind}
+            result[qid] = {
+                "title": blind["title"],
+                "blind": blind,
+                "blind_frozen_at": batch["frozen_at"],
+            }
 
     for path in sorted((TEACHING / "review").glob("*.json")):
         batch = read_json(path)
@@ -172,6 +179,7 @@ def assemble(questions, papers):
                     "reference": {"label": external["label"], "url": f'{external["url"]}#page={review["reference_page"]}'}
                 }
             result[qid]["review"] = review
+            result[qid]["review_frozen_at"] = batch["frozen_at"]
     return result
 
 

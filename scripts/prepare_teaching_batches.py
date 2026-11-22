@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 from teaching import assemble, load_catalog
 from teaching_packets import (
     PACKETS,
+    check_blind_fragment,
     make_packet,
     read_json,
     shares_combined_slice,
@@ -16,10 +17,15 @@ def main():
     started = set(assemble(questions, papers))
     packets = {}
     for manifest in sorted(PACKETS.glob("*/blind/input.json")):
-        ids = list(read_json(manifest))
-        for qid in ids:
+        for qid, record in read_json(manifest).items():
             question = questions.get(qid)
             if question and qid not in started and not shares_combined_slice(question):
+                expected = [segment["page"] for segment in question["problem"]["segments"]]
+                pages = [fragment["page"] for fragment in record["fragments"]]
+                if pages != expected:
+                    raise ValueError(f"{manifest}: source boundaries changed for {qid}; retire this packet")
+                for fragment in record["fragments"]:
+                    check_blind_fragment(qid, fragment)
                 packets[qid] = manifest.parents[1].name
 
     pending = defaultdict(list)

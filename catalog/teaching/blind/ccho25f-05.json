@@ -1,0 +1,122 @@
+{
+  "agent": "ccho",
+  "frozen_at": "2026-11-22T02:32:22+00:00",
+  "packet_sha256": "5e5a0917798e8f2558142e8a28e3c6e1b99a43adac10279e3e06760dbe64ea9f",
+  "sources": {
+    "ccho-2025-final-1-q6": [
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-01.webp",
+        "347793299bb61546c2aa38a78a06d1990f18d152f4fcb93ae45c276a44848cce",
+        13
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-02.webp",
+        "9281760cf098d4b1b297617bc3f29c2f0416ed9223e14b42021b300670277a00",
+        14
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-03.webp",
+        "d6f5c23a3edd9ceb0d8a1a560ceffbcbee617d4e86ffed26fe97bb60cdb91db7",
+        14
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-04.webp",
+        "60ad32706cbb618c7eda83b4599b1b76550124abeaf201fc92fc029da5dd0d50",
+        14
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-05.webp",
+        "c15471d2b8cbb030298df575eef418860f77b9b59198e05528671c054993e5ca",
+        14
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-06.webp",
+        "5e0fb77787d99bc8a1cc8ba5d509d3f1fe2359b007406302c0ac2bba146536fe",
+        14
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-07.webp",
+        "6bc0e97f394ef96c2599f2e9218610183089e0bf94837ca8cc2295df95f7e6f7",
+        15
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-08.webp",
+        "efbd57e70af125fb1fc2872cf42015dbf6cda2f2a9e56246621f117810421d61",
+        15
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-09.webp",
+        "06cb2cb3f68b111e60c9730f3e9ef9ae7cb8b445ac8f3ed458a28ceb0b1ea665",
+        15
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-10.webp",
+        "440ae579c6266abb804cb5b5344446e47289640d1f21b0472d715eb3cdbc9ee6",
+        16
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-11.webp",
+        "718ef1ffc216ac54a9fad65489ca79a47229fd0082456735ae4fd80d1740589c",
+        16
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-12.webp",
+        "976cb69cb3f96c3715bd8a1ec931c90b3696bb98a0ea9e8464ffe30f8c95728f",
+        16
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q06-problem-13.webp",
+        "c31b3328972465040a574acf552180335d535057c911c27462dc2b6b9ee2acd5",
+        16
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2025-final-1-q6": {
+      "title": "光致酸碱化、光量子产率与二氧化碳释放",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "6.1.1 光照下最佳酸度",
+          "body": "相加三个反应：MC–H⁺ ⇌ MC+H⁺（Kₐ）、MC ⇌ SP（Kₒ）、HCO₃⁻+H⁺ ⇌ CO₂(g)+H₂O（1/Kₐ₁(CO₂)）。总反应 MC–H⁺+HCO₃⁻ ⇌ SP+CO₂(g)+H₂O 的平衡常数 K=Kₐ(MC–H⁺)Kₒ/Kₐ₁(CO₂)。令 K=1，得 Kₐ(MC–H⁺)=Kₐ₁(CO₂)/Kₒ。这里 Kₒ 是光照下 SP 与 MC 的比值，暗处吸收对应逆向的质子转移，因而质子亲和力必须足以从碳酸体系获得 H⁺。"
+        },
+        {
+          "label": "6.1.2 CN 对富集的影响",
+          "body": "选 C，MC 难以质子化。在这一共轭体系中，引入吸电子 CN 可降低未质子化 MC 的受质子能力，使 MC–H⁺ 更酸、相应 Kₐ 增大。暗处 MC 与 CO₂、H₂O 反应生成 MC–H⁺ 和 HCO₃⁻ 的常数 Kₐ₁(CO₂)/Kₐ(MC–H⁺) 变小，CO₂ 吸收受限。"
+        },
+        {
+          "label": "6.2.1 PB⁺ 的主要共振式",
+          "body": "先从图中央 C9 去掉 OH⁻，保留对甲苯基和芴骨架。选任意一侧带 NMe₂ 的芳环，将直接与 C9 相连的稠合环碳记 a，沿环上方的另一稠合碳记 b，再顺次为 c、d、e、f，d 上接 NMe₂。可写主要的醌式／亚胺鎓共振体：C9=a，a–b，b=c，c–d，d–e，e=f，f–a，且 d=N⁺(Me)₂。另一侧芳环与对甲苯基保留芳香连接。该式的正电荷在二甲氨基氮上而全部原子满足八隅体（氢为双隅体）；从另一侧二甲氨基给电子得到对称等价共振式。"
+        },
+        {
+          "label": "6.2.2 单脉冲量子产率",
+          "body": "由 Beer–Lambert 定律，c(PB⁺)=|ΔA(λ₂)|/[ε(λ₂)l]，故形成的 PB⁺ 分子数为 N_A V|ΔA(λ₂)|/[ε(λ₂)l]，V 与 ε 的体积单位匹配。激发波长处的透过率为 10^(−A(λ₁))，吸收光子数为 N[1−10^(−A(λ₁))]。因此 Φ=N_A V|ΔA(λ₂)|/{ε(λ₂)lN[1−10^(−A(λ₁))]}。ε(λ₁) 已由实测 A(λ₁) 计入，无须重复使用。"
+        },
+        {
+          "label": "6.3.1 外标定量",
+          "body": "PBOH 与外标在 λ₁ 下吸收相等光子数，同一体积、光程。Ru* 的标准量子产率 Φ_Ru=1，所以 Φ_PB/Φ_Ru=n(PB⁺)/n(Ru*)=[|ΔA(515)|/ε(PB⁺,515)]/[|ΔA(448)|/ε(Ru*,448)]。代入 (13×10⁻³/26600)/(42×10⁻³/11300)=0.1315，约 13%。Ru 信号用变化的绝对值。"
+        },
+        {
+          "label": "6.3.2 激发波长",
+          "body": "选 395 nm。稳态吸收图 (b) 对应两曲线约在 395 nm 相交，基态 PBOH 与外标吸光度相同，在同样条件下吸收相同比例的光子，且 395 nm 在给定外标有效激发范围 300–500 nm 内。448 nm、515 nm 是各自监测瞬态的波长。"
+        },
+        {
+          "label": "6.4.1 释放过程的表观级数",
+          "body": "有 CO₂ 的曲线纵坐标为 1/[PB⁺]，其与 t 近似成直线，指示相对于 PB⁺ 的表观级数为二级。按题给总机理 PB⁺ 的消耗与 CO₂ 释放耦合；这里识别的是在该测量条件下的表观级数。"
+        },
+        {
+          "label": "6.4.2 无 CO₂ 时的积分式",
+          "body": "设 x=[PB⁺]。脉冲使 PBOH 产生等物质的量的 PB⁺ 和 OH⁻，无 CO₂、无额外缓冲和明显回反应时，在测量区间 [OH⁻]=x，故 −dx/dt=k₂x²。积分得 1/[PB⁺]_t=1/[PB⁺]_0+k₂t，或 [PB⁺]_t=[PB⁺]_0/(1+k₂[PB⁺]_0t)。"
+        },
+        {
+          "label": "6.4.3 用有无 CO₂ 的斜率检验机理",
+          "body": "按提议，慢步正向速率是 k₂[PB⁺][OH⁻]。CO₂ 会经快速平衡与 OH⁻ 形成 HCO₃⁻，降低同一 PB⁺ 浓度下可用于慢步的游离 OH⁻。具体地，在 1 bar CO₂ 近似固定、生成的阴离子以 OH⁻ 与 HCO₃⁻ 为主时，快平衡给 [HCO₃⁻]/[OH⁻] 正比于 CO₂ 分压，电荷平衡给 [OH⁻]+[HCO₃⁻]≈[PB⁺]，所以 [OH⁻]=α[PB⁺]，0<α<1。模型可给两组二级直线，却预测有 CO₂ 的斜率 αk₂ 小于无 CO₂ 的 k₂。图中有 CO₂ 曲线反而更陡（约 1.9 倍），故这一快平衡加 OH⁻ 单独作慢步反应物的机理不足以解释实验。两条线的截距差来自各自的初始 [PB⁺]，应比较斜率。"
+        }
+      ],
+      "uncertainties": [
+        "6.1.2 仅由取代基方向定性判断，题面未给 R₂ 改变前后的具体酸度或光异构平衡常数。",
+        "6.4.2–6.4.3 用图示线性区近似忽略慢步回反应和弱背景酸碱平衡；斜率比较检验题给两步模型在相同内禀 k₂ 下的预测。"
+      ]
+    }
+  }
+}

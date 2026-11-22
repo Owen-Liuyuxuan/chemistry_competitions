@@ -1,12 +1,17 @@
 """Prepare question and reference packets for a two-stage teaching review."""
 import argparse
 import json
+import re
 import shutil
 from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKETS = ROOT / "output" / "teaching"
+REFERENCE_HEADING = re.compile(
+    r"(?:acknowledg(?:e)?ments(?:\s*(?:&|and)\s*references)?|(?:general\s+)?references|"
+    r"scoring guides?|mark schemes?|answer keys?)\s*[:.]?", re.IGNORECASE,
+)
 
 
 def read_json(path):
@@ -34,6 +39,11 @@ def crop_text(page, clip):
     return "\n".join(lines)
 
 
+def check_blind_fragment(qid, fragment):
+    if any(REFERENCE_HEADING.fullmatch(line.strip()) for line in fragment["text"].splitlines()):
+        raise ValueError(f'{qid}: possible reference material on page {fragment["page"]}')
+
+
 def shares_combined_slice(question):
     problem = question["problem"]
     answer = question.get("solution") or {}
@@ -54,14 +64,16 @@ def make_packet(batch, stage, questions):
         pages = resource_pages(block["resource_id"]) if block.get("resource_id") else {}
         fragments = []
         for index, segment in enumerate(block.get("segments", []), 1):
-            fragment = {"page": segment["page"]}
+            page = segment["page"]
+            fragment = {"page": page, "text": crop_text(pages.get(page, {}), segment["clip"])}
+            if stage == "blind":
+                check_blind_fragment(qid, fragment)
             if segment.get("image"):
                 source = ROOT / segment["image"]
                 target = directory / qid / f"{index:02}{source.suffix}"
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(source, target)
                 fragment["image"] = target.relative_to(directory).as_posix()
-            fragment["text"] = crop_text(pages.get(segment["page"], {}), segment["clip"])
             fragments.append(fragment)
         manifest[qid] = {"number": question["number"], "fragments": fragments}
     write_json(directory / "input.json", manifest)

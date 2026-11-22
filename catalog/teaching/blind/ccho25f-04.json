@@ -1,0 +1,121 @@
+{
+  "agent": "ccho",
+  "frozen_at": "2026-11-22T02:32:16+00:00",
+  "packet_sha256": "f4edc04cb1fa2bff3734b94e34ae176d118bcc1d5d3db0e9b4293d1e3f9fd223",
+  "sources": {
+    "ccho-2025-final-1-q5": [
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-01.webp",
+        "1244a65d6c52f6a26eddd2ca24526f1859842eb26e4371181d2490d668871bce",
+        9
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-02.webp",
+        "ea3a17e2ec8f0e4376292df6cd2300dd48746a1be470d1c8e0aaac9cb6ecf620",
+        10
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-03.webp",
+        "9fc987d9554eb239eaedcee28ba25161dabb74de6935ac2f249b88e20559c101",
+        10
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-04.webp",
+        "f4479a494926b89ed35fca242a488a2ff1258b3609a6dc4cb7a92a54293ad1f8",
+        11
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-05.webp",
+        "6cd50deee722c83c89c71b65e98f8663851393edaa5d454ca6e59d7277758700",
+        11
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-06.webp",
+        "0b8bfa4e5786eb7e62800e3b05976320eacadd63d72e1120f79ff02d1a4f6962",
+        11
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-07.webp",
+        "de27340eb530f1699d7d412ad09883135c9698bcf8f30ea585dd6c082ba0a91d",
+        12
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-08.webp",
+        "5d59141b7ec4534ff3f12946661831f3ca4b3540bbe75a758d4a516c7cec72ce",
+        12
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-09.webp",
+        "876df75a6ffd9499c27be85d567cb6fc25b58c28225ee7ea248ba693d5006bfd",
+        12
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-10.webp",
+        "d6dde3ed525bd445dd1feeb3b91a476664477a9b2cb2d67ad47cf12f90d799cc",
+        12
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-11.webp",
+        "7bea56a946f34e30db5510256b427d07c27f7a2afa4b5fb4526e3e0c424ae006",
+        13
+      ],
+      [
+        "derived/ccho-2025-final-theory-1/q05-problem-12.webp",
+        "10e95b1a5d1b8cafff4ad2d790b1b51cb9e55ed4d3a737d38cfb9bb02e70eaab",
+        13
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2025-final-1-q5": {
+      "title": "水的沸点升高、绝热抬升与液滴成核",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "5.1.1 水的沸点升高常数",
+          "body": "由 298.15 K 的标准生成焓差得 ΔᵥₐₚH°=44.00 kJ·mol⁻¹。取题给定压热容在区间内为常数，ΔCₚ=33.6−75.3=−41.7 J·K⁻¹·mol⁻¹。由 Kirchhoff 公式，ΔᵥₐₚH°(373.15 K)=44.00−0.0417×75.00=40.8725 kJ·mol⁻¹；以水的摩尔质量 0.018015 kg·mol⁻¹ 代入，K_b,m=8.314×373.15²×0.018015/40872.5=0.510 K·kg·mol⁻¹。"
+        },
+        {
+          "label": "5.1.2 湖水的沸点升高",
+          "body": "取 1.000 kg 溶液，含 12.4 g NaCl、0.9876 kg 水。m=(12.4/58.44)/0.9876=0.2149 mol·kg⁻¹，完全电离 i=2。ΔT_b=2×0.5103×0.2149=0.219 K，升高 0.219 ℃。"
+        },
+        {
+          "label": "5.2.1 海平面露点",
+          "body": "初始水蒸气分压 0.020×100=2.00 kPa，相对湿度 RH=2.00/3.17=0.6309。代入题给露点式，χ=ln(RH)+17.625×25.0/(243.94+25.0)，t_d=243.94χ/(17.625−χ)=17.47 ℃。实际温度 25.0 ℃ 高于露点，海平面未饱和，因而不成云。"
+        },
+        {
+          "label": "5.2.2 绝热上升至 1313 m",
+          "body": "把气团视为给定 Cₚ,m 的理想气体。绝热可逆意味着 dS_m=Cₚ,m dT/T−R dp/p=0，因而 p/p₀=(T/T₀)^(Cₚ,m/R)。结合 dp/dh=−ρg 和 ρ=pM/(RT)，消去 p 与 T 得 dT/dh=−Mg/Cₚ,m。故 T(h)=298.15−(0.0286×9.80×1313)/28.86=285.40 K，即 12.25 ℃；p(h)=1.00×(285.40/298.15)^(28.86/R)=0.859 bar。"
+        },
+        {
+          "label": "5.2.3 判断云与降水",
+          "body": "为检验凝结，将水气摩尔分数 0.020 按未凝结模型外推至 1313 m，p_w=0.020×85.92=1.718 kPa。按题意用 25 ℃ 饱和压作露点公式的基准，RH_ref=1.718/3.17，得 t_d=15.08 ℃。该露点高于 12.25 ℃，而在海平面尚未饱和，故抬升途中会达到饱和成云；在题设海拔温度仍高于冰点，按题设判液态降雨。备选 0.80 bar 给 p_w=1.60 kPa、露点 13.97 ℃，同样超过干绝热外推温度。真正开始凝结后，放潜热会改变温度路径。"
+        },
+        {
+          "label": "5.3.1 液滴的总 Gibbs 自由能",
+          "body": "液滴的水为 n=4πr³ρ/(3M)，表面积 4πr²。加总体相凝结自由能和表面自由能，得 ΔG_总=(4πr³ρRT/(3M)) ln(pᵥ,∞/p)+4πr²σ。过饱和 p>pᵥ,∞ 时，体相项为负、表面项为正。"
+        },
+        {
+          "label": "5.3.2 热力学临界半径",
+          "body": "令 dΔG_总/dr=4πr²ρRT/M·ln(pᵥ,∞/p)+8πrσ=0，取非零解 r*=2σM/[ρRT ln(p/pᵥ,∞)]。此处二阶导数为 −8πσ<0，是自由能极大点。用 298 K 附近的 pᵥ,∞=3.17 kPa，σ=0.072 N·m⁻¹、M=0.018015 kg·mol⁻¹、ρ=1.00×10³ kg·m⁻³，p=7.92 kPa，得到 1.143×10⁻⁹ m，2 位有效数字为 1.1×10⁻⁹ m。"
+        },
+        {
+          "label": "5.3.3 生长速率",
+          "body": "球形液滴物质的量变化率 (4πr²ρ/M)(dr/dt)=4πr²J(r)。同一体积单位下，J=D(c_b−c_r)/r，而由 p=cRT 和 Kelvin 方程，c_b−c_r=[p−pᵥ,∞exp(2σM/(ρRTr))]/(RT)。故 dr/dt=DM[p−pᵥ,∞exp(2σM/(ρRTr))]/(ρRTr)。计算应使 D、r、ρ、c 的体积长度单位一致，例如全用 SI。若以 cm 与 mol·L⁻¹ 混用，须将浓度乘 10⁻³ 换算为 mol·cm⁻³，才让通量为 mol·cm⁻²·s⁻¹。"
+        },
+        {
+          "label": "5.3.4 动力学临界半径",
+          "body": "推动力 c_b−c_r=0 时，p=pᵥ,∞exp(2σM/(ρRTr*))。解得 r*=2σM/[ρRT ln(p/pᵥ,∞)]，与 5.3.2 相同；同样条件下为 1.1×10⁻⁹ m。r>r* 时扩散净向液滴，r<r* 时液滴缩小。"
+        },
+        {
+          "label": "5.3.5 后期的表观级数与积分式",
+          "body": "r≥1000r* 时，Kelvin 项对推动力 p−pᵥ,∞ 的相对修正很小，取 pᵥ,r≈pᵥ,∞，且 p 为常数。故 dr/dt≈DM(p−pᵥ,∞)/(ρRT·r)，相对于 r 的表观级数为 −1。积分 r dr=[DM(p−pᵥ,∞)/(ρRT)]dt，并以 t=0、r=r₀ 定积分，得到 r(t)=[r₀²+2DM(p−pᵥ,∞)t/(ρRT)]^(1/2)。"
+        }
+      ],
+      "uncertainties": [
+        "5.2.2–5.2.3 使用题设理想气体干绝热近似来判断饱和是否会在到达前发生；湿绝热路径及最终液态含水量未由题设给出。",
+        "5.3.2 与 5.3.4 把 25.0 ℃ 时的 3.17 kPa 用于 298 K 近似，保留两位有效数字不受该近似影响。"
+      ]
+    }
+  }
+}

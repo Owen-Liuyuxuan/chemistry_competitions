@@ -1,0 +1,63 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-22T02:36:33+00:00",
+  "packet_sha256": "87348b7867ff7a5b780d646f84946d6fa463e9baa1f53bcb6b56782ebdb199f6",
+  "sources": {
+    "ukcho-2023-round-1-q4": [
+      [
+        "derived/ukcho-2023-round-1-problems/q04-problem-01.webp",
+        "f8e31aa256487b76a1cafd002459af304444e58cf5b6d865c90287578a30b8e3",
+        10
+      ],
+      [
+        "derived/ukcho-2023-round-1-problems/q04-problem-02.webp",
+        "c873b8e2456059cea5f393d27416aed4b22e69dce9a2f17dbf1b4b74b2466858",
+        11
+      ],
+      [
+        "derived/ukcho-2023-round-1-problems/q04-problem-03.webp",
+        "363f4d0afd066bb6285a9d52982c8f0f9a0e2b75b05ee57f90a29774f53b7820",
+        12
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2023-round-1-q4": {
+      "title": "维生素 E 乙酸酯的结构与合成推断",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a)(i) 官能团",
+          "body": "圈选酯和醚。芳环上的 –O–C(=O)CH₃ 是酯，稠合六元杂环内的 C–O–C 是醚。"
+        },
+        {
+          "label": "(a)(ii) 碳数",
+          "body": "图中有两个环、芳环三根双键以及一个羰基，合计不饱和度为 6。按 CₓH₅₂O₃ 的不饱和度 (2x+2−52)/2=6 得 x=31。"
+        },
+        {
+          "label": "(b) 逐结构核对谱图",
+          "body": "两质谱峰相差 42.0，对应失去相对分子质量约 42 的中性分子。按题图从左到右、表格列按质谱／¹H NMR／¹³C NMR，填写 HC≡C–OH 为 ✓／✗／✓（42，端炔 H 与 OH 两种质子，两个 C 环境），CH₂=C=O 为 ✓／✓／✓（42，两 H 等效，两个 C 环境），丙酮为 ✗／✓／✓（58，两个甲基等效，其 C 与羰基 C 不同），三元环烯醚为 ✓／✓／✗（42，两个烯氢等效、两个烯碳也等效）。第二个结构 CH₂=C=O 唯一相符。"
+        },
+        {
+          "label": "(c) Wittig 表格",
+          "body": "第一行产物为 1-亚乙基环己烷，缩合写作 CH₃CH=C1CCCCC1。环上双键碳两侧路径等效，无 E/Z。第二行产物为 (3E,5E,7E)-2-甲基癸-3,5,7-三烯，即 (CH₃)₂CH–CH=CH–CH=CH–CH=CH–CH₂CH₃。叶立德碳邻接双键，新烯键为 E，原有两 E 键保留。末行产物为 (2E,4Z)-庚-2,4-二烯。可从 CH₃CHO 与 Ph₃P⁺–C⁻H–CH=CH–CH₂CH₃（已有双键为 Z）生成新的 2E 键，或从 (E)-CH₃CH=CHCHO 与 Ph₃P⁺–C⁻H–CH₂CH₃ 生成新的 4Z 键。"
+        },
+        {
+          "label": "(d) A、B、C、D",
+          "body": "取芳环连接侧链 R 的碳为 1 位，2、5 位带氧取代基，3、4、6 位各有一个 Me。A 的 2、5 位均为 OH，R=–CHO。B 则两处均为 O–C(=O)Me，R=(E)-CH=CH–C(=O)Me（新双键因叶立德邻接羰基而为 E）。C 保持两处 O–C(=O)Me，R=–CH₂CH₂C(=O)Me。D 的 2、5 位均为 OH，R=–CH₂CH₂C(OH)(Me)C≡CH。题图另外两份二炔醇说明两处乙酰基发生了酰基双加成，芳环上的两个氧最终留作酚羟基。D 与 C₁₅H₂₀O₃ 相符。"
+        },
+        {
+          "label": "(e) 三级碳正离子",
+          "body": "以 D 的芳环取代和两处 OH 不变，侧链写作 Ar–CH₂CH₂–C⁺(CH₃)–C≡CH。原三级醇的羟基经质子化后以水离去，带正电的碳直接连三个碳基团。邻位酚氧进攻该中心后可闭合成六元环。"
+        },
+        {
+          "label": "(f) W、X、Y、Z",
+          "body": "用 R 表示题图第二阶段中除去末端乙炔基后的稠合环残基，连接点为杂环上已带一个甲基的饱和碳。W=R–CH=CH₂，X=R–CHO，Y=HCHO。氧化切开末端烯键使其两个烯碳分别成为醛的羰基。由 Z 后的新烯键逆推，Z=Ph₃P⁺–C⁻H–CH₂–CH(CH₃)–CH₂–CH₂–CH₂–CH(CH₃)–CH₂–CH₂–CH₂–CH(CH₃)–CH₃。该负碳不邻接双键或羰基，按题给规则与醛 X 给图示 Z 烯键。"
+        }
+      ],
+      "uncertainties": [
+        "题目骨架式未指定侧链上各饱和手性中心的绝对构型，因此仅标出题图或 Wittig 规则可判定的 E/Z。第 (b) 问按竞赛意图对候选骨架的碳环境计数，并假定常见单电荷质谱碎片。"
+      ]
+    }
+  }
+}

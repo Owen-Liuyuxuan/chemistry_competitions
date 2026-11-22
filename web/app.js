@@ -30,6 +30,9 @@
     withdrawn: '原卷撤题'
   };
   const blindLabels = {solved:'已完成独立推导',partial:'部分小问待解',blocked:'题面或条件待补充'};
+  const freezeTime = new Intl.DateTimeFormat('zh-CN', {
+    dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Shanghai'
+  });
   const teachingState = (id) => teaching[id]?.review ? 'reviewed' : teaching[id]?.blind ? 'blind' : 'queued';
   let view = 'papers', page = 1, currentQuestion = null, readerTab = 'problem', paperFilter = '';
   let filtered = [], visibleQuestions = [];
@@ -63,6 +66,9 @@
     const archived = data.resources.filter((row) => row.local_path).length;
     const paired = data.questions.filter((row) => row.solution).length;
     $('#stats').innerHTML = [[data.papers.length,'份卷与任务','整卷与开放项目独立建档'],[data.questions.length,'道题目','保留原页与题答关联'],[archived,'份原件','含题卷、答案和赛事资料'],[ids.length,'类竞赛',`${paired} 道题已关联答案原件`]].map(([number,label,note]) => `<div class="stat"><strong>${number.toLocaleString('zh-CN')}</strong><span>${label}</span><small>${escape(note)}</small></div>`).join('');
+    const latestReview = Object.values(teaching)
+      .map((record) => record.review_frozen_at).filter(Boolean).sort().at(-1);
+    if (latestReview) $('#edition-status').textContent = `2020—2026 · 复核更新 ${freezeTime.format(new Date(latestReview))}`;
     for (const name of ['papers','questions','coverage']) $(`#${name}-count`).textContent = data[name].length.toLocaleString('zh-CN');
   }
 
@@ -173,6 +179,12 @@
       return `<div class="empty"><h3>${title}</h3></div>`;
     }
     const {blind, review} = lesson;
+    const dates = [
+      ['盲解冻结', lesson.blind_frozen_at],
+      ['复核冻结', lesson.review_frozen_at]
+    ].filter(([, date]) => date).map(([label, date]) =>
+      `${label} <time datetime="${escape(date)}">${escape(freezeTime.format(new Date(date)))}</time>`);
+    const audit = dates.length ? `<p class="lesson-meta">${dates.join(' · ')}</p>` : '';
     const steps = blind.steps.map(({label, body}) =>
       `<section class="lesson-step"><h4>${escape(label)}</h4><p>${escape(body)}</p></section>`).join('');
     const analysis = review ? `<section class="lesson-panel">
@@ -185,6 +197,7 @@
     </section>` : '<p class="lesson-status">参考资料对照与教学拆解待整理。</p>';
     return `<div class="teaching-reader">
       <p class="lesson-meta">AI 辅助解析 · 化学结构与题面条件请对照原卷</p>
+      ${audit}
       <details class="lesson-panel" open><summary>独立盲解</summary>
         <p class="lesson-status">${escape(blindLabels[blind.status])}</p>
         ${steps}${noteList('盲解时的疑问', blind.uncertainties)}

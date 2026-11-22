@@ -1332,7 +1332,7 @@
         "title": "cheese",
         "page": 13,
         "y": 62.93,
-        "end_page": 16,
+        "end_page": 15,
         "end_y": 841.92
       }
     ],
@@ -1434,7 +1434,7 @@
         "title": "storing vaccines",
         "page": 13,
         "y": 64.72,
-        "end_page": 15,
+        "end_page": 14,
         "end_y": 841.92
       }
     ],
@@ -1544,7 +1544,7 @@
         "title": "fluorides of xenon",
         "page": 12,
         "y": 62.91,
-        "end_page": 14,
+        "end_page": 13,
         "end_y": 841.92
       }
     ],
@@ -1654,7 +1654,7 @@
         "title": "anammox and ladderanes",
         "page": 12,
         "y": 62.91,
-        "end_page": 14,
+        "end_page": 13,
         "end_y": 841.92
       }
     ],
@@ -1722,10 +1722,20 @@
       {
         "number": 1,
         "title": "Rapid and Visual Nucleic Acid Testing for COVID-19",
-        "page": 10,
-        "y": 0.0,
-        "end_page": 11,
-        "end_y": 841.89
+        "segments": [
+          {
+            "page": 10,
+            "clip": [0.0, 0.0, 595.28, 841.89]
+          },
+          {
+            "page": 11,
+            "clip": [0.0, 0.0, 595.28, 841.89]
+          },
+          {
+            "page": 9,
+            "clip": [48.0, 156.0, 550.0, 501.0]
+          }
+        ]
       },
       {
         "number": 2,
