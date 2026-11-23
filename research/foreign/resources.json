@@ -2261,5 +2261,116 @@
         "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
       }
     ]
+  },
+  {
+    "id": "icho-2026-theoretical-figures-problem4",
+    "competition": "IChO",
+    "year": 2026,
+    "stage": "theoretical",
+    "kind": "problems",
+    "question_number": 4,
+    "full_exam_component": "icho-2026-theoretical-q4-problems",
+    "title": "IChO 2026 第 4 题原题与辅助材料",
+    "source_url": "https://drive.google.com/uc?export=download&id=1024ykrtf4QyysPXeg-ITLM-UD8h3xwMg",
+    "landing_url": "https://icho2026.uz/problems",
+    "authority": "主办方英文题面与原卷辅助资料汇编",
+    "local_path": "originals/foreign/icho-2026-theoretical-figures-problem4.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-23",
+    "notes": "主办方英文题面附原卷 G0-5 周期表。",
+    "source_materials": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=1024ykrtf4QyysPXeg-ITLM-UD8h3xwMg",
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "sha256": "4201df1ae61acbe92febfeb7a8d4ef9e377a83441930531c5bc7a617a70de5aa"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_official.pdf",
+        "pages": [
+          5
+        ],
+        "clips": [
+          [
+            53,
+            151,
+            542,
+            752
+          ]
+        ],
+        "sha256": "b96d19c0a38e59e41d44abd4a079be41d33d37dadda18110162b495a5175931c"
+      }
+    ]
+  },
+  {
+    "id": "icho-2026-theoretical-figures-problem6",
+    "competition": "IChO",
+    "year": 2026,
+    "stage": "theoretical",
+    "kind": "problems",
+    "question_number": 6,
+    "full_exam_component": "icho-2026-theoretical-q6-problems",
+    "title": "IChO 2026 第 6 题原题与辅助材料",
+    "source_url": "https://drive.google.com/uc?export=download&id=11SxzqjdHQzkMat2izky0JE-0mUUcP4lZ",
+    "landing_url": "https://icho2026.uz/problems",
+    "authority": "主办方英文题面与原卷辅助资料汇编",
+    "local_path": "originals/foreign/icho-2026-theoretical-figures-problem6.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-23",
+    "notes": "主办方英文题面附官方英文空白答题纸中 6.1、6.2、6.4 与 6.6 的原始表格和模板。",
+    "source_materials": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=11SxzqjdHQzkMat2izky0JE-0mUUcP4lZ",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "sha256": "41206c389918b59ef75e96ac55fd04cab6337e2edec22cd4fa3e53994f9e1df9"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_AS_official.pdf",
+        "pages": [
+          25,
+          26,
+          29,
+          30
+        ],
+        "clips": [
+          [
+            53,
+            270,
+            542,
+            783
+          ],
+          [
+            53,
+            352,
+            542,
+            664
+          ],
+          [
+            53,
+            157,
+            542,
+            750
+          ],
+          [
+            53,
+            157,
+            542,
+            484
+          ]
+        ],
+        "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
+      }
+    ]
   }
 ]

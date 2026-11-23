@@ -3601,6 +3601,123 @@
       "pages": 10
     },
     {
+      "id": "icho-2026-theoretical-figures-problem4",
+      "competition": "IChO",
+      "year": 2026,
+      "stage": "theoretical",
+      "kind": "problems",
+      "question_number": 4,
+      "full_exam_component": "icho-2026-theoretical-q4-problems",
+      "title": "IChO 2026 第 4 题原题与辅助材料",
+      "source_url": "https://drive.google.com/uc?export=download&id=1024ykrtf4QyysPXeg-ITLM-UD8h3xwMg",
+      "landing_url": "https://icho2026.uz/problems",
+      "authority": "主办方英文题面与原卷辅助资料汇编",
+      "local_path": "originals/foreign/icho-2026-theoretical-figures-problem4.pdf",
+      "status": "downloaded",
+      "language": "en",
+      "checked_at": "2026-11-23",
+      "notes": "主办方英文题面附原卷 G0-5 周期表。",
+      "source_materials": [
+        {
+          "url": "https://drive.google.com/uc?export=download&id=1024ykrtf4QyysPXeg-ITLM-UD8h3xwMg",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "sha256": "4201df1ae61acbe92febfeb7a8d4ef9e377a83441930531c5bc7a617a70de5aa"
+        },
+        {
+          "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_official.pdf",
+          "pages": [
+            5
+          ],
+          "clips": [
+            [
+              53,
+              151,
+              542,
+              752
+            ]
+          ],
+          "sha256": "b96d19c0a38e59e41d44abd4a079be41d33d37dadda18110162b495a5175931c"
+        }
+      ],
+      "sha256": "faf362d7723f90afdc297a86f10e2565ed5ce1b907ad7ca0e786ead88fe12a24",
+      "size_bytes": 1493539,
+      "pages": 4
+    },
+    {
+      "id": "icho-2026-theoretical-figures-problem6",
+      "competition": "IChO",
+      "year": 2026,
+      "stage": "theoretical",
+      "kind": "problems",
+      "question_number": 6,
+      "full_exam_component": "icho-2026-theoretical-q6-problems",
+      "title": "IChO 2026 第 6 题原题与辅助材料",
+      "source_url": "https://drive.google.com/uc?export=download&id=11SxzqjdHQzkMat2izky0JE-0mUUcP4lZ",
+      "landing_url": "https://icho2026.uz/problems",
+      "authority": "主办方英文题面与原卷辅助资料汇编",
+      "local_path": "originals/foreign/icho-2026-theoretical-figures-problem6.pdf",
+      "status": "downloaded",
+      "language": "en",
+      "checked_at": "2026-11-23",
+      "notes": "主办方英文题面附官方英文空白答题纸中 6.1、6.2、6.4 与 6.6 的原始表格和模板。",
+      "source_materials": [
+        {
+          "url": "https://drive.google.com/uc?export=download&id=11SxzqjdHQzkMat2izky0JE-0mUUcP4lZ",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "sha256": "41206c389918b59ef75e96ac55fd04cab6337e2edec22cd4fa3e53994f9e1df9"
+        },
+        {
+          "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_AS_official.pdf",
+          "pages": [
+            25,
+            26,
+            29,
+            30
+          ],
+          "clips": [
+            [
+              53,
+              270,
+              542,
+              783
+            ],
+            [
+              53,
+              352,
+              542,
+              664
+            ],
+            [
+              53,
+              157,
+              542,
+              750
+            ],
+            [
+              53,
+              157,
+              542,
+              484
+            ]
+          ],
+          "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
+        }
+      ],
+      "sha256": "65e29ba1eacf2ba9188aac9325c9dbf66113f3ee0648d2401842ba9138664ae9",
+      "size_bytes": 2038682,
+      "pages": 9
+    },
+    {
       "id": "CHEMDES-2020-task",
       "competition": "CHEMDES",
       "year": 2020,
@@ -11314,6 +11431,17 @@
             ],
             "image": "derived/ccho-2026-official-1-problems/q04-problem-02.webp",
             "sha256": "c43386f050c93cc5e57fb0a73841d93de2bc9d462ee85c80e0fcefcf3ce2bf49"
+          },
+          {
+            "page": 4,
+            "clip": [
+              794.0,
+              1018.33,
+              1048.0,
+              1044.0
+            ],
+            "image": "derived/ccho-2026-official-1-problems/q04-problem-03.webp",
+            "sha256": "92d8f32217d50c440aebb340ded7ef779bc0b03a76253944c3e30ae0e7e1eb38"
           }
         ],
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -29680,7 +29808,7 @@
       ],
       "text_excerpt": "Theory Q4-1 English (Official) T4. The nuclear past of Uzbekistan 6% 4.1 4.2 4.3 4.4 4.5 4.6 4.7 4.8 4.9 ∑ 2 3 3 2 2 2 2 2 4 22 Natural uranium consists primarily of two isotopes, 235U and 238U . 235U is responsible for sustaining nuclear fission reactions. 4.1 Calculate the atomic abundance of 235U in natural uranium, assuming it con- sists only of isotopes 235U (235.04 a.u.) and 238U (238.05 a.u.). 2.0 pt The main ",
       "problem": {
-        "resource_id": "icho-2026-theoretical-q4-problems",
+        "resource_id": "icho-2026-theoretical-figures-problem4",
         "segments": [
           {
             "page": 1,
@@ -29690,8 +29818,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q4-problems/q04-problem-01.webp",
-            "sha256": "75cac8737691b3b1539cea7ffd35190cd953e3d6f6bec0e811e51ac948670a9f"
+            "image": "derived/icho-2026-theoretical-figures-problem4/q04-problem-01.webp",
+            "sha256": "f82612ef982970a6486815fbc35a2ac6bfd8c5610124bf825b7232d0ef12dbb9"
           },
           {
             "page": 2,
@@ -29701,8 +29829,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q4-problems/q04-problem-02.webp",
-            "sha256": "17f4c46aeff3bb905a58d8406a855eaac85fcb664fc446291e2fee0a8c07a192"
+            "image": "derived/icho-2026-theoretical-figures-problem4/q04-problem-02.webp",
+            "sha256": "4ae7bcfc84c190173d49315b3e1979e8e6b7ce27a133e1d4db7bf766fcfd566a"
           },
           {
             "page": 3,
@@ -29712,11 +29840,22 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q4-problems/q04-problem-03.webp",
-            "sha256": "2f2953e480ab2f5b89142e540a85431c86c57cb9cad0f70e5e83a9e5b1dbe263"
+            "image": "derived/icho-2026-theoretical-figures-problem4/q04-problem-03.webp",
+            "sha256": "5f8e77a51f1b86164d4a1bcbf0b57a0bf99704a9a97fd5665140c710f8a31aed"
+          },
+          {
+            "page": 4,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              601.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem4/q04-problem-04.webp",
+            "sha256": "308c20a56ce0b87837bf7ef4991c8dbf492b3f192a53d3a5c28756f9b9392f14"
           }
         ],
-        "notes": "Organizer-supplied individual question PDF; all original pages retained."
+        "notes": "主办方英文题面附原卷 G0-5 周期表。"
       },
       "solution": {
         "resource_id": "icho-2026-theoretical-q4-solutions",
@@ -29791,7 +29930,7 @@
         "notes": "Organizer-supplied individual question PDF; all original pages retained."
       },
       "review_status": "machine_checked",
-      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 Organizer-supplied individual question PDF; all original pages retained.",
+      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 主办方英文题面附原卷 G0-5 周期表。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "native"
     },
@@ -29992,7 +30131,7 @@
       ],
       "text_excerpt": "Theory Q6-1 English (Official) T6. Carbon Nanorings 7% 6.1 6.2 6.3 6.4 6.5 6.6 6.7 ∑ 10 11 2 12 24 20 4 83 In 2019, C18, the first example of a new class of carbon allotropes called cyclo[n]carbons (Cn) was de- tected. Cyclocarbons are monocyclic, all-carbon compounds with high strain energy and low stability. They can be generated and analysed by bond-resolved Atomic Force Microscopy (AFM). Cyclocarbons have interes",
       "problem": {
-        "resource_id": "icho-2026-theoretical-q6-problems",
+        "resource_id": "icho-2026-theoretical-figures-problem6",
         "segments": [
           {
             "page": 1,
@@ -30002,8 +30141,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q6-problems/q06-problem-01.webp",
-            "sha256": "e70d5fbb67ec235150d74b07002a7323d98df7a981fbf4e6cbd9203e28654d0e"
+            "image": "derived/icho-2026-theoretical-figures-problem6/q06-problem-01.webp",
+            "sha256": "4d3f216a46a07a6487a2d8631cb3941b5b2c6d1bcc834c23bb3606afeb14a094"
           },
           {
             "page": 2,
@@ -30013,8 +30152,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q6-problems/q06-problem-02.webp",
-            "sha256": "e3ee67c869dcbae302f3cc6b25b16e6554d105128e8da8cdb83173557e575dd9"
+            "image": "derived/icho-2026-theoretical-figures-problem6/q06-problem-02.webp",
+            "sha256": "f73a0c55acc2fb65a332e84b27d99da15f1fd663330970d0dac8cfca95d8905a"
           },
           {
             "page": 3,
@@ -30024,8 +30163,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q6-problems/q06-problem-03.webp",
-            "sha256": "304e7ff13eafff350b9c130140d66490f8ec9955c898627a0dbc8fe22dc6537b"
+            "image": "derived/icho-2026-theoretical-figures-problem6/q06-problem-03.webp",
+            "sha256": "ea01334cd30595882a383e2f2e795781c6cb646e9fec11e75d49f76289589cf3"
           },
           {
             "page": 4,
@@ -30035,8 +30174,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q6-problems/q06-problem-04.webp",
-            "sha256": "90ae36824ef6e7f809ed93b9d3d96df0d962206c0a773a1f9e656326a2f61c63"
+            "image": "derived/icho-2026-theoretical-figures-problem6/q06-problem-04.webp",
+            "sha256": "c693e175dd68341c438678b605e2cb156813666de8ae39062e69894cc18c67fb"
           },
           {
             "page": 5,
@@ -30046,11 +30185,55 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q6-problems/q06-problem-05.webp",
-            "sha256": "9f68995336445ba39334f6975b7553df11127747b52ca22e2c6d0aebbd5c2e1f"
+            "image": "derived/icho-2026-theoretical-figures-problem6/q06-problem-05.webp",
+            "sha256": "a1db7b12b309b529a90b3b59cd53dd82147e7821a0e033ffe1dbed57d2320408"
+          },
+          {
+            "page": 6,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              513.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem6/q06-problem-06.webp",
+            "sha256": "7eb2e8555925c97152ca0e32a9f505015c844ffc1a0ee27fae3e5eaefac7a1c9"
+          },
+          {
+            "page": 7,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              312.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem6/q06-problem-07.webp",
+            "sha256": "a51b8f48f05a784796f56d277855822667ad3e2903b550dc5105f481bf8d8bdf"
+          },
+          {
+            "page": 8,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              593.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem6/q06-problem-08.webp",
+            "sha256": "69aa0a0b29457f84e9156677dc5da88adfb184a0dbe03ad2cf078a2520bd8927"
+          },
+          {
+            "page": 9,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              327.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem6/q06-problem-09.webp",
+            "sha256": "68cd82ca545c01ac1441122c25414e7665d0a0ed07fd8477d0b1f5523d0d1647"
           }
         ],
-        "notes": "Organizer-supplied individual question PDF; all original pages retained."
+        "notes": "主办方英文题面附官方英文空白答题纸中 6.1、6.2、6.4 与 6.6 的原始表格和模板。"
       },
       "solution": {
         "resource_id": "icho-2026-theoretical-q6-solutions",
@@ -30180,9 +30363,9 @@
         "notes": "Organizer-supplied individual question PDF; all original pages retained."
       },
       "review_status": "machine_checked",
-      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 Organizer-supplied individual question PDF; all original pages retained.",
+      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 主办方英文题面附官方英文空白答题纸中 6.1、6.2、6.4 与 6.6 的原始表格和模板。",
       "classification_method": "keyword-assisted; unreviewed",
-      "excerpt_method": "native"
+      "excerpt_method": "ocr"
     },
     {
       "id": "icho-2026-theoretical-q7",

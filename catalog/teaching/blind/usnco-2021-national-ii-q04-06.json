@@ -1,0 +1,126 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-23T00:34:39+00:00",
+  "packet_sha256": "2f4b9ce09e4f86fd71d1a8b32dac5570479e3705ded3b198ced32176246fd56e",
+  "sources": {
+    "usnco-2021-national-ii-q4": [
+      [
+        "derived/usnco-2021-national-ii-combined/q04-problem-01.webp",
+        "563bb75219e16673e5016686a6bd5d793e560a589582cb1e4a976ef8572fdc02",
+        4
+      ]
+    ],
+    "usnco-2021-national-ii-q5": [
+      [
+        "derived/usnco-2021-national-ii-combined/q05-problem-01.webp",
+        "9a9665f125d137e7013aae2558cf1b399d59169c9767c6b82c4acf57f87597a0",
+        4
+      ],
+      [
+        "derived/usnco-2021-national-ii-combined/q05-problem-02.webp",
+        "e9143fbdb413ffcee6130d28c65cc5ec14261f437cee3616489a5ccd9bfc04ad",
+        5
+      ]
+    ],
+    "usnco-2021-national-ii-q6": [
+      [
+        "derived/usnco-2021-national-ii-combined/q06-problem-01.webp",
+        "618fb8a2e52cf1498547b2635409fc39e20d0d31a5492962ded2b64a0c28a4f0",
+        5
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2021-national-ii-q4": {
+      "title": "反应热力学、液相标准态与耦合气相平衡",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 两温度的标准自由能",
+          "body": "ΔG°=−RT ln K，298 K 的 K=1.12×10⁴ 给 −23.10 kJ/mol，340 K 的 K=4.68×10³ 给 −23.89 kJ/mol。"
+        },
+        {
+          "label": "(b) 标准焓及熵",
+          "body": "设 ΔH° 与 ΔS° 不变，两次的 ΔG°=ΔH°−TΔS°。相减得 ΔS°≈(−23.101+23.890)×1000/(340−298)=+18.8 J·mol⁻¹·K⁻¹。回代 ΔH°≈−17.5 kJ/mol，放热与升温时 K 下降相符。"
+        },
+        {
+          "label": "(c) 标准摩尔熵最低者",
+          "body": "选 NO(g)。它的分子质量最小，标准态平动熵项较低，而且是四者中唯一双原子分子，转动及振动态自由度最少。其余各气体分子更重，且作为非线性多原子分子有更多能参与的内部态。"
+        },
+        {
+          "label": "(d) 改为生成液态 NOCl",
+          "body": "反应 (4b) 等于 (4a) 再加 NOCl(g)→NOCl(l)。凝结放热且降低熵，故 ΔH°₄ᵦ<ΔH°₄ₐ、ΔS°₄ᵦ<ΔS°₄ₐ。298 K 高于正常沸点约 267 K，在标准压力附近气态更稳定，ΔG°_凝结>0，故 ΔG°₄ᵦ>ΔG°₄ₐ。"
+        },
+        {
+          "label": "(e) 体积翻倍时 NOCl 减少",
+          "body": "刚膨胀时 (4a) 两边气体计量相等，Q₄ₐ 不变，但 Q₄c=p(N₂O₄)p°/p(NO₂)² 加倍。N₂O₄ 解离增加 NO₂，(4a) 因此向左消耗部分 NOCl。也可用物料平衡核查。以 x=n(NOCl) 记 (4a) 进度，n(NO₂)+2n(N₂O₄)=x 且 n(N₂O₄)=K₄c RT n(NO₂)²/(Vp°)。固定 x 时增大 V 会使 n(NO₂) 上升，Q₄ₐ=x n(NO₂)/[(n₀(NO₂Cl)−x)(n₀(NO)−x)] 随之上升。Q₄ₐ 在固定 V 下随 x 增大，故恢复同一 K₄ₐ 需要降低 x。"
+        }
+      ],
+      "uncertainties": [
+        "用理想气体分压和 1 bar 标准压力，(4b) 的纯液标准态可作热力学比较，即使它在 298 K、标准压下不稳定。"
+      ]
+    },
+    "usnco-2021-national-ii-q5": {
+      "title": "六种净反应与酸碱形态",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 氧化钙水合",
+          "body": "CaO(s)+H₂O(l)→Ca(OH)₂(s)。若用极少量 CaO、体积足以使生成物完全溶解，也可把水相产物写作 Ca²⁺+2OH⁻。"
+        },
+        {
+          "label": "(b) 酸性高锰酸根氧化亚铁",
+          "body": "MnO₄⁻+5Fe²⁺+8H⁺→Mn²⁺+5Fe³⁺+4H₂O。钾和硫酸根在这条净离子式中是旁观物。"
+        },
+        {
+          "label": "(c) 氨和三氟化硼",
+          "body": "H₃N+BF₃→H₃N→BF₃（最右 N→B 为配位键）。N 的孤对进入 B 空轨道，产物是整体中性的 Lewis 酸碱加合物。若用普通共价单键画结构，形式电荷为 N⁺、B⁻。"
+        },
+        {
+          "label": "(d) 磷(V) 氧化物与碳酸根",
+          "body": "P₄O₁₀ 入水形成磷酸，并把碳酸根质子化。写放出 CO₂、磷酸以 HPO₄²⁻ 为主时，P₄O₁₀+4CO₃²⁻+2H₂O→4HPO₄²⁻+4CO₂。若 CO₂ 被过量碳酸根保留，可写 P₄O₁₀+8CO₃²⁻+6H₂O→4HPO₄²⁻+8HCO₃⁻。形式完全去质子化的酸酐反应也可配平为 P₄O₁₀+6CO₃²⁻→4PO₄³⁻+6CO₂，实际水相磷酸根形态依 pH。"
+        },
+        {
+          "label": "(e) 伯溴代烷的取代",
+          "body": "CH₃CH₂CH₂CH₂Br+OH⁻→CH₃CH₂CH₂CH₂OH+Br⁻。1-溴丁烷是空间位阻较小的一级卤代烷，非质子极性 DMSO 有利于亲核取代，K⁺ 和溶剂省略。"
+        },
+        {
+          "label": "(f) 正电子辐射",
+          "body": "¹⁸₉F→¹⁸₈O+⁰₊₁e+νₑ。β⁺ 衰变使原子序数减一，质量数不变。"
+        }
+      ],
+      "uncertainties": [
+        "(d) 未给最后 pH、气体是否排走或配比，列出水相较可能 HPO₄²⁻ 的式子和形式完全中和式。(e) 未给温度与浓度，选一级底物和小体积亲核体通常优先的 SN2，条件偏向强热消除时可竞争生成丁-1-烯。"
+      ]
+    },
+    "usnco-2021-national-ii-q6": {
+      "title": "过渡金属配离子的磁性和颜色",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) Cr³⁺ 与 Sc³⁺ 水合物",
+          "body": "六配位水合物近八面体。Cr³⁺ 为 d³，t₂g 中三轨道各一电子，有三未成对电子。Sc³⁺ 为 d⁰，无未成对电子。"
+        },
+        {
+          "label": "(b) 两个 Co(III) 八面体配离子",
+          "body": "Co³⁺ 都是 d⁶。F⁻ 弱场 Δₒ 小，高自旋 t₂g⁴e_g²，有 4 未成对电子。CN⁻ 强场 Δₒ 大，低自旋 t₂g⁶e_g⁰，均成对。"
+        },
+        {
+          "label": "(c) 四配位 Ni(II) 与 Pt(II)",
+          "body": "两金属离子均 d⁸。[NiCl₄]²⁻ 在弱场 Cl⁻ 下为四面体，e⁴t₂⁴ 有 2 未成对电子。[PtCl₄]²⁻ 的 5d 离子常给更大分裂，形成平方平面，最高的 d_(x²−y²) 空置，其余四轨道均双占据，抗磁。"
+        },
+        {
+          "label": "(d) 四氯合钴(II) 与锌(II)",
+          "body": "四面体 [CoCl₄]²⁻ 的 Co²⁺ 为 d⁷，分裂 d 能级之间有可见光激发。四面体缺反演中心，使这类 d–d 吸收相对明显。Zn²⁺ 为 d¹⁰，五个 d 轨道全满，没有同类可见光 d–d 激发，因而无色。"
+        },
+        {
+          "label": "(e) MnO₄⁻ 与 ReO₄⁻",
+          "body": "Mn(VII) 与 Re(VII) 均为 d⁰。紫色 MnO₄⁻ 的吸收主要是配体到金属的电荷转移，电子由含 O 2p 的占据轨道进入有空 Mn 3d 成分的轨道。ReO₄⁻ 的能级、Re 5d 与 O 轨道成键及电荷转移能与之不同，主要吸收在较高能的紫外区，故可见区无色。"
+        }
+      ],
+      "uncertainties": [
+        "(e) 颜色只定性约束吸收波段，未给光谱或能级数值来定量分拆配体轨道与受体轨道的贡献。"
+      ]
+    }
+  }
+}

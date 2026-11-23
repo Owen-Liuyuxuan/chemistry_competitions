@@ -1,0 +1,202 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T00:38:34+00:00",
+  "packet_sha256": "bab9fbdf5e148ee12fedbeed07a314a53009f36998e85575dd53711e732ba6fd",
+  "sources": {
+    "icho-2026-theoretical-q4": [
+      [
+        "derived/icho-2026-theoretical-q4-solutions/q04-solution-01.webp",
+        "0c0ba0ef46ee77997cdd10d00b62079a958c0b3c7e9a3fd6c664f4283a2a7c32",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q4-solutions/q04-solution-02.webp",
+        "02a3a1ee7cc2855aaca00239af7fc255a0d559820b26ece31423ca7966fbc2c0",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q4-solutions/q04-solution-03.webp",
+        "48e27a6442abafbd31f7526202fc7689813ce3d2f5f5cddd007b94dfdb74aa13",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q4-solutions/q04-solution-04.webp",
+        "0a8bc2144c34af529e6523abc9cb24f3ed13633cc9a3fa669689d2197dba1d83",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-q4-solutions/q04-solution-05.webp",
+        "ece90629a1de427635b5389ba3b38f13fad4a78a1e059f834488c797a3dc1a42",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-q4-solutions/q04-solution-06.webp",
+        "8f40764d0543d90eafb95b31b5be27784a01e91edac5863f89cd9f17d76f1000",
+        6
+      ]
+    ],
+    "icho-2026-theoretical-q5": [
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-01.webp",
+        "55e5acdbb23a0fff77fec73093f29d2c20e2e32aa125262468c68df07f3bee46",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-02.webp",
+        "73d8e5b54e1c421ac5b132b2307cec669d8c1cd327d698f50193cd6ac8461851",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-03.webp",
+        "3ec8d301594fb30a319c8a52866f45f4e7177a4e3b812fcec85a583e0a9d0a56",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-04.webp",
+        "c494da5fb68104d4e187247b197b811283d19e90d313b831395b35098ecb9381",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-05.webp",
+        "77d23594e58a3605ed36d369e202f750b8679f4ed165e35ae5cc09e955f59460",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-06.webp",
+        "09085b424bef294d7930de13798146ee141f3914b64200383d7f14a51e8bcd18",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-07.webp",
+        "b6431c66321f63c57680ff164446cea4145107abb2919e35b6875951dcca71c3",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-08.webp",
+        "f36761d2d10ceabc9a1e4d06fdf790bfb81032a5f0ead6c834e49e49d48665db",
+        8
+      ],
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-09.webp",
+        "4094a2cc045451ce2674e2eb5d07324652df41a6181c1de61a3d350613cac395",
+        9
+      ],
+      [
+        "derived/icho-2026-theoretical-q5-solutions/q05-solution-10.webp",
+        "3c0ed478fd89a00911dae80d7955b725eefcd9f2a407e671125b6c870507986a",
+        10
+      ]
+    ],
+    "icho-2026-theoretical-q6": [
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-01.webp",
+        "db1108771f1e9b854d1c4f25090916d947bb5255ba6be120374e0a08265320bd",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-02.webp",
+        "44dcce9da5dac188cd560cc7b7710efd58903631e593deda754cb5faff799291",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-03.webp",
+        "a91b1cb4cac7fc26eba7ee7d6744e3e933d678a28e72ce2df0d94ac282a387b6",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-04.webp",
+        "f3001e10e844cfdd632decc51469ca1ab9f7ac826697fa7983ca2a09e41737a0",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-05.webp",
+        "1ae2352029f02715fe743ad75e840c5859a4c5f2c1931895ec3d9b24251df54b",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-06.webp",
+        "204707ef5b758a37062aa4cb81d1adeaa29501285543df803896cbf6b356881d",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-07.webp",
+        "ead8a24eb0c7929042514e97f69767ff16a586443af1456afc6cfce1a15bb632",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-08.webp",
+        "1ef27a1740be3f1cdc2fb0a39de272967a2ed5668cc026d83fcfe0ee6d6d9421",
+        8
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-09.webp",
+        "0060104e0e8955f42568c39569f32fc871cb17736609c0cbe85b7a5692f61f2b",
+        9
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-10.webp",
+        "d2a166ac4e258b006e2eb0c506621078fabba0dd25406ddb9f3f619cbe31423e",
+        10
+      ],
+      [
+        "derived/icho-2026-theoretical-q6-solutions/q06-solution-11.webp",
+        "0681eb1a078f7d7fe36ea1b7d7ceeb981d9f7bb85756e7e54dd92caf2730d2d5",
+        11
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-theoretical-q4": {
+      "verdict": "partial",
+      "comparison": "4.1（评分 Q4-1）盲解的平均质量方程与 0.66% 一致，方程与结果各占一分。\n4.2（Q4-2）¹⁴N、¹H、¹²C 三式的产物与评分一致，每个完整且正确的核方程得一分。\n4.3（Q4-3）两个峰分别为 A=93、140，Rb 和 Cs 同属第 1 族，核方程与评分一致。评分允许仅给两碎片质量数的和 233 获相应分数。若把 Sc、Lu 并入同一第 3 族作候选，给 Sc 分配 A=93 缺乏物理依据。\n4.4（Q4-3）释放 185.20 MeV，与评分一致。公式正确但算错可得一分。\n4.5（Q4-4）19.97≈20 次，与评分一致。公式正确但算错可得一分。\n4.6（Q4-4）以 H₂O(g) 为生成物，标准燃烧焓 −802.3 kJ mol⁻¹，与评分一致。写出物质的量化学计量加权之差而结果有误，可得一分。\n4.7（Q4-5）ΔCₚ=+12 J mol⁻¹ K⁻¹，正常结果 −781.9 kJ mol⁻¹，使用 4.6 备用 −750 kJ mol⁻¹ 时为 −729.6 kJ mol⁻¹。评分的备用段落重复了一行正常值，下一行的完整代入和最终备用值与盲解一致。\n4.8（Q4-5）井口条件给流量约 9.00×10⁶ mol day⁻¹。盲算保留原始精度得 7.0348×10¹² J day⁻¹，评分先将流量取 9.00×10⁶ 后得到 7.04×10¹² J day⁻¹，按原始流量两位有效数字均为 7.0×10¹²。评分明列直接用 4.7 备用 −700 kJ mol⁻¹ 的结果 6.30×10¹² J day⁻¹。沿用 4.6 备用焓再做 4.7 则独立核算得 6.56×10¹² J day⁻¹，Q4-5 未单列这一流量分支。\n4.9 仅保留课堂能量换算，1 GJ=10⁹ J，1 MeV≈1.602×10⁻¹³ J。同一量纲的两个量做比较前需先统一单位。本小问的装置专属结果未纳入复核。",
+      "checks": [
+        "4.1 把 x=0.00664 回代加权平均得 238.030 u。",
+        "4.3 93+140+3=236 且 37+55=92，质量数和电荷数同时守恒。",
+        "4.7–4.8 由 Pa·m³=J 检查气体摩尔流量量纲，再用 8997317 mol day⁻¹ 与每摩尔 781876 J 的绝对值相乘，得 7.0348×10¹² J day⁻¹。"
+      ],
+      "pitfalls": [
+        "4.6 把水当液体会代入错误的标准生成焓。4.7 容易把 J 与 kJ 混用，或把升温订正写成负号。",
+        "4.8 把 2000 K 用于井口气体状态会把 n 算低；该温度只用于所乘的反应焓。"
+      ],
+      "teaching": [
+        "先通过同位素加权平均和核反应逐项守恒练习数的物理意义。再画一条带两端温度的流程，井口的 P、T 负责换算物流，燃烧温度负责选择摩尔焓。"
+      ]
+    },
+    "icho-2026-theoretical-q5": {
+      "verdict": "corrected",
+      "comparison": "5.1（评分 Q5-2）选择 (b) 奇数。17 个预设断键端再加 n 必须为偶数，计数一致。\n5.2（Q5-3–4）PL1 骨架、中心甘油端接磷酸和外端两甘油同绝对构型均一致，任一对映体四分。骨架正确而立体错误或缺失给三分。外端甘油的中位碳接磷酸所成无手性 PL0 给两分。其余满足片段数且无过氧键的结构给一分。Y 应画 P–OH···O(H)–C 与 C–O–H···O⁻–P 两个氢键，中心羟基氧既接受一个氢键，自己的 H 又向另一磷酸的 O⁻ 供氢键。左右两磷酸的酸式和负电式可以互换，任何一个正确式两分。盲解只画两磷酸头直接成氢键，这种替代式一分。磷酸与酯羰基地方成氢键的画法无此分。Q5-4 红字称 pKₐ₂ 降低，与题面的第二次去质子化较不利及其所画 Y 受稳定矛盾；稳定 Y 应使其再次失 H⁺ 更难，pKₐ₂ 较高。\n5.3（Q5-5）两处 C=C 与 C₁₈H₃₂O₂ 一致。评分从片段分摊键数得到 4x+y=99（R=CₓHᵧ）。盲解先由水解式重建全式，再用无环骨架的 σ 键数和 π 键数作总和，两次计数等价。\n5.4（Q5-6）一致为 IBr。由碘值先求 M(RCOOH)/双键数≈140.2 g mol⁻¹，再用含碘质量分数可独立求另一卤素约 79.9 g mol⁻¹，无须先确定 5.3 的双键数。\n5.5（Q5-7）(d) 反六方相一致，正确选择得两分。\n5.6（Q5-8–10）PL2 同为以 1,3-丙二醇作中心、外端两甘油同构型的分子，左右臂可作二重旋转互换，两个手性式都给满分。骨架对而构型错给一分，中心为酮的方案也有一分。PL3 的二脂酰甘油磷酸乙酯键连一致，评分画中性 P–OH，盲解画生理 pH 的 P–O⁻，是同一分子的两个质子化状态。参考每个对映体均示出，PL3 正确骨架即使不写立体也给一分，评分亦给单乙基磷酸接甘油中心的画法一分。评分说明允许沿用 5.2 合理给出的 PL1 型连接。",
+      "checks": [
+        "5.2 给 Y 中心羟基氧标出孤对电子和 O–H，可逐一验证它有一处受体与一处供体。两磷酸共一个去质子化位，净电荷 −1。",
+        "5.3 把 k=18 代回 PL1 得 C₈₁H₁₄₂O₁₇P₂，241 个 σ 键和 14 个 π 键正好是 255。",
+        "5.6 甘油中心 O–H 变为 C–H 后，中心少一个 O，σ 键减 1，且两端轮换有 C₂ 对称实现方式。"
+      ],
+      "pitfalls": [
+        "画出两个靠近的磷酸头时容易遗漏中心羟基的桥接贡献。说明单阴离子受稳定后，需把影响联系到 Y 再失质子的平衡方向。",
+        "固定纸面上两条镜像骨架时，两个同绝对构型的外端甘油在图中的楔线方向可能相反。应沿每个中心自身的 CIP 次序判别。"
+      ],
+      "teaching": [
+        "先令学生只补甘油氧端和磷酸端，排除端位相同的无手性外端甘油，再让学生给每个氢键标供体和受体。最后用中心 O 删除一步迁移到 PL2 的对称性。"
+      ]
+    },
+    "icho-2026-theoretical-q6": {
+      "verdict": "corrected",
+      "comparison": "6.1（评分 Q6-1）A 行 (2,0,0,1)，AA 行 (0,2,0,1)，八格全一致。盲稿对奇环所作闭壳层 Hückel 解释与答案相容，真实开壳层性质还需轨道信息。\n6.2（Q6-2）沿盲稿编号，B 与官方图一致。断 3–12，保留 5–10；Cl 接 7、8、9，自由基在 6，四个三键为 1–2、3–4、11–12 和 13–14。C 的官方主图是 14 元累积双键环，相邻的带 Cl 碳和自由基碳间为单键，其余 13 条边为双键。盲稿的交替单双三键表示在这一特定缺口取 7=8 和其余六个三键，Rubric 明确接受交替单/三键式，仍需正确标出一个 Cl 和一个自由基。D 必须订正连接。沿 A 的编号，D 断外围的 1–14，保留内部的 3–12 与 5–10，环骨架为两个相稠合的六元环。3 接 –C2≡C1–Cl，12 接 –C13≡C14–Cl，另外 Cl 在 4、7、8，自由基在 6、9、11。取双键 3–12、4–5、6–7、8–9、10–11，其余连接为单键。盲稿错误地断了 3–12，因而把两支氯代炔连回了同一十元环。B/D 若结构不对可依正确氯数及是否出现 1,5-相关两炔各得分，自由基缺失或错误会扣分。\n6.3（Q6-3）241.2 kJ mol⁻¹ 与仅选 I 一致，评分也接受只选 I。\n6.4（Q6-4）示例 591 为 [E+H]⁺。783、879、1174 分别为 [C₄₈E₃+3H]³⁺、[C₄₈E₂+2H]²⁺、[C₄₈E₃+2H]²⁺，均一致。评分正文将只有一个 E 的单质子峰写为 1161，但表中 1167 及 576+590+1 支持 1167。三个待填离子各 4 分。\n6.5（Q6-6–7）F 的对溴苯、二烯二醇和带末端 OTBS 的联苯键连正确。G 保护两个脂肪 OH，H 只去酚的 TBS。I 由末端酚去芳构化为环己二烯酮，在原连链碳处带 OH。J 加入新对溴苯并把酮转成 OH，K 再给这两个新 OH 上 TES。L 偶联两个带 Br 的末端碳，形成包含两个掩蔽环的五单元闭环。评分图用平面结构，盲稿所加同面说明来自成环几何。F、J 的二阴离子及 OLi/ONa 盐可给满分，H 的酚盐或单阴离子可给满分。后续接受反应性合理的连带判分，未反应区画错可能扣分。\n6.6（Q6-9–10）M=3,5-二叔丁基甲苯、N=相应苯甲醛、O=5,15-二芳基锌卟啉、Q=10,20-二溴衍生物、R=10,20-二乙炔基衍生物，与评分图一致。2,6-二叔丁基甲苯也有四类 H，但立体拥挤，仅三分。N 按 Delepine 给苄胺是明列满分变体，给只溴化产物一分。O/Q/R 的卟啉双键错误和漏 Zn 各按规定最多扣一次。\n6.7（Q6-11）中性回路 6×14=84，失 2 个电子后为 82=4×20+2，两数均一致。若总电子数错误但满足 4k+2，可得两分。单写失 2 个电子不给部分分。",
+      "checks": [
+        "B 有 14 个碳、3 Cl、一个自由基和一条内部稠合键。D 在 1–14 断开后有两条内部边，而外围只剩一条开放路径，检查连通图可知独立环数为 2。D 的 5 Cl 和三个自由基可同时通过逐碳键价核对。",
+        "C 取累积双键式时，相邻两特殊碳的键价来自各一条双键及共同的单键，其中一个再连 Cl，另一个保留未成对电子。",
+        "6.5 L 的 5 个六元单元给 30 C，4×TES 给 24 C，合计与 C₅₄H₈₀O₄Si₄ 相符。",
+        "6.7 把每个卟啉的 10 电子路径和桥连丁二炔的 4 电子路径分别加总，得到中性 84，再对 4 取余以核验最小失电子数。"
+      ],
+      "pitfalls": [
+        "6.2 同一对置自由基驱动逆 Bergman 时，断内侧稠合边还是断外侧边会改变整个图。仅凭 Cl 数和剩余自由基数不能决定 D。",
+        "6.4 质子带来的质量增量和总电荷必须一起用；不要把 m/z 当作中性质量。",
+        "6.7 把全卟啉和每条炔键的两套 π 电子全算进去会重复计入全局路径以外的电子。"
+      ],
+      "teaching": [
+        "先给 A 的 14 个碳编同一套号码，让学生用两种逆 Bergman 断边拓扑复画 B 和 D。随后验每个碳的键价和氯原子去向；最后用两种极限共振式说明 C 的等效画法。",
+        "做 CPP 和卟啉两条合成时，在结构图上逐步圈出真正发生变化的位点。用这套标注区分保护基、外端偶联位点和共享的全局 π 路径。"
+      ]
+    }
+  },
+  "blind_sha256": "950fceeb721a97b7e1c42519f9982419130327833c61760609c3bde8409f803a"
+}

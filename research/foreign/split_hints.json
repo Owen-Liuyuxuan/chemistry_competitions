@@ -2317,19 +2317,53 @@
     "notes": "Organizer-supplied individual question PDF; all original pages retained."
   },
   {
-    "resource_id": "icho-2026-theoretical-q4-problems",
+    "resource_id": "icho-2026-theoretical-figures-problem4",
     "role": "problems",
     "sections": [
       {
         "number": 4,
         "title": "T4. The nuclear past of Uzbekistan",
-        "page": 1,
-        "y": 0.0,
-        "end_page": 3,
-        "end_y": 841.89
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              489.0,
+              601.0
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Organizer-supplied individual question PDF; all original pages retained."
+    "notes": "主办方英文题面附原卷 G0-5 周期表。"
   },
   {
     "resource_id": "icho-2026-theoretical-q5-problems",
@@ -2347,19 +2381,98 @@
     "notes": "Organizer-supplied individual question PDF; all original pages retained."
   },
   {
-    "resource_id": "icho-2026-theoretical-q6-problems",
+    "resource_id": "icho-2026-theoretical-figures-problem6",
     "role": "problems",
     "sections": [
       {
         "number": 6,
         "title": "T6. Carbon Nanorings",
-        "page": 1,
-        "y": 0.0,
-        "end_page": 5,
-        "end_y": 841.89
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 5,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              489.0,
+              513.0
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0,
+              0,
+              489.0,
+              312.0
+            ]
+          },
+          {
+            "page": 8,
+            "clip": [
+              0,
+              0,
+              489.0,
+              593.0
+            ]
+          },
+          {
+            "page": 9,
+            "clip": [
+              0,
+              0,
+              489.0,
+              327.0
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Organizer-supplied individual question PDF; all original pages retained."
+    "notes": "主办方英文题面附官方英文空白答题纸中 6.1、6.2、6.4 与 6.6 的原始表格和模板。"
   },
   {
     "resource_id": "icho-2026-theoretical-figures-problem7",
