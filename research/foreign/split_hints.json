@@ -2362,49 +2362,268 @@
     "notes": "Organizer-supplied individual question PDF; all original pages retained."
   },
   {
-    "resource_id": "icho-2026-theoretical-q7-problems",
+    "resource_id": "icho-2026-theoretical-figures-problem7",
     "role": "problems",
     "sections": [
       {
         "number": 7,
         "title": "T7. Nitrogen Fixation",
-        "page": 1,
-        "y": 0.0,
-        "end_page": 4,
-        "end_y": 841.89
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 5,
+            "clip": [
+              0,
+              0,
+              489.0,
+              215.0
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Organizer-supplied individual question PDF; all original pages retained."
+    "notes": "前 4 页为原题，随后是官方英文空白答题纸的选项或作答模板。"
   },
   {
-    "resource_id": "icho-2026-theoretical-q8-problems",
+    "resource_id": "icho-2026-theoretical-figures-problem8",
     "role": "problems",
     "sections": [
       {
         "number": 8,
         "title": "T8. Recycling of Carbon Dioxide",
-        "page": 1,
-        "y": 0.0,
-        "end_page": 6,
-        "end_y": 841.89
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 5,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0,
+              0,
+              489.0,
+              430.0
+            ]
+          },
+          {
+            "page": 8,
+            "clip": [
+              0,
+              0,
+              489.0,
+              224.0
+            ]
+          },
+          {
+            "page": 9,
+            "clip": [
+              0,
+              0,
+              489.0,
+              603.0
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              0,
+              0,
+              489.0,
+              614.0
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Organizer-supplied individual question PDF; all original pages retained."
+    "notes": "前 6 页为原题，随后是官方英文空白答题纸的选项或作答模板。"
   },
   {
-    "resource_id": "icho-2026-theoretical-q9-problems",
+    "resource_id": "icho-2026-theoretical-figures-problem9",
     "role": "problems",
     "sections": [
       {
         "number": 9,
         "title": "T9. Cyclodextrin Chemistry",
-        "page": 1,
-        "y": 0.0,
-        "end_page": 5,
-        "end_y": 841.89
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 5,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              489.0,
+              220.0
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0,
+              0,
+              489.0,
+              200.0
+            ]
+          },
+          {
+            "page": 8,
+            "clip": [
+              0,
+              0,
+              489.0,
+              286.0
+            ]
+          },
+          {
+            "page": 9,
+            "clip": [
+              0,
+              0,
+              489.0,
+              571.0
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              0,
+              0,
+              489.0,
+              320.0
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Organizer-supplied individual question PDF; all original pages retained."
+    "notes": "前 5 页为原题，随后是官方英文空白答题纸的选项或作答模板。"
   },
   {
     "resource_id": "icho-2026-practical-q1-problems",

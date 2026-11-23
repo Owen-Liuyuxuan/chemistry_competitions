@@ -1,0 +1,79 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T00:19:52+00:00",
+  "packet_sha256": "23a8deb2eb321d864b6cafe25de843802394c906f92b996fbd9a6e9f1f1ccab4",
+  "sources": {
+    "icho-2026-theoretical-q2": [
+      [
+        "derived/icho-2026-theoretical-figures-problem2/q02-problem-01.webp",
+        "f7b94b9031688a7e2bc916ff59e1476ebcff7adc426d005b7575466997c87893",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem2/q02-problem-02.webp",
+        "f52606c8c0b08a00ce962fded241568b80685331d1579f228b1bafb36d012866",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem2/q02-problem-03.webp",
+        "f790186a546cb6ea108fb4cf5041b2b8e2ee5083d50ba9aa450b714ed111da23",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem2/q02-problem-04.webp",
+        "30aa5e28a63e98686e27c07ea0fb3fecb121d0138514b09d681d89a904192655",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem2/q02-problem-05.webp",
+        "4545939be6f6be331510c636ea45508fad2dfb1ef0407ec3d744c6c8c17bbb65",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem2/q02-problem-06.webp",
+        "fda5ad6a7e4e74c1a51f274688db786c18f813319d644c2290ebd33dc12ab1b7",
+        6
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-theoretical-q2": {
+      "title": "Belousov–Zhabotinsky 振荡反应动力学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "2.1 总氧化还原方程",
+          "body": "丙二酸的氧化半反应为 C₃H₄O₄＋2H₂O → 3CO₂＋8H⁺＋8e⁻。溴酸根的还原半反应为 BrO₃⁻＋6H⁺＋6e⁻ → Br⁻＋3H₂O。分别乘 3、4 消去电子和 H⁺，得 3CH₂(COOH)₂＋4BrO₃⁻ → 9CO₂＋4Br⁻＋6H₂O。铈在两价态间循环，合并后消去。"
+        },
+        {
+          "label": "2.2 A 和 B 的 HBrO₂ 准稳态浓度",
+          "body": "记 x＝[HBrO₂]，h＝[H⁺]，a＝[BrO₃⁻]，b＝[Br⁻]，r_i 表示第 i 步反应进度速率。A 段令溴氧自由基的净生成量 2r₁−r₂≈0。HBrO₂ 的收支为 −r₁＋r₂−2r₃≈0，故 r₁≈2r₃。代入 r₁＝k₁xah、r₃＝k₃x²，取发生自催化的非零稳态，x_A＝k₁ah/(2k₃)＝6.0×10⁻⁶ M。B 段 HBrO₂ 由 (5) 生成并被 (4) 消耗，r₄≈r₅。用 r₄＝k₄xbh、r₅＝k₅abh²，消去同一 b，得 x_B＝k₅ah/k₄＝5.04×10⁻¹¹ M（约 5.0×10⁻¹¹ M）。C 段步骤不直接消耗或生成 HBrO₂。"
+        },
+        {
+          "label": "2.3 溴离子的切换阈值",
+          "body": "临界处令消耗 HBrO₂ 的 r₄ 与启动自催化的 r₁ 相等，k₄xbh＝k₁xah。故 b_critical＝k₁a/k₄＝(1.0×10⁴)(0.060)/(2.0×10⁹)＝3.0×10⁻⁷ M。超过时 B 段的抑制路径占优。"
+        },
+        {
+          "label": "2.4 相图环行方向",
+          "body": "勾空白答题纸第 5 张盲图的右上框。沿下水平线从 [Br⁻]_max 向 [Br⁻]_critical 左行，随后 HBrO₂ 快速跃至高值，沿左斜边往左上。A 段高 HBrO₂ 对应上横线，此时过程 C 生成 Br⁻，向右至临界，接着 HBrO₂ 降到低值并沿右斜边回到右下端。整体是顺时针。"
+        },
+        {
+          "label": "2.5 振荡周期与备用分支",
+          "body": "题图的周期由低 HBrO₂ 的慢 B 段主导，快返回段按题设忽略。Br⁻ 的完整 B 段收支是 db/dt＝r₇−r₄−r₅。按无色 B 段的题设近似，[Ce⁴⁺] 很低，先忽略 r₇，于是 db/dt≈−(k₄x_Bh＋k₅ah²)b。正常 x_B 对应 r₄≈r₅，括号为 2k₅ah²＝0.16128 s⁻¹。积分得 τ≈ln[(7.0×10⁻⁴)/(3.0×10⁻⁷)]/0.16128＝48.08 s，约 48 s。若使用题给续算值 x_B＝1×10⁻¹⁰ M，则直接代入未合并的系数得 0.24064 s⁻¹。仅换 x_B 时 τ≈32.2 s，仅换 b_critical＝1×10⁻⁷ M 时 τ≈54.9 s，两者均换时 τ≈36.8 s。x_A 备用值不进入本段周期公式。"
+        },
+        {
+          "label": "2.6 外加离子对振荡过程的扰动",
+          "body": "依次选择 (c)、(d)、(b)、(e)。A 段添加 Ce⁴⁺ 会加快过程 C 的 Br⁻ 生成，促使系统达到临界值而进入 B。B 段添加 Ag⁺ 以 AgBr 固定游离 Br⁻，使其越过阈值进入 A。B 段加少量 Br⁻ 后，需要更久才通过 (4)、(5) 消耗到临界值。持续供应足量 Br⁻ 使其维持在临界值以上，振荡停止。前两项采用题设选项所表达的可触发切换的扰动。"
+        },
+        {
+          "label": "2.7 封闭体系的自由能变化率",
+          "body": "勾空白答题纸第 6 张盲图的右下框。按适用 G 判据的恒温恒压封闭体系，自发反应 dG/dt≤0。振荡可以调制其下降速率而不会使 G 回升。随着净反应驱动力耗尽，dG/dt 从零以下带衰减振荡地趋向 0。"
+        }
+      ],
+      "uncertainties": [
+        "2.5 将无色 B 段近似为 Ce⁴⁺ 浓度及 r₇ 对慢衰减可忽略。题设说明 C 持续发生，但未给慢段 Ce⁴⁺ 和 BMA 的时间分布来计算其修正。",
+        "2.6 立即切换或持续抑制取决于距溴离子阈值的差和加料量。所选项对应题设的定性切换模型。"
+      ]
+    }
+  }
+}

@@ -3405,6 +3405,202 @@
       "pages": 6
     },
     {
+      "id": "icho-2026-theoretical-figures-problem7",
+      "competition": "IChO",
+      "year": 2026,
+      "stage": "theoretical",
+      "kind": "problems",
+      "question_number": 7,
+      "full_exam_component": "icho-2026-theoretical-q7-problems",
+      "title": "IChO 2026 第 7 题原题与空白作答图表",
+      "source_url": "https://drive.google.com/uc?export=download&id=1-onlmK31ZtFFaLt6s4lsrtTyd4LMVYzm",
+      "landing_url": "https://icho2026.uz/problems",
+      "authority": "主办方英文题面与官方英文空白答题纸汇编",
+      "local_path": "originals/foreign/icho-2026-theoretical-figures-problem7.pdf",
+      "status": "downloaded",
+      "language": "en",
+      "checked_at": "2026-11-23",
+      "notes": "官方英文单题原件 4 页，随后为本题空白答题纸的选项或作答模板。",
+      "source_materials": [
+        {
+          "url": "https://drive.google.com/uc?export=download&id=1-onlmK31ZtFFaLt6s4lsrtTyd4LMVYzm",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "sha256": "9b9d1f6b3fceb6372ec234b2fffe41c45137dbe6cccce7217980c9eabf035fac"
+        },
+        {
+          "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_AS_official.pdf",
+          "pages": [
+            31
+          ],
+          "clips": [
+            [
+              53,
+              254,
+              542,
+              469
+            ]
+          ],
+          "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
+        }
+      ],
+      "sha256": "5da29492ee9de34fc7b09a95907cfd965c99f513fa77e528a3ec3cd9c43fd730",
+      "size_bytes": 992497,
+      "pages": 5
+    },
+    {
+      "id": "icho-2026-theoretical-figures-problem8",
+      "competition": "IChO",
+      "year": 2026,
+      "stage": "theoretical",
+      "kind": "problems",
+      "question_number": 8,
+      "full_exam_component": "icho-2026-theoretical-q8-problems",
+      "title": "IChO 2026 第 8 题原题与空白作答图表",
+      "source_url": "https://drive.google.com/uc?export=download&id=1Yd1yRRsA5zFeTRQ9El5_6wkkxVRn0q8a",
+      "landing_url": "https://icho2026.uz/problems",
+      "authority": "主办方英文题面与官方英文空白答题纸汇编",
+      "local_path": "originals/foreign/icho-2026-theoretical-figures-problem8.pdf",
+      "status": "downloaded",
+      "language": "en",
+      "checked_at": "2026-11-23",
+      "notes": "官方英文单题原件 6 页，随后为本题空白答题纸的选项或作答模板。",
+      "source_materials": [
+        {
+          "url": "https://drive.google.com/uc?export=download&id=1Yd1yRRsA5zFeTRQ9El5_6wkkxVRn0q8a",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "sha256": "4cfe6b260359d1fad41badf4cccafdabb3dc6d1ab440a5ae75afdde7dc5ac850"
+        },
+        {
+          "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_AS_official.pdf",
+          "pages": [
+            36,
+            37,
+            38,
+            39
+          ],
+          "clips": [
+            [
+              53,
+              334,
+              542,
+              764
+            ],
+            [
+              53,
+              157,
+              542,
+              381
+            ],
+            [
+              53,
+              157,
+              542,
+              760
+            ],
+            [
+              53,
+              157,
+              542,
+              771
+            ]
+          ],
+          "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
+        }
+      ],
+      "sha256": "4410f1a9a89d356db6163ae827c5d21ae395af592bd9b2fc5953dddcbb7a7fe2",
+      "size_bytes": 820566,
+      "pages": 10
+    },
+    {
+      "id": "icho-2026-theoretical-figures-problem9",
+      "competition": "IChO",
+      "year": 2026,
+      "stage": "theoretical",
+      "kind": "problems",
+      "question_number": 9,
+      "full_exam_component": "icho-2026-theoretical-q9-problems",
+      "title": "IChO 2026 第 9 题原题与空白作答图表",
+      "source_url": "https://drive.google.com/uc?export=download&id=140ivrLpZG2nu67rRNccMdjRG_lO_b87V",
+      "landing_url": "https://icho2026.uz/problems",
+      "authority": "主办方英文题面与官方英文空白答题纸汇编",
+      "local_path": "originals/foreign/icho-2026-theoretical-figures-problem9.pdf",
+      "status": "downloaded",
+      "language": "en",
+      "checked_at": "2026-11-23",
+      "notes": "官方英文单题原件 5 页，随后为本题空白答题纸的选项或作答模板。",
+      "source_materials": [
+        {
+          "url": "https://drive.google.com/uc?export=download&id=140ivrLpZG2nu67rRNccMdjRG_lO_b87V",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "sha256": "18de5614f4bf2300c9ba60b0f3b493ee49d301087e7224ee93e6673d5f7bd6c0"
+        },
+        {
+          "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_AS_official.pdf",
+          "pages": [
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "clips": [
+            [
+              53,
+              406,
+              542,
+              626
+            ],
+            [
+              53,
+              374,
+              542,
+              574
+            ],
+            [
+              53,
+              157,
+              542,
+              443
+            ],
+            [
+              53,
+              157,
+              542,
+              728
+            ],
+            [
+              53,
+              157,
+              542,
+              477
+            ]
+          ],
+          "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
+        }
+      ],
+      "sha256": "2a094cd1f3404393ffc64973230f8e2217aa4385776a30ef5e72107c5e4cc6ab",
+      "size_bytes": 1773577,
+      "pages": 10
+    },
+    {
       "id": "CHEMDES-2020-task",
       "competition": "CHEMDES",
       "year": 2020,
@@ -30009,7 +30205,7 @@
       ],
       "text_excerpt": "Theory Q7-1 English (Official) T7. Nitrogen Fixation 7% 7.1 7.2 7.3 7.4 7.5 7.6 7.7 ∑ 3 8 15 3 6 6 13 54 The Haber–Bosch process is the principal industrial method for ammonia production. A simplified dia- gram of an ammonia synthesis plant is shown below. Fig. 1. M1 - Mixture 1, M2 - Mixture 2, Z −CO2 scrubber, CLR - cooler In the following calculations, assume that all reactions in Fig. 1, except NH3 formation, are",
       "problem": {
-        "resource_id": "icho-2026-theoretical-q7-problems",
+        "resource_id": "icho-2026-theoretical-figures-problem7",
         "segments": [
           {
             "page": 1,
@@ -30019,8 +30215,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q7-problems/q07-problem-01.webp",
-            "sha256": "2e618d5e60dd9946c43baed1122b7d31bbf4f568f10d3489c65d508b27b7e8b9"
+            "image": "derived/icho-2026-theoretical-figures-problem7/q07-problem-01.webp",
+            "sha256": "b49dbc5dc730ac1cc864e992a2f1ad5082abf387eecbc3d86419f9b3da132b7c"
           },
           {
             "page": 2,
@@ -30030,8 +30226,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q7-problems/q07-problem-02.webp",
-            "sha256": "acb13c3846160ad948c32a819a82f65c464e3b719d469e8a6b39f7424a1a4794"
+            "image": "derived/icho-2026-theoretical-figures-problem7/q07-problem-02.webp",
+            "sha256": "b558812e00e18b95333dcfa849817d9eb6733eec973053c02e8f76e5ef5bda55"
           },
           {
             "page": 3,
@@ -30041,8 +30237,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q7-problems/q07-problem-03.webp",
-            "sha256": "11e2abac978758855a446b6dc70bb860742edc639586af22388a9653c93b0cd3"
+            "image": "derived/icho-2026-theoretical-figures-problem7/q07-problem-03.webp",
+            "sha256": "e358f9e778f975f87dafb657ab9433366f6ad1f4d282457fbbd5719e10605257"
           },
           {
             "page": 4,
@@ -30052,11 +30248,22 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q7-problems/q07-problem-04.webp",
-            "sha256": "ba6473c081f206293812e1531bf6007b2b1c96a37f1ba8cb3966918498308c79"
+            "image": "derived/icho-2026-theoretical-figures-problem7/q07-problem-04.webp",
+            "sha256": "64d472e158eff7b09d38facdf9d693bb7be575853f4fb2bf43310b35687f5ec7"
+          },
+          {
+            "page": 5,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              215.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem7/q07-problem-05.webp",
+            "sha256": "14a8f2b5ecc8e789a501015e8bb715e3763ad3ee4042bac3e783a55a276a79c2"
           }
         ],
-        "notes": "Organizer-supplied individual question PDF; all original pages retained."
+        "notes": "前 4 页为原题，随后是官方英文空白答题纸的选项或作答模板。"
       },
       "solution": {
         "resource_id": "icho-2026-theoretical-q7-solutions",
@@ -30164,7 +30371,7 @@
         "notes": "Organizer-supplied individual question PDF; all original pages retained."
       },
       "review_status": "machine_checked",
-      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 Organizer-supplied individual question PDF; all original pages retained.",
+      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 前 4 页为原题，随后是官方英文空白答题纸的选项或作答模板。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "native"
     },
@@ -30189,7 +30396,7 @@
       ],
       "text_excerpt": "Theory Q8-1 English (Official) T8. Recycling of Carbon Dioxide 7% 8.1 8.2 8.3 8.4 8.5 8.6 8.7 8.8 8.9 8.10 ∑ 2 16 2 29 5 10 2 4 12 2 84 Removing CO2 gas from the atmosphere is key to combat climate change. One promising solution is the photocatalytic reduction of CO2 to CO using molecular catalyst 1. 8.1 Write the half equation for the reduction of CO2 to CO in an acidic medium. 2.0 pt The conjugate oxidation reactio",
       "problem": {
-        "resource_id": "icho-2026-theoretical-q8-problems",
+        "resource_id": "icho-2026-theoretical-figures-problem8",
         "segments": [
           {
             "page": 1,
@@ -30199,8 +30406,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q8-problems/q08-problem-01.webp",
-            "sha256": "c9f98867de83a6ecf8ec396a923b1911e2f9071853620ccd342327ac00e49b31"
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-01.webp",
+            "sha256": "2c39ac49c1ec6cb7a62c84189753f31f2d1d6d9b85d65d5c7dcbd7d59a05ff87"
           },
           {
             "page": 2,
@@ -30210,8 +30417,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q8-problems/q08-problem-02.webp",
-            "sha256": "b8ed3f4922c6b9202e7b1155e1abf5c1d25f9423561394631cdd72e95e225982"
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-02.webp",
+            "sha256": "ef9005544f260bf4b1a5b94a8ec3129e126eeb8f8b0f3c8958cecc96c5462f03"
           },
           {
             "page": 3,
@@ -30221,8 +30428,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q8-problems/q08-problem-03.webp",
-            "sha256": "f828ddb5b2ff90d90587cf46dd3e5d5f2a874f8ab8beb7f483576f836554397a"
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-03.webp",
+            "sha256": "e34f57e6bb1e79dd9840afdd8ad2f7631f1c8afb67ae468e227c1e3a798f0c6e"
           },
           {
             "page": 4,
@@ -30232,8 +30439,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q8-problems/q08-problem-04.webp",
-            "sha256": "273ecd0948944f9a1c6365bb6098422048969a9cb347abcc894adce203a40850"
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-04.webp",
+            "sha256": "977508ef888c4f6fec74cf186c852a47c9c0a3a446e51435a468b9feeb9be84c"
           },
           {
             "page": 5,
@@ -30243,8 +30450,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q8-problems/q08-problem-05.webp",
-            "sha256": "ee012e6d07402921350d5d04435ef7fe01d83aa0142477d73ae354b6790b5860"
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-05.webp",
+            "sha256": "093fc90884bd419ea52262cc726dc49922b0bb79b907bc1de1fc7d379b309792"
           },
           {
             "page": 6,
@@ -30254,11 +30461,55 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q8-problems/q08-problem-06.webp",
-            "sha256": "c8193a6bc7e76ae5261e9f35091fac2a26c5f66b678686be1b6aee299835997f"
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-06.webp",
+            "sha256": "dd9842e6e10440bd88eac8b6dc5b6fd2e47e4a1f616dd40616565e0b9167d4db"
+          },
+          {
+            "page": 7,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              430.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-07.webp",
+            "sha256": "4040c381802451cb5931bd6e468c963f8145a89623ff163e22b856f2e9ff1fc2"
+          },
+          {
+            "page": 8,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              224.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-08.webp",
+            "sha256": "2c9d3e30de15dc336dfd1a5d2fb10a043c166210fbf3ee27828081917c0fa09b"
+          },
+          {
+            "page": 9,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              603.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-09.webp",
+            "sha256": "3d030bab149e40699cba34953c611af7add5f166194b523c9699b5316cc2f464"
+          },
+          {
+            "page": 10,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              614.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem8/q08-problem-10.webp",
+            "sha256": "f7ad5e840bc1ba24df691da0a63abc6173da626c2b947bb5960ef2bc2c04f825"
           }
         ],
-        "notes": "Organizer-supplied individual question PDF; all original pages retained."
+        "notes": "前 6 页为原题，随后是官方英文空白答题纸的选项或作答模板。"
       },
       "solution": {
         "resource_id": "icho-2026-theoretical-q8-solutions",
@@ -30399,9 +30650,9 @@
         "notes": "Organizer-supplied individual question PDF; all original pages retained."
       },
       "review_status": "machine_checked",
-      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 Organizer-supplied individual question PDF; all original pages retained.",
+      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 前 6 页为原题，随后是官方英文空白答题纸的选项或作答模板。",
       "classification_method": "keyword-assisted; unreviewed",
-      "excerpt_method": "native"
+      "excerpt_method": "ocr"
     },
     {
       "id": "icho-2026-theoretical-q9",
@@ -30421,7 +30672,7 @@
       ],
       "text_excerpt": "Theory Q9-1 English (Official) T9. Cyclodextrin Chemistry 7% 9.1 9.2 9.3 9.4 9.5 9.6 9.7 9.8 9.9 ∑ 2 6 8 3 2 4 6 18 4 53 Cyclodextrins (CD) are a family of cyclic oligosaccharides, consisting of glucose subunits joined by α- 1,4-glycosidic bonds. The three most common cyclodextrins (α-, β-, γ-cyclodextrin) contain 6, 7, and 8 α-D-glucopyranoside units, respectively. 9.1 Calculate the molar mass of β-CD. Assume Mw(glu",
       "problem": {
-        "resource_id": "icho-2026-theoretical-q9-problems",
+        "resource_id": "icho-2026-theoretical-figures-problem9",
         "segments": [
           {
             "page": 1,
@@ -30431,8 +30682,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q9-problems/q09-problem-01.webp",
-            "sha256": "e6d81f20a55515e015d902e5024e9c89d4e4f76dfebd62e8a4f5a9304c96e024"
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-01.webp",
+            "sha256": "8c54e40ed4c75dabad87fedba6a906288a4b4e6288b5cb8fc336db4c02401029"
           },
           {
             "page": 2,
@@ -30442,8 +30693,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q9-problems/q09-problem-02.webp",
-            "sha256": "d22a924655dcc6679cefaa5db7bfb0c3435611f39d7e7fae0e79113ccbadbb0b"
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-02.webp",
+            "sha256": "aba5cea413a3629486ac128ba2d8952244d550517b8258dea6d9bd9b2b61b75c"
           },
           {
             "page": 3,
@@ -30453,8 +30704,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q9-problems/q09-problem-03.webp",
-            "sha256": "3a04841989ef08020e0578f4f54e9939da1f8524ac60c7c182512d4ad96ac899"
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-03.webp",
+            "sha256": "cb4f9eaad3cf90d74204b7ee6c59b839f6684c84f1f8425506d92b41ebca529f"
           },
           {
             "page": 4,
@@ -30464,8 +30715,8 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q9-problems/q09-problem-04.webp",
-            "sha256": "5306b16819e185839e3e11fa89106b796377375545921d4a2e888698327a8ced"
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-04.webp",
+            "sha256": "644d12668c1578bf0f11422c30e85a75e2c277cf09a934cfde31e937f1f00aeb"
           },
           {
             "page": 5,
@@ -30475,11 +30726,66 @@
               595.28,
               841.89
             ],
-            "image": "derived/icho-2026-theoretical-q9-problems/q09-problem-05.webp",
-            "sha256": "56b8f7ea976f6c9596a516fb0e5cb27b2efac8a9ddb6ea5ac9d246dde7ad4779"
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-05.webp",
+            "sha256": "bdc1c8296926719ae1f2d0f891471fa5bfbf12d169c7cc64d68a7bdc8e9497ff"
+          },
+          {
+            "page": 6,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              220.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-06.webp",
+            "sha256": "6a894104e6d12f776118e2f4f6dc109109693670bfe399a4182650a02b001cca"
+          },
+          {
+            "page": 7,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              200.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-07.webp",
+            "sha256": "138ce46903cf76c54bab2929ccad9e6fa9ddd97489f20e83d53e96ea1a99a5e2"
+          },
+          {
+            "page": 8,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              286.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-08.webp",
+            "sha256": "433dddc2ea31034e64c026bf6911e6d1002b8d9bec6f877b5f8d17ccc974e550"
+          },
+          {
+            "page": 9,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              571.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-09.webp",
+            "sha256": "deec100c1faa58b143eea897c1644598ae4e23b2e1db0c19e6a44f8c680902a8"
+          },
+          {
+            "page": 10,
+            "clip": [
+              0.0,
+              0.0,
+              489.0,
+              320.0
+            ],
+            "image": "derived/icho-2026-theoretical-figures-problem9/q09-problem-10.webp",
+            "sha256": "e9ad6692afe7b9ff1b230f417027e4a4a8371e9d9bd9dbec44945ba91987961c"
           }
         ],
-        "notes": "Organizer-supplied individual question PDF; all original pages retained."
+        "notes": "前 5 页为原题，随后是官方英文空白答题纸的选项或作答模板。"
       },
       "solution": {
         "resource_id": "icho-2026-theoretical-q9-solutions",
@@ -30609,9 +30915,9 @@
         "notes": "Organizer-supplied individual question PDF; all original pages retained."
       },
       "review_status": "machine_checked",
-      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 Organizer-supplied individual question PDF; all original pages retained.",
+      "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 前 5 页为原题，随后是官方英文空白答题纸的选项或作答模板。",
       "classification_method": "keyword-assisted; unreviewed",
-      "excerpt_method": "native"
+      "excerpt_method": "ocr"
     },
     {
       "id": "icho-2026-practical-q1",

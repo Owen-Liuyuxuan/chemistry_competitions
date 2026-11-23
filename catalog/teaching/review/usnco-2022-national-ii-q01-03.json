@@ -1,0 +1,92 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-23T00:22:53+00:00",
+  "packet_sha256": "bdb4919d36a8fcedf8bf80ef8ff6e8dcbd202fea517b622e2f5d35992340b5c4",
+  "sources": {
+    "usnco-2022-national-ii-q1": [
+      [
+        "derived/usnco-2022-national-ii-combined/q01-solution-01.webp",
+        "fe270c2642da01745bfd33e3023697899b2b22d4d68c89f58fbbbf9dcb012b47",
+        17
+      ]
+    ],
+    "usnco-2022-national-ii-q2": [
+      [
+        "derived/usnco-2022-national-ii-combined/q02-solution-01.webp",
+        "c7f5cf01c0a99b97037051669dc0ec14f15e9a371a566cf90549d06172c7ae22",
+        18
+      ],
+      [
+        "derived/usnco-2022-national-ii-combined/q02-solution-02.webp",
+        "60e648ab9025ecb476744c63d67bd0e1af8483dde371948e54c25e7a0ac9ba04",
+        19
+      ]
+    ],
+    "usnco-2022-national-ii-q3": [
+      [
+        "derived/usnco-2022-national-ii-combined/q03-solution-01.webp",
+        "8e712813058559b0b23164caadf0d47d9fe49e6ec94458471c5f22728a03875b",
+        20
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2022-national-ii-q1": {
+      "verdict": "matches",
+      "comparison": "Q1 对照参考第 17 页。摩尔质量、氯计量、分子式及两图结构均吻合。参考把 1.00 bar 写作 1.000 bar，多保留一位有效数字，盲解保留中间结果 170.9 再按题面约报 171 g/mol。",
+      "checks": [
+        "(a) 25.0 ℃ 即 298.15 K，ρRT/P 得 170.9 g/mol，与参考先求每升物质的量等价。",
+        "(b) 氯离子物质的量 8.068×10⁻³ mol，气体 A 为 4.034×10⁻³ mol，比 2.000。红色铬酸银标记氯离子耗尽附近，主体银离子为一比一沉淀 AgCl。",
+        "(c) 扣两氯后剩 100.0 g/mol，唯一合理的小整数 C/F 组合为 2 个 C、4 个 F，饱和两碳单键上六个卤素位置恰填满。",
+        "(d) 参考图 A 为 ClF₂C–CF₂Cl，四个 F 同化学环境。B 为 Cl₂FC–CF₃，一氟端与三氟端给两种环境，结构图和冻稿缩式等价。"
+      ],
+      "pitfalls": [
+        "红色终点沉淀与主体计量沉淀是两个物种。计算 A 的物质的量须使用 100.0 mL 和与 bar 一致的气体常数。",
+        "比较的是 ¹⁹F 化学环境，谱线可能还受自旋裂分。"
+      ],
+      "teaching": [
+        "先用两项可测量约束分子式，再分配两个 Cl 在碳骨架上的位置，用对称性检验谱学结果。"
+      ]
+    },
+    "usnco-2022-national-ii-q2": {
+      "verdict": "matches",
+      "comparison": "Q2 对照参考第 18–19 页。酸碱、沉淀和配合口径一致。少保留中间位数会产生 7.06 与 7.08 g 的差；用参考给的 [OH⁻] 复算 pH 约 11.58，参考写作 11.60（约 11.6）。",
+      "checks": [
+        "(a) 参考用 K_b≈1.8×10⁻⁵，求 [OH⁻]≈3.8×10⁻³ M，代入 14+log[OH⁻] 得 11.58。保留未舍入 K_b 并解二次式，得到 11.58。",
+        "(b) pK_a≈9.252，NH₃/NH₄⁺=10^(9.20−9.252)≈0.888，参考取 0.89。",
+        "(c) 总氮 0.250 mol，冻稿未过早舍入，得 0.11755 mol NH₃ 和 0.13245 mol NH₄Cl，即 147 mL 氨水和 7.08 g 盐。参考先取 0.132 mol，报 7.06 g。",
+        "(d)(i) 假定无沉淀并允许二氨合银配位，混合总体积 0.510 L，游离银约 2.3×10⁻⁹ M，Q_sp≈6.0×10⁻¹⁰>K_sp=1.8×10⁻¹⁰，因此析出。",
+        "(d)(ii) 两稿都在固相存在时令 [Ag⁺][Cl⁻]=K_sp。参考 [Ag⁺]=6.95×10⁻¹⁰ M，冻稿按初始氯浓度为 6.93×10⁻¹⁰ M，同时扣析出氯及配位占氨，得到 6.97×10⁻¹⁰ M。",
+        "(d)(iii) 参考约 3.0×10⁻⁴ mol 银留为配合离子，约 7.0×10⁻⁴ mol AgCl 析出，m≈0.100 g。冻稿用全质量守恒复算约 0.1005 g（课内浓度模型），同一报告精度。"
+      ],
+      "pitfalls": [
+        "判断 Q_sp 时先从总银中扣配合比例。沉淀平衡锁定的是游离 Ag⁺，总溶银则还含配合离子。",
+        "加入 10.0 mL AgNO₃ 后所有混合浓度均用 0.510 L。"
+      ],
+      "teaching": [
+        "以无固相模型先检验过饱和，再切换有固相模型，要求学生画总银如何分为三份。"
+      ]
+    },
+    "usnco-2022-national-ii-q3": {
+      "verdict": "source_issue",
+      "comparison": "Q3 对照参考第 20 页。(a)–(e) 一致。(f) 参考只数轨道排布，遗漏 As ⁴S°₃/₂ 的 4 重电子简并，因此无法用同一绝对熵口径支持题给 As(g) 的 163.2。将统计计算和热化学表统一到约 298 K、1 bar，As(g) 约为 174.2 J·mol⁻¹·K⁻¹，Se/Br/Kr 复算仍吻合题值。",
+      "checks": [
+        "(a) 气态 Br₂ 解离成 2Br(g)，按生成焓求 2×111.9−30.9=192.9 kJ/mol。",
+        "(b) ΔS°=104.6 J·mol⁻¹·K⁻¹，ΔG°≈161.73 kJ/mol，K_p≈4.49×10⁻²⁹。以 1 bar 为标准用无量纲分压比得 p(Br)≈2.12×10⁻¹⁵ bar，1.00 L 的理想气体约 5.15×10⁷ 个 Br 原子，与参考 5.2×10⁷ 一致。",
+        "(c) 反向分子电离、键解离和正向原子电离相加，192.9+1145.9−1025.1=313.7 kJ/mol。",
+        "(d) Br₂ 电离从 π* 移去一电子，简单 MO 键级由 1 到 1.5，与较大的解离焓一致。",
+        "(e) 同温汽化标准自由能为 −RT ln(0.283)≈3.13 kJ/mol。用 ΔH°_vap=30.9 kJ/mol 得 ΔS°_vap≈93.2 J·mol⁻¹·K⁻¹，再得 S°(Br₂,l)=152.2 J·mol⁻¹·K⁻¹。",
+        "(f) NIST 光谱表确认中性 As、Se、Br 的基态分别为 ⁴S°₃/₂、³P₂、²P°₃/₂，闭壳层 Kr 为 ¹S₀。用单原子理想气体平动熵加 R ln(2J+1)，298 K、1 bar 约得 As/Se/Br/Kr=174.20/176.72/175.01/164.07 J·mol⁻¹·K⁻¹。美国矿务局热化学表的 As(g) 在 298.15 K、1 atm 为 41.611 cal·mol⁻¹·K⁻¹，即 174.100 J·mol⁻¹·K⁻¹，再加 R ln(1.01325)≈0.109 转到 1 bar 得 174.210。参考的半充满对比可提示轨道对称性，但 As 的 L=0 仍有 S=3/2。 [NIST 中性砷能级](https://physics.nist.gov/PhysRefData/Handbook/Tables/arsenictable5.htm) · [NIST 中性硒能级](https://physics.nist.gov/PhysRefData/Handbook/Tables/seleniumtable5.htm) · [NIST 中性溴能级](https://physics.nist.gov/PhysRefData/Handbook/Tables/brominetable5.htm) · [美国矿务局热化学表](https://stacks.cdc.gov/view/cdc/219421/cdc_219421_DS1.pdf)"
+      ],
+      "pitfalls": [
+        "(b) 反应按每摩尔 Br₂ 解离定义，原子项在反应商中是平方。",
+        "(f) 单一的半满轨道占据图可以对应多个不同的自旋投影。As 和 Br 的基态 g 都是 4，二者标准熵的小差可由平动质量项解释。"
+      ],
+      "teaching": [
+        "用 Hess 循环与电子占据分别解释 (c)(d)，再以汽液平衡算 (e)。",
+        "(f) 先按竞赛解答理解半满与闭壳层的轨道占据，再用 J 和 2J+1 检验表的定量自洽性。"
+      ]
+    }
+  },
+  "blind_sha256": "4bc48bed08fa9175f27873a95549cf577dc37f12626157d0c4e4198a79a0fe3c"
+}

@@ -1,0 +1,83 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T00:25:50+00:00",
+  "packet_sha256": "a3779dfc0c4fbdf7d5ef49fbdfa7aa27e854471fb0e59f96560d14a66cc2a0eb",
+  "sources": {
+    "icho-2026-theoretical-q3": [
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-01.webp",
+        "fae78c338d5d8899157b1d74f9a873b649fb13b4dcf1feee4436e3d75dc7e0d4",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-02.webp",
+        "3aa732a7c85aa2675ae5409964350ed2712c3459466da8f62513899527f0e501",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-03.webp",
+        "4ba753ea22d422aa31f01a55de9e76f1b7b42d57c2b03b028c830b4adc32ac1d",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-04.webp",
+        "84e9d76edd1bdb06f69bfcd87c31582028c29601ae02e1e00b3971c2d7e97f2b",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-05.webp",
+        "4e679381c2ed2c3b4c2c7f6ac386957a4341bf1add55d828a6c79076a9101350",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-06.webp",
+        "45fac0e806a8944410426f9143e4b08b304693645a8e9461e105f40e848718dd",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-07.webp",
+        "51d694669b8846885f48454e54287b2843eaf32cd3476dfabae18effd86f275b",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-08.webp",
+        "3f925bb04c9d6b56d4d07680aafbf06dfa8198bdacb2e27cb51f98f75a1b6df6",
+        8
+      ],
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-09.webp",
+        "99e8655bcece87f778c65dfae4ca77a2c1811223a942ede1eacaca531bc6b1a6",
+        9
+      ],
+      [
+        "derived/icho-2026-theoretical-q3-solutions/q03-solution-10.webp",
+        "98437d9da6aa704d94d7780c2d850ceca98413198e9448aa2f128aad3280ef8d",
+        10
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-theoretical-q3": {
+      "verdict": "matches",
+      "comparison": "3.1（Q3-1）：COF-1 的经验式 C₉H₄BO₂，碳占 69.77%。盲解按 1 个 B3 和 1.5 个 A2 扣去 6 H₂O。评分另接受 [C₉H₄BO₂]ₙ，也允许使用整数原子量。\n3.2（Q3-2）：COF-2 的理想蜂巢边长 a＝2×(1.38＋1.39＋1.56)＝8.66 Å，d＝√3a＝15.0 Å。仅给正确 a 得 2 分，仅给正确计算式得 1 分，与盲解的逐段作法一致。\n3.3（Q3-3～Q3-4）：盲解在七列的组合和 XXX 与评分一致，Tetragonal 1、Tetrahedral 的两个组合只是行顺序互换。按列归纳为 Tetragonal 1 接受 C3＋D4 和 A2＋B1，Tetragonal 2 两格 XXX，Hexagonal 1 除预填 A2＋B3 外填 A1＋B2 和 C1＋D2，Hexagonal 2 除预填 E1＋D2 外填 A1＋B3 和 XXX，Trigonal 填 C1＋D1 和 XXX，Kagome 除预填 C2＋D4 外填 A3＋B2 和 XXX，Tetrahedral 填 C1＋D3 和 A4＋B2。评分额外接受 E1＋D4 作为 Hexagonal 1 的例子，可用它替代一个填空而无需添新行。正确组合 2 分、正确 XXX 1 分，条目放错扣 1 分，空白以及对应组合只写缩醛的作答不给分。\n3.4（Q3-5～Q3-6）：COF-3 的游离酚与亚胺、COF-4 的稠合苯并噁唑、COF-5 的三羟基中心与亚胺、COF-6 的 β-酮烯胺均和评分图一致。盲解的三个分割边界均穿过连接两个中心的二官能苯环，与评分所示最简画法对应。COF-3、5 每个 2 分，COF-4、6 每个 4 分。连接正确而重复区边界错误时，各给该结构一半分。\n3.5（Q3-7）：最小片段包含 1 份对位二羰基取代的 C₆F₄ 和 1 份带悬挂 CHO 的半 C2，二者通过 –C(＝O)–NH– 连接。评分所画括号两端与盲解线性表示只改变重复起点，按周期接合后连接相同。保留亚胺、漏 CHO、漏 F 每类各扣 2 分。评分要求该最小片段，未指定整环的重复数。\n3.6（Q3-8～Q3-9）：评分验证了盲解所用 AB′ 滑移。以 (b–b,b–t,t–t) 计，AA、AA′ 均为 (4,0,1)，AB、AB′ 均为 (0,1,0)。给定 AA′ 的 −67.1 kJ mol⁻¹ 恰等于 4(−12.6)＋(−16.7)。题问三种结果 AA＝−38.3、AB＝−49.8、AB′＝−55.6 kJ mol⁻¹，每个正确值给 4 分。\n3.7（Q3-10）：q_e＝427.0 mg g⁻¹。COF-9 的重复式 C₃₆H₂₇N₉O₃ 约 633.67 g mol⁻¹（按孔计），每个重复式份额对应一个孔。0.4270/270.03 mol 铀酰除以 1/633.67 mol 孔，得 1.002，约 1 个 UO₂²⁺ 每孔。容量和占据分别 2、3 分，只求对重复式摩尔质量时占据部分给 1 分。",
+      "checks": [
+        "3.3 能连接的功能团与节点拓扑要同时满足。E1 的三个腈基邻位亚甲基可与 D4 的两个对位醛缩合，故额外接受的组合满足三向节点加双向直杆的 Hexagonal 1。",
+        "3.4 COF-3→COF-4 每个羟基与邻位亚胺关环去掉两 H，每个三向中心关联三处，故差六 H。COF-5→COF-6 是互变，式量保持。",
+        "3.5 在 O₃/还原后，每个原烯碳仍挂在原芳环，成为独立的 CHO 碳。因此两个半 C2 各有一个环外醛基，酰胺桥和四氟苯依旧。",
+        "3.6 AB 与 AB′ 都只重叠一对异类节点芳环。比较 AA 和 AA′ 的给定能差 −28.8 kJ mol⁻¹，可由四次苯–苯滑移差 −4.7 和一次三嗪–三嗪滑移差 −10.0 复现。",
+        "3.7 理想一个铀酰每孔时，理论质量比 270.03/633.67＝0.4262 g g⁻¹，和测得的 0.4270 g g⁻¹ 相符。"
+      ],
+      "pitfalls": [
+        "3.3 A3 与 C2 的四个连接出口呈锐钝交替。只看四连接度容易误放到正交方格。",
+        "3.4 虚线要同时划定三个二官能连接片段的平移归属。只画完整蜂巢孔而未表示共享边界，会漏掉题目的重复区要求。",
+        "3.6 撇号代表在对应重叠对象上作滑移，配对数不变，查表时使用相应配对在错列几何下的能量。AB 的一对苯–三嗪与 AA 的五对同类环要分别计算。",
+        "3.7 题浓度和质量容量都按 UO₂²⁺ 计，转成摩尔时用铀酰式量。孔数以 COF-9 的重复式和其偕胺肟官能团计算。"
+      ],
+      "teaching": [
+        "对每个单体先标出反应官能团，再画不带化学细节的连接向量。按连接度、角度和化学兼容三步排除不匹配的表项。",
+        "用同一套虚线边界跟踪 COF-3 至 COF-6，分别核对氧化脱氢与质子转移改变的键。随后把重复区计数迁移到层间配对和每孔客体数。"
+      ]
+    }
+  },
+  "blind_sha256": "ceb74954ffbfeecfa2c96233142dcfff6d3bc078d6f713a80313ca72a5fdb460"
+}

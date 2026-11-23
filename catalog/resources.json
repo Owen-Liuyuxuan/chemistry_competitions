@@ -3403,6 +3403,202 @@
     "pages": 6
   },
   {
+    "id": "icho-2026-theoretical-figures-problem7",
+    "competition": "IChO",
+    "year": 2026,
+    "stage": "theoretical",
+    "kind": "problems",
+    "question_number": 7,
+    "full_exam_component": "icho-2026-theoretical-q7-problems",
+    "title": "IChO 2026 第 7 题原题与空白作答图表",
+    "source_url": "https://drive.google.com/uc?export=download&id=1-onlmK31ZtFFaLt6s4lsrtTyd4LMVYzm",
+    "landing_url": "https://icho2026.uz/problems",
+    "authority": "主办方英文题面与官方英文空白答题纸汇编",
+    "local_path": "originals/foreign/icho-2026-theoretical-figures-problem7.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-23",
+    "notes": "官方英文单题原件 4 页，随后为本题空白答题纸的选项或作答模板。",
+    "source_materials": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=1-onlmK31ZtFFaLt6s4lsrtTyd4LMVYzm",
+        "pages": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sha256": "9b9d1f6b3fceb6372ec234b2fffe41c45137dbe6cccce7217980c9eabf035fac"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_AS_official.pdf",
+        "pages": [
+          31
+        ],
+        "clips": [
+          [
+            53,
+            254,
+            542,
+            469
+          ]
+        ],
+        "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
+      }
+    ],
+    "sha256": "5da29492ee9de34fc7b09a95907cfd965c99f513fa77e528a3ec3cd9c43fd730",
+    "size_bytes": 992497,
+    "pages": 5
+  },
+  {
+    "id": "icho-2026-theoretical-figures-problem8",
+    "competition": "IChO",
+    "year": 2026,
+    "stage": "theoretical",
+    "kind": "problems",
+    "question_number": 8,
+    "full_exam_component": "icho-2026-theoretical-q8-problems",
+    "title": "IChO 2026 第 8 题原题与空白作答图表",
+    "source_url": "https://drive.google.com/uc?export=download&id=1Yd1yRRsA5zFeTRQ9El5_6wkkxVRn0q8a",
+    "landing_url": "https://icho2026.uz/problems",
+    "authority": "主办方英文题面与官方英文空白答题纸汇编",
+    "local_path": "originals/foreign/icho-2026-theoretical-figures-problem8.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-23",
+    "notes": "官方英文单题原件 6 页，随后为本题空白答题纸的选项或作答模板。",
+    "source_materials": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=1Yd1yRRsA5zFeTRQ9El5_6wkkxVRn0q8a",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sha256": "4cfe6b260359d1fad41badf4cccafdabb3dc6d1ab440a5ae75afdde7dc5ac850"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_AS_official.pdf",
+        "pages": [
+          36,
+          37,
+          38,
+          39
+        ],
+        "clips": [
+          [
+            53,
+            334,
+            542,
+            764
+          ],
+          [
+            53,
+            157,
+            542,
+            381
+          ],
+          [
+            53,
+            157,
+            542,
+            760
+          ],
+          [
+            53,
+            157,
+            542,
+            771
+          ]
+        ],
+        "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
+      }
+    ],
+    "sha256": "4410f1a9a89d356db6163ae827c5d21ae395af592bd9b2fc5953dddcbb7a7fe2",
+    "size_bytes": 820566,
+    "pages": 10
+  },
+  {
+    "id": "icho-2026-theoretical-figures-problem9",
+    "competition": "IChO",
+    "year": 2026,
+    "stage": "theoretical",
+    "kind": "problems",
+    "question_number": 9,
+    "full_exam_component": "icho-2026-theoretical-q9-problems",
+    "title": "IChO 2026 第 9 题原题与空白作答图表",
+    "source_url": "https://drive.google.com/uc?export=download&id=140ivrLpZG2nu67rRNccMdjRG_lO_b87V",
+    "landing_url": "https://icho2026.uz/problems",
+    "authority": "主办方英文题面与官方英文空白答题纸汇编",
+    "local_path": "originals/foreign/icho-2026-theoretical-figures-problem9.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-23",
+    "notes": "官方英文单题原件 5 页，随后为本题空白答题纸的选项或作答模板。",
+    "source_materials": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=140ivrLpZG2nu67rRNccMdjRG_lO_b87V",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "sha256": "18de5614f4bf2300c9ba60b0f3b493ee49d301087e7224ee93e6673d5f7bd6c0"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_AS_official.pdf",
+        "pages": [
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "clips": [
+          [
+            53,
+            406,
+            542,
+            626
+          ],
+          [
+            53,
+            374,
+            542,
+            574
+          ],
+          [
+            53,
+            157,
+            542,
+            443
+          ],
+          [
+            53,
+            157,
+            542,
+            728
+          ],
+          [
+            53,
+            157,
+            542,
+            477
+          ]
+        ],
+        "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
+      }
+    ],
+    "sha256": "2a094cd1f3404393ffc64973230f8e2217aa4385776a30ef5e72107c5e4cc6ab",
+    "size_bytes": 1773577,
+    "pages": 10
+  },
+  {
     "id": "CHEMDES-2020-task",
     "competition": "CHEMDES",
     "year": 2020,

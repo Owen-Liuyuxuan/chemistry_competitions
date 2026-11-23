@@ -1,0 +1,71 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T00:21:46+00:00",
+  "packet_sha256": "921eb65e4ceae9949fac7be90957223506949e0ae2e4795ae18395e29acd575e",
+  "sources": {
+    "icho-2026-theoretical-q1": [
+      [
+        "derived/icho-2026-theoretical-q1-solutions/q01-solution-01.webp",
+        "d80cefe50d236cab744c83320de29fdd198fc48fa86f4dabe9b9e628a8198051",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-solutions/q01-solution-02.webp",
+        "1d82df0ec01b7672ba6946bc095160aefc94ac177f5e6591aef742b5fe0ed8b0",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-solutions/q01-solution-03.webp",
+        "a2e31aaa2234a7eeef110570b12fa101c1bd63f7db4788facef6ddb5b2d160cf",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-solutions/q01-solution-04.webp",
+        "dff6b88a95685f2e3858ac3d566a9840cbc527ce73b36c64f5fe63e6161d20ef",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-solutions/q01-solution-05.webp",
+        "147ceade41a9c55fcc468d72540f06b020de8277c05395fd15a99e5a664d775e",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-solutions/q01-solution-06.webp",
+        "8c8021e4431752a2a8bcd5b6626cd14f5befe751ca5ce92d760a5648073a079f",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-solutions/q01-solution-07.webp",
+        "8e6589d393928ac905fe180d7ff397227a0059863ce8ce751b1dfa6f8464c017",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-solutions/q01-solution-08.webp",
+        "29512b4e10dc83319d93448f04d4aa7a8fae1ad9800d6acfc11370092bb27c84",
+        8
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-theoretical-q1": {
+      "verdict": "matches",
+      "comparison": "1.1（Q1-3）：X＝6 芳樟醇、Y＝3 1,8-桉叶素，与评分一致。评分画出烯丙基碳正离子共振、六元环关环、水捕获和分子内成醚。X 和 Y 各为 2、1 分，两者互换时给 1 分。\n1.2（Q1-4）：Z＝7 母菊薁，A 是一个五元环与一个七元环稠合的薁，B 为两个六元环稠合的萘。盲解的两个 Kekulé 结构与评分图同构。由单氯取代峰倒推 m(Z)＝218−35＋1＝184 Da。Z、A、B 分别给 1、1、2 分。\n1.3（Q1-5）：n＝10、W＝5 丁香酚。评分用 I(M)/I(M＋1)＝9，盲解用其倒数，概率计算等价。两种含酚羟基的备选是 5 丁香酚和 1 姜酮，Fe³⁺ 显色先限定官能团，再用碳数排除十一碳的 1。正确式、碳数、化合物各 1 分，未算出碳数而从两种酚中选一项有 1 分。\n1.4（Q1-6）：Q＝Al、C·xH₂O＝AlF₃·3H₂O、D＝Na₃AlF₆，三个答案吻合。盲解由冶炼线索提出冰晶石并正算质量分数。评分另给利用两质量分数列式的 1 分。设 Na:Q＝a:1，M(Q)＝22.99a×0.1285/0.3285≈8.993a，a＝3 时对应 Al。补写此式可明确覆盖评分中的推导分。\n1.5（Q1-7）：E 是六甲基苯，F 是苯六甲酸，G 是苯六甲酸三酸酐。在同一苯环的三条交替边上各稠合一个五元酸酐环，与答案图同构。G 的经验 C:O＝4:3，分子式 C₁₂O₉。由 H 质量分数推 E 的经验比 C:H＝2:3，再结合六重轴得 C₁₂H₁₈。三结构都正确时，评分允许直接给满分。\n1.6（Q1-8）：石头为 Al₂[C₆(COO)₆]·16H₂O，H＝Al₂O₃。按热重第一段和残渣质量分别回算，结果一致。只给两个正确式也可满分。前问 Q 或 F 错误时，续算的替代物只有同时符合热重且化学合理才可给分。",
+      "checks": [
+        "1.2 对 C₁₄H₁₆ 中一个 H 分别换入名义质量 35、37 的 Cl，可恢复 218、220 两峰。",
+        "1.3 在十碳模型中 0.989/(10×0.011)≈8.99，与峰比 9 相符。十一碳模型约为 8.17。",
+        "1.4 Na₃AlF₆ 的两项质量分数约为 32.85% 和 12.85%。AlF₃·3H₂O 的水分数约 39.16%。",
+        "1.6 从 5.75 g 无水盐预计失水 16×18.015×5.75/390.08≈4.25 g，氧化铝为 101.96×5.75/390.08≈1.503 g，两段同时吻合。"
+      ],
+      "pitfalls": [
+        "1.2 氯代是 Cl 替 H，所以倒推时扣氯后要补回一个 H。",
+        "1.3 恰有一个 ¹³C 可分布在 n 个位置，计算 M＋1 的比例要乘 n。",
+        "1.5 三酸酐的各个闭合环共用苯环的一条边，留意酸酐桥 –C(＝O)–O–C(＝O)– 的三个 O。"
+      ],
+      "teaching": [
+        "并列两道质谱题。先用间隔 2 Da 和 3:1 判断单氯，再用间隔 1 Da 和十个可选位置判断碳数。",
+        "将原矿、无水盐、氧化铝按同一份 Al₂ 计，先用残渣消去取样量，再用失水计算水合数。"
+      ]
+    }
+  },
+  "blind_sha256": "e7792b24a9f36864f5f09a662af7f9f4a79989a0a8ab52ff670adf5a12a81b11"
+}

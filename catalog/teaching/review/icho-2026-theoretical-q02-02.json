@@ -1,0 +1,71 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T00:23:27+00:00",
+  "packet_sha256": "3362fbb52f811661ff4c1da9460e5766f0c72eb510db4216a4d1ea6eda05bd33",
+  "sources": {
+    "icho-2026-theoretical-q2": [
+      [
+        "derived/icho-2026-theoretical-q2-solutions/q02-solution-01.webp",
+        "58b26cfccb4521fb0c82b0c511c5b683e43488b4a1827a0f43b58e91bcbd2012",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q2-solutions/q02-solution-02.webp",
+        "2209ca05d4a60e14c8c1e7368acc1c88db21feb52bb46f5144d78b3772edff09",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q2-solutions/q02-solution-03.webp",
+        "883712bde6bbb45afb8367fcd4e2e160de71fd4346abccf689e5748d0fad94ba",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q2-solutions/q02-solution-04.webp",
+        "0efdf3fab66c0fd0c061aa4dc10864ce9d6db46be0b77a8bca26367691a22aa2",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-q2-solutions/q02-solution-05.webp",
+        "b538bfa4386de0265d5bdd90c5371c9d6b5069d4602bc4a78090314a23cde23c",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-q2-solutions/q02-solution-06.webp",
+        "381d6ede9102e8e691c4665a0a1c9778d8502ecee95da706f569b62ec0bd84ef",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-q2-solutions/q02-solution-07.webp",
+        "9c3d16a85dac9a3995e9338c50e70034020a7be2bbfcae3db5e8c60d516022cb",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-q2-solutions/q02-solution-08.webp",
+        "7af9bd914d73dbb6f8f5f88ff8e8b4fa1a481b06dc3dd6831318a1a9fd0c9fe8",
+        8
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-theoretical-q2": {
+      "verdict": "matches",
+      "comparison": "2.1（Q2-1）：3CH₂(COOH)₂＋4BrO₃⁻→9CO₂＋4Br⁻＋6H₂O 与评分一致，也可写钾盐分子式。仅水的系数有误时给 1/2 分。\n2.2（Q2-2～Q2-3）：A 段同时对 BrO₂• 和 HBrO₂ 用准稳态，得 r₂＝2r₁、r₁＝2r₃，故 x_A＝6.0×10⁻⁶ M。B 段 r₄＝r₅ 得 x_B＝5.04×10⁻¹¹ M。评分正确算出两值时允许省略推导。题给 1.0×10⁻⁵ M、1.0×10⁻¹⁰ M 分别是算不出 x_A、x_B 时的后续备用值，不能代替本小问的计算。\n2.3（Q2-4）：切换条件 r₁＝r₄ 给 [Br⁻]_critical＝3.0×10⁻⁷ M。相同的 x 与 [H⁺] 在阈值方程中约去，2.2 的备用浓度不改变这一正常阈值。若未求得阈值，可在后续用题给的 1.0×10⁻⁷ M。\n2.4（Q2-5）：右上顺时针图给 2 分。A 段沿上边向右生成 Br⁻，B 段沿下边向左消耗 Br⁻，与盲选吻合。\n2.5（Q2-6）：把快返回段省去，并在无色 B 段用 [Ce⁴⁺]≈0 忽略 Br⁻ 的生成项 r₇。由 (4)、(5) 都消耗 Br⁻，得一阶常数 k*＝k₄x_B[H⁺]＋k₅[BrO₃⁻][H⁺]²。正常 k*＝0.16128 s⁻¹，τ≈48.08 s，评分列 48 s。评分明列 x_B 与 b_critical 都换备用时 k*＝0.24064 s⁻¹、τ≈36.79 s，写 37 s。仅 x_B 改备用时约 32.23 s，仅阈值改备用时约 54.90 s，这两项是用同一式独立算出的条件值，评分图未逐一列数。x_A 无论正常或备用均不进入慢段周期公式。\n2.6（Q2-7）：四项依次 (c)、(d)、(b)、(e)，每项 1 分。前两项按扰动可使 Br⁻ 越过阈值，最后一项按持续供给可使 Br⁻ 一直高于阈值。\n2.7（Q2-8）：右下图给 3 分，中左无波动但从负值趋零的图给 1 分。评分行文称 G 振荡，所选图实际画的是 dG/dt 在负值区内波动并衰减。恒温、恒压、无额外非体积功输入的封闭体系中，G 保持不增，到平衡时 dG/dt＝0。",
+      "checks": [
+        "2.1 左、右均含 9 个 C、12 个 H、24 个 O 和 4 个 Br，总电荷都为 −4。",
+        "2.2 在 x_A＝6.0×10⁻⁶ M 时，r₁＝2.88×10⁻³ M s⁻¹，r₃＝1.44×10⁻³ M s⁻¹，吻合 r₁＝2r₃。B 段代入 x_B 后，r₄/b 和 r₅/b 均为 0.08064 s⁻¹。",
+        "2.5 将 b(t)＝b_max exp(−k*t) 代正常 τ＝48.084 s 或双备用 τ＝36.792 s，可分别恢复 3.0×10⁻⁷ M 或 1.0×10⁻⁷ M。",
+        "2.7 若所画 dG/dt 在某段大于零，则积分会给 G 上升。右下图各峰仍不超出零线，故可描述下降速度的振荡。"
+      ],
+      "pitfalls": [
+        "2.2 r₃ 是第 (3) 步反应进度速率，对 HBrO₂ 的消耗是 2r₃。A 段第 (1) 步每次形成两个自由基。",
+        "2.5 换用题给 x_B 时，要代回两个不同的消耗系数，直接用 r₄＝r₅ 合并为 2k₅[BrO₃⁻][H⁺]² 会忽略备用值所带来的改动。",
+        "2.7 比较选图前先看纵轴。曲线表达的是 G 的变化率，变量 G 本身仍随过程不增。"
+      ],
+      "teaching": [
+        "用物种收支表逐列列出反应 (1) 至 (7) 对 HBrO₂、BrO₂• 与 Br⁻ 的计量系数，再由准稳态消元求高、低平台。",
+        "在相图标出横轴阈值和 B 段缓慢衰减，再保持公式不变逐个更换备用量，辨认哪个量改对数分子，哪个量改一阶系数。"
+      ]
+    }
+  },
+  "blind_sha256": "0a636a37cd37cfc6157c839d9fb780fb59e8776e7f21b234b3f6e48414d83f5c"
+}
