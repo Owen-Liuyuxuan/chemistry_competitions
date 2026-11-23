@@ -1,0 +1,88 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-23T04:20:01+00:00",
+  "packet_sha256": "fc6298d8b7f0dba9a0a430d6d20f1b9cce828d724d82ba3c5de5da810d14ca81",
+  "sources": {
+    "usnco-2020-national-ii-q1": [
+      [
+        "derived/usnco-2020-national-ii-combined/q01-solution-01.webp",
+        "15c04a9dfc8b37c44ce9ae54cbd9a2ea5de6b70d4e314de71232dfd1a3b221a4",
+        7
+      ]
+    ],
+    "usnco-2020-national-ii-q2": [
+      [
+        "derived/usnco-2020-national-ii-combined/q02-solution-01.webp",
+        "fd21f3a87c8491a87fdbe7551ef0fb1790d4463c0aaaaeab067ce33835f35fe0",
+        8
+      ]
+    ],
+    "usnco-2020-national-ii-q3": [
+      [
+        "derived/usnco-2020-national-ii-combined/q03-solution-01.webp",
+        "58e91b984125daa61131974d470fd39556aec2b688647b09383868462168cc32",
+        9
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2020-national-ii-q1": {
+      "verdict": "matches",
+      "comparison": "Q1 对照参考第 7 页。摩尔质量、分子式、Lewis 结构、扣水蒸气压与产物计量均一致。",
+      "checks": [
+        "(a) 由 4.45 g/L 与 343.15 K、1.00 bar 求 M=ρRT/P≈127 g/mol。与参考先用 1 L 求物质的量等价。",
+        "(b) 每摩尔有约 24.0 g C、32.0 g O、70.9 g 卤素。分别为 2 mol C、2 mol O，只有 Cl 的原子质量能给约 2 mol 的小整数卤素数，故 C₂O₂Cl₂。",
+        "(c) 参考图与冻稿 Cl–C(=O)–C(=O)–Cl 连接相同，每 O 两对孤电子、每 Cl 三对、无形式电荷。",
+        "(d) 水蒸气分压 18.7 mmHg 折成 0.0249 bar，扣除后干气约 0.975 bar。197 mL、294.15 K 得 7.85×10⁻³ mol。",
+        "(e) 约 7.87×10⁻³ mol 的 X 与气体量近一比一。参考与冻稿都以 CO 为逸出气体、碳酸盐为白色 BaCO₃ 的来源。碱性下 CO₂ 易留在水相为碳酸盐，配平式为 C₂O₂Cl₂+4OH⁻→2Cl⁻+CO₃²⁻+CO+2H₂O。"
+      ],
+      "pitfalls": [
+        "湿气体压力要扣水蒸气分压并统一单位。",
+        "白色沉淀证实碳酸根物种，逸出的一碳气体由强碱环境与近一比一计量共同判为 CO。"
+      ],
+      "teaching": [
+        "先用元素与气体数据各自约束再互证。",
+        "从两碳的 +3 到 +2 和 +4 检查电子与元素守恒。"
+      ]
+    },
+    "usnco-2020-national-ii-q2": {
+      "verdict": "source_issue",
+      "comparison": "Q2 对照参考第 8 页。能量、pKa 和两次配碱量一致。(d) 开头把 H₂PO₄⁻ 误印为 H₂PO₄²⁻，随后文字使用正确的 −1 电荷。",
+      "checks": [
+        "(a) 用两个 hc/λ 相减，按原始波长约 5.55×10⁻²⁰ J/光子、33.4 kJ/mol 光子。参考把两个光子能量先取舍入值得 5.6×10⁻²⁰ J，约 34 kJ/mol。",
+        "(b) 基线至平台的半高对应酸碱各一半。原题图读约 pH 7.4。用 pH 7.5 的约 56% 基态碱分数回代也给 7.40。",
+        "(c)(i) 0.0100 mol 磷酸先完成一级中和。pH 6.50 使 HPO₄²⁻/H₂PO₄⁻≈0.195，再耗 0.00163 mol，合计 0.0116 mol NaOH。",
+        "(c)(ii) 第三步修正量约 0.00827 mol，还要加最终游离的 OH⁻ 0.0100 mol，总约 0.0383 mol。参考也用 [Na⁺]=2[HPO₄²⁻]+3[PO₄³⁻]+[OH⁻] 同样得 0.383 M。",
+        "(d) pH 10 下，H₂PO₄⁻ 与 PO₄³⁻ 各不足总磷酸的 1%，以 HPO₄²⁻ 为主。可调到 pH 10，但两相邻酸碱对都偏离其 pKa 超过两个单位，缓冲能力弱。"
+      ],
+      "pitfalls": [
+        "热损失要算光子能量之差，直接相减波长无效。半高应扣荧光基线。",
+        "强碱 pH 下游离 OH⁻ 可能和磷酸盐浓度同量级，不能把所加碱全当作已被酸消耗。"
+      ],
+      "teaching": [
+        "先用荧光分数说明 Henderson–Hasselbalch 的半点，再用同一比例关系算各磷酸盐分数。",
+        "以电荷平衡核查逐级中和计量，比较 pH 13 的自由碱库存与 pH 10 的钝缓冲。"
+      ]
+    },
+    "usnco-2020-national-ii-q3": {
+      "verdict": "matches",
+      "comparison": "Q3 对照参考第 9 页。四面体结构、热化学和题设平衡均合。参考将 230 ℃ 取整为 503 K，保留能量中间位数会给约 9.5×10⁻⁹ bar，冻稿用 503.15 K 得约 9.4×10⁻⁹ bar。",
+      "checks": [
+        "(a) 参考楔线图四个 CO 的碳朝向中心 Ni，四条 Ni–C 方向为四面体，每条 Ni–C–O 近线性。",
+        "(b) 完成 Ni(CO)₄(g)→Ni(g)+4CO(g) 需约 595 kJ/mol。四个 Ni–C 键的平均值约 149 kJ/mol。",
+        "(c) Ni(s)+4CO(g)→Ni(CO)₄(g) 的 ΔH°≈−165 kJ/mol、ΔS°≈−405 J·mol⁻¹·K⁻¹，均与参考一致。",
+        "(d) 1 bar 沸点用 ΔG°_vap=0，ΔS°_vap≈92 J·mol⁻¹·K⁻¹。以气相表值减汽化差得 ΔH°_f(l)≈−636 kJ/mol、S°(l)≈325 J·mol⁻¹·K⁻¹。缺热容时按题设近似忽略表值温度与沸点差。",
+        "(e) 题设模型在 503.15 K 的生成自由能约 38.78 kJ/mol。参考字面代入 39000 J/mol 为显示取整，但最终 K≈9.5×10⁻⁵ 与保留 503 K 所算 38.715 kJ/mol 相合。计入 CO 的四次方标准分压比给同一数量级的产物平衡分压。"
+      ],
+      "pitfalls": [
+        "平均气相拆键用 Ni(g)，实际生成反应的标准焓用 Ni(s)。",
+        "输入自由能到指数函数前保留中间位数。平衡反应商的 CO 项选四次方。"
+      ],
+      "teaching": [
+        "让学生先写三条不同的热化学反应，再用 Hess 关系从表值取正确相态。",
+        "用规范化的 p/p° 构建平衡常数，以说明为何固体省去。"
+      ]
+    }
+  },
+  "blind_sha256": "183ec8a9441cee4dd7cea9225e74e5807df55a7c7bf3391eca9a5ada5a08c9da"
+}

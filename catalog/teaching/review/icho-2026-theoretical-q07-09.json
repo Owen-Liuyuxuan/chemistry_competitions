@@ -1,0 +1,229 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T04:19:29+00:00",
+  "packet_sha256": "9efb1dcd8610ee4fbec49cb01458b8f80cae579c5a7243054eb8127b1016c7d4",
+  "sources": {
+    "icho-2026-theoretical-q7": [
+      [
+        "derived/icho-2026-theoretical-q7-solutions/q07-solution-01.webp",
+        "07f8df591eeb8c3e07bd0d0137cac6230c365ddf2e8d5d32e352eb3ed8dd725a",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q7-solutions/q07-solution-02.webp",
+        "cb718a010ce55dabb552ff0c23cb94fce210760f1a2f37a2d71279c9c09a50f7",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q7-solutions/q07-solution-03.webp",
+        "70ec91867229583b33d76c3fac77447fefdf03d1f5c12e2cd2beeae0cd7013e9",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q7-solutions/q07-solution-04.webp",
+        "b0524935c6e739302163e2754007ade07de32d03f146b16d1dd4b32842d10a91",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-q7-solutions/q07-solution-05.webp",
+        "52a47e3d030208cda6e602e2a57fecde6537cc91fcc6220096d13d37bd3428e9",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-q7-solutions/q07-solution-06.webp",
+        "a8fb553950eb823dca7d0d5c668fb117934b5ff394264ff6bebf57b1fba6ea60",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-q7-solutions/q07-solution-07.webp",
+        "d9f52b365454166062599bd5a2b651c50fe5b28261a85f2a19598013469c15e0",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-q7-solutions/q07-solution-08.webp",
+        "69597ae20158457fb75dfcb7ad52f640bf8422b530fdfc960ec058ec976389f1",
+        8
+      ],
+      [
+        "derived/icho-2026-theoretical-q7-solutions/q07-solution-09.webp",
+        "a437016cbc7bad59f42b95f6922d785bd31502834043538d8576deaeba8d0bf9",
+        9
+      ]
+    ],
+    "icho-2026-theoretical-q8": [
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-01.webp",
+        "00d0c8e295c82b33f1643e8df420db3a9532b64bd8ce02916de5028238f6b9b7",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-02.webp",
+        "93d4a7f1b515f964be06c1241ab984f1a1d4e42a01be35e1fc7a659db2cc0274",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-03.webp",
+        "2a45a09e7edefde84744310e02e0e1115f24a9533da4504e8dc926f055736111",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-04.webp",
+        "4d5ae47342c691edec73ad6ad78f1e2dc339769e8e1c098819913be4b22b66c6",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-05.webp",
+        "131bce21203b7a2f7be871cbfacb5cbd95fbdc3b4237a54fc34ddb17cc9a887f",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-06.webp",
+        "8bf1f92da8cedde863a97c474855c015def1b3f55b0b670991a4df2ed275d00b",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-07.webp",
+        "ecbf95723872917432fde62caf57137e82b1522d85c6316345963c7588c53706",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-08.webp",
+        "9450316e18398e066aa3939b545ee24a43e29a3d98fb36c7193964e3da5e129b",
+        8
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-09.webp",
+        "57d8eb176a1010d8ab18992260dada51fb97081e5905becd4d5cf164d676ca55",
+        9
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-10.webp",
+        "b6a6e920caf5eb095b7f17865085f3e8588668d9b990e2df303854c568ec83d0",
+        10
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-11.webp",
+        "896589f31965260b1098ee1eb350793fe214e42e145c4bc08889c596905fae25",
+        11
+      ],
+      [
+        "derived/icho-2026-theoretical-q8-solutions/q08-solution-12.webp",
+        "e569de29ab2aa5247214f6a0b1dd4d6ea8a6be8fef806ce8e43a6d61b4c65527",
+        12
+      ]
+    ],
+    "icho-2026-theoretical-q9": [
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-01.webp",
+        "030dd8f2373a976b7d56823f43a9e81e9d820e9c26d28a185c2cd907fdab21e9",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-02.webp",
+        "40badf1a2b9e7ef6fb8f9a4a55c0ab0d2ba82fc0c15d3c642bd3a60058fc0a74",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-03.webp",
+        "2d516c0f18a9c0f8e3f3055306a1506ef4908bfd6efc4f5ed9f84c80d6003685",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-04.webp",
+        "cfcce31dc76195c47e6f73d4c511c8313074521303135df5e2bfd882ad172848",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-05.webp",
+        "97a79f535ac112a8ec4850d7d6824ab3b73963af07cbac2c191596b3b0bd802d",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-06.webp",
+        "9d97d5435d547c1515d84873b4d7015838036c175799c5c9d65c936dd4a1e512",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-07.webp",
+        "f8780ab9a07f214d63daf8d49455262b6a39916fb4ba562932b32bc263ca45ff",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-08.webp",
+        "8ea3354c26faf1ca8d4feda2c9a639e73158aa47de2f4cf6691c8de3febe6bd4",
+        8
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-09.webp",
+        "e6ae10c048ddc76ada0d190201c987e4956c0f1f63f0ca8ae25ce4f669b9695d",
+        9
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-10.webp",
+        "d429104cd5943e21753e1287464932b829438a2091973c5ce078189d56d4117d",
+        10
+      ],
+      [
+        "derived/icho-2026-theoretical-q9-solutions/q09-solution-11.webp",
+        "d9b8439481ca92bb2a6dd488a84cddfe870d30b6c3f2999a285e14da4368e81b",
+        11
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-theoretical-q7": {
+      "verdict": "matches",
+      "comparison": "7.1（评分 Q7-2）M1 为 CO、H₂、N₂，M2 为 H₂、N₂、NH₃，x>y，均一致。每股气流有独立的漏勾部分分和错勾扣分。\n7.2（Q7-3）甲烷约 280000 t yr⁻¹，与评分一致。盲稿按 1 mol O₂ 列两路制氢和变换反应的衡算，评分由年产量倒推，二者给出同一理论 CH₄∶NH₃=3.5∶8，最后再处理总收率。\n7.3（Q7-5）(a) 轮末回流前后用同一时点定义库存，U₅₈=5.6662 mol。单列逐轮迭代能获最终数值分，评分也接受其他可论证的完整解法。(b) 总投料逐轮增加，累计产率是 1−Uₖ/k。保留准确几何项或在临界附近近似 rᵏ≈0，所得最少总轮数均为 189；只有在已完成首轮作为起点时才可另说 188 个新增循环。\n7.4（Q7-6）三级胺水相转为质子化胺和 HCO₃⁻，与评分一致。其他合理反应可获部分分。\n7.5（Q7-6）两 Mo 共配位五个 N₂，中央端对端 μ-N₂ 且每个 Mo 有两个端位 N₂，PNP 保留，均与评分结构图一致。单画正确结构即可满分。若结构错误但满足 5∶2，只有该结构栏的一分，另有三分属摩尔比计算。立体方位不计分。\n7.6（Q7-8）盲稿顺序 B>C>D>A 与评分一致，评分将 A 视作零产量。评分关于 C>D 和 D>A 的解释误把选项 D 的 CF₃SO₃⁻ 当成 Cl⁻，该页图中 A–D 均是 CF₃SO₃⁻。实际只可用原始数据中较负的还原电位、较低 pKₐ 可能增加竞争析氢，以及同阴离子对照来解释预测趋势。不同阳离子结构与 pKₐ 一起变化，A 恰好为零和任一新样品产量均无法由表唯一计算。\n7.7（Q7-9）LaN、Ca₃N₂、Si₃N₄ 和 La₅Ca₉Si₁₃N₂₅O₅ 一致，S=O²⁻、T=[SiO₃N]⁵⁻。只给最终实验证明的经验式可获本栏部分分，必须明确两种阴离子。相近的 Li₃N 被评分列为 9 的一分分支。",
+      "checks": [
+        "7.2 以 1 mol O₂ 为基准得到 4 mol N₂ 和 12 mol H₂，再按 0.970 收率反算，可相互核验氢氮配比与甲烷用量。",
+        "7.3 连续核验第 188、189 轮，累积产率分别 96.9858%、97.0018%，确认取整方向。",
+        "7.6 逐列核图，D 是苯胺鎓的三氟甲磺酸盐；原始对照中含 Cl⁻ 的是 Q7-7 的样本 2。",
+        "7.7 10∶6∶7∶5 的物质的量比给 La₁₀Ca₁₈Si₂₆N₅₀O₁₀，除以二得题给框架单元的尺度。按 +3、+2、+4、−3、−2 核验总电荷为零。"
+      ],
+      "pitfalls": [
+        "循环题需区分单次转化率和累计产品相对于累计进料的产率。套用 1−0.85ᵏ 会漏掉后续各次新投料。",
+        "配合物结构里五个 N₂ 包括一份共享的桥 N₂，不能把两个 Mo 上各自数到的三个 N₂ 简单相加。",
+        "7.6 不可挪用另一张表的氯离子去解释选项 D。"
+      ],
+      "teaching": [
+        "先让学生沿流程标气相组成，再选固定 O₂ 量作为统一衡算基准；随后用每批新投气的剩余序列推导累计产率。",
+        "7.6 先画两张表并连出真正受控的变量，最后区分预期排序与定量实测。"
+      ]
+    },
+    "icho-2026-theoretical-q8": {
+      "verdict": "matches",
+      "comparison": "8.1（评分 Q8-1）CO₂+2H⁺+2e⁻→CO+H₂O 一致，完整配平得两分。\n8.2（Q8-2）3 的胺自由基阳离子、4 的 α-氨基碳自由基、5 的亚胺鎓、6 的二乙醇胺和 7 的乙醇醛均一致。5 也可将正电画在氮邻位碳并保留 N 孤对，属于同一中间体的另一共振式。评分图还列出羟基起始氧化和不同脱质子位的合理替代路线，按对应结构给半分。\n8.3（Q8-3）下排最右、四个 N 赤道排列和 trans-Cl 一致，评分据四吡啶平面预组织择此。Q8-5 和 Q8-6 的 11 同时画 Fe–C 与 Fe–O，局部需给侧向双齿留出空间，可把整套图理解为简化说明，不由此断定各中间体空间构型。\n8.4（Q8-5–6）9–15 的配位体和 (Z,OS,CN,VE) 逐一一致：9 (+2,+2,6,18)，10 (+1,+1,5,17)，11 (+1,+3,6,17)，12 (+1,+2,5,16)，13 (+1,+2,6,18)，14 (+2,+2,6,18)，15 (+2,+2,5,16)。评分将 11→12 中电子和质子分步画出，盲稿遵循题面合并步骤。评分对 8 的几何画法允许与 8.3 保持一致，并且总电荷写错时每结构扣分。\n8.5（Q8-7）按 17.8 m² g⁻¹ 属裸 C₃N₄，正常值 2.40 molecules nm⁻²。盲稿也计算若表面积按复合材料质量归一的约 2.31，该处理在评分中列为约 2.3 的三分方案。\n8.6（Q8-7）评分明确把 10 mg 当作负载前 C₃N₄ 的基准，求得有 0.395 mg 配合物，量子产率 1.94%。盲稿的对应分支用未提前舍入的常数得约 1.93%，两者只差最后一位。盲稿先列若 10 mg 是负载后总样品质量，则得 1.86%，此基准并非评分所用，评分也未另列满分分支。每生成一个 CO 计两个电子。\n8.7（Q8-8）选择 (a) 总体速率随负载增加，与评分一致。将各测点的 TOF 乘该点负载比例得到增加趋势。折线若被当成严格线性插值，乘积在个别区间内不必处处单调，题图支持的是整体测点趋势。\n8.8（Q8-9–10）a=N、b=B、c=G、d=R，与评分完全一致。蓝光到红光依次得到较低的氢产物份额，在题设升高能量更有利于较高能分支的模型下解释。\n8.9（Q8-12）S₁ 43.91%≈44%，T₁ 99.92%≈99.9%。盲稿的一阶速率分支公式与评分逐态展开两条本征衰减和猝灭速率的做法等价。\n8.10（Q8-12）两种寿命均缩短，选 (b)，一致。",
+      "checks": [
+        "8.4 逐步用配位水、配体形式电荷和 Fe d 电子核对。例如 11 的 Fe(III) 给 d⁵，四吡啶捐 8e，C,O 双配位捐 4e，得 17e；CO₂²⁻ 使络合物为 +1。",
+        "8.5–8.6 用质量分数 0.038=m₁/(m₁+m载体) 解出 m₁/m载体=0.03950，同一换算用于按裸载体面积和裸载体质量计算。",
+        "8.6 用 0.050 W 和每光子约 5.09×10⁻¹⁹ J 求得 9.82×10¹⁶ s⁻¹，与约 9.49×10¹⁴ 个 CO s⁻¹ 比较，并乘二得约 1.93%。",
+        "8.9 无还原剂时 η_q=0，增至很高 [Red] 时两态η_q都趋近于 1，T₁ 较长的无猝灭寿命解释其在 0.1 M 即接近完全猝灭。"
+      ],
+      "pitfalls": [
+        "未参与 Fe 配位的外围羧酸基与四个实际 N 供体分开判断；11 的给定 Fe(III) 与总电荷结合后才知道 CO₂ 形式电荷。",
+        "容易把负载后样品质量当成裸载体质量，或把 TOF 直接当成样品总速率。8.6 还容易漏掉每个 CO 的两个电子。"
+      ],
+      "teaching": [
+        "先用 8.1 建立电子/产物关系。再给 9–15 每个状态填形式电荷、金属氧化态、供体数和电子数四列。最后让学生画裸载体和催化剂组成框，统一 8.5–8.7 的质量与活性位归一。"
+      ]
+    },
+    "icho-2026-theoretical-q9": {
+      "verdict": "matches",
+      "comparison": "9.1（评分 Q9-1）七个单元、七次失水，β-CD 约 1135 g mol⁻¹。盲稿用 M(H₂O)=18.02 得 1134.98，评分用 18.016 得 1135.01。\n9.2（Q9-2）翻到右椅 ¹C₄ 和 3,6-同单元脱水桥一致，桥的 C3–O 和 C5–C6 取轴向同面，保留 C2–OH 和原糖苷立体。评分明确未成新环为零分，椅式或个别构型错误另行扣分。\n9.3（Q9-3）X 的环为 35 元，给 21 个立体中心，皆与主答案一致。补充盲稿没有指出的立体细节：每单元 C4 与 C5 是通常的两个立体中心，C1 缩醛是伪不对称中心，在主图标小写 s。整体可为非手性。将伪不对称中心排除而给 14 也有该栏满分，只写每单元的 3 或 2 是部分分。\n9.4（Q9-4）Y 的 6-OTBS 和每单元 2,3-环氧桥一致。主图先生成 C2–OTs，再由 O3 进攻产生朝上的同面桥，之后由水从相反面进攻产生所示 altrose 构型。评分也明确接受桥位于另一面的环氧异构画法。\n9.5（Q9-6）L 的相对位置 1、4 留 CH₂OH，其余五个伯位与十四个仲位均为苄醚，符合评分图；可用整体旋转映射至答案方位。\n9.6（Q9-7）有 1–1、1–4、4–4 三个二聚体异构体，1–4 与 4–1 互换后二聚体相同。与评分一致。\n9.7（Q9-8）两条有一个改性端和一个 AcO 封端的糖链中性式分别为 C₇₈H₈₄O₁₆ 和 C₁₀₅H₁₁₂O₂₁，对应钠加合峰 m/z 1299、1731，与评分一致。参考给予漏加 Na 或漏封端的结果部分分。部分分文字将 AcO 写成 C₂H₂O₂，计算所用完整封端以及题图均支持 C₂H₃O₂。\n9.8（Q9-10）O 的 1-烯基、P 的 2-叠氮、Q 的 2-NH 至 5-O 的端烯桥、R 的桥 N–Boc 与 6-叠氮、S 的桥 N–Bn、6-胺和 3-OH 均逐位吻合。所有中间体保持 12 个仲位 OBn。参考允许位置错误连带时按后续正确的导向逻辑给分，仍要求六个伯位填全。\n9.9（Q9-11）按六重旋转等同得 6!/6=120，与评分一致。720 是把六位置视为有固定起点。60 进一步合并了有方向糖苷环上的相反次序，两者均属部分分。",
+      "checks": [
+        "9.2 逐个画 C3–O–C6–C5 与 C5–C4–C3 闭合，即五元的新脱水环，能同时检查原 C2–OH 仍自由。",
+        "9.3 断 C2–C3 后，每个单元从 C1 经糖环原有的 O5、C5、C4 到跨单元糖苷 O，恰有五个骨架位，重复七次。",
+        "9.7 两观测峰相差 432，而 C₂₇H₂₈O₅ 的整数质量正是 432。两个中性式的氢数均为偶数，进一步核验了封端的加入。",
+        "9.8 在固定编号的六环分别核验 O→P 是 1→2，P→Q 是 2→5，Q→R 是 2→6，R→S 最后是 6→3。"
+      ],
+      "pitfalls": [
+        "9.3 把缩醛 C1 与普通手性碳混为一谈，会误读 21 与 14 的共同接受条件。9.4 只画相邻两个羟基、或只标一个伯位 TBS 而没有画跨 C2–C3 的 O 都会遗漏实际中间体。",
+        "9.8 逐步看新生成的胺是否还带 N–H 和是否被保护。提前把端烯当成始终最强导向会给后续伯位错误编号。"
+      ],
+      "teaching": [
+        "先画葡萄糖单元的 1–6 碳编号和两把椅子，分别展示 C6 脱水桥、C2–C3 切开与 2,3 环氧闭合。再在环形位置表中追踪每个活性基与两个方向规则，最后才做同分异构和质量计数。"
+      ]
+    }
+  },
+  "blind_sha256": "3e1a9805f1361f3becf8a562e8a625cc5c8109ec9f9cdb2570bd02b0cfaaee36"
+}

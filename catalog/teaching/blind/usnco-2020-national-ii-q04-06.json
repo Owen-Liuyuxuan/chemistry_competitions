@@ -1,0 +1,134 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-23T04:18:42+00:00",
+  "packet_sha256": "8b46d3915fc28a1bf1f85d2c8e47d853d2f5f0be63c04663642019a1f2180638",
+  "sources": {
+    "usnco-2020-national-ii-q4": [
+      [
+        "derived/usnco-2020-national-ii-combined/q04-problem-01.webp",
+        "3ccb2e183ca91fae83bc5e906bd27d487db45e234eb865c1cdbaddd9da645065",
+        4
+      ],
+      [
+        "derived/usnco-2020-national-ii-combined/q04-problem-02.webp",
+        "6b0798f654814e0208cf33e0d44c918f471864364b7f62d4de1e87cbb3526e3b",
+        5
+      ]
+    ],
+    "usnco-2020-national-ii-q5": [
+      [
+        "derived/usnco-2020-national-ii-combined/q05-problem-01.webp",
+        "b1376094de77ab58162891a0ad425d92986ab57f36ce3c98b05850571452d947",
+        5
+      ]
+    ],
+    "usnco-2020-national-ii-q6": [
+      [
+        "derived/usnco-2020-national-ii-combined/q06-problem-01.webp",
+        "2bd334ad607641fe3281ab0cf3f52f2fc5f47bb857c8aa3ab8807f133554d10e",
+        5
+      ],
+      [
+        "derived/usnco-2020-national-ii-combined/q06-problem-02.webp",
+        "05e8344309a7723ca500a0e52265fca7d61f6962801e78fa7930f426b0d7b2ef",
+        6
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2020-national-ii-q4": {
+      "title": "BrO 平行二级反应、回生与表观活化能",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 反应级数",
+          "body": "无 O₃ 的两温度图中，1/[BrO] 随 t 为直线。二级消失式 −d[BrO]/dt=s[BrO]² 积分得到 1/[BrO]=1/[BrO]₀+st，与数据相符，故对 BrO 为二级。"
+        },
+        {
+          "label": "(b) 二级反应半衰期",
+          "body": "298 K，无 O₃ 图示 s=5.80×10⁻¹² cm³·molecule⁻¹·s⁻¹。t_½=1/(s[BrO]₀)=1/[(5.80×10⁻¹²)(4.0×10¹⁴)]≈4.3×10⁻⁴ s。"
+        },
+        {
+          "label": "(c) 过量臭氧降低净消失速率",
+          "body": "两温度下含 O₃ 曲线斜率均较低，例如 298 K 从 5.80×10⁻¹² 降至 6.24×10⁻¹³。途径 4a 生成的 Br 原子快速与 O₃ 反应再生 BrO，使 4a 的 BrO 净消耗接近零，仅 4b 明显耗尽 BrO。"
+        },
+        {
+          "label": "(d) 区分基元进度和消失常数",
+          "body": "若按每条反应的进度定义 r_i=k_i[BrO]²，每一步消耗两个 BrO。无 O₃ 时 s=2(k₄ₐ+k₄ᵦ)，有 O₃ 时 s≈2k₄ᵦ。298 K 得 k₄ₐ≈2.59×10⁻¹²、k₄ᵦ≈3.12×10⁻¹³ cm³·molecule⁻¹·s⁻¹。若 k 按各途径对 BrO 消失速率的系数命名，则依次为 5.18×10⁻¹²、6.24×10⁻¹³，同单位。"
+        },
+        {
+          "label": "(e) 有臭氧的表观活化能",
+          "body": "有 O₃ 时 267、298 K 斜率分别为 8.64×10⁻¹³、6.24×10⁻¹³，斜率比等于所用 k 比。E_a=R ln(s₂₉₈/s₂₆₇)/(1/267−1/298)≈−6.94 kJ/mol。负号来自较高温度反而有较低斜率，是该条件下的表观量。"
+        }
+      ],
+      "uncertainties": [
+        "(a)–(e) 共用两张题图中的四条标注斜率。题面没定义 k₄ₐ、k₄ᵦ 对应反应进度还是物种消失，(d) 两种记号均列清。"
+      ]
+    },
+    "usnco-2020-national-ii-q5": {
+      "title": "六种净反应的产物与守恒",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 冷碱中的氯歧化",
+          "body": "Cl₂+2OH⁻→Cl⁻+ClO⁻+H₂O。一个 Cl 从 0 到 −1，另一个从 0 到 +1。"
+        },
+        {
+          "label": "(b) 碳酸钙分解",
+          "body": "CaCO₃→CaO+CO₂。"
+        },
+        {
+          "label": "(c) 铁(III) 络合",
+          "body": "Fe³⁺+SCN⁻⇌[Fe(SCN)]²⁺，代表单取代硫氰酸配合离子的生成。K⁺、NO₃⁻ 省略。"
+        },
+        {
+          "label": "(d) 甲酸乙酯皂化",
+          "body": "H–C(=O)–O–CH₂CH₃+OH⁻→H–C(=O)–O⁻+HO–CH₂CH₃。产物为甲酸根及乙醇。"
+        },
+        {
+          "label": "(e) 氮物种产物",
+          "body": "未配平物种式可写 N₂O+NH₂⁻→N₃⁻+NH₃+OH⁻。此处着眼于识别产物叠氮根，Na⁺ 为共同反离子。"
+        },
+        {
+          "label": "(f) 中子俘获",
+          "body": "¹⁰₅B+¹₀n→⁴₂He+⁷₃Li。质量数 11 与原子序数 5 分别守恒。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-ii-q6": {
+      "title": "铜(II) 电解、水氧化与电势变化",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 初始电解总反应",
+          "body": "阴极 Cu²⁺+2e⁻→Cu(s)，阳极 2H₂O→O₂+4H⁺+4e⁻，相加得 2Cu²⁺+2H₂O→2Cu+O₂+4H⁺。因此起初只有阳极观察到气体。"
+        },
+        {
+          "label": "(b) 初始五水硫酸铜量",
+          "body": "按题设计量，阴极气泡开始前近似把电流都用于 Cu²⁺ 析出。Q=It=(0.120 A)(600 s)=72.0 C，n(Cu²⁺)≈Q/(2F)=3.73×10⁻⁴ mol。每个 CuSO₄·5H₂O 化学式单位含一个 Cu，故加入同样物质的量。"
+        },
+        {
+          "label": "(c) 起始电池反应电势",
+          "body": "题给初始 pH 1.00。在 0.500 L 中 [Cu²⁺]₀≈7.46×10⁻⁴ M。E°_cell=0.337−1.229=−0.892 V，n=4。反应商 Q=(p_O₂/p°)[H⁺]⁴/[Cu²⁺]²≈0.20×0.10⁴/(7.46×10⁻⁴)²≈35.9。298 K 时 E≈−0.892−(RT/4F)ln(35.9)≈−0.915 V。题给氢分压不进入初始铜沉积总式。"
+        },
+        {
+          "label": "(d) 初始铜沉积阶段的电势趋势",
+          "body": "在 t<10.0 min，Cu²⁺ 被消耗且阳极生成 H⁺，分母减小、分子增大，使 Q 上升、E 变得更负。若保持或提高 O₂ 分压，该方向不变。"
+        },
+        {
+          "label": "(e) 两极的气体",
+          "body": "阳极始终由 2H₂O→O₂+4H⁺+4e⁻ 生成 O₂。10.0 min 后 Cu²⁺ 近耗尽，阴极改为 2H⁺+2e⁻→H₂，生成 H₂。"
+        },
+        {
+          "label": "(f) 累计气体等体积的时刻",
+          "body": "设总通电时间 t，阴极开始析氢时 t₀=10.0 min。若按相同温压比较体积，可令累计物质的量相等。阳极从零时起得到 n(O₂)=It/(4F)，阴极在 t>t₀ 后得到 n(H₂)=I(t−t₀)/(2F)。令两式相等，t=2t₀=20.0 min。此时从开始析氢算另过 10.0 min。核查两极各生成约 3.73×10⁻⁴ mol 气体。"
+        }
+      ],
+      "uncertainties": [
+        "(a)–(f) 共用第 5 页的初始溶液与电势表，第 6 页续问齐全。",
+        "题图氢半反应印作 1 e⁻，电荷守恒需要 2 e⁻。按题设计量忽略电流效率偏差、过电位和气体溶解，并在相同温度与压力下比较气体体积。"
+      ]
+    }
+  }
+}

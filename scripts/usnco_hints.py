@@ -137,9 +137,16 @@ def written(doc,rid,year):
             for text,box in lines(doc[last]):
                 if re.match(r'END OF (?:TEST|EXAM)',text):end=(last,box[1]-3)
         segs=span(doc,(p,y),end)
-        # A new question starts on a new page; strip the otherwise empty strip
-        # before its header, while preserving continuations on the last page.
-        if index<7 and segs[-1]['page']==end[0]+1 and segs[-1]['clip'][3]-segs[-1]['clip'][1]<60:segs.pop()
+        # A short strip before the next header can still contain a continuation.
+        if index < 7 and segs[-1]['page'] == end[0] + 1:
+            _, top, _, bottom = segs[-1]['clip']
+            if bottom - top < 60:
+                has_subquestion = any(
+                    top <= box[1] and box[3] <= bottom and re.match(r'^\(?[a-h][.)](?:\s|$)', text)
+                    for text, box in lines(doc[end[0]])
+                )
+                if not has_subquestion:
+                    segs.pop()
         problems.append(section(n,segs,f'简答题 {n}','保留对应题目的连续原页及作答空间。'))
     for index,(n,p,y) in enumerate(solution_starts):
         end=solution_starts[index+1][1:] if index<7 else (len(doc)-1,748)

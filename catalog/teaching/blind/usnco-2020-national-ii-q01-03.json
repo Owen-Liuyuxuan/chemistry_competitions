@@ -1,0 +1,115 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-23T04:12:46+00:00",
+  "packet_sha256": "0b38aeb8cacdb13b4ececfc295ab9bffca5dbec8380d4de39ac36fb021ce738c",
+  "sources": {
+    "usnco-2020-national-ii-q1": [
+      [
+        "derived/usnco-2020-national-ii-combined/q01-problem-01.webp",
+        "6da3dc434bec878a48a032671687af62510d1eced643cbd0bd12975a0a5b00e8",
+        3
+      ]
+    ],
+    "usnco-2020-national-ii-q2": [
+      [
+        "derived/usnco-2020-national-ii-combined/q02-problem-01.webp",
+        "92ea2b3965f17c0dbf1c4af2a5605996db80b96c24d5851232d9ff1bdfb434f4",
+        3
+      ]
+    ],
+    "usnco-2020-national-ii-q3": [
+      [
+        "derived/usnco-2020-national-ii-combined/q03-problem-01.webp",
+        "8d04af7568a903091e23eed470044f50116a61fe20e50c8662e52b963cd0bd8c",
+        4
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2020-national-ii-q1": {
+      "title": "由蒸气密度、元素质量和反应计量鉴定草酰氯",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 摩尔质量",
+          "body": "由 PV=nRT 和 ρ=m/V 得 M=ρRT/P=(4.45)(0.0831446)(343.15)/1.00≈126.96 g/mol，约 127 g/mol。"
+        },
+        {
+          "label": "(b) 分子式",
+          "body": "每摩尔 X 中 C 为 126.96×0.1893≈24.0 g，即约 2 mol C 原子。O 为 126.96×0.2521≈32.0 g，即约 2 mol O 原子。卤素总质量约 70.9 g，与 2 mol Cl 的 70.90 g 相符，故为 C₂O₂Cl₂。"
+        },
+        {
+          "label": "(c) Lewis 结构",
+          "body": "Cl–C(=O)–C(=O)–Cl。两个 C 之间是单键，每个 C 与一 O 双键和一 Cl 单键，每个 O 有两对孤电子，每个 Cl 有三对，各原子形式电荷为零。"
+        },
+        {
+          "label": "(d) 水上集气的干气物质的量",
+          "body": "p_H₂O=18.7×1.01325/760≈0.02493 bar，所以 p_干气≈0.9751 bar。n=pV/(RT)≈(0.9751×0.197)/(0.0831446×294.15)=7.85×10⁻³ mol。"
+        },
+        {
+          "label": "(e) 净离子式与白色沉淀",
+          "body": "C₂O₂Cl₂+4OH⁻→CO(g)+CO₃²⁻+2Cl⁻+2H₂O。每个碳原来为 +3，一个变为 CO 中 +2，另一个为碳酸根中的 +4。1.00 g X 约 7.88×10⁻³ mol，按 1:1 得无色 CO 与 (d) 一致。Ba²⁺+CO₃²⁻→BaCO₃(s) 解释白色沉淀。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2020-national-ii-q2": {
+      "title": "荧光滴定读 pKa 与磷酸缓冲液的碱耗",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 单光子的热损失",
+          "body": "能量差 ΔE=hc(1/λ_吸−1/λ_发)=hc(1/(454 nm)−1/(520 nm))≈5.55×10⁻²⁰ J/光子，对应约 33.4 kJ/mol 光子。"
+        },
+        {
+          "label": "(b) 从图读 pKa",
+          "body": "假定荧光强度扣基线后与共轭碱分数成正比。pH=pKa 时酸碱等量，图上是从低平台到高平台一半。题图半高约 pH 7.4。还可在 pH 7.5 读约 56% 的平台强度，pKa≈7.5−log(0.56/0.44)≈7.40。"
+        },
+        {
+          "label": "(c)(i) 配 pH 6.50",
+          "body": "总磷酸 0.0100 mol。以 H₂PO₄⁻ 与 HPO₄²⁻ 为主，r=[HPO₄²⁻]/[H₂PO₄⁻]=10^(6.50−7.21)≈0.195。第一当量需 0.0100 mol OH⁻，再将 r/(1+r) 的 H₂PO₄⁻ 转成 HPO₄²⁻，另需约 0.00163 mol。总约 0.0116 mol NaOH。"
+        },
+        {
+          "label": "(c)(ii) 配 pH 13.00",
+          "body": "r=[PO₄³⁻]/[HPO₄²⁻]=10^(13.00−12.32)≈4.79，磷酸盐需先用两当量 0.0200 mol OH⁻，再多用 0.0100r/(1+r)≈0.00827 mol。最终 pOH=1.00 的 0.100 L 溶液还含 0.0100 mol 自由 OH⁻。合计约 0.0383 mol NaOH。"
+        },
+        {
+          "label": "(d) pH 10 的缓冲能力",
+          "body": "在 pH 10，[H₂PO₄⁻]/[HPO₄²⁻]≈1.62×10⁻³，[PO₄³⁻]/[HPO₄²⁻]≈4.79×10⁻³，HPO₄²⁻ 独占优势。pH 远离邻近 pKa 7.21 和 12.32，加碱量可以调到 pH 10，但没有足量比例合适的共轭酸碱组分形成有效缓冲。"
+        }
+      ],
+      "uncertainties": [
+        "题图已附，pKa 的最后一位受荧光平台、半高像素与图线分辨力影响。(c) 取 pK_w=14.00 并用浓度近似活度。"
+      ]
+    },
+    "usnco-2020-national-ii-q3": {
+      "title": "四羰基镍的结构、解离能和反应热力学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 空间结构",
+          "body": "Ni 为中心，四条 Ni–C 方向指向正四面体四个顶角，C–Ni–C 约 109.5°。每个 CO 由 C 配位，Ni–C–O 近线性，O 位于外端。"
+        },
+        {
+          "label": "(b) 平均 Ni–C 键解离焓",
+          "body": "气相 Ni(CO)₄→Ni(g)+4CO(g) 的 ΔH°=430.1+4(−110.5)−(−607)=595.1 kJ/mol。四键平均约 148.8 kJ/mol，报告约 149。"
+        },
+        {
+          "label": "(c) 生成反应的标准焓和熵",
+          "body": "相对于 Ni(s)+4CO(g)，ΔH°=−607−[0+4(−110.5)]=−165 kJ/mol。ΔS°=417−[30+4×198]=−405 J·mol⁻¹·K⁻¹。"
+        },
+        {
+          "label": "(d) 液态生成焓与标准熵",
+          "body": "用气相向液相的凝结差，ΔH°_f(l)≈−607−29.0=−636 kJ/mol。在 42 ℃（315.15 K）、1 bar 沸点，ΔS°_汽化=ΔH°_汽化/T≈92.0 J·mol⁻¹·K⁻¹，故 S°(l)≈417−92.0=325 J·mol⁻¹·K⁻¹。"
+        },
+        {
+          "label": "(e) 题给气相平衡的分压",
+          "body": "把 (c) 的标准焓熵作常数，在 503.15 K 得生成反应 ΔG°≈−165+503.15×0.405=38.8 kJ/mol，K≈9.43×10⁻⁵。固态 Ni 的活度为 1，K=(p_Ni(CO)₄/p°)/(p_CO/p°)⁴。代题给比分压 0.10，得 p_Ni(CO)₄≈9.4×10⁻⁹ bar。"
+        }
+      ],
+      "uncertainties": [
+        "(a)–(e) 共用题图内的热力学表。(d) 无两相热容，忽略表值温度与沸点差所带来的熵焓变化。(e) 无热容数据，将 (c) 的数值近似外推到题给温度，只做题面平衡计算。"
+      ]
+    }
+  }
+}

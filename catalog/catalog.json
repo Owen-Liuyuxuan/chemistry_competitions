@@ -3718,6 +3718,132 @@
       "pages": 9
     },
     {
+      "id": "icho-2025-theoretical-problems-with-answer-booklet",
+      "competition": "IChO",
+      "year": 2025,
+      "stage": "theoretical",
+      "kind": "problems",
+      "title": "IChO 2025 理论题卷与空白答题册",
+      "source_url": "https://www.pianetachimica.it/olimpiadi/57icho/57_IChO_2025_Theory_Exam.pdf",
+      "landing_url": "https://www.pianetachimica.it/olimpiadi/test_olimpiadi.htm",
+      "authority": "官方英文原件汇编；题卷与空白答题册分别由档案站存档",
+      "local_path": "originals/foreign/icho-2025-theoretical-problems-with-answer-booklet.pdf",
+      "status": "downloaded",
+      "language": "en",
+      "checked_at": "2026-11-23",
+      "notes": "原始英文理论题卷后附 42 页官方英文空白答题册，逐题附上该题的选项、给定示例和答题模板。",
+      "source_materials": [
+        {
+          "url": "https://www.pianetachimica.it/olimpiadi/57icho/57_IChO_2025_Theory_Exam.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "sha256": "9f06299365a07454cacd083d474579ab0601cb4ee2d9203458ff3b3c903a4eb2"
+        },
+        {
+          "url": "https://www.chem.msu.ru/rus/olimpiad/olimp57/Theoretical_tour_AS.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "sha256": "f9872b0c74c65f400b9eba79c33fefffc37f703abadd0966b42a98d4ad27488f"
+        }
+      ],
+      "sha256": "b37d5861b0df29e71c42dd0c7005b167b68e073ab61a2dce06a0eca89211c3f9",
+      "size_bytes": 5142117,
+      "pages": 93
+    },
+    {
       "id": "CHEMDES-2020-task",
       "competition": "CHEMDES",
       "year": 2020,
@@ -5206,7 +5332,7 @@
       "year": 2025,
       "stage": "theoretical",
       "title": "2025 IChO · theoretical",
-      "problem_resource_id": "icho-2025-theoretical-mirror-problems",
+      "problem_resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
       "solution_resource_id": "icho-2025-theoretical-mirror-solutions",
       "notes": "",
       "question_ids": [
@@ -31781,7 +31907,7 @@
       ],
       "text_excerpt": "1. Isocaryophyllene, clovene, and humulene 6% of the total 1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 1.9 Total 7 3 6 2 2 8 2 2 2 34 Sesquiterpenes have the formula C15H24. They are secondary metabolites in plants and both deter insects which eat plants and attract animals which eat the insects. Isocaryophyllene (i-Cy) is a sesquiterpene found in oregano, rosemary, pepper, and cloves. The structural formula of i-Cy can be deter",
       "problem": {
-        "resource_id": "icho-2025-theoretical-mirror-problems",
+        "resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
         "segments": [
           {
             "page": 9,
@@ -31791,8 +31917,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q01-problem-01.webp",
-            "sha256": "7b8d0bda79df4c3f4327dcb7ec48db5a43d492533a9390ac2cf54fcc2c262a05"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-01.webp",
+            "sha256": "b57d35878f1f64b1966b167600f38db841b2b6847135983f1f574ca05de57238"
           },
           {
             "page": 10,
@@ -31802,8 +31928,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q01-problem-02.webp",
-            "sha256": "206b6e883a38ab05f9a01ec28ec29f8e97a24371d2a1ae79b672bc5a94d7d7ca"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-02.webp",
+            "sha256": "7e86735145eded9da7b1c64c27c47499904654e2ad672d2ee67867d1508872bf"
           },
           {
             "page": 11,
@@ -31813,8 +31939,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q01-problem-03.webp",
-            "sha256": "e49174334b76096c1ad07d8f0113f7f531f4a2a8b9bc32d48beb1a958403530b"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-03.webp",
+            "sha256": "e71ed5ee72cece5bfb687736d4ae139cdfdd145d6c2ac53dcdd4b7bc5b97ef57"
           },
           {
             "page": 12,
@@ -31824,8 +31950,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q01-problem-04.webp",
-            "sha256": "5d05b29951e654336bb4ceedd0a6641ba033a986b464d85224f88759c31ab34e"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-04.webp",
+            "sha256": "eec215b96442f91961779374a7adda79ba237d898f4efabb0ae9ecd3ba6a76b3"
           },
           {
             "page": 13,
@@ -31835,8 +31961,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q01-problem-05.webp",
-            "sha256": "7e01d7a095004fb05a4228f79e0659b514a38bd6693329c4aff83e0b99809fdc"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-05.webp",
+            "sha256": "33743ae46dfcfe0a026e11e6677bbcb4e12ed28fd990ad06207adf4f07aeae71"
           },
           {
             "page": 14,
@@ -31846,11 +31972,55 @@
               594.96,
               120.36
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q01-problem-06.webp",
-            "sha256": "216bfbc1940a464d000201b1c0880e6fea1368b940e03a693f7dc61fa5cb786d"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-06.webp",
+            "sha256": "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc"
+          },
+          {
+            "page": 52,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-07.webp",
+            "sha256": "bd1baf52eae8304b1cd337f9eed6e1e93591bd3b39764c7d1573ac827e68d5eb"
+          },
+          {
+            "page": 53,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-08.webp",
+            "sha256": "806ea4fc39b94e27b9b7c95765c75d514156d5262d2d49494387c0c3f17512bf"
+          },
+          {
+            "page": 54,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-09.webp",
+            "sha256": "100d542812a3c636ddcd5da958cd643f3a82048781a644c63d619d1028fd619d"
+          },
+          {
+            "page": 55,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-10.webp",
+            "sha256": "d7ba509fb3e6f63cf947017d5c6e80dabcb3b7d33fa86612196f78be008a3297"
           }
         ],
-        "notes": ""
+        "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
       },
       "solution": {
         "resource_id": "icho-2025-theoretical-mirror-solutions",
@@ -31914,7 +32084,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -31939,7 +32109,7 @@
       ],
       "text_excerpt": "2. Rapamycin - A molecular glue 6.5% of the total 2.1 2.2 2.3 2.4 Total 12 19 18 18 67 Rapamycin was isolated from the bacterium Streptomyces hygroscopicus in 1972. It acts as a “molecular glue” and inhibits the activity of the protein mTOR through binding to another protein. It has been used to treat various diseases. The stereochemical complexity of rapamycin makes its total synthesis challenging. The figure shows ",
       "problem": {
-        "resource_id": "icho-2025-theoretical-mirror-problems",
+        "resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
         "segments": [
           {
             "page": 14,
@@ -31949,8 +32119,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q02-problem-01.webp",
-            "sha256": "0662d57d9a3e257bfb8093ab51bfbab2ef49cb0d742fe52f0f2fa6df3aa9d04b"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-01.webp",
+            "sha256": "131168eea1a91c59522ace9d0b8aeab2da73ef4ad6ee18621c868ec815caf2d4"
           },
           {
             "page": 15,
@@ -31960,8 +32130,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q02-problem-02.webp",
-            "sha256": "bff969e6615237165becac35daf23679821acd7bb0d5469b4e63b7f41f9c5eb2"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-02.webp",
+            "sha256": "d736e7e6cce0dd5285615d8ad386e8e5b09ca2354e07f63225f3782a8aeb0924"
           },
           {
             "page": 16,
@@ -31971,8 +32141,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q02-problem-03.webp",
-            "sha256": "97bebcd21b8d79b9a5825dc3bbbb8daee7050be897e4df4e1d6de01d67098d0c"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-03.webp",
+            "sha256": "2b42d9e3d6dc68ca939f5d082bade47d49efa3cdf64afc0c695502ad72923880"
           },
           {
             "page": 17,
@@ -31982,8 +32152,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q02-problem-04.webp",
-            "sha256": "784fb77b206c86bc9ee772da782ee31e27d17986008e90850e4620e2e6b897cd"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-04.webp",
+            "sha256": "26c457c76bd8ddc998b5a3c4fd2d5c170365ed5d0ce38af296a61989e7df9d3c"
           },
           {
             "page": 18,
@@ -31993,8 +32163,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q02-problem-05.webp",
-            "sha256": "2255475d0078a15dfbce3cfff36865d363c9a2f95def1e98c97e6e2a255f6414"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-05.webp",
+            "sha256": "17ef157952420b9ab95d2b32f9d9548f1ef45e6e540be79f8a338b9cbb053290"
           },
           {
             "page": 19,
@@ -32004,8 +32174,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q02-problem-06.webp",
-            "sha256": "e258070c92b16de073cc9d2aa61bb713f49d75c127e42a2bdacb551f33432c91"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-06.webp",
+            "sha256": "87f9b4e550605ca63cd645fb252a6b0964c84269db39018106e2fed8f98105f2"
           },
           {
             "page": 20,
@@ -32015,11 +32185,55 @@
               594.96,
               120.36
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q02-problem-07.webp",
-            "sha256": "216bfbc1940a464d000201b1c0880e6fea1368b940e03a693f7dc61fa5cb786d"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-07.webp",
+            "sha256": "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc"
+          },
+          {
+            "page": 56,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-08.webp",
+            "sha256": "fb24f595278599d56e46f945fbd0f3b43eeae0cd0cdc408fa1346fa04ada6d67"
+          },
+          {
+            "page": 57,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-09.webp",
+            "sha256": "daa06dbf9079f8a544fb95085b03cead4d5486334779dc668baee1523ee38f14"
+          },
+          {
+            "page": 58,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-10.webp",
+            "sha256": "d876790b1fe4696161fffaeaec7a8166347be310832a49e1b18f5c32170c3008"
+          },
+          {
+            "page": 59,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-11.webp",
+            "sha256": "5e667d189a7370bf877031ecb7a21dcce26b485212b1d16f3cbcf08e6de84c0b"
           }
         ],
-        "notes": ""
+        "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
       },
       "solution": {
         "resource_id": "icho-2025-theoretical-mirror-solutions",
@@ -32105,7 +32319,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -32128,7 +32342,7 @@
       ],
       "text_excerpt": "3. Lanterns and the Burj Khalifa 7.5% of the total 3.1 3.2 3.3 3.4 3.5 3.6 3.7 Total 6 4 4 5 40 20 32 111 At 829.8 m, Dubai’s Burj Khalifa is the world's tallest structure. To simplify construction, many floors were made from similar pieces. Some artificial \"molecular skyscrapers\" can be made through coordination chemistry of just two pieces: metal ions and organic ligands. In these 3D structures, every vertex contai",
       "problem": {
-        "resource_id": "icho-2025-theoretical-mirror-problems",
+        "resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
         "segments": [
           {
             "page": 20,
@@ -32138,8 +32352,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q03-problem-01.webp",
-            "sha256": "ff33568b165f4ecb488510e108c9ba796747747e29bb4627eb27acc317f477ba"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-01.webp",
+            "sha256": "0f2f3265333038ee54975641294874c34d9c29009f061001a779df363e209cbf"
           },
           {
             "page": 21,
@@ -32149,8 +32363,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q03-problem-02.webp",
-            "sha256": "4e321c36889f130c04af93f59cc9aa5eeea12d60ae71e119bb7cbea4d1417902"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-02.webp",
+            "sha256": "f087ec29b866c5b1bbffbef3937edddcc355b5da70163d11a5fffbc36fd9524d"
           },
           {
             "page": 22,
@@ -32160,8 +32374,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q03-problem-03.webp",
-            "sha256": "2c9c2886ae7e995fda63c9b9c54b54e7b2a95824a31081e8300a78d6ad451c12"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-03.webp",
+            "sha256": "fd272063c4c63837062a8529c57d9c9042dbbb919324e35151cde6e1344e5aaf"
           },
           {
             "page": 23,
@@ -32171,8 +32385,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q03-problem-04.webp",
-            "sha256": "e2ffd428e7f3eef458de765495219231c5d957fec711e141553be0a442f20535"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-04.webp",
+            "sha256": "ddf15f518724e6d8f89fbd795d6118501396d088eb4b00b8606973ea38290aa1"
           },
           {
             "page": 24,
@@ -32182,8 +32396,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q03-problem-05.webp",
-            "sha256": "6685d8a7fe2f9089e5416769e4f31b5b468a1e0def9bea347b5f2b9256d44b59"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-05.webp",
+            "sha256": "345ebc566e0011bfe1aa0c953fa3cb0cbcc7f47d4df1328eeb2554cac90af1b3"
           },
           {
             "page": 25,
@@ -32193,8 +32407,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q03-problem-06.webp",
-            "sha256": "653cbe380723a984aedcc2ca0f2075fe22c8fd7c20cdd5b1ac987e2302dee71f"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-06.webp",
+            "sha256": "b14e291f8c68d4da8d9ac58ba3a1af22271136b9a2c9f78829228ff1d83b2d92"
           },
           {
             "page": 26,
@@ -32204,8 +32418,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q03-problem-07.webp",
-            "sha256": "a657aa83391252a72b81c872c161e27d6089c0b0204bffb6edfc51b5673ac6f6"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-07.webp",
+            "sha256": "cd59c6a1c60048d141591dbe58b3790dea1cd8bf2958f83eec227c53f7cb0eb8"
           },
           {
             "page": 27,
@@ -32215,8 +32429,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q03-problem-08.webp",
-            "sha256": "1a31ddaa4de9ff46b128d0348a7fdca3c45bdd71d495c1f69e3ac0c21e82944d"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-08.webp",
+            "sha256": "7ba8b33bcfb363e56c93de530c98c4ae2cee1e78257b32ea6049b11c8554e4e9"
           },
           {
             "page": 28,
@@ -32226,11 +32440,66 @@
               594.96,
               120.36
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q03-problem-09.webp",
-            "sha256": "216bfbc1940a464d000201b1c0880e6fea1368b940e03a693f7dc61fa5cb786d"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-09.webp",
+            "sha256": "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc"
+          },
+          {
+            "page": 60,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-10.webp",
+            "sha256": "12f11173ba63e9429af7921bf2c4e0cb1c801cdb0e36f2dfb581eff672b26a93"
+          },
+          {
+            "page": 61,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-11.webp",
+            "sha256": "6e41418eeb1b50a02a96c0b2e7121e57bfa99932b2b794edb6798944060b6ee7"
+          },
+          {
+            "page": 62,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-12.webp",
+            "sha256": "c22f236fb28ce90ff39d5df2ac072eb015a17a625d5d2d2abbb9286b7ac8cbe3"
+          },
+          {
+            "page": 63,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-13.webp",
+            "sha256": "eff8fba31319da2ed05cf0f6bcc4558f7cd9eda013c04763852aecdb6ad5eb3c"
+          },
+          {
+            "page": 64,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-14.webp",
+            "sha256": "5ceb38c5dd59b07a45c4b79bdb2a0ef0d1c1f153317fcb3308b08c4c5d1ebe59"
           }
         ],
-        "notes": ""
+        "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
       },
       "solution": {
         "resource_id": "icho-2025-theoretical-mirror-solutions",
@@ -32327,7 +32596,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -32349,7 +32618,7 @@
       ],
       "text_excerpt": "4. The life of tennis balls 6% of the total 4.1 4.2 4.3 4.4 Total 3 16 5 16 40 This problem honours the incredible Rafael Nadal, a true tennis icon who concluded his remarkable career in 2024. The Dubai Tennis Championships is a prestigious tournament held annually in UAE. Many of the world's top players, including Rafael Nadal, Roger Federer, Novak Djokovic, and Andy Murray have won titles there. The composition of ",
       "problem": {
-        "resource_id": "icho-2025-theoretical-mirror-problems",
+        "resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
         "segments": [
           {
             "page": 28,
@@ -32359,8 +32628,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q04-problem-01.webp",
-            "sha256": "6479c476cbe58d19665d664f1584db107ea9fb1ba4a2a1723858bc282c0f0a0c"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-01.webp",
+            "sha256": "56709044d87cb6c1fefcddd01ca163e41dea16cd741b3add3296d24910a2225f"
           },
           {
             "page": 29,
@@ -32370,8 +32639,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q04-problem-02.webp",
-            "sha256": "d0c9d446d61b33f12c0d2cdddab1840f81e99c033cd56bf7ca37ac09dfbb0e8b"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-02.webp",
+            "sha256": "e715c1dfbe2788d240392dfeddfc5acba19fac2f2772741968840133732cd488"
           },
           {
             "page": 30,
@@ -32381,8 +32650,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q04-problem-03.webp",
-            "sha256": "3aef6aa7d3712b2990ae6654e1b3f5d9f5f3692f55b1ac43c0ffda8a61a6c6a3"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-03.webp",
+            "sha256": "88f0e667ef2c3a59c985bdb2bdc41bdde301cc6932f910966ac7b770f8be7a2f"
           },
           {
             "page": 31,
@@ -32392,11 +32661,88 @@
               594.96,
               120.36
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q04-problem-04.webp",
-            "sha256": "216bfbc1940a464d000201b1c0880e6fea1368b940e03a693f7dc61fa5cb786d"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-04.webp",
+            "sha256": "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc"
+          },
+          {
+            "page": 65,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-05.webp",
+            "sha256": "2df707b1a3a7482ec3b314f1a8463fe0a4039f5349cf69c145cb04597ce03b80"
+          },
+          {
+            "page": 66,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-06.webp",
+            "sha256": "768592df24dc5a696e4e27cac60d7e64c9426551a4f94e158e09b4e509f0a2f3"
+          },
+          {
+            "page": 67,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-07.webp",
+            "sha256": "6cbc76cc090b5120978648cd8723348c250e2f2993ddea3ed7ea02dabced3269"
+          },
+          {
+            "page": 68,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-08.webp",
+            "sha256": "47f7c54cbaec2090f0ee0146872749fd4f2c2e16a4b252e772f89a6af7f7869e"
+          },
+          {
+            "page": 69,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-09.webp",
+            "sha256": "95e5d9dc54ddcae3178aec678c954a9ce6ccb3d319d8522a61c775332c2c186a"
+          },
+          {
+            "page": 70,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-10.webp",
+            "sha256": "dfa29d9b397dbbaffc0a2650ba74d428d1be3060b1d38d88446e568d6f69bed9"
+          },
+          {
+            "page": 71,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-11.webp",
+            "sha256": "1832dfb994337b680078ca720ef238816438a257f127468dbd92374287d50899"
           }
         ],
-        "notes": ""
+        "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
       },
       "solution": {
         "resource_id": "icho-2025-theoretical-mirror-solutions",
@@ -32460,7 +32806,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -32479,7 +32825,7 @@
       ],
       "text_excerpt": "5. Solar-powered multi-stage flash desalination 6.5% of the total 5.1 5.2 5.3 5.4 5.5 5.6 5.7 5.8 Total 2 2 3 2 2 2 1 2 16 Freshwater is scarce in the arid climate of the UAE. The country relies on solar-powered desalination plants to produce freshwater. A Dubai desalination plant uses a multi-stage flash (MSF) desalination process. In MSF desalination, seawater is heated by passing through a series of heat exchanger",
       "problem": {
-        "resource_id": "icho-2025-theoretical-mirror-problems",
+        "resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
         "segments": [
           {
             "page": 31,
@@ -32489,8 +32835,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q05-problem-01.webp",
-            "sha256": "3557bb097f83b3f3715578ac56cf0b14b27a9f782664adc4ac282e1bbcaa2792"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-01.webp",
+            "sha256": "1dc0f685d3ecde9df9a6f5035e1e491ee8df4604706bf67a875db1d04d857a3b"
           },
           {
             "page": 32,
@@ -32500,8 +32846,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q05-problem-02.webp",
-            "sha256": "2fcf2fe558ed352830861b82e4103e72e9419b609f9f2cd57809c27766477498"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-02.webp",
+            "sha256": "2f20c887d45b9041b94459fd4c2067cae936642c97514f5e6a6cc61bc556f4e1"
           },
           {
             "page": 33,
@@ -32511,11 +32857,66 @@
               594.96,
               120.36
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q05-problem-03.webp",
-            "sha256": "216bfbc1940a464d000201b1c0880e6fea1368b940e03a693f7dc61fa5cb786d"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-03.webp",
+            "sha256": "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc"
+          },
+          {
+            "page": 72,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-04.webp",
+            "sha256": "730af6bf824818bb6e08b9804cac3afa23f1d127b2339bc63d5c8fb77fb68f11"
+          },
+          {
+            "page": 73,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-05.webp",
+            "sha256": "74533bea503c29e622c030b8ffa54e496d1db6cda6a3e26e529baa9ae31956b4"
+          },
+          {
+            "page": 74,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-06.webp",
+            "sha256": "0603d852ab0913c3668d4b9a633977c3545dc29b32904d42cbef7d012689089e"
+          },
+          {
+            "page": 75,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-07.webp",
+            "sha256": "09bee5b0d8fc237f8bfef74c6d077b80544ed95d5ec2d4aa97163c06f0cd6c41"
+          },
+          {
+            "page": 76,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-08.webp",
+            "sha256": "b31068f038d60915d338da4c0fbced6237cbe6a6fbf88d3dc6b136ff1eb038c7"
           }
         ],
-        "notes": ""
+        "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
       },
       "solution": {
         "resource_id": "icho-2025-theoretical-mirror-solutions",
@@ -32568,7 +32969,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -32590,7 +32991,7 @@
       ],
       "text_excerpt": "6. Solar energy conversion by CO2 reduction 6% of the total 6.1 6.2 6.3 6.4 6.5 6.6 6.7 Total 5 2 3 3 3 2 4 22 Use the following data to solve this problem. Assume enthalpy and entropy changes of reactions do not depend on temperature. CO2(g) CO(g) O2(g) Zn(s) Zn(l) Zn(g) ZnO(s) ∆fH°298 / kJ mol−1 -393.5 -110.5 6.5 130.4 -350.5 S°298 / J mol−1 K−1 213.8 197.7 205.1 41.7 50.8 161.0 43.7 Melting Point / K 692.7 2247 Bo",
       "problem": {
-        "resource_id": "icho-2025-theoretical-mirror-problems",
+        "resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
         "segments": [
           {
             "page": 33,
@@ -32600,8 +33001,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q06-problem-01.webp",
-            "sha256": "ceaeb9c9b6e0ac1f4002aa6836504a68bb2b5e684b1b0980923dc4cf4d5fcddf"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-01.webp",
+            "sha256": "776ac48975ec913446bf3e30c9ad4a97b1ed0d627ce7f424ece4d4a3db443f67"
           },
           {
             "page": 34,
@@ -32611,8 +33012,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q06-problem-02.webp",
-            "sha256": "116a23f5bbc52fc7d99e547cd507cc8f9f8935c9770992b44176019a69aa4cf2"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-02.webp",
+            "sha256": "a9dd04eae9ef2cb1cabb827c1c05631cb9b6e2f9aa885b60921d3ac6fdaccbbf"
           },
           {
             "page": 35,
@@ -32622,8 +33023,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q06-problem-03.webp",
-            "sha256": "5b8f54b57783cde44f230cc235d429dd8367ad6f0af1b79c6dacfec681f9c22a"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-03.webp",
+            "sha256": "e972beaac178967b8434d61fa91f862e105a0dbba83e2566c6f06666aabdaa04"
           },
           {
             "page": 36,
@@ -32633,11 +33034,66 @@
               594.96,
               120.36
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q06-problem-04.webp",
-            "sha256": "216bfbc1940a464d000201b1c0880e6fea1368b940e03a693f7dc61fa5cb786d"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-04.webp",
+            "sha256": "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc"
+          },
+          {
+            "page": 77,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-05.webp",
+            "sha256": "9a9ae5ab4a0cccd43a3274ae54cafd9c8295e8b5a8a5fdd332db89730988cf0b"
+          },
+          {
+            "page": 78,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-06.webp",
+            "sha256": "a6ebb08f939841e9d777a531ab7e5514ae57dee64ee64aee2d74755327017a7d"
+          },
+          {
+            "page": 79,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-07.webp",
+            "sha256": "8eb0bea7b4487b00a78f4443b63a81e5b5db530d794320d011a695ebfd3b8222"
+          },
+          {
+            "page": 80,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-08.webp",
+            "sha256": "f7ddbf37151e62b852348c2b4d2425936fdfcc51b92f19b185676ff791abe98c"
+          },
+          {
+            "page": 81,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-09.webp",
+            "sha256": "bd4a5beb92a0f5a255888f210e7b1bd0f81ee29b3031f71e573552a929194b6b"
           }
         ],
-        "notes": ""
+        "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
       },
       "solution": {
         "resource_id": "icho-2025-theoretical-mirror-solutions",
@@ -32701,7 +33157,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -32725,7 +33181,7 @@
       ],
       "text_excerpt": "7. Dubai crude oil 7% of the total 7.1 7.2 7.3 7.4 7.5 Total 8 2 3 1 8 22 The petroleum industry plays an important role in the UAE economy. The oil called “Dubai Crude” is a benchmark for global oil prices. Crude oil is a complex mixture of organic compounds, mainly hydrocarbons, along with smaller amounts of S, N, and O-containing compounds. The hydrocarbon composition of oil is characterised by the PONA number. Th",
       "problem": {
-        "resource_id": "icho-2025-theoretical-mirror-problems",
+        "resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
         "segments": [
           {
             "page": 36,
@@ -32735,8 +33191,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q07-problem-01.webp",
-            "sha256": "f645cb1477ce0d3f1fb328c5046a1ca934120d0604ef6c1fc20de53c4a37059a"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-01.webp",
+            "sha256": "e8d48f0e513ca21c6560b876d3418f4eb83b1fa3e4a935cd928c699437656f22"
           },
           {
             "page": 37,
@@ -32746,8 +33202,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q07-problem-02.webp",
-            "sha256": "437c8aca4e0d5061a09cd00bb1c84eff56f39e5344c4c01e6c576c64cd4a8cd4"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-02.webp",
+            "sha256": "d8ed53c6190f3a44548f342d7521e9393e642d5de4cb51fd18d8c7ccef335436"
           },
           {
             "page": 38,
@@ -32757,8 +33213,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q07-problem-03.webp",
-            "sha256": "282c1f92557d269702d7d459cdb26d7cdd4eb71ba89481d2be31b3908875303a"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-03.webp",
+            "sha256": "0b2501d2b9e831120f5e31ef9ff72db9515cc9623bf77c75bf0180d694eb14a7"
           },
           {
             "page": 39,
@@ -32768,8 +33224,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q07-problem-04.webp",
-            "sha256": "38011b63507bd43b79b916bcb59fd84b1cdfbe3b3c0e046eeb0257f9a66c8dd3"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-04.webp",
+            "sha256": "9ae5fcafda317c728f8638083fbf2b896b3ddb23429768d516641a26647de162"
           },
           {
             "page": 40,
@@ -32779,8 +33235,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q07-problem-05.webp",
-            "sha256": "c621b76e2b554f54cb909e9a8e873af0278b5534f71ac343c2978e5050b4db5e"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-05.webp",
+            "sha256": "51c83bddb45d4608161b9437bf494a72213a904aa1a5ac2a0db0d3cb011152cf"
           },
           {
             "page": 41,
@@ -32790,8 +33246,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q07-problem-06.webp",
-            "sha256": "39a912423e06456a118085ed49fd0d715c8b947812f1453d36d042eb94257e2c"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-06.webp",
+            "sha256": "52c0a29c1ecd2eee4e52290986608091df2b8c480b7dccddbda4e971863a8269"
           },
           {
             "page": 42,
@@ -32801,11 +33257,44 @@
               594.96,
               120.36
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q07-problem-07.webp",
-            "sha256": "216bfbc1940a464d000201b1c0880e6fea1368b940e03a693f7dc61fa5cb786d"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-07.webp",
+            "sha256": "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc"
+          },
+          {
+            "page": 82,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-08.webp",
+            "sha256": "a1e609514803f89de50efec41016127d77f7259e8a6554b3671e34d2392ef8c6"
+          },
+          {
+            "page": 83,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-09.webp",
+            "sha256": "6e80ca9a0a23c2bd7d363dba028b1bb59820f7f2099c3bdbfd47ea058b7c4542"
+          },
+          {
+            "page": 84,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-10.webp",
+            "sha256": "ea70745081df786e594730cd1295f8598b26bdf0e30f76e6687b24231f5ad724"
           }
         ],
-        "notes": ""
+        "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
       },
       "solution": {
         "resource_id": "icho-2025-theoretical-mirror-solutions",
@@ -32869,7 +33358,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -32897,7 +33386,7 @@
       ],
       "text_excerpt": "8. Carbon monoxide: deadly poison or promising therapeutic agent? 7.5% of the total 8.1 8.2 8.3 8.4 8.5 8.6 8.7 8.8 8.9 Total 4 1 6 3 2 2 4 8 5 35 Carbon monoxide is a toxic gas because it binds to haemoglobin and blocks oxygen binding. A major source of CO is incomplete combustion of engine fuel. Therefore, many exhausts are fitted with catalytic converters which remove CO and other hazardous compounds including unb",
       "problem": {
-        "resource_id": "icho-2025-theoretical-mirror-problems",
+        "resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
         "segments": [
           {
             "page": 42,
@@ -32907,8 +33396,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q08-problem-01.webp",
-            "sha256": "a9d22a136ae4f077c6cfba62f4024dcab646b4d5bb0122f34d2f589ddd9e12f3"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-01.webp",
+            "sha256": "fbca088251e6adcb3589a332962e5085c5ae57515717a85b09fa93abe471ab0d"
           },
           {
             "page": 43,
@@ -32918,8 +33407,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q08-problem-02.webp",
-            "sha256": "14e477fac019eb2c8ca85463af7b6df563bb582c10cdaaa0bb47be4b9b91cf24"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-02.webp",
+            "sha256": "d4c55fd39edf76c3dc34703292d44f052a5c1ada7eb502f1cbff91a44616d3a6"
           },
           {
             "page": 44,
@@ -32929,8 +33418,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q08-problem-03.webp",
-            "sha256": "6773fcbc3d4486e1c4348575bbcac1a0edfde852dfc4af1a7d51335b1689f282"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-03.webp",
+            "sha256": "c9181eae15a822d0a2148da1d06afeb1682fae8974feb0972497567fb99fd98b"
           },
           {
             "page": 45,
@@ -32940,8 +33429,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q08-problem-04.webp",
-            "sha256": "8a7ae70aa9fae2bb4a0387d43dd7bffef887f3eb90f9005ad0918e02b9307b24"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-04.webp",
+            "sha256": "46ed463c1b781525e32bf477ec1feadae00afd3896a8566a69b2a28f3087aabd"
           },
           {
             "page": 46,
@@ -32951,8 +33440,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q08-problem-05.webp",
-            "sha256": "8c28a3dc72b85340ee9dbe3d30b4f454b460718fbfba7c2140409ee829638db0"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-05.webp",
+            "sha256": "8eb847c0f0fa231204cebd57ccee3c47111c9400737ad549ce12ec557e4c0a8e"
           },
           {
             "page": 47,
@@ -32962,11 +33451,66 @@
               594.96,
               120.36
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q08-problem-06.webp",
-            "sha256": "216bfbc1940a464d000201b1c0880e6fea1368b940e03a693f7dc61fa5cb786d"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-06.webp",
+            "sha256": "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc"
+          },
+          {
+            "page": 85,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-07.webp",
+            "sha256": "000c9fc2cfbf3e3d45e9f66089f3bbdc96508eaf185f5fd38e3cc805fe50f345"
+          },
+          {
+            "page": 86,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-08.webp",
+            "sha256": "a3c810be481b75ecc5a89195fcdf158e44f611d1509be91c9b5c4dadddd2c126"
+          },
+          {
+            "page": 87,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-09.webp",
+            "sha256": "a771bc9fce2efa4806ba27fde27022c06f4189ba4868f19429f456b5bb4eeb3c"
+          },
+          {
+            "page": 88,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-10.webp",
+            "sha256": "ba7ffb929ea5599d0095b73bbd7b52a0c2ddb28ddef6191bc39885489875c8d4"
+          },
+          {
+            "page": 89,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-11.webp",
+            "sha256": "3d7e0ccceaf720b864cefad56bcc10a84bd0f341bc57ee29d50425af56e55d49"
           }
         ],
-        "notes": ""
+        "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
       },
       "solution": {
         "resource_id": "icho-2025-theoretical-mirror-solutions",
@@ -33052,7 +33596,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "ocr"
     },
@@ -33073,7 +33617,7 @@
       ],
       "text_excerpt": "9. Enzymes and cofactors 7% of the total 9.1 9.2 9.3 9.4 9.5 9.6 Total 2 6 2 6 10 10 36 In any answer for this task, stereochemistry is not required and the phosphate group can be abbriviated as \"OP\" (see the scheme below). Transketolase (TK) and transaldolase (TA) are enzymes that catalyse C–C bond cleavage. TK contains the cofactor thiamine pyrophosphate 1, a derivative of vitamin B1, in the active site. Breslow an",
       "problem": {
-        "resource_id": "icho-2025-theoretical-mirror-problems",
+        "resource_id": "icho-2025-theoretical-problems-with-answer-booklet",
         "segments": [
           {
             "page": 47,
@@ -33083,8 +33627,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q09-problem-01.webp",
-            "sha256": "02f7a950004fa9afa1abcba09bb41194b9c7e577e4c80b953d5a97dbcf5f1e81"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-01.webp",
+            "sha256": "e668fcb6ca45f8ba6386abe09cab2de0dde7813c3d4a19cae1c525aa536dec87"
           },
           {
             "page": 48,
@@ -33094,8 +33638,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q09-problem-02.webp",
-            "sha256": "ea9f86e9715f32139260dbf3f30a5e38bf428e7d769f7ce119da48d484f9934f"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-02.webp",
+            "sha256": "79eced2b4dcc47b21b53a95cd5db788fbfc6652b43f57590c587a9b32abcc6fc"
           },
           {
             "page": 49,
@@ -33105,8 +33649,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q09-problem-03.webp",
-            "sha256": "40f43b60c2585184c27f8477947c40f9b616b70c64828187b694c9d223e33c54"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-03.webp",
+            "sha256": "38618d341c7b1aab5e1300d5d9bc1974313dbe1279f8502fb4240ad82552c03b"
           },
           {
             "page": 50,
@@ -33116,8 +33660,8 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q09-problem-04.webp",
-            "sha256": "6c9bda5c89f89ef1b86748a000713d962db725dd4de5bf30eecc6f5f6a855214"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-04.webp",
+            "sha256": "d799c027873c60ed274d2c81c8cf955ce558e501e65a9b4f4a4dca06b11d17c4"
           },
           {
             "page": 51,
@@ -33127,11 +33671,55 @@
               594.96,
               841.92
             ],
-            "image": "derived/icho-2025-theoretical-mirror-problems/q09-problem-05.webp",
-            "sha256": "25919bdfbbd8723c1d37f2b210b90fafd31027fee708ced6dd009cd390878ffd"
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-05.webp",
+            "sha256": "dd3da087bee060eae31122a0469a2b3167225fedbbfddd625abc94b66895d904"
+          },
+          {
+            "page": 90,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-06.webp",
+            "sha256": "322743462a22e476db7f1c48ba49ca43b3bbcf4f5d0161970ebfb0a5799d8ef0"
+          },
+          {
+            "page": 91,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-07.webp",
+            "sha256": "d4f3f1c07fbec54714192806293e97d2c78311edd1d8a25196a977ff8c5b7b2a"
+          },
+          {
+            "page": 92,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-08.webp",
+            "sha256": "7bd7a51f5c832b63f3f6d53b6dbcbdeaa2dacb7ff125d700ce4f16dc9af09923"
+          },
+          {
+            "page": 93,
+            "clip": [
+              0.0,
+              0.0,
+              594.96,
+              841.92
+            ],
+            "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-09.webp",
+            "sha256": "8fb2ba91447aa02434346919293529fe3674bbe7d9bc105625ccd23cb841b3cc"
           }
         ],
-        "notes": ""
+        "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
       },
       "solution": {
         "resource_id": "icho-2025-theoretical-mirror-solutions",
@@ -33217,7 +33805,7 @@
         "notes": ""
       },
       "review_status": "machine_checked",
-      "notes": "",
+      "notes": " 题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。",
       "classification_method": "keyword-assisted; unreviewed",
       "excerpt_method": "native"
     },
@@ -63167,11 +63755,22 @@
             "clip": [
               35.0,
               411.2,
-              578.0,
+              585.0,
               740.96
             ],
             "image": "derived/usnco-2020-national-ii-combined/q06-problem-01.webp",
-            "sha256": "dbd303dbcef3b0c8ef8a70091fa71db4269af0d96b8fd436223a4bddc8fb4bc8"
+            "sha256": "2bd334ad607641fe3281ab0cf3f52f2fc5f47bb857c8aa3ab8807f133554d10e"
+          },
+          {
+            "page": 6,
+            "clip": [
+              35.0,
+              48.0,
+              578.0,
+              96.03
+            ],
+            "image": "derived/usnco-2020-national-ii-combined/q06-problem-02.webp",
+            "sha256": "05e8344309a7723ca500a0e52265fca7d61f6962801e78fa7930f426b0d7b2ef"
           }
         ],
         "notes": ""
@@ -63241,17 +63840,6 @@
             ],
             "image": "derived/usnco-2020-national-ii-combined/q07-solution-01.webp",
             "sha256": "56dabd13bfcd5296c887e5fd57c718999e58f6d589fa636e4cbfe6f03375b5ef"
-          },
-          {
-            "page": 14,
-            "clip": [
-              35.0,
-              48.0,
-              578.0,
-              113.99
-            ],
-            "image": "derived/usnco-2020-national-ii-combined/q07-solution-02.webp",
-            "sha256": "2d38c237e18668a80ab3da2856c59528bfebe61e6da995cc2e1130a5616f3e71"
           }
         ],
         "notes": ""
@@ -63300,12 +63888,12 @@
             "page": 14,
             "clip": [
               35.0,
-              113.99,
+              65.0,
               578.0,
               738.43
             ],
             "image": "derived/usnco-2020-national-ii-combined/q08-solution-01.webp",
-            "sha256": "b06defb60932884f3508f9f63565f109cfcf1c9b7986e64474d6a0b4cd519e29"
+            "sha256": "c3933760bc751ad0c04a379983288018a8b3477b04d0dfa02f18714e6b8b7d2d"
           }
         ],
         "notes": ""

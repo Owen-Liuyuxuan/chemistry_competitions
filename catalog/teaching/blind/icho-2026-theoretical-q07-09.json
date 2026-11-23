@@ -1,0 +1,277 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T04:16:29+00:00",
+  "packet_sha256": "ab937ed59216e30252133efa7dff4b88fa5f97f869e9ebf7cf57470869ed3c61",
+  "sources": {
+    "icho-2026-theoretical-q7": [
+      [
+        "derived/icho-2026-theoretical-figures-problem7/q07-problem-01.webp",
+        "b49dbc5dc730ac1cc864e992a2f1ad5082abf387eecbc3d86419f9b3da132b7c",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem7/q07-problem-02.webp",
+        "b558812e00e18b95333dcfa849817d9eb6733eec973053c02e8f76e5ef5bda55",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem7/q07-problem-03.webp",
+        "e358f9e778f975f87dafb657ab9433366f6ad1f4d282457fbbd5719e10605257",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem7/q07-problem-04.webp",
+        "64d472e158eff7b09d38facdf9d693bb7be575853f4fb2bf43310b35687f5ec7",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem7/q07-problem-05.webp",
+        "14a8f2b5ecc8e789a501015e8bb715e3763ad3ee4042bac3e783a55a276a79c2",
+        5
+      ]
+    ],
+    "icho-2026-theoretical-q8": [
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-01.webp",
+        "2c39ac49c1ec6cb7a62c84189753f31f2d1d6d9b85d65d5c7dcbd7d59a05ff87",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-02.webp",
+        "ef9005544f260bf4b1a5b94a8ec3129e126eeb8f8b0f3c8958cecc96c5462f03",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-03.webp",
+        "e34f57e6bb1e79dd9840afdd8ad2f7631f1c8afb67ae468e227c1e3a798f0c6e",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-04.webp",
+        "977508ef888c4f6fec74cf186c852a47c9c0a3a446e51435a468b9feeb9be84c",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-05.webp",
+        "093fc90884bd419ea52262cc726dc49922b0bb79b907bc1de1fc7d379b309792",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-06.webp",
+        "dd9842e6e10440bd88eac8b6dc5b6fd2e47e4a1f616dd40616565e0b9167d4db",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-07.webp",
+        "4040c381802451cb5931bd6e468c963f8145a89623ff163e22b856f2e9ff1fc2",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-08.webp",
+        "2c9d3e30de15dc336dfd1a5d2fb10a043c166210fbf3ee27828081917c0fa09b",
+        8
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-09.webp",
+        "3d030bab149e40699cba34953c611af7add5f166194b523c9699b5316cc2f464",
+        9
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem8/q08-problem-10.webp",
+        "f7ad5e840bc1ba24df691da0a63abc6173da626c2b947bb5960ef2bc2c04f825",
+        10
+      ]
+    ],
+    "icho-2026-theoretical-q9": [
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-01.webp",
+        "8c54e40ed4c75dabad87fedba6a906288a4b4e6288b5cb8fc336db4c02401029",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-02.webp",
+        "aba5cea413a3629486ac128ba2d8952244d550517b8258dea6d9bd9b2b61b75c",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-03.webp",
+        "cb4f9eaad3cf90d74204b7ee6c59b839f6684c84f1f8425506d92b41ebca529f",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-04.webp",
+        "644d12668c1578bf0f11422c30e85a75e2c277cf09a934cfde31e937f1f00aeb",
+        4
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-05.webp",
+        "bdc1c8296926719ae1f2d0f891471fa5bfbf12d169c7cc64d68a7bdc8e9497ff",
+        5
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-06.webp",
+        "6a894104e6d12f776118e2f4f6dc109109693670bfe399a4182650a02b001cca",
+        6
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-07.webp",
+        "138ce46903cf76c54bab2929ccad9e6fa9ddd97489f20e83d53e96ea1a99a5e2",
+        7
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-08.webp",
+        "433dddc2ea31034e64c026bf6911e6d1002b8d9bec6f877b5f8d17ccc974e550",
+        8
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-09.webp",
+        "deec100c1faa58b143eea897c1644598ae4e23b2e1db0c19e6a44f8c680902a8",
+        9
+      ],
+      [
+        "derived/icho-2026-theoretical-figures-problem9/q09-problem-10.webp",
+        "e9ad6692afe7b9ff1b230f417027e4a4a8371e9d9bd9dbec44945ba91987961c",
+        10
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-theoretical-q7": {
+      "title": "合成氨循环、分子氮配位与氮化物固氮",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "7.1 两股气流组成",
+          "body": "M1 勾 CO、H₂、N₂。一级重整恰好消耗 y 份 H₂O，剩余 x−y 份 CH₄ 在二级重整中与输入的 O₂ 定量反应，N₂ 穿过二级重整，故 x>y。M2 即氨反应器未冷却的出气，勾 N₂、H₂、NH₃。冷却器只移走 NH₃。"
+        },
+        {
+          "label": "7.2 甲烷年用量",
+          "body": "取空气中的 O₂ 为 1 mol，同时有 N₂ 4 mol。第二反应耗 2 mol CH₄，产生 2 mol CO 和 4 mol H₂。第一反应另耗 y mol CH₄，产生 y mol CO 和 3y mol H₂。变换反应将 y+2 mol CO 转成同量 H₂，合计 4y+6 mol H₂。与 4 mol N₂ 配成 1∶3，需 4y+6=12，故 y=1.5。总 CH₄ 为 3.5 mol，对应理论 8 mol NH₃。实际总收率 0.970，故甲烷年用量为 (660000/0.970)×(3.5×16.04)/(8×17.03) t≈2.80×10⁵ t。"
+        },
+        {
+          "label": "7.3(a) 第 58 轮剩余氮气",
+          "body": "每轮新增 n₀/4=1 mol N₂，留下比例 r=1−0.150=0.850。设轮末剩余 Uₖ，则 U₀=0，Uₖ=r(Uₖ₋₁+1)。几何级数给 Uₖ=r+r²+⋯+rᵏ=r(1−rᵏ)/(1−r)。第 58 轮结束且未补下一份时，U₅₈=5.66620997 mol，四位小数为 5.6662 mol N₂。"
+        },
+        {
+          "label": "7.3(b) 达到 97.0% 的总循环数",
+          "body": "k 轮共投 k mol N₂，累积转成 NH₃ 的比例为 Yₖ=(k−Uₖ)/k。这是逐轮投料的累积产率。解 Yₖ≥0.970。临界处 rᵏ 已极小，估计 k≥(0.850/0.150)/0.030=188.889，再核验 Y₁₈₈≈96.9858%，Y₁₈₉≈97.0018%。最少 189 轮，从已完成且产率为 15.0% 的第一轮算还需 188 轮。"
+        },
+        {
+          "label": "7.4 水相胺洗 CO₂",
+          "body": "3 为 N-甲基二乙醇胺，B=CH₃N(CH₂CH₂OH)₂。净方程是 B+CO₂+H₂O ⇌ [BH]⁺+HCO₃⁻。三级胺 N 上原无 N–H，碱性 N 接受由水合 CO₂ 体系提供的质子。"
+        },
+        {
+          "label": "7.5 双钼固氮配合物 5",
+          "body": "1.00 g 4 给 1.00/597.824=1.673×10⁻³ mol Mo，通过 PV=RT 得 N₂ 为 (1.0×0.09497)/(0.08314×273.15)=4.182×10⁻³ mol，比例 n(N₂)/n(Mo)=2.50。因此画 (κ³-PNP)Mo(N≡N)₂(μ-κN:κN′-N₂)Mo(N≡N)₂(κ³-PNP)，中间完整的 N₂ 两端各接一个 Mo，每个 Mo 又有两个端位 N₂，三个 PNP 供体 P、N、P 都保留。去掉原 Mo 上三个 Cl。以中性 N₂ 作形式计数，三份单电子还原剂由起始 Mo(III) 到 Mo(0)，每个 Mo 为 d⁶，三个 N₂ 接点和三个 PNP 配位点再提供 12 e，每个金属 18e、六配位。"
+        },
+        {
+          "label": "7.6 还原剂与添加剂的降序",
+          "body": "按题表给出的趋势作预测，NH₃ 产量从高到低取 B>C>D>A。表中 1 与 4 对比可见酸和阴离子相同而较负电位的还原剂明显提高产量，故把 −0.09 V 的 A 放在最后。B/C/D 都用同一 −1.10 V 还原剂与同一弱协调阴离子。表中 3 与 4 对比，pKₐ 由 13.9 增至 14.4，产量上升，沿这一局部趋势由大的 pKₐ 排到小的 pKₐ，依次是 B（15.0）、C（13.7）、D（10.6）。"
+        },
+        {
+          "label": "7.7 二元氮化物及红色产物",
+          "body": "每 mol N 携带的金属质量为 14.01(1/w−1)。若金属价态为 +v，则每 mol N 有 3/v mol 金属，故金属摩尔质量为 v×14.01(1/w−1)/3。对三种分数分别取 v=3、2、4，得到约 138.9、40.1、28.1 g mol⁻¹，与 La、Ca、Si 匹配。7=LaN，8=Ca₃N₂，9=Si₃N₄。\n以 1 mol SiO₂ 为基准，质量比换成物质的量比约 2.00∶1.20∶1.40∶1.00。把 10 LaN、6 Ca₃N₂、7 Si₃N₄ 和 5 SiO₂ 的原子加总再除 2，得 10 的最简式 La₅Ca₉Si₁₃N₂₅O₅。扣除题给 [Si₁₂N₂₄] 后剩 SiNO₅，其中 S=O²⁻，T=[SiO₃N]⁵⁻（四面体），故可写 La₅Ca₉O₂[SiO₃N][Si₁₂N₂₄]。检查电荷，La 和 Ca 共 +33，两个氧离子 −4，T 为 −5，骨架为 −24，合计零。"
+        }
+      ],
+      "uncertainties": [
+        "7.6 排序依赖从两条 pKₐ 对照及一条还原电位对照外推。题给数据本身没有独立控制所有酸结构和特定氢键或配位差异，故预测顺序不等于已实测顺序。"
+      ]
+    },
+    "icho-2026-theoretical-q8": {
+      "title": "二氧化碳光还原、铁配合物循环与激发态猝灭",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "8.1 酸性还原半反应",
+          "body": "CO₂+2H⁺+2e⁻ → CO+H₂O。碳由 +4 降到 +2，O、H 及净电荷均平衡。"
+        },
+        {
+          "label": "8.2 三乙醇胺的氧化中间体",
+          "body": "记 R=–CH₂CH₂OH。3 为三乙醇胺自由基阳离子 [N(R)₃]•⁺，正电和自由基最简单地标在氮上。4 在其中一条支链的 N 邻位碳失 H⁺，是中性的 R₂N–ĊH–CH₂OH。5 再失电子，N 供孤对形成亚胺鎓 [R₂N=CH–CH₂OH]⁺。以 H₂O 水解并失 H⁺，6 为二乙醇胺 R₂NH，7 为乙醇醛 HOCH₂CHO，乙醇醛的 –CHO 能发生银镜反应。"
+        },
+        {
+          "label": "8.3 起始铁配合物构型",
+          "body": "勾空白框下排最右。配体 8 通过四个吡啶 N 螯合 Fe(II)，再加两个氯配位，形成 [Fe(κ⁴-N₄)Cl₂]，六配位近八面体。按连续连接的四吡啶链的平面预组织，四个 N 依次占赤道位，两个 Cl 占互反的顶点。"
+        },
+        {
+          "label": "8.4 逐步配位、电荷与电子数",
+          "body": "以 L 表示图中的中性四吡啶配体，用题面给出的四个 N 全部配位。以下按 (Z,OS,CN,VE) 记录。离子法用 d 电子数 8−OS，加 L 的 8e 及各额外配位点的 2e。\n9 为 [FeᴵᴵL(OH₂)₂]²⁺，(+2,+2,6,18)。两个 Cl⁻ 分别被中性水置换。\n10 为 [FeᴵL(OH₂)]⁺，(+1,+1,5,17)。接受一个电子并失一水。\n11 为 [FeᴵᴵᴵL(κ²-C,O-CO₂²⁻)]⁺，(+1,+3,6,17)。CO₂ 占最后的两个供体位点，画 Fe–C 与 Fe–O 接点，羧酸盐式可将其中一个 O 画作 Fe–O，另一个保留 C=O。空白答题册给 Fe(+3) 与 CN=6；由总电荷 +1 得 CO₂ 配体形式电荷 −2。\n12 为 [FeᴵᴵL{κC-C(=O)OH}]⁺，(+1,+2,5,16)。受电子和质子后净电荷仍为 +1，原 C,O 双齿改成以 C 配位的羟基羰基 –C(=O)OH⁻。\n13 为 [FeᴵᴵL{κC-C(=O)OH}(OH₂)]⁺，(+1,+2,6,18)。Fe 氧化数在答题册给为 +2，由 12 再加上中性水。\n14 为 [FeᴵᴵL(CO)(OH₂)]²⁺，(+2,+2,6,18)。质子作用于配位羟基羰基，脱 H₂O，留下用 C 配位的中性 CO，原先加的配位水仍在。\n15 为 [FeᴵᴵL(OH₂)]²⁺，(+2,+2,5,16)。放出 CO 后给定 VE=16，最后加一水恢复 9。整圈净耗 CO₂、两个 e⁻ 与两个 H⁺，净产 CO 与 H₂O。"
+        },
+        {
+          "label": "8.5 单位面积催化分子数",
+          "body": "设 1.000 g 负载后的复合材料，催化剂 0.0380 g，C₃N₄ 为 0.9620 g。催化分子数为 (0.0380/557.21)N_A，载体面积为 0.9620×17.8×10¹⁸ nm²。相除得 2.40 molecules nm⁻²。若比表面积 17.8 m² g⁻¹ 是按负载后复合材料每克给出，则用 1.000 g 对应的面积，结果 2.31 molecules nm⁻²。"
+        },
+        {
+          "label": "8.6 CO 生成量子产率",
+          "body": "将给出的 10 mg 视为负载后样品，其 3.8% 活性配合物为 0.380 mg，即 6.82×10⁻⁷ mol。乘 TOF 8 h⁻¹ 得每小时 5.46×10⁻⁶ mol CO，根据 8.1 每个 CO 对应两个电子，得 6.57×10¹⁸ e⁻ h⁻¹。单个 390 nm 光子的能量 hc/λ≈5.09×10⁻¹⁹ J。50 mW 一小时给 180 J，即 3.53×10²⁰ 个光子，φ≈1.86%。若 10 mg 指负载前的纯载体质量，催化质量为 10×0.038/0.962 mg，量子产率增至约 1.93%。"
+        },
+        {
+          "label": "8.7 负载量与总体速率",
+          "body": "选 (a) 增加。总体每克速率与单位位点的 TOF 乘上每克位点数成正比。图中依次将 CO TOF 与质量百分数的数值相乘，得 6.2、16.8、22.2、29.0、30.0、31.9。若按每克裸载体归一化，再除以随负载递减的 1−ω，所取点的增加结论也成立。"
+        },
+        {
+          "label": "8.8 光色与 H₂/CO 比例",
+          "body": "a=N，b=B，c=G，d=R。a 没有产物柱，对应无光。在题设光子能量排序的图解中，蓝>绿>红。H₂ 分支的高能台阶远高于 CO 分支，高光子能量较有利于出现 H₂，故按蓝、绿、红依次对应从高到低的 H₂ 比例（b 约 28%、c 约 8%、d 约 4%）。"
+        },
+        {
+          "label": "8.9 动力学猝灭概率",
+          "body": "以 k₀=1/τ₀ 为各自的本征总失活速率，忽略 ISC 与 RISC。加入 Red 增加失活速率 k_q[Red]，故猝灭的分支概率为 η_q=k_q[Red]/(k₀+k_q[Red])=x/(1+x)，x=k_q[Red]τ₀。S₁ 的 x=2.7×10⁹×0.1×2.9×10⁻⁹=0.783，η_q=43.91%。T₁ 的 x=1.5×10⁸×0.1×84×10⁻⁶=1260，η_q=99.92%。"
+        },
+        {
+          "label": "8.10 发光寿命",
+          "body": "选 (b) 减小。两态均有 τ=1/(1/τ₀+k_q[Red])，增加 Red 使两个分母变大，寿命随之缩短。"
+        }
+      ],
+      "uncertainties": [
+        "8.3 由四吡啶链的近平面几何推定 trans-Cl 选项。若过程 11 取 κ²-C,O 配位，四 N 配位骨架需弯曲或重排以提供相邻空位，反应流程并未单列这个构型步骤。",
+        "8.5–8.6 文字可按载体或负载材料质量读；已同时写出按各自物理含义换算的分支。",
+        "8.8 光色顺序按题设能量图和同等其他条件推定。一般的光选择性还需吸收和动力学数据。"
+      ]
+    },
+    "icho-2026-theoretical-q9": {
+      "title": "环糊精的糖环反应、定向脱苄与取代同分异构",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "9.1 β-环糊精摩尔质量",
+          "body": "七个葡萄糖环首尾相联，有七条糖苷键，缩合去七个 H₂O。净式 C₄₂H₇₀O₃₅，M=7(180.16−18.02)=1134.98 g mol⁻¹，约 1135.0 g mol⁻¹。"
+        },
+        {
+          "label": "9.2 K 的椅式与 3,6-脱水桥",
+          "body": "选答题框右椅，¹C₄。七份 TsCl 优先将七个 C6 伯 OH 变为 OTs，再用碱使每个单元的 O3 作分子内 SN2，进攻同单元的 C6 并置换 OTs。K 的七个重复残基均为 3,6-脱水葡糖苷，逐个画 C3–O–C6–C5 桥，C2–OH 留下。所有原 C1–C5 构型保持。以每个单元的常用 α-D Haworth 上下为参照，C1 糖苷 O 向下（翻至右椅后赤道向下），C2–OH 向下（轴向），C3 的 O 桥和 C5 的 C6 臂都向上（轴向），C4 的入链糖苷 O 向下。右椅把 C3 与 C5 两个同面桥端拉近。"
+        },
+        {
+          "label": "9.3 断裂后 X 的环大小与立体中心",
+          "body": "NaIO₄ 断开每个葡萄糖单元有相邻游离 OH 的 C2–C3，二者先成醛，再由 NaBH₄ 变成 CH₂OH，最后乙酰化。大环依次经每单元的 C1、吡喃环氧 O5、C5、C4、跨单元糖苷 O 后重复，得到 r_s=7×5=35。每个单元原 C1、C4、C5 仍为四种取代基的手性中心，C2、C3 成 CH₂，故 s_c=7×3=21。"
+        },
+        {
+          "label": "9.4 α-环糊精的环氧化中间体 Y",
+          "body": "先把六个伯羟基保护成 C5–CH₂–O–Si(CH₃)₂C(CH₃)₃。每个葡萄糖单元的两个仲位形成 2,3-环氧桥，C2–C3 键仍在，只留一个跨两个碳的 O。按 2-OH 先形成 OTs、3-O⁻ 从背面取代 C2，桥 O 位于 C2 和 C3 的同一上方，C2 从原葡萄糖取代方向反转，C3 在这一步保留。原 C1 糖苷 O 向下、C4 入链糖苷 O 向下、C5 的 CH₂OTBS 向上均保持。脱 TBS 后水从反面在 C3 开环，给 C2-OH 向上与 C3-OH 向下，符合题图 α-cycloaltrin。\n式量检查。α-CD 为 C₃₆H₆₀O₃₀，六次 TBS 保护各净加 C₆H₁₄Si，六次分子内环氧闭合各净去 H₂O，给 C₇₂H₁₃₂O₂₄Si₆。"
+        },
+        {
+          "label": "9.5 L 各位置",
+          "body": "按 Q9-3 左图编号，位置 1、4 写 –CH₂OH，其余 2、3、5、6、7 均写 –CH₂OBn。外框 14 个仲羟基位置均写 OBn。最初完全苄化，第一次伯位脱苄可指定为 1，所得游离 OH 使第二次定位在 4。整环轮换同效。"
+        },
+        {
+          "label": "9.6 β-CD 二聚体的结构异构体",
+          "body": "L 的两个 C6–OH 都能接含末端烯基的链。β-CD 的 α(1→4) 糖苷连接有方向，七位环不存在能把 1 与 4 互换并保持这一无序位置对的非平凡旋转。因此一端 CD 有两种烷基化位置，记 A（原 1 接桥、原 4 留 OH）和 B（原 4 接桥、原 1 留 OH）。烯烃复分解后加氢形成两端等价的链，A–B 与 B–A 相同，A–A、A–B、B–B 共 3 种结构异构体。"
+        },
+        {
+          "label": "9.7 两条质谱峰",
+          "body": "位置 1、4 的两个切口把七单元环分成三单元和四单元两条链。每条链各有一个题给 C₂₂H₂₅O₄ 改性末端，另有 2 或 3 个 C₂₇H₂₈O₅ 正常重复单元，且另一端连额外的乙酰氧基 AcO=C₂H₃O₂（题图右侧封端）。因此中性式分别为 C₇₈H₈₄O₁₆ 与 C₁₀₅H₁₁₂O₂₁，整数质量 1276、1708。各加 23 的 Na⁺ 后，单电荷峰 m/z=1299、1731。两者差值 432，正好等于一个 C₂₇H₂₈O₅ 重复单元。"
+        },
+        {
+          "label": "9.8 O 至 S 的六个端位",
+          "body": "始终用模板上的顺时针位置 1–6，所有仲位保持 OBn₁₂。令 B=–CH₂OBn，V=–CH=CH₂，A=–CH₂N₃，H=–CH₂OH。\nO=(V,B,B,B,B,B)。1 的伯醇先氧化成醛，再 Wittig 亚甲基化。\nP=(V,A,B,B,B,B)。1 的烯基引导顺时针邻位 2 脱苄。2 的羟甲基成甲磺酸酯后被 N₃⁻ 取代。\nQ=(V,桥N,B,B,桥O,B)。DIBAL-H 将 2 的叠氮先转为 –CH₂NH₂，产生较强质子型导向基，继而在 2 的对位 5 脱苄。两端的胺和醇与图示双氯化物闭桥，准确键连为 CD2–CH₂–NH–CH₂–C(=CH₂)–CH₂–O–CH₂–CD5。桥的 N 还有一个氢。\nR=(V,桥N-Boc,B,B,桥O,A)。从桥 N 的位置 2 看，对位 5 已占用，逆时针 1,3 定向到位置 6，脱苄产生羟甲基。Boc₂O 保护桥 N 上余下的 NH，位置 6 依次甲磺酰化和叠氮化。桥 O 样式与 Q 相同。\nS=(V,桥N-Bn,H,B,桥O,–CH₂NH₂)。CF₃COOH 去桥 N–Boc，NaH/BnI 给桥 N–Bn（叔胺）。最后 DIBAL-H 从 6 还原出 –CH₂NH₂，继而由此较强导向基使其对位 3 脱苄成为 –CH₂OH。位置 4 唯一保留伯位 OBn，其余五个伯位官能团均有区别。"
+        },
+        {
+          "label": "9.9 六种取代基在 α-CD 的排布",
+          "body": "固定一种取代基所在位作为 1，其余五种可沿原环顺时针以任意次序排列，得 5!=120。六个伯位没有绝对编号，整体循环旋转应视为同一排布。改成反向顺序会反转有方向的 α(1→4) 糖苷连接关系，因此不能再把结果除以 2。"
+        }
+      ],
+      "uncertainties": [
+        "9.4 环氧桥同面已由反应及分子式确定，采用仲羟基 O2 优先活化、O3 内进攻的化学选择性来定桥朝上。"
+      ]
+    }
+  }
+}
