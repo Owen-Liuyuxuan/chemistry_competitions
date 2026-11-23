@@ -3344,6 +3344,65 @@
     "pages": 8
   },
   {
+    "id": "icho-2026-theoretical-figures-problem2",
+    "competition": "IChO",
+    "year": 2026,
+    "stage": "theoretical",
+    "kind": "problems",
+    "question_number": 2,
+    "full_exam_component": "icho-2026-theoretical-q2-problems",
+    "title": "IChO 2026 第 2 题原题与空白选图",
+    "source_url": "https://drive.google.com/uc?export=download&id=1t62uIDXAHK8xj_SS7zmqTDzhy0oqjGj8",
+    "landing_url": "https://icho2026.uz/problems",
+    "authority": "主办方英文题面与官方英文空白答题纸汇编",
+    "local_path": "originals/foreign/icho-2026-theoretical-figures-problem2.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-22",
+    "notes": "官方英文单题原件四页附空白答题纸 A2-3 的 2.4 选图、A2-6 的 2.7 选图。",
+    "source_materials": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=1t62uIDXAHK8xj_SS7zmqTDzhy0oqjGj8",
+        "pages": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sha256": "06300412b73f310672397d83e047696ce1df85f5b07ec02b0529f11fc4d4912c"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Theory_AS_official.pdf",
+        "pages": [
+          8,
+          11
+        ],
+        "printed_pages": [
+          "A2-3",
+          "A2-6"
+        ],
+        "clips": [
+          [
+            53,
+            404,
+            542,
+            754
+          ],
+          [
+            53,
+            157,
+            542,
+            667
+          ]
+        ],
+        "sha256": "4564edebdfb3949bffaeb92d9ad0e3954ede66741343b41abc1b5f4d7d784229"
+      }
+    ],
+    "sha256": "62f385969f3e5566a6d711b5f6278e6348bdc59d589c2843312fafa25ca6ece8",
+    "size_bytes": 563850,
+    "pages": 6
+  },
+  {
     "id": "CHEMDES-2020-task",
     "competition": "CHEMDES",
     "year": 2020,

@@ -2235,19 +2235,71 @@
     "notes": "Organizer-supplied individual question PDF; all original pages retained."
   },
   {
-    "resource_id": "icho-2026-theoretical-q2-problems",
+    "resource_id": "icho-2026-theoretical-figures-problem2",
     "role": "problems",
     "sections": [
       {
         "number": 2,
         "title": "T2. Kinetics of the Belousov-Zhabotinsky reaction",
-        "page": 1,
-        "y": 0.0,
-        "end_page": 4,
-        "end_y": 841.89
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 5,
+            "clip": [
+              0,
+              0,
+              489.0,
+              350.0
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              489.0,
+              510.0
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Organizer-supplied individual question PDF; all original pages retained."
+    "notes": "前四页是主办方英文题面，末两页是 2.4 和 2.7 的空白选图。"
   },
   {
     "resource_id": "icho-2026-theoretical-q3-problems",

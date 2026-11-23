@@ -23265,7 +23265,7 @@
     ],
     "text_excerpt": "Theory Q2-1 English (Official) T2. Kinetics of the Belousov-Zhabotinsky reaction 6% 2.1 2.2 2.3 2.4 2.5 2.6 2.7 ∑ 2 11 4 2 9 4 3 35 When the chemicals KBrO3, CH2(COOH)2 (malonic acid, – MA), Ce(SO4)2, and H2SO4 are mixed, the concentration, C, of Ce species and the colour of the solution oscillates between yellow (due to Ce4+) and colourless (due to Ce3+). A schematic picture is given below: 2.1 Write the overall bal",
     "problem": {
-      "resource_id": "icho-2026-theoretical-q2-problems",
+      "resource_id": "icho-2026-theoretical-figures-problem2",
       "segments": [
         {
           "page": 1,
@@ -23275,8 +23275,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-theoretical-q2-problems/q02-problem-01.webp",
-          "sha256": "feef0ea2f3301c3ee99fe21abf4cab0b8cd3f232772371e576769cd74a69b0ac"
+          "image": "derived/icho-2026-theoretical-figures-problem2/q02-problem-01.webp",
+          "sha256": "f7b94b9031688a7e2bc916ff59e1476ebcff7adc426d005b7575466997c87893"
         },
         {
           "page": 2,
@@ -23286,8 +23286,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-theoretical-q2-problems/q02-problem-02.webp",
-          "sha256": "00be942a7f89c38fa1d351fc5981357afa6e11c400acc94d50c6f89f39e1fc5c"
+          "image": "derived/icho-2026-theoretical-figures-problem2/q02-problem-02.webp",
+          "sha256": "f52606c8c0b08a00ce962fded241568b80685331d1579f228b1bafb36d012866"
         },
         {
           "page": 3,
@@ -23297,8 +23297,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-theoretical-q2-problems/q02-problem-03.webp",
-          "sha256": "0008b481d97d543ed791f9c233ca50a9411436561df82b9858b7f599661d3d8f"
+          "image": "derived/icho-2026-theoretical-figures-problem2/q02-problem-03.webp",
+          "sha256": "f790186a546cb6ea108fb4cf5041b2b8e2ee5083d50ba9aa450b714ed111da23"
         },
         {
           "page": 4,
@@ -23308,11 +23308,33 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-theoretical-q2-problems/q02-problem-04.webp",
-          "sha256": "56dc09acf85227defda4c9875196ef3d1fc42bb77fe41a36a262ee425eece779"
+          "image": "derived/icho-2026-theoretical-figures-problem2/q02-problem-04.webp",
+          "sha256": "30aa5e28a63e98686e27c07ea0fb3fecb121d0138514b09d681d89a904192655"
+        },
+        {
+          "page": 5,
+          "clip": [
+            0.0,
+            0.0,
+            489.0,
+            350.0
+          ],
+          "image": "derived/icho-2026-theoretical-figures-problem2/q02-problem-05.webp",
+          "sha256": "4545939be6f6be331510c636ea45508fad2dfb1ef0407ec3d744c6c8c17bbb65"
+        },
+        {
+          "page": 6,
+          "clip": [
+            0.0,
+            0.0,
+            489.0,
+            510.0
+          ],
+          "image": "derived/icho-2026-theoretical-figures-problem2/q02-problem-06.webp",
+          "sha256": "fda5ad6a7e4e74c1a51f274688db786c18f813319d644c2290ebd33dc12ab1b7"
         }
       ],
-      "notes": "Organizer-supplied individual question PDF; all original pages retained."
+      "notes": "前四页是主办方英文题面，末两页是 2.4 和 2.7 的空白选图。"
     },
     "solution": {
       "resource_id": "icho-2026-theoretical-q2-solutions",
@@ -23409,9 +23431,9 @@
       "notes": "Organizer-supplied individual question PDF; all original pages retained."
     },
     "review_status": "machine_checked",
-    "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 Organizer-supplied individual question PDF; all original pages retained.",
+    "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 前四页是主办方英文题面，末两页是 2.4 和 2.7 的空白选图。",
     "classification_method": "keyword-assisted; unreviewed",
-    "excerpt_method": "native"
+    "excerpt_method": "ocr"
   },
   {
     "id": "icho-2026-theoretical-q3",

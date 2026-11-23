@@ -1,0 +1,129 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-22T15:07:37+00:00",
+  "packet_sha256": "589e3f8921d2e8008d7efaf89daece7d1429dd9d1982482dbabd315731cb990f",
+  "sources": {
+    "usnco-2022-national-ii-q1": [
+      [
+        "derived/usnco-2022-national-ii-combined/q01-problem-01.webp",
+        "949365524f5b911ab6b938cfc9439d9ee86cb30acd1fb03929996cdc56f7549e",
+        3
+      ]
+    ],
+    "usnco-2022-national-ii-q2": [
+      [
+        "derived/usnco-2022-national-ii-combined/q02-problem-01.webp",
+        "77c30d5485bb68591d6e27f6d298c619253ba94339c0babc88f0e49bf24edaa9",
+        4
+      ],
+      [
+        "derived/usnco-2022-national-ii-combined/q02-problem-02.webp",
+        "5e4d5593978a6349d14c7e0e87d820fbf7ef6ce88c043fff4f49f3b839f28c7a",
+        5
+      ]
+    ],
+    "usnco-2022-national-ii-q3": [
+      [
+        "derived/usnco-2022-national-ii-combined/q03-problem-01.webp",
+        "bd0aa280e5112b41f217cbc500285e20bd6efaf7d4ce42b1c027094f2fc35959",
+        6
+      ],
+      [
+        "derived/usnco-2022-national-ii-combined/q03-problem-02.webp",
+        "8ef29c791b0b979b13c7a9ab27f12338f69717acfa531599f6abdb4a1011a21b",
+        7
+      ]
+    ]
+  },
+  "entries": {
+    "usnco-2022-national-ii-q1": {
+      "title": "气体密度和银量法鉴定氯氟烃结构",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 从气体密度求摩尔质量",
+          "body": "由 PV=nRT 和 ρ=m/V 得 M=ρRT/P=6.895×0.0831446×298.15/1.00≈170.9 g/mol，按压力有效位数约 171 g/mol。"
+        },
+        {
+          "label": "(b) 银量法确定氯原子数",
+          "body": "初始 n(A)=1.00×0.1000/(0.0831446×298.15)=4.034×10⁻³ mol。到终点前 Ag⁺ 与 Cl⁻ 一比一生成 AgCl，在 Cl⁻ 耗尽附近微量过量 Ag⁺ 与 CrO₄²⁻ 显红色。n(Cl⁻)≈0.3540×0.02279=8.068×10⁻³ mol，二者比为 2.000，故每分子含两个 Cl。"
+        },
+        {
+          "label": "(c) 分子式",
+          "body": "扣除 2×35.45 后约余 100.0 g/mol 由 C 和 F 组成。12.01n_C+19.00n_F≈100.0 的小正整数解为 n_C=2、n_F=4，且满足饱和两碳骨架的六个卤素位置。分子式 C₂Cl₂F₄。"
+        },
+        {
+          "label": "(d) 异构体与氟谱",
+          "body": "A 可写 ClF₂C–CF₂Cl，两端经分子等价性互换，同一端两个 F 也化学等价，只有一类 F。B 写 Cl₂FC–CF₃，单 F 位置与 CF₃ 的三个 F 不等价，分别给两类环境。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "usnco-2022-national-ii-q2": {
+      "title": "氨缓冲液配制与氯化银竞争配位",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 浓氨水的 pH",
+          "body": "取 K_w=1.0×10⁻¹⁴。K_b=K_w/K_a=1.79×10⁻⁵。用 x²/(0.80−x)=K_b 得 [OH⁻]≈3.77×10⁻³ M，pOH≈2.42，pH≈11.58。"
+        },
+        {
+          "label": "(b) 氨与氯化铵比例",
+          "body": "pK_a=−log(5.6×10⁻¹⁰)=9.252。pH=pK_a+log([NH₃]/[NH₄⁺])，所需物质的量比 10^(9.20−9.252)≈0.888。"
+        },
+        {
+          "label": "(c) 缓冲液投料",
+          "body": "总含氮物质的量 0.500×0.50=0.250 mol。n(NH₃)=0.250×0.888/(1+0.888)=0.1176 mol，n(NH₄Cl)=0.1324 mol。需约 147 mL 的 0.80 M 氨水和 7.08 g NH₄Cl，加水至总容积 500 mL。"
+        },
+        {
+          "label": "(d)(i) 是否沉淀",
+          "body": "混合后总体积约 0.510 L。先假定没有 AgCl 固体并允许 Ag⁺ 配位，C_Ag=0.00100/0.510=1.96×10⁻³ M，[NH₃]≈0.2305 M、[Cl⁻]≈0.2597 M。[Ag⁺]≈C_Ag/(1+K_f[NH₃]²)=2.31×10⁻⁹ M。Q_sp≈6.0×10⁻¹⁰>K_sp，故假设的无固体平衡过饱和。"
+        },
+        {
+          "label": "(d)(ii) 自由银浓度",
+          "body": "有 AgCl(s) 时 [Ag⁺]=K_sp/[Cl⁻]≈6.93×10⁻¹⁰ M。若把少量氯损失和氨配位消耗同时列入，记 a、b、z、s 分别为自由 Ag⁺、Ag(NH₃)₂⁺、游离 Cl⁻ 和固体的 mol/L 量。用 a+b+s=C_Ag、z+s=C_Cl、az=K_sp、b=K_f a[NH₃]²，加上氮总量及氨铵缓冲的电荷守恒，可得 z≈0.2583 M、a≈6.97×10⁻¹⁰ M。"
+        },
+        {
+          "label": "(d)(iii) 沉淀质量",
+          "body": "b≈1.6×10⁷×(6.93×10⁻¹⁰)×0.2305²≈5.89×10⁻⁴ M。析出 n≈0.00100−0.510(a+b)≈7.00×10⁻⁴ mol，m≈0.100 g。联立修正后约 0.1005 g，同一报告精度。"
+        }
+      ],
+      "uncertainties": [
+        "按体积可加并以浓度代活度处理。精确联立在题给物种内计算，近似法中氯化物和游离氨的相对消耗均小。"
+      ]
+    },
+    "usnco-2022-national-ii-q3": {
+      "title": "溴的气相解离、分子轨道与电子简并熵",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "(a) 气相键能",
+          "body": "Br₂(g)→2Br(g)，ΔH°=2×111.9−30.9=192.9 kJ/mol。"
+        },
+        {
+          "label": "(b) 平衡原子数",
+          "body": "ΔS°=2×175.0−245.4=104.6 J·mol⁻¹·K⁻¹。298 K 时 ΔG°=161.73 kJ/mol，K_p=exp(−ΔG°/RT)≈4.49×10⁻²⁹。取 p°=1 bar，[p(Br)/p°]²=K_p p(Br₂)/p°，有 p(Br)≈2.12×10⁻¹⁵ bar。N=pV N_A/(RT)≈5.15×10⁷ 个。若 0.100 bar 指起始 Br₂，解离消耗的比例可忽略。"
+        },
+        {
+          "label": "(c) 离子键能",
+          "body": "从 Br₂ 出发，先解离再电离一原子，或先电离分子再解离，终态相同。D(Br₂⁺)=D(Br₂)+IE(Br)−IE(Br₂)=192.9+1145.9−1025.1=313.7 kJ/mol。"
+        },
+        {
+          "label": "(d) 分子轨道解释",
+          "body": "Br₂ 价层有 14 个电子，最高占据的 π* 为反键轨道。电离移走一个反键电子，按简单分子轨道计数，键级从 1 增至 1.5，Br₂⁺ 的键解离焓较高。"
+        },
+        {
+          "label": "(e) 气液平衡求液体熵",
+          "body": "在 p_sat=0.283 bar 时气液平衡，0=ΔG°_vap+RT ln(p_sat/p°)，故 ΔG°_vap≈3.13 kJ/mol。Br₂(l) 是 298 K 元素标准态，ΔH°_vap=30.9 kJ/mol。ΔS°_vap=(30.9−3.13)×1000/298≈93.2 J·mol⁻¹·K⁻¹，S°(Br₂,l)=245.4−93.2≈152.2 J·mol⁻¹·K⁻¹。"
+        },
+        {
+          "label": "(f) 电子简并以及 As 行的数据限制",
+          "body": "理想单原子气体的平动熵随质量缓增，电子简并可另外给 R ln g。As、Se、Br、Kr 的 4p 占据依次为 3、4、5、6。由 Hund 规则的基态能级 ⁴S₃/₂、³P₂、²P₃/₂、¹S₀，g=2J+1 依次为 4、5、4、1。Se 比 As 多一电子简并度，Br 与 As 的 g 相同但原子质量更大。Se、Br 比 Kr 多 R ln g 项，故这四者可有非单调排序。用同一规范作定量检查，298 K、1 bar 的平动熵约为 162.68、163.33、163.48、164.07，加电子基态项给 174.20、176.72、175.01、164.07 J·mol⁻¹·K⁻¹。除 As 外都吻合给值。As 的 163.2 接近平动项，但按其 ⁴S₃/₂ 态不能把四重简并省去，所以题表 As 的具体值需另核。"
+        }
+      ],
+      "uncertainties": [
+        "(f) 仅按题面数据和单原子理想气体的基态简并模型独立判断。As 行的值与这一共同口径不一致，暂无原数据出处。"
+      ]
+    }
+  }
+}

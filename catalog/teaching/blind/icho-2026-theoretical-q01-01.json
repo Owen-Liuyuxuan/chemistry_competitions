@@ -1,0 +1,62 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-22T15:03:12+00:00",
+  "packet_sha256": "29782785c5ad8ad78d2c9c33bb2933ac1b3dbdeef75b915dc626d001665bb829",
+  "sources": {
+    "icho-2026-theoretical-q1": [
+      [
+        "derived/icho-2026-theoretical-q1-problems/q01-problem-01.webp",
+        "d80cefe50d236cab744c83320de29fdd198fc48fa86f4dabe9b9e628a8198051",
+        1
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-problems/q01-problem-02.webp",
+        "5aa1bc9eced0d3ca1e8444a5c7010edd4fe3e6ca20f6ad6c5c3c3edf4bdcf61c",
+        2
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-problems/q01-problem-03.webp",
+        "1a9a724faf8ae232358e5f30344c318a345bda8296b2053a75630651eebefe9d",
+        3
+      ],
+      [
+        "derived/icho-2026-theoretical-q1-problems/q01-problem-04.webp",
+        "b8cb1d2cc2de315f95fc6ea2a8aae7365c992532e7ebc7266174976d50688eb2",
+        4
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-theoretical-q1": {
+      "title": "蓝色植物提取物与铝的有机矿物",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "1.1 酸催化关环",
+          "body": "X＝6（芳樟醇，linalool），Y＝3（1,8-桉叶素，1,8-cineole）。二者同为 C₁₀H₁₈O。6 的不饱和链状萜醇可经酸催化烯丙位重排、环化和成醚得到 3。3 的两个环内 –CH₂CH₂– 路径互为镜像，含氧桥及桥头取代基位于该对称面。"
+        },
+        {
+          "label": "1.2 蓝色化合物及同分异构骨架",
+          "body": "Z＝7（母菊薁，chamazulene，C₁₄H₁₆）。其名义分子质量为 184。若以一个 Cl 取代一个 H，含 ³⁵Cl 和 ³⁷Cl 的分子离子分别为 m/z 218、220，约 3:1 的强度符合单氯取代。A 是薁，画五元环与七元环共用一条边，十个 sp² 碳以单双键交替表示，例如 Kekulé SMILES C1=CC=C2C=CC=C2C=C1。分子平面及通过共边中点并垂直它的竖直平面互相垂直。B 是萘，把 A 的两个环改为沿一条边稠合的两个六元环，Kekulé SMILES C1=CC=C2C=CC=CC2=C1，有三个相互垂直的镜面。"
+        },
+        {
+          "label": "1.3 由单个 ¹³C 峰识别酚",
+          "body": "n 个碳的全 ¹²C 分子比例为 pⁿ，恰含一个 ¹³C 的比例为 n(1−p)pⁿ⁻¹。p＝0.989，故 I(M＋1)/I(M)＝n×0.011/0.989＝1/9，解得 n≈9.99，即 10。题表十碳成分中 5 是有游离酚羟基的丁香酚，结构为 HO–C₆H₃(OCH₃)–CH₂CH＝CH₂（甲氧基邻位、烯丙基对位）。Fe³⁺ 与酚类配位产生显色，故 W＝5。"
+        },
+        {
+          "label": "1.4 氟化铝水合物与冰晶石",
+          "body": "Q＝Al，D＝Na₃AlF₆。冰晶石用于铝的工业电解，其 M≈209.94 g mol⁻¹，Na 和 Al 质量分数分别约为 32.85% 和 12.85%。无水 C＝AlF₃，它与 3 NaF 在计量上生成 1 Na₃AlF₆。由 18.015x/(83.98＋18.015x)＝0.3916 求得 x≈3，因此沉淀为 AlF₃·3H₂O。"
+        },
+        {
+          "label": "1.5 六甲基苯、苯六甲酸及三酸酐",
+          "body": "E 为六甲基苯 C₆(CH₃)₆，苯六个顶点各接一个甲基，按组成计算 H 质量分数约 11.18%，且有垂直环面的六重轴。氧化把六个侧链全部变成羧基，F 为苯六甲酸 C₆(COOH)₆。脱水时相邻羧基成对关环，画 G 的苯环按 1–6 编号，分别在 1–2、3–4、5–6 三条交替边上稠合 –C(＝O)–O–C(＝O)– 形成三个五元酸酐环。G＝C₁₂O₉，M 中 O 约占 49.98%，有三重旋转轴。"
+        },
+        {
+          "label": "1.6 热重法确定无水盐、结晶水和残渣",
+          "body": "F 的阴离子 C₁₂O₁₂⁶⁻ 用两个 Al³⁺ 配平。无水盐 Al₂(C₁₂O₁₂) 的式量约 390.08。空气中有机酸根氧化分解后，H 为 Al₂O₃，式量 101.96，因此无水盐的残渣比例 101.96/390.08≈26.14%，和 1.50/5.75≈26.09% 吻合。首段失水 4.25 g，按无水盐 5.75/390.08 mol 与水 4.25/18.015 mol 的比求得 16.0 个水。石头是 Al₂(C₁₂O₁₂)·16H₂O（蜜蜡石，mellite）。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

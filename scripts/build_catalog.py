@@ -86,13 +86,14 @@ for p in papers:
  if p['competition']=='IChO' and p['year']==2026:
   for role,key in [('problems','problem_resource_id'),('solutions','solution_resource_id')]:
    hs=sorted([h for h in hints if h['paper_id']==p['id'] and h['role']==role],key=lambda h:h['sections'][0]['number'])
+   component_ids=[rs[h['resource_id']].get('full_exam_component',h['resource_id']) for h in hs]
    rid=p['id']+'-assembled-'+role;path=R/'originals/foreign'/f'{rid}.pdf'
    if not path.exists():
     d=fitz.open()
-    for h in hs:
-     with fitz.open(R/rs[h['resource_id']]['local_path']) as src:d.insert_pdf(src)
+    for component in component_ids:
+     with fitz.open(R/rs[component]['local_path']) as src:d.insert_pdf(src)
     d.save(path,deflate=True);d.close()
-   rr=dict(id=rid,competition='IChO',year=2026,stage=p['stage'],kind=role,title=p['title']+' 整卷汇编',source_url=rs[hs[0]['resource_id']]['landing_url'],landing_url=rs[hs[0]['resource_id']]['landing_url'],authority='官方独立单题PDF顺序汇编',local_path=path.relative_to(R).as_posix(),status='downloaded',notes='由官方单题文件按题号合并，单题原件与来源完整保留。',components=[h['resource_id'] for h in hs],checked_at=DATE)
+   rr=dict(id=rid,competition='IChO',year=2026,stage=p['stage'],kind=role,title=p['title']+' 整卷汇编',source_url=rs[component_ids[0]]['landing_url'],landing_url=rs[component_ids[0]]['landing_url'],authority='官方独立单题PDF顺序汇编',local_path=path.relative_to(R).as_posix(),status='downloaded',notes='由官方单题文件按题号合并，单题原件与来源完整保留。',components=component_ids,checked_at=DATE)
    b=path.read_bytes();rr.update(sha256=hashlib.sha256(b).hexdigest(),size_bytes=len(b));rr['pages']=len(fitz.open(path));rs[rid]=rr;p[key]=rid
 questions={};docs={};cache={};audit=[]
 def doc(rid):
