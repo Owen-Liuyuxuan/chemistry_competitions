@@ -1,0 +1,89 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-28T12:55:25+00:00",
+  "packet_sha256": "68318ca49e16c40e827f327e21524935fe2d136c62916752899addd8570a116b",
+  "sources": {
+    "ccho-2023-preliminary-1-q1": [
+      [
+        "derived/ccho-2023-official-1-solutions/q01-solution-01.webp",
+        "0c09d96be55686bd93dd5d1d1582c4f7c7adbc78684b4b1ee3517f396630f181",
+        1
+      ]
+    ],
+    "ccho-2023-preliminary-1-q2": [
+      [
+        "derived/ccho-2023-official-1-solutions/q02-solution-01.webp",
+        "a654f782d95ec083ee7f2b145b00ed782c9a949fcf11b457d56e0f6ecb9f791c",
+        1
+      ],
+      [
+        "derived/ccho-2023-official-1-solutions/q02-solution-02.webp",
+        "ccc4a020fed5d1e3e8f164d1abd34c3091121c4e74ced0971f534919324ec647",
+        2
+      ]
+    ],
+    "ccho-2023-preliminary-1-q3": [
+      [
+        "derived/ccho-2023-official-1-solutions/q03-solution-01.webp",
+        "a6cd2b322f5009e45c83b07eceeb3772bb9f63eb9fd0222d4e7f3d3bc94f59f7",
+        2
+      ],
+      [
+        "derived/ccho-2023-official-1-solutions/q03-solution-02.webp",
+        "33b1393b847ad2a4fb96793fcfc5695ca8ea24f4c23ac2d1a73372cb088166cf",
+        3
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2023-preliminary-1-q1": {
+      "verdict": "corrected",
+      "comparison": "评分第 1 页。1-1 的 2GaN+3Cl₂→2GaCl₃+N₂ 一致。1-2 组成、全部 Ga 氧化态与 C、D 的端碘和 Ga–Ga 单键均一致。1-3 的 F 为 Na₂[Ar′Ga≡GaAr′]，与盲解一致。E 的评分结构为中性 Ar′Ga=GaAr′，须删去盲解中多画的两个碘，并将 E 的 Ga–Ga 画为形式双键。钠还原是 E 获得两个电子形成 F。",
+      "checks": [
+        "按总组成，Ga₂⁰·Ga⁺[GaI₄]⁻ 含 4 Ga、4 I；Ga₂⁰·(Ga⁺)₂[I₃Ga–GaI₃]²⁻ 含 6 Ga、6 I。C 中 Ga 为 +III，D 为 +II。",
+        "D 的两个 Ga 各由三个 Ga–I 与一条 Ga–Ga 键共享八电子。",
+        "E 的中性 Lewis 式每个 Ga 具一条 Ga–C 与一条 Ga=Ga，F 的负电荷与 Na⁺、还原电子及形式三键同时守恒。"
+      ],
+      "pitfalls": [
+        "名义组成 GaI 是总体化学计量，不能直接给每个 Ga 标 +I。",
+        "键长缩短可支持增强的相互作用，F 的形式三键还使用了题设的八隅体假设。强行把原料碘带进晶体 E 会错定结构。"
+      ],
+      "teaching": [
+        "先按电荷和端碘数分析阴离子，再将同一元素的氧化态、形式电荷与八隅体计数分别核对。",
+        "画出参考的 E 和 F 电子计数，令两条碳镓键保持，示范二电子还原如何改变形式 Ga–Ga 键级。"
+      ]
+    },
+    "ccho-2023-preliminary-1-q2": {
+      "verdict": "source_issue",
+      "comparison": "评分第 2 页。2-1 的三条净离子式和 I₂/I₃⁻ 两套写法一致。2-2 两边均得 x=y=2，盲解采用原题 0.02864 mol·L⁻¹ 且重算的中间量更自洽。参考铜量计算行少印浓度末位 4，水质量 0.1816 g 与其给出的溶质量不符，最终整数化学式正确。",
+      "checks": [
+        "复核原图 Cl⁻ 滴定体积为 19.52 mL。取全样，Cl⁻=20.22272 mmol，Cu²⁺=5.05496 mmol。量比 4.00057 代入 x+2 得 x≈2。",
+        "m(H₂O)=1.4026−0.00505496×(2×53.49+134.5)=0.18193 g，用参考水式量 18.01 得 y=1.9983。参考印 0.0286 时只能给约 5.0479 mmol，其 5.055 mmol 实际对应题给 0.02864。"
+      ],
+      "pitfalls": [
+        "Cu²⁺ 先变成 CuI，两个 Cu²⁺ 生成一个 I₂，随后一个 I₂ 消耗两个 S₂O₃²⁻，所以铜与硫代硫酸根最终 1∶1。",
+        "Cl/Cu 给 x+2。算水质量时使用全样铜量和全样称量，不能混用分样尺度。"
+      ],
+      "teaching": [
+        "让学生分别用水质量法和式量差法算 y，再用同样 10 倍定容系数验证两条路径。"
+      ]
+    },
+    "ccho-2023-preliminary-1-q3": {
+      "verdict": "matches",
+      "comparison": "评分第 3 页。3-1-1 生成尖晶石的净方程、3-1-2 的酸歧化及富集性能下降、3-2-1 的 x≈0.61、3-2-2 的阴极氧还原和阳极脱锂均与盲解一致。",
+      "checks": [
+        "3-1-1 Mn 平均价由 +4 降至 +3.5，每 8 Mn 得 4e⁻，晶格氧产生一分子 O₂ 补足计量。",
+        "3-1-2 2LiMn₂O₄+4H⁺→3MnO₂+2Li⁺+Mn²⁺+2H₂O，计量体现 Mn³⁺ 歧化及锰损失。",
+        "3-2-1 反应为 2MnO₂+xLi⁺+xe⁻→LiₓMn₂O₄。1.625 C 对应 1.68×10⁻⁵ mol Li⁺，除以 2.76×10⁻⁵ mol Mn₂O₄ 单位。3-2-2 电源 2 接通时中央电极改作脱锂阳极，电极 2 以 O₂+2H₂O+4e⁻→4OH⁻ 作阴极。"
+      ],
+      "pitfalls": [
+        "算 x 的计量基准为两个 MnO₂，而非一个 MnO₂。",
+        "电源 1、2 交替工作时同一个中央电极的极性反转，图中电极 2 和 MnO₂ 电极要分清。"
+      ],
+      "teaching": [
+        "把阳离子交换的主体过程、酸歧化导致的损失、外电源驱动的嵌入和脱嵌分别写出，再按钝化或电荷守恒讨论各自后果。"
+      ]
+    }
+  },
+  "blind_sha256": "851222f231092b59bbd984619ce7dacf7c2b729e0efabd9ab0ffc0b69a4467c3"
+}

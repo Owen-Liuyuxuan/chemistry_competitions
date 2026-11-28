@@ -1,0 +1,96 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-28T12:54:20+00:00",
+  "packet_sha256": "a2d33126386a4590a97cd3b510be277fa5649830ece58609d7ef49527cfb6e5a",
+  "sources": {
+    "ccho-2023-preliminary-1-q1": [
+      [
+        "derived/ccho-2023-official-1-problems/q01-problem-01.webp",
+        "ac9b47b6c0b5d6afb414124c9c1c9c80fc5672dfe34dd88c6d50126bc71f9992",
+        1
+      ]
+    ],
+    "ccho-2023-preliminary-1-q2": [
+      [
+        "derived/ccho-2023-official-1-problems/q02-problem-01.webp",
+        "827bf3a517f2ebdd49c20c3d1994cc6e564a32f45ef3bdc07558e87d000fda1d",
+        1
+      ]
+    ],
+    "ccho-2023-preliminary-1-q3": [
+      [
+        "derived/ccho-2023-official-1-problems/q03-problem-01.webp",
+        "a6643413183d88e2baa5920d091ebad15ad2209e9320e1604822644cdc16817c",
+        1
+      ],
+      [
+        "derived/ccho-2023-official-1-problems/q03-problem-02.webp",
+        "14be6034f89d46d7cd82e16a914f723f410830b976269744e291085f60f8ec86",
+        2
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2023-preliminary-1-q1": {
+      "title": "氮化镓刻蚀与低价镓的键合",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "1-1 氮化镓的氯化总反应",
+          "body": "2GaN+3Cl₂→2GaCl₃+N₂，Ar 为等离子体工作气体。Ga 形式氧化态仍为 +III，氮从 −III 到 0，氯从 0 到 −I，电子与原子数均守恒。"
+        },
+        {
+          "label": "1-2 两种混合氧化态组成",
+          "body": "A 写作 Ga₂⁰·Ga⁺[GaI₄]⁻，C 为四面体 [GaI₄]⁻。游离组分 Ga₂ 的 Ga 为 0，单原子阳离子为 +I，C 中 Ga 为 +III。B 写作 Ga₂⁰·(Ga⁺)₂[Ga₂I₆]²⁻，D 为 [I₃Ga–GaI₃]²⁻，六个 I 都作端基，两 Ga 由一个 Ga–Ga 单键相连，各为 +II。B 的其余 Ga 同样分为 0 和 +I。C、D 每个 Ga 周围各有四个键，每个端 I 有一键三孤对，阴离子均满足八隅体。"
+        },
+        {
+          "label": "1-3 E 与 F 的镓镓键",
+          "body": "E 写作 Ar′–Ga(I)–Ga(I)–Ar′，括号是分别连在两个 Ga 上的碘原子，各 Ga 与 Ar′、I 和另一 Ga 相连。由 Na 使两个 I 以 NaI 离开并补给电子，F 按八隅体假说画 Na₂[Ar′–Ga≡Ga–Ar′]。阴离子中每个 Ga 有一条 Ga–C 键和形式上的 Ga≡Ga，Lewis 形式电荷各为 −1。键长缩短与较强 Ga–Ga 相互作用相符，题设的八隅体模型给出形式三键。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ccho-2023-preliminary-1-q2": {
+      "title": "复盐的银量与碘量定量",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "2-1 三个滴定反应",
+          "body": "(1) Ag⁺+Cl⁻→AgCl(s)。(2) 2Cu²⁺+4I⁻→2CuI(s)+I₂，过量碘离子时也可写 2Cu²⁺+5I⁻→2CuI(s)+I₃⁻。(3) I₂+2S₂O₃²⁻→2I⁻+S₄O₆²⁻，I₃⁻ 写法则生成 3I⁻。"
+        },
+        {
+          "label": "2-2 氯铜比",
+          "body": "同体积试液各 25.00 mL，银量法得 n(Cl⁻)=0.1036×0.01952=2.02227×10⁻³ mol。碘量法的 n(Cu²⁺)=n(S₂O₃²⁻)=0.02864×0.01765=5.05496×10⁻⁴ mol。故 Cl/Cu≈4.0006=x+2，得到 x=2。"
+        },
+        {
+          "label": "2-2 水合数",
+          "body": "全样含 5.05496×10⁻³ mol Cu，式量据 m/n≈277.47 g·mol⁻¹。扣除 2×53.49+134.5=241.48 g·mol⁻¹，余量约 35.99 g·mol⁻¹ 对应 y=2。A 为 2NH₄Cl·CuCl₂·2H₂O。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ccho-2023-preliminary-1-q3": {
+      "title": "锰氧化物离子筛与电化学提锂",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "3-1-1 尖晶石生成",
+          "body": "2Li₂CO₃+8MnO₂→4LiMn₂O₄+2CO₂↑+O₂↑。LiMn₂O₄ 中 Mn 平均价为 +3.5，对比原 MnO₂ 中的 +4 可用失氧核对电子守恒。"
+        },
+        {
+          "label": "3-1-2 酸中歧化与容量",
+          "body": "晶格 Mn(III) 歧化为进入溶液的 Mn²⁺ 与留在固相的 Mn(IV)。总体可写 2LiMn₂O₄+4H⁺→2Li⁺+Mn²⁺+3MnO₂+2H₂O。损失 Mn 改变或破坏离子筛骨架并消耗可循环位点，通常导致再生后的 Li⁺ 吸附容量及循环性能下降。"
+        },
+        {
+          "label": "3-2-1 法拉第计量",
+          "body": "MnO₂ 电极为嵌锂端。假定嵌入 1 mol Li⁺ 对应 1 mol 电子且电流用于嵌锂，累计 n(e⁻)=5.0×10⁻³×325/96485=1.684×10⁻⁵ mol。4.8 mg MnO₂ 有 n(MnO₂)=5.52×10⁻⁵ mol，LiₓMn₂O₄ 的骨架计量单位为其一半，x≈0.61。"
+        },
+        {
+          "label": "3-2-2 脱嵌与氧还原",
+          "body": "中央脱锂电极为阳极，LiₓMn₂O₄→2MnO₂+xLi⁺+xe⁻。向电极 2 通空气的碱性阴极反应为 O₂+2H₂O+4e⁻→4OH⁻。Li⁺ 穿阳离子膜进入腔室 2，伴随 OH⁻ 的生成，富集为 LiOH。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

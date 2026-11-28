@@ -1,0 +1,323 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-28T12:57:08+00:00",
+  "packet_sha256": "7d55989ed8ae9390fd45f68f3820809d0df3c1707c4e072f3fa0312d034a8d95",
+  "sources": {
+    "icho-2026-practical-q1": [
+      [
+        "derived/icho-2026-practical-booklet-problem1/q01-problem-01.webp",
+        "49104b6a611ea1e87e9025cb6799eae29e52fa6b44381a40643757300c65de75",
+        1
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem1/q01-problem-02.webp",
+        "153583452a12b6eef077f581768f44a595b7868d6b381b5bc96acf077a735db3",
+        2
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem1/q01-problem-03.webp",
+        "e2d2cf3432c900aff7e25d1c72e3dcba2dbed113cda5cc0e20447d73f6e58d5d",
+        3
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem1/q01-problem-04.webp",
+        "c22534b700acd449871c18f347a9fdfc2908c745ac2aa3d7fdf53f4d14018a0b",
+        4
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem1/q01-problem-05.webp",
+        "aca4a1ffca3294f5e8fe379c934b13a17eb827e866b462ec4664420f62c2fdee",
+        5
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem1/q01-problem-06.webp",
+        "d55cf91219c94d607c666786993c3964c2af4f9ea24b0f2e0f38327187178f89",
+        6
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem1/q01-problem-07.webp",
+        "12dafe6054b36247945590c175448d92ef01d30ce5b8601f2a08fa9e4a485d61",
+        7
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem1/q01-problem-08.webp",
+        "e39e308c4d92badd90079df2aa8ff33f3cfc00793db3b1d9cf6680457c988c61",
+        8
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem1/q01-problem-09.webp",
+        "dcae31cada7095ade8d89f658931b6342bd79a9e0f10c3fdedc27201a97f3096",
+        9
+      ]
+    ],
+    "icho-2026-practical-q2": [
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-01.webp",
+        "c4eec636025ef053bbfb0d72e6d2f7db2f3c0504cfb711b7d004cae38a8ebcb9",
+        1
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-02.webp",
+        "4157374d5f9cd12f554929a6dc3fd96fcf9f59b9f62453fa5e71c0cbf284ccd4",
+        2
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-03.webp",
+        "b5335d325e203c388c088657ada5b1a865295ca256c473e380e7564b435f5090",
+        3
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-04.webp",
+        "db5dc7197a000ef2ed232d90505053dec2aa5d87b3da1704ab24e18fd76bc246",
+        4
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-05.webp",
+        "892adadbebd5cd1451aa27fb5437c10ba532b8eee9b3c467484c750ceb0b5c1c",
+        5
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-06.webp",
+        "0a9a60d7dc3253476445944080c7bb306eeecdc8f826cc59a23af8a4e0a5a176",
+        6
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-07.webp",
+        "4c6f00d914d57b61dae590fdb4c442218361de665a00bbcc327d3d9c95bf8791",
+        7
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-08.webp",
+        "1caad39cb267434d4346360718f86d64c99cd5a8cb00cd002ba7c1c90e1501e1",
+        8
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-09.webp",
+        "4ead6f9e440bb0468b5ee1a3ec850b9bcbfcff8d2866e0e61b0abef2062cfa52",
+        9
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-10.webp",
+        "e783d35131a502a5d83fa6b034bd2c38c10f2387c890020af33ff1ed164ea3aa",
+        10
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem2/q02-problem-11.webp",
+        "94e44219f18241731e82a26ea024943ad38d4664767efe32db85120c65ca0031",
+        11
+      ]
+    ],
+    "icho-2026-practical-q3": [
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-01.webp",
+        "8bc2c284e547ede9fa4ce03790277348081e1df98a8dd25ee0db341a766200e6",
+        1
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-02.webp",
+        "e348f34b839fb6197ffab03b3cbf1d5f774e934478ba677c0ace24bb87c37daf",
+        2
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-03.webp",
+        "dddaa5c42ea5a52f76901607552dd945909a58234416a4bf378ca434f40a0d59",
+        3
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-04.webp",
+        "d74009764d5eb29b321baf2cdd778bc442c8ebdc592f9d3503d06a14e7a13bd2",
+        4
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-05.webp",
+        "c5f919acb7bdc99b07d7516010d36147b067ddb1e5631e9a825dc5aa99c93cdf",
+        5
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-06.webp",
+        "f3afab6011f65661463b71b5e42d0174c3a0d8854c0e6bb46935fa97bcd4b881",
+        6
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-07.webp",
+        "d744172b5842ac3e24649ccc220be1082ed3f130fbd1dafa1f87819041fce3f8",
+        7
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-08.webp",
+        "f151f17ffabcb530cbbf2f2b434d2667fddda3b9ed21463288dc7e8dd953ac37",
+        8
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-09.webp",
+        "fa744290707dde46377256a2d52d59c0cfd91d07366b7c81cdc2bf4d91736b0e",
+        9
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-10.webp",
+        "87f679eae002489aff2b14eaad2465a0f601ec9822e05daa717884c58ea8162d",
+        10
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-11.webp",
+        "0e547f1e44c929cdc0fb9932e2fa5eb0deae2ef2673a59392ab162b5b3eb6dac",
+        11
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-12.webp",
+        "523a41b64190402aa04b746320237aeb2031916039a53bf1368d72ce043afcfd",
+        12
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-13.webp",
+        "633e9d5e5ac768c62924fbfe625f1720864488847b392443a736b7f83b6ae69d",
+        13
+      ],
+      [
+        "derived/icho-2026-practical-booklet-problem3/q03-problem-14.webp",
+        "b369bbce415cd10508bc0297ac6ec617e806d65fb10a9a3888460c379c70b3ea",
+        14
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-practical-q1": {
+      "title": "吡啶配合物的合成、EDTA 定量与定性鉴别",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "1.1 合成样品的交接",
+          "body": "本项以实物样品及答题纸的交接记录为准。标有考生号的样品瓶是否交回、考生与监考助手的签名及评阅称量结果均留空。湿样或转移损失会使称量偏离干燥完全时的产物量。"
+        },
+        {
+          "label": "1.2 滴定原始记录",
+          "body": "每次实验记录 V₀、V_f 及 T=V_f−V₀，单位均为 mL。每一行保留原读数，只有真实滴定记录才能填入 A1-1。"
+        },
+        {
+          "label": "1.3 接受的 EDTA 用量",
+          "body": "题设终点为稳定的蓝色。用重复滴定的相符结果确定 V_EDTA，并保留用于采纳判断的原始读数。V_EDTA 是实测量，本稿留空。"
+        },
+        {
+          "label": "1.4 初始配料的 n(X⁻)/n(Mᵏ⁺)",
+          "body": "EDTA 与金属 1∶1。令 v 为接受体积的 mL 数，则 10.0 mL 稀释液含 0.0770v/1000 mol 金属。R1-an 的原样全量定容到 100 mL，故原 10.0 mL 含 10×0.0770v/1000 mol。R1-syn 的 10.0 mL 所含金属相同。R2 提供 n(X⁻)=1.03×0.0100=0.0103 mol，所以 n(X⁻)/n(M)=13.3766/v。待 v 已知，将最终比值舍入到两位小数。"
+        },
+        {
+          "label": "1.5 T1–T3 的观察规则",
+          "body": "T1 以 Fe(III) 空白的颜色为基准，新增红或粉红是 Fe–SCN 有色配合的诊断性信号。T2 对照游离二硫腙颜色，有金属依赖的络合显色时按实际结果记色。T3 对照相同溶剂中的 Cu(II)，分别记录是否沉淀、上清是否褪色或是否无明显变化。硫氰酸铜和含吡啶的铜络合物均可能影响外观。三个勾选栏留待观测。"
+        },
+        {
+          "label": "1.6 T4 两相的观测",
+          "body": "CH₂Cl₂ 的密度 1.32 g cm⁻³，大于水相，静置分层后下层是有机相。对照同法处理的 Cu(II) 空白分别记录上层和下层变化，不能把颜色转移、混浊或界面沉淀当成同一个现象。未有实测时两相勾选留空。"
+        },
+        {
+          "label": "1.7 各试验判断的对象",
+          "body": "T1 的主要证据是 X⁻（b），T2 的主要证据是金属 Mᵏ⁺（a）。T3 和 T4 应合起来读铜配位及分配行为。用相同基质的已知 X⁻ 和 Py+X⁻ 对照，若 T3 的现象可由 X⁻ 单独重现，则该现象支持 X⁻。若 T3 或 T4 只在含 Py 时出现同样的配位颜色或下层显色，则它支持有 Py（c）；若试样符合无 Py 对照且有 Py 的阳性对照有效，才可支持无 Py（d）。仅凭无变化不能排除 Py。"
+        },
+        {
+          "label": "1.8 阴离子和金属的身份",
+          "body": "若 T1 相对空白出现特有 Fe(III)–SCN 红色，预计 X⁻=SCN⁻；代表式为 Fe³⁺+SCN⁻⇌[Fe(SCN)]²⁺。需用实测/对照确认。金属二硫腙响应可用真实颜色和标准对照归属，例如 Zn²⁺ 可形成红或粉红的二硫腙络合物，但其他金属亦有显色，且单确定 EDTA 一比一并不提供元素身份。X 和金属实测身份留空。"
+        },
+        {
+          "label": "1.9 哪种初始试剂过量",
+          "body": "在题给中性式 [M(Py)ₘXₙ] 中每个 Py 中性、每个 X⁻ 为 −1，故 n=k。设 r 为 1.4 的实测进料比。将 r/k 与 1 比较，达到 r/k≥1.01 时 X⁻ 过量至少 1%，达到 r/k≤1/1.01 时金属过量至少 1%，区间之内按题阈值为计量配料。按采纳的金属价和滴定值勾选，不能以理想配比替代实测进料。"
+        },
+        {
+          "label": "1.10 按 18 电子规则确定分子式",
+          "body": "假设 Py 与 X 都按题设为单齿，每个给 2e。金属在 g 族、价态 +k 时用 d^(g−k)。由 n=k 和 (g−k)+2m+2k=18，得 m=(18−g−k)/2。待金属和 X 确认后代入。例如有证据支持 Zn²⁺、SCN⁻、Py 三者时，d¹⁰ 与四个两电子给体吻合 [Zn(Py)₂(SCN)₂]。这是计算式的例证，不视作实测身份。"
+        }
+      ],
+      "uncertainties": [
+        "1.1–1.3、1.5–1.6 的交接、滴定和颜色记录来自现场。没有测定记录不能给唯一数字或填观察格。",
+        "1.7–1.10 的 Py 判定和最终分子式依赖真实选择性对照、金属身份以及题设单齿/中性模型。二硫腙响应自身并非完全选择性。"
+      ]
+    },
+    "icho-2026-practical-q2": {
+      "title": "酶显色指纹、浓度排序与干扰反应",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "2.1 E1–E5 与 S1–S10 的显色表",
+          "body": "记录每个孔相对相应酶试剂初色的变化。A2-1 使用 N（无变色）、Y（黄）、G（绿）、B（黑）、PR（粉/红）。E2 比较时保持题给两部分读数定义。区分颜色变化和浊度、沉降等外观差异。这 50 个格是观察记录，均不预填。"
+        },
+        {
+          "label": "2.2 从阳性指纹识别酶的底物",
+          "body": "固定一行酶，先看成分已知的 S1–S5。理论在各自专一的前提下，i（葡萄糖）阳性的列应是 S1/S2，ii（尿素）S1/S3，iii（尿酸）S3/S4，iv（胆固醇酯）S2/S5，v（三酰甘油）S4/S5。对每酶用这一对阳性列匹配物质。E2 被设计成分开的两阶段，化学上预计对应尿素和 NEZ 通道，可由孔板核验，最终配对栏不预勾。"
+        },
+        {
+          "label": "2.3 识别未知 S6–S10",
+          "body": "从五个底物中取两个共有 10 种。扣除 S1–S5，剩五对 (i,iii)、(i,v)、(ii,iv)、(ii,v)、(iii,iv)。每列 S6…S10 应用 2.2 的酶指纹找两项阳性，并校验这五对各用一次。没有每列观测无法指定五对的顺序。"
+        },
+        {
+          "label": "2.4 两个直接生成强吸收产物的反应",
+          "body": "勾 POD 与 NEZ。POD 催化由 H₂O₂ 驱动的苯酚与 4-氨基安替比林氧化偶联，形成共轭醌亚胺。NEZ 以 NH₃、苯酚和含氯氧化性物种形成共轭靛酚。前端酶负责选底物和产生 NH₃ 或 H₂O₂。"
+        },
+        {
+          "label": "2.5 根据已鉴定底物填 E1–E5 组分",
+          "body": "底物 i 的酶行填 GOD、POD；ii 填 URE、NEZ；iii 填 UOX、POD；iv 填 CHE、CHO、POD；v 填 LIP、GLK、GPO、POD。分别先生成葡萄糖氧化物兼 H₂O₂、NH₃、尿酸氧化物兼 H₂O₂、游离胆固醇再生成 H₂O₂、甘油及其磷酸酯再生成 H₂O₂。NEZ 是有显色试剂的非酶步骤，填在有该反应通道的一行。以 2.2 的实际行归属为准。"
+        },
+        {
+          "label": "2.6 比较 M1–M3 里各底物浓度",
+          "body": "F 用 E2、G 用 E4、H 用 E5。每行只比较同一酶/同一显色产物在 M1、M2、M3 的校正后强度，按从浅到深排入三个框。题设供同一时间和体积条件下强度与被测底物初浓度成正比。不同酶行因反应和消光系数不同不可直接横比。实际排名留空。"
+        },
+        {
+          "label": "2.7 干扰物与各套试剂的颜色",
+          "body": "按题给 N/Y/G/B/PR 与试剂颜色参照记录七列，保留各孔实测结果。可先理解预期的化学来源：W2 的 NH₄⁺ 能经 NH₃ 绕过 URE；W7 的对氨基酚可作靛酚的含氮芳香前体；W5 的六氰合铁(III) 有本底色且可能绕过 H₂O₂ 作显色氧化剂。W1 的葡萄糖端锁在蔗糖糖苷键里，不能以含葡萄糖单元就当 GOD 的游离葡萄糖。其他干扰，包括 W3 水杨酸、W4 安替比林衍生物、W6 胆汁酸盐的颜色和选择性，以各孔实测判断。"
+        },
+        {
+          "label": "2.8 按实际阳性孔配平反应",
+          "body": "下列是可与测到的阳性互相核对的理论净式，不能代填尚未观察的颜色。令 D=N-(4-羟基苯基)-对苯醌亚胺，式 C₁₂H₉NO₂。W2 与尿素显色体系，NH₄⁺ 与 NH₃ 由酸碱平衡联系，NH₃+2C₆H₅OH+3HOCl→D+3HCl+3H₂O。若 W7 在同一路显色，对氨基酚 H₂NC₆H₄OH + C₆H₅OH + 2HOCl → D + 2HCl + 2H₂O。若 W5 在 POD 报告体系中呈同一醌亚胺信号，可用 4-氨基安替比林+苯酚+4[Fe(CN)₆]³⁻→该报告体系醌亚胺+4[Fe(CN)₆]⁴⁻+4H⁺ 表示绕过过氧化氢的一条平衡化学路径。若观察只有与 W5 原溶液相同的底色，不能据此认定氧化偶联。"
+        }
+      ],
+      "uncertainties": [
+        "2.1、2.3、2.6、2.7 缺现场板图，颜色、未知编号和浓度名次保留待测。2.2、2.5 给出了可从观测套用的唯一指纹及组件映射。",
+        "2.8 方程是可能的显色通道。无法从空白材料判定每一条是否在题给混合物和时间窗内实际观察到。"
+      ]
+    },
+    "icho-2026-practical-q3": {
+      "title": "用滴定曲线辨酸和以花青素识别 pH",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "3.1 X3 的整位 pH",
+          "body": "以无 NaOH 时的实测 pH 四舍五入到最近整数，再在 A3-1 勾相应格。题意保证 X1–X6 初始 pH 四舍五入后相同，未给这一公共整数，X3 原始值和选择留空。"
+        },
+        {
+          "label": "3.2 X3–X6 滴定记录",
+          "body": "四张表记录 NaOH 累计体积和实测 pH。需要作图时横轴是加入的累计体积、纵轴是对应 pH，按检测到的同一变化分辨缓冲区和突跃。所有测量值及其曲线留空。"
+        },
+        {
+          "label": "3.3 当量点所处 0.5 mL 区间",
+          "body": "每对邻近测量用 ΔpH/ΔV 做有限差分，以局部最大斜率及前后斜率/曲率变化定位突跃。若同条曲线显示两个清晰局部最大，应分别标区间；近邻 pKₐ 的酸可能只给一个合并突跃。按题的开闭约定在 (V_left,V_right] 勾选，恰为刻度端点时选择以该点为右界的格。没有 pH 曲线，具体区间都不代填。"
+        },
+        {
+          "label": "3.4 匹配 X1–X6 的酸组成",
+          "body": "利用 50.0 mL 样及 0.0100 M NaOH，将每一当量体积换成酸的质子当量浓度 C_eq=c_NaOH V_eq/0.0500 L。X1 给出的 34.75 mL 对应 6.95×10⁻³ mol L⁻¹ 的酸当量。参考图出现一个明显终点且 pH₁>7，说明终点有弱酸共轭碱，纯 HB 是有力候选，不过弱酸与强酸混合或若干质子台阶重叠时也可见单个主峰。X2 的 V₂:V₁=3:2 对应 1∶1 的单质子酸与二质子酸，首突跃合计 2 份酸当量、第二次合计 3 份。结合 X3–X6 判断单质子组分是 HA 还是 HB。\n判定其余曲线时，单一突跃在近中性且无显著缓冲支持 HA，弱酸缓冲区及偏碱终点支持 HB，纯 H₂C 两个分辨点的 V₂:V₁ 应为 2:1。HA+HB 在可分辨时有强酸早期当量与弱酸终点，体积比约 2:1；但较弱或较近时首步可不显著。两种含 H₂C 的 1∶1 混合物要结合缓冲形状与累计当量数区分。把六种候选各用一次；在 X3–X6 曲线未提供前不指定全部 X 编号。"
+        },
+        {
+          "label": "3.5 等体积混合的 pH",
+          "body": "题设只保证各瓶 pH 舍入后相同。理想溶液中在给定 pH，各酸的单位浓度平均负电荷由电离常数决定；把六瓶等体积混合，固定 pH 的总酸负电荷也是六个值的平均。用电荷平衡单调性可得混合后的 pH 处在六个实际初始 pH 的最小值与最大值之间，故最近整数与 3.1 相同。没有实测及电离常数时不能定出更精细的数。"
+        },
+        {
+          "label": "3.6 紫甘蓝颜色的 pH 趋势",
+          "body": "根据常见花青素响应，可预期从低到高 pH 为 R（红/粉） < V（紫） < B（蓝） < G（绿） < Y（黄）。这是供对照的理论顺序。赛场提取液的实际颜色分区需按观测确认。"
+        },
+        {
+          "label": "3.7 花青素结构的主导顺序",
+          "body": "按给定图的酸碱形式，低到高为 B < A < D < C。B 是强酸里的黄烷鎓正离子，脱质子得到中性醌式 A，进一步脱质子得到醌式阴离子 D。强碱端题图另给开环的查尔酮阴离子 C。"
+        },
+        {
+          "label": "3.8 Y1 的变色区间",
+          "body": "A3-8 给从 pH 2 至 12 的各相邻整数区间。用实际 pH 读数为样品排序，记录可复现色段变化，勾颜色转变发生的区间。没有观察值时保留全部选择格。"
+        },
+        {
+          "label": "3.9 选择构成 Y1 的两个指示剂",
+          "body": "以 3.8 两段或重叠变色范围为主要证据，逐对比较题列十种指示剂的酸式和碱式颜色。在不重叠区域用单个指示剂的主变色方向筛选，在重叠区再用混合色的方向约束。Y1 未提供身份或原始观察，因此两种标签都留待实测。"
+        }
+      ],
+      "uncertainties": [
+        "3.1–3.4、3.8–3.9 中的样品对应关系、颜色或当量体积属于实验观测，空白题包无法给出逐样数值。",
+        "3.5 的结论是相同的四舍五入整数，在理想酸碱模型内成立。3.6 是花青素的定性预期，不能代替赛场观察。"
+      ]
+    }
+  }
+}
