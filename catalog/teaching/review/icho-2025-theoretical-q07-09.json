@@ -1,0 +1,159 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-28T12:52:38+00:00",
+  "packet_sha256": "e523a706ca50a2939ebf94cf98cdaf503db7b693996a4a674736c784910c935c",
+  "sources": {
+    "icho-2025-theoretical-q7": [
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q07-solution-01.webp",
+        "1b942b2c18a8d784c8d0652d1a35a415498c2e98effbb9be09ef8348f00bbbe2",
+        29
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q07-solution-02.webp",
+        "55853418e8a43d103776076cf51e7d2442d243aaa3f6ef29b0db8000957c0899",
+        30
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q07-solution-03.webp",
+        "aa25eb75e18c6a97f0c540a54f87b482692da92290b1fdf971a8bf704e241995",
+        31
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q07-solution-04.webp",
+        "1a244ddacb71735764a740e4293f6b2021d05ee5ca582bdcc773a335b7ef04f1",
+        32
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q07-solution-05.webp",
+        "ebcf259753ea0993b56443198626b4e18cb32b1cf5f64f71decf26131f72e7ec",
+        33
+      ]
+    ],
+    "icho-2025-theoretical-q8": [
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q08-solution-01.webp",
+        "57f525d814ac17d2fb4c252eb7bb3e986e8b5b75e63982ec0049592840810a21",
+        33
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q08-solution-02.webp",
+        "80906b1bc202e9dd07a5eadda7695a120eb52448a6c147f543747669e4648104",
+        34
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q08-solution-03.webp",
+        "115bd3b3a257a3e78ba1518ba57369cd2cf66cc15f0eb51e7c932ba7c124dd59",
+        35
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q08-solution-04.webp",
+        "f76169135cb0ea47774542462167161baa9e08b4bc767fa5af0ee101ae416755",
+        36
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q08-solution-05.webp",
+        "cf36451f98c874587e8e12063c24969cfa5ea86bbd10e3eb7461e3dae6bd280d",
+        37
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q08-solution-06.webp",
+        "d5dd4a7f796e65dc0290b83c31eeb154cd2ac81cb96a5a153297940a57dd865e",
+        38
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q08-solution-07.webp",
+        "ebcf259753ea0993b56443198626b4e18cb32b1cf5f64f71decf26131f72e7ec",
+        39
+      ]
+    ],
+    "icho-2025-theoretical-q9": [
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q09-solution-01.webp",
+        "ab1228a096ee515461b5ecb022dbe4d6f68c6764cb9d53c6586f928dc4e19d28",
+        39
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q09-solution-02.webp",
+        "ea02e97feb3e0f44e3ea7b3029845ec28e979125aaf3865639b5897ea6a82146",
+        40
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q09-solution-03.webp",
+        "4cdd815687472e9e56023bc1f5450c548f3913069385557fd6610d2529a0ffc3",
+        41
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q09-solution-04.webp",
+        "bc6b13f9199c1a61791636b2a59a7e733ac12ed95bbfe91d4321206a4d7a807e",
+        42
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q09-solution-05.webp",
+        "4a76975f8fa48adc589351fc94f41d5b009a3617376eb8e5e3abe7e47d519124",
+        43
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q09-solution-06.webp",
+        "5c625479bc0341e1664c68b3fef1838d5ac8a7c25f613c24bc77bce5fd1d386b",
+        44
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q09-solution-07.webp",
+        "c823276f4a0519e92c0ba2ad84021a85fa4b82a5a95b47e4891fc92a5cbd0883",
+        45
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2025-theoretical-q7": {
+      "verdict": "matches",
+      "comparison": "7.1（评分第29–30页）1 乙基环己烷与 1′ 环己基正离子、2 正辛烷与 2′ C₃H₇⁺、3 1-辛烯与 3′ 1-戊烯自由基阳离子、4 乙苯与 4′ C₇H₇⁺ 均画对。评分明确接受 2′ 的正丙基/异丙基和 4′ 的苄基/环庚三烯鎓两组变体。3′ 的 McLafferty 路径中，带电的是 70 的五碳烯，另一碎片是中性丙烯。若只写母体式量或类别则按评分给有限部分分，碎片还单独看电荷或自由基符号。\n7.2（第30页）5=2-甲基丁烷，6=2,2-二甲基丙烷，吻合。6 的主要 m/z 57 是叔丁基碎片，真正的 m/z 72 母峰太弱而难读。评分亦允许只给正确式或误写 6 为 2,2,3,3-四甲基丁烷获得部分分。\n7.3（第31页）酸处理后残留物是 0.01465 g BaSO₄，得到约 6.276×10⁻⁵ mol S，含硫 2.01 wt%，同属题设的高硫原油。\n7.4（第31页）勾 350 nm，一致；此处兼顾两化合物可测的强吸收。\n7.5（第32页）HCl 和 HBr 平台比值 0.523、0.368 的选取及两套定量方程一致。HCl 基质的 Y 式量来自原 Se(IV)，HBr 中 Se(VI) 进入同一 Y 定量通道。样品在混合后给 c₂(Se(IV))≈1.20 μM、c₂(Se(VI))≈0.45 μM，恢复原水体积得 1.26 μM 与 0.47 μM。评分另外用酸的氧化还原和过酸条件下二胺质子化来解释 HNO₃、HI 与最佳窗口的数据差异。",
+      "checks": [
+        "m/z 112→83 差 29，符合乙基自由基；106→91 差 15，符合乙苯切掉末端 Me 后留下苄基。",
+        "取 HCl 的 c₂=1.1994 μM 回代 0.0550(15−c₂)/(1.21c₂)=0.523，HBr 取总量 1.6491 μM 回代给 0.368。",
+        "若把剩余 1.05% 的沉淀都当 BaSO₄，反算其含硫质量为约 0.00201 g，除原油 0.1002 g 恰约 2.0%。"
+      ],
+      "pitfalls": [
+        "低分辨质谱右端最高的峰有时不是母峰，尤其新戊烷的 m/z 57 是碎片。McLafferty 重排还要判定电荷留在两端中的哪一端。",
+        "硒的定量须用产物生成使 X 被消耗后的剩余量求 S(X)，最后才除去 9.50 mL 样品的稀释因子。"
+      ],
+      "teaching": [
+        "先依据母离子式量划分烷烃、烯烃/环烷、芳香烃，再用带电碎片和中性损失配对。硒的计算可画出两份等体积样、中间同一 Y 检测通道、两个不同总量的图。"
+      ]
+    },
+    "icho-2025-theoretical-q8": {
+      "verdict": "matches",
+      "comparison": "8.1（评分第33页）三式为 CO 和 CₓHᵧ 的氧化、NOₓ 的氮还原。盲解的整数系数氮氧化物式只比评分所写的一倍方程多一倍，元素与氧化数均相同。\n8.2（第33页）在同温压理想气体化学计量模型中空气流率为题述结果 25 mL min⁻¹，吻合。\n8.3（第34页）表位 Pd 归一后的每位产量 1.99×10³，与评分一致。盲稿由摩尔数直接取比，评分分别求出粒子数再取比，N_A 正好消去。\n8.4（第34页）1–5 各有配对电子、6–8 空，轨道类型依序 σ σ π π σ π π σ。需标对自旋，σ*/π* 的星号非必需。评分文字给轨道类型子项 1.5 分，但同时写每项 0.25 分，与八格累计数不相等，实际轨道答案本身清楚。\n8.5（第35页）金属–CO 键因 π 回馈增强，CO 内键削弱，两个勾都吻合。\n8.6（第36页）自由 CO、端位 A、双桥 B、三桥 C 的波数依序 2143、2100、1930、1850 cm⁻¹，与评分图一致。\n8.7（第36页）盲稿将题表吸附份额相加并以 1∶1 表位化学计量归一到总 Ni，所得 2.65% 与评分一致。用物质的量比或原子数比等价。\n8.8（第37页）A=[MnBr(CO)₅]，B 为 κ²-terpy、Br 和三 CO 的八面体 fac 异构，C 同构型但 Br 被端 N 配位的叠氮配体替代，D 是 κ³-terpy、Br 和 cis-二 CO 的六配位结构。盲稿座标定义都可在旋转或选另一许可对映体后与评分楔线核对相同。B、C 各只需一个对映体，几何模糊或只给式量的分值较低；C、D 有独立判据，前面的 B 不连带。\n8.9（第38页）E 在同一 fac-三羰基骨架上以端位 N1 接三唑负离子，两酯环境不同。F 在中心 N2 配位，两酯局部等效。G 为中心 N2 质子化的 2H-三唑，两酯互换对称。连接都与评分图一致。评分允许 E/F 在不改变前文所用锰骨架的前提下，按正确三唑与配位 N 连带评分，并给错误 NH 位置的 G 半分。",
+      "checks": [
+        "8.4 C 和 O 共给 10 个价电子，故五个双占据盒严格配平。6/7 简并的 π* 能用来解释 IR 的键强趋势。",
+        "8.8 通过 Mn 质量分数得到四个配合物的相对式量，B−D 差约 28，对应一个 CO。B/C 都保留面式三羰基，D 增加第三个 N 配位并得到顺式二羰基。",
+        "8.9 在 N1–N2–N3–C4–C5 的环上，N2 到两个带酯基的 C 的路径等价，N1 到两酯的路径不等价，独立支持 E/F 的判别。"
+      ],
+      "pitfalls": [
+        "MO 轴对称与是否占据是两条信息，简并 π* 盒可留空而仍要标 π。",
+        "红外波数的归属用于推断键和构型，不能把增加的 2042 cm⁻¹ 阴离子伸缩误算成第四个金属羰基峰。"
+      ],
+      "teaching": [
+        "先在 CO 能级图标出空的 π*，由回馈给出 C–O 振动趋势。再用占据六个明确轴向位点的八面体，对照质量差、配体齿数和 fac/cis 的带数。"
+      ]
+    },
+    "icho-2025-theoretical-q9": {
+      "verdict": "alternative",
+      "comparison": "9.1（评分第39页）氘在 N 和 S 之间的 C2，选第二个，一致。\n9.2（第39–40页）3 的 C2 卡宾/叶立德、6 的单醛加成噻唑鎓、8 的双醛加成二醇噻唑鎓均与评分图一致。正确共振式满分，漏电荷扣分；若前面选错去质子位，某些化学自洽的 3、6 可部分连带。该分支无法回到题给 7 的正确连接，8 不随其给分。\n9.3（第40页）13 是 HOCH₂–C(=O)–CH(OH)–CH(OH)–CH₂OP，吻合。缩写 OP 可不单注明磷酸电荷，画全时依评分标电荷。糖立体不计分。\n9.4（第41–42页）15 为七碳供体与噻唑鎓的 C–C 加成物，16 为残留两碳 Breslow 型中性烯胺，17 为它再接三碳受体的产物，盲稿逐一吻合。正确共振变体有满分。\n9.5（第43–44页）21 游离胺、22 中性亚胺、23 七碳亚胺鎓、24 三碳烯胺、25 六碳亚胺鎓逐一吻合。图中省写的 R⁴ 即盲稿已展开的剩余多羟基磷酸化链。23 与 25 功能团相同，正确电荷与共振计分规则同上。\n9.6（第45页）评分用 TA 的单产物醛缩把 A3+K3 变 K6，用 TK 把 K6+A3 变 K5+A4，再由 TA 使 A4+K3 直接变 K7，最后用 TK 使 K7+A3 变 K5+A5。盲稿用另一条允许的路线，在第二次 TA 活性上先让 A3+K3 变第二份 K6，再让 K6+A4 做三碳转移生成 K7 并再生一份 A3。消去再生 A3 与第二份 K6，净步骤等同参考的 A4+K3→K7。两路线均只用允许的活性、中间体为三至七碳，最终净耗 3 A3+2 K3 而给其要求的 A5+2 K5。评分确认合理替代可满分。卷面与评分第45页细则总计 10 分，但该页和评分第39页标题误列 12 分。",
+      "checks": [
+        "9.2 追踪第一分子苯甲醛的羰基碳。在 6 有 H，7 经失 H 形成亲核中心，8 成四个取代基的醇碳，终产物回到酮碳。",
+        "9.4 与 9.5 分别自 K7 切去从羰基附近起数的二碳、三碳，剩余片段是 A5、A4。新受体为 A3 对应再得 K5 或 K6。",
+        "9.6 实际消耗五份三碳物总 15 碳，三份五碳产物共 15 碳。按步骤列库存，盲稿每个中间体都在消耗前出现，第二份 A3 的消耗被 TA 的释放抵销。"
+      ],
+      "pitfalls": [
+        "9.2 需要保持 3 与 7 的 C2 去质子位置和两次醛加成的碳来源。9.5 亚胺与亚胺鎓只相差 N 上一个质子，必须标明电荷。",
+        "9.6 仅让 TA 转移三碳会漏掉首轮必需的净醛缩活性。也要避免把循环释放的一份 A3 又当成额外进料。"
+      ],
+      "teaching": [
+        "把噻唑鎓/羰基和赖氨酸/亚胺标成两套颜色，分别画亲核碳如何由 C2 或烯胺产生。再给每个糖一个碳数和一个羰基类型，按库存逐步划销，比较标准路线与含一份再生 A3 的路线。"
+      ]
+    }
+  },
+  "blind_sha256": "ecc78fe42a0ed1a19f705cf1ad0d87139c3c1079c23d44c6ae194f02513ab051"
+}
