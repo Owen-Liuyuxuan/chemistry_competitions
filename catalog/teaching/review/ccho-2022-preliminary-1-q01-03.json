@@ -1,0 +1,89 @@
+{
+  "agent": "ccho",
+  "frozen_at": "2026-11-28T12:59:48+00:00",
+  "packet_sha256": "ee7549a8610448d8db1e1e325b3e4bd0061f82fca4f2673a6747eab999538e44",
+  "sources": {
+    "ccho-2022-preliminary-1-q1": [
+      [
+        "derived/ccho-2022-official-1-solutions/q01-solution-01.webp",
+        "4f43380cbc5226b278b0c6e51d79c3ceebeab9c70d65b32c942a13ac2c7a1ed0",
+        1
+      ]
+    ],
+    "ccho-2022-preliminary-1-q2": [
+      [
+        "derived/ccho-2022-official-1-solutions/q02-solution-01.webp",
+        "4bb730cda5afbe46f21c94e722cb6dc6eec49f5fdbe3efbbbd2e381f994940fe",
+        1
+      ],
+      [
+        "derived/ccho-2022-official-1-solutions/q02-solution-02.webp",
+        "43c75078b8fb1ae4a122f85fcf45c84585906b95874793f0e304314a05c6f8ad",
+        2
+      ]
+    ],
+    "ccho-2022-preliminary-1-q3": [
+      [
+        "derived/ccho-2022-official-1-solutions/q03-solution-01.webp",
+        "fa226650d5eb110c04116627bdfcbeb19ce149131a36e06a487037d7529c61e0",
+        2
+      ],
+      [
+        "derived/ccho-2022-official-1-solutions/q03-solution-02.webp",
+        "94b5cdb52b9d26de479a5529b1b118dd3baf2dcdf3f00facb6bcbd4e58c760d9",
+        3
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-preliminary-1-q1": {
+      "verdict": "matches",
+      "comparison": "中国化学会参考第 1 页。1-1 硅团簇式、NH₄Br 的系数及 Si、KBr、NH₃、H₂ 四种产物一致。1-2 参考用 Se₂S₂O₆²⁻ 表示盲稿的 [O₃S–Se–Se–SO₃]²⁻，各项系数相同。1-3 参考式为 6 Te+3 AsF₅→Te₆(AsF₆)₂+AsF₃，与盲稿一致。1-4 参考在产物侧写 2 HF，和盲稿所列可合并形式一致。1-5 参考采用完全酸水解得到 CH₃COOH 和 NH₄⁺。按评分原式为 4 MoO₄²⁻+9 CH₃CSNH₂+6 H₂O+16 H⁺→4 MoS₂+HSO₄⁻+9 CH₃COOH+9 NH₄⁺，把 HSO₄⁻ 换成 SO₄²⁻ 并相应减去左侧一个 H⁺，恰为盲稿第二种写法。参考也允许将钼酸根用 H₂MoO₄ 表示，但须重配 H⁺。盲稿第一式将水解停在乙酰胺，用于说明中间物料平衡。评分列出的终产物是完全水解产物。",
+      "checks": [
+        "1-2 过氧化氢接受两个电子，两个末端 Se 形成新的 Se–Se 键。",
+        "1-3 F 计数为 15=12+3。Te 簇失两个电子，生成 AsF₃ 的 As 得两个电子。",
+        "1-5 进入 MoS₂ 的 S 保持 −2 价。氧化一个 S(−II) 至 S(+VI) 提供 8 个电子，正好对应四个 Mo(VI) 降至 Mo(IV)。"
+      ],
+      "pitfalls": [
+        "1-5 HSO₄⁻ 与 SO₄²⁻ 替换时要同步调整质子系数。BaSO₄ 沉淀表明滤液存在硫酸根体系。",
+        "1-5 若只列乙酰胺，仍须考虑强酸、水热设定下继续水解为羧酸和铵盐。"
+      ],
+      "teaching": [
+        "先列每个发生价态变化的元素及电子数，再用水与质子配平，最后用原子、总电荷与观察三方面交叉核对。"
+      ]
+    },
+    "ccho-2022-preliminary-1-q2": {
+      "verdict": "corrected",
+      "comparison": "中国化学会参考第 2 页。2-1 A=[CO₄]⁴⁻、B=O²⁻、X=Sr²⁺ 完全一致，Sr₃(CO₄)O 是反钙钛矿式计量。2-2 C 的三个 CO₄ 四面体以三个角氧首尾相连，给 [C₃O₉]⁶⁻，和盲稿一致。D 评分图选盲稿的第一候选，即 [C₄O₁₀]⁴⁻ 的四面体笼。四个碳均为四配位，六对碳顶点各用一颗桥氧连接，四个碳各保留一个端氧。盲稿另外列出的三／四配位混合环只是计数上的候选，参考图不采用。E 为两平面 CO₃ 共一氧形成的 [C₂O₅]²⁻，仍与盲稿一致。",
+      "checks": [
+        "每个被两个碳共用的桥氧使独立氧数少 1。C 按 12−3=9，D 按 16−6=10，E 按 6−1=5。",
+        "D 将每对 C 顶点的 C–O–C 连接抽成一条四面体边，四顶点和六边全部用到；端氧各给 −1。",
+        "A+ B+3X 的电荷为 −4−2+3×2=0。"
+      ],
+      "pitfalls": [
+        "根据平面投影容易漏掉 D 内部交叉处的桥氧。画四面体六条边并逐边插入 O 可避免误连。",
+        "只从 CaC₂O₅ 的组成和四聚信息能筛掉部分结构，碳位点配位方式仍需由题意的四面体建模或结构图确认。"
+      ],
+      "teaching": [
+        "先让学生给每个分支标出配位数，再用桥氧计数和电荷守恒区分共顶点三聚环、四面体笼及焦碳酸根。"
+      ]
+    },
+    "ccho-2022-preliminary-1-q3": {
+      "verdict": "alternative",
+      "comparison": "中国化学会参考第 2 页。3-1 A 为两近垂直 Ge₃ 三元环共享中心 Ge 的螺环，四条 250 pm 的单键自中心伸出，各环另有一条 234 pm 的 Ge=Ge，与盲稿一致。B 参考首画 :Ge(Cl)(NR₂)，与盲稿有相同连接和 Ge 孤对，但参考是 Ge–N 单键，按该孤立 Lewis 图只数得六电子。盲稿为贯彻题设八电子而画氨基向 Ge 给 π 电子的 ⁻Ge=N⁺ 共振式。参考还明确接受 [GeCl₂(NR₂)]⁻ 或其钾盐，Ge 以三根单键及一对孤对满足八电子。C 的主解 NR₂–Ge≡Ge–NR₂ 和 D 的主解 Cl、NR₂ 同连一个 Ge 的含 Ge=Ge 三元环，都与盲稿一致。评分还分别接受两 Ge 各带 Cl、NR₂ 的 Ge=Ge 和三 Ge 各带 Cl、NR₂ 的全单键三元环。E 的吡啶以 N 配位，Ge 仍有 Cl、NR₂ 与一对孤对，评分允许普通线或给受箭头。3-2 参考以吡啶补足八电子、形成稳定 Lewis 加合物解释反应受阻，和盲稿核心解释相同。盲稿所提体积阻碍属于可能的辅助因素。",
+      "checks": [
+        "A 中心 Ge 四根单键，外围每个 Ge 为一根 Ge–N、一根中心 Ge–Ge 和一根外围 Ge=Ge，所有 Ge 的键级和为 4。",
+        "主解 D+C 提供五个 Ge、五个 NR₂ 和一个 Cl，去掉一份 Cl 和一份 NR₂ 后与 A 原子和配体计数相符。",
+        "参考的 E 中配体供电子只画一次，吡啶 N 可用箭头表示，Ge 的原孤对继续保留。"
+      ],
+      "pitfalls": [
+        "B 主图中若只见两根单键加一对孤对，不能直接称其为局域八电子。补画供电子共振式或接受的二氯锗酸根形式可处理这一题面限制。",
+        "D 的主解有一条 Ge=Ge，E 是配位加合物。为满足八电子不能在两者任意增设 Ge=N 多重键。"
+      ],
+      "teaching": [
+        "先按电子对核查 B 和 E，再在 C 的 Ge–Ge 多重键上补入团簇反应需要的新键。最后用正楔、虚楔表达螺环两个面的相对方向。"
+      ]
+    }
+  },
+  "blind_sha256": "31d8a4a2263a96a0a62f19d4f450055879854e8138cfad5816dc7d4287117af6"
+}

@@ -1,0 +1,226 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-28T13:00:00+00:00",
+  "packet_sha256": "ae170b5720aa7761eb0001a331d4d02636c89acd726c9684b2ec45c895a8242d",
+  "sources": {
+    "icho-2026-practical-q1": [
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-01.webp",
+        "7daa211490ddce3da2a75fe72f66e2430233134288d475faf686b977fc6d18e1",
+        1
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-02.webp",
+        "28a531faf3977bc347c537b230d2b50e15d69a5d6f1c4e213d563714b899eacb",
+        2
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-03.webp",
+        "80d0bfc17a612177a572dbabf40688a06f21cf752780eba44e025b6fd4013959",
+        3
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-04.webp",
+        "e51a94893a050c5c128192d40f29f7761d1c6b8af338e1e48714550fd8c7d729",
+        4
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-05.webp",
+        "fea7f9b1374538df0051a46f8c6f69fe80600ecae80f21e8ebf835b768e3498f",
+        5
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-06.webp",
+        "b2f0e7ad47b66eca5325aaa53e099b86cab9f9a31141050c725601c490b4e750",
+        6
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-07.webp",
+        "2133ca115fa0b50ccdd28bb33fe59742f70ee061dc048a2aa40e8121e29ea1e0",
+        7
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-08.webp",
+        "67a8e093da4f3c174c3be10b70758d6df396cb25afeff5c64851021b8126b8e1",
+        8
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-09.webp",
+        "e9ec11b8e904019f21cff7d660e326bd528b0dd2ec2fec4e973455248e0cf9b5",
+        9
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-10.webp",
+        "e67c9e09a7612283352f428dcaa462ecfd7198827305354f19d1fc721143dae2",
+        10
+      ],
+      [
+        "derived/icho-2026-practical-q1-solutions/q01-solution-11.webp",
+        "7604de4ea35330e12a1744f4764970bf64ce36ead0d723d28456b7f54f138fbe",
+        11
+      ]
+    ],
+    "icho-2026-practical-q2": [
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-01.webp",
+        "d1edd4d17bfd3886c3448ba0450729cf2d7b110fe53c76fc52bd7b222685463b",
+        1
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-02.webp",
+        "bbb20dba1f0bb6bfe9a27de095f27210641f7b227ec6207633445de9ff0d0439",
+        2
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-03.webp",
+        "8cab13194b639f034cd1c70b0c2205fe2f212a7623d733b2219445f70bc6cc54",
+        3
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-04.webp",
+        "8bf70a38950fccd68a9342303345e59123069bac55be5b95c83f4ccee9a39057",
+        4
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-05.webp",
+        "92ad1a6ff3e7afca4be39b9218799efe0da1c16a3544461a52b3320884c90287",
+        5
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-06.webp",
+        "c3564d23d623a8dc55d174c4e615179db9876eee46d7ca3f9db0f221bd760b44",
+        6
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-07.webp",
+        "dd2b42d4bb53c23826bbdf979e142b4aa434399a6bf6205268b9ba3868051df2",
+        7
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-08.webp",
+        "a73fe8224d264afea95e7e60cb2eafe45fd04b6b098d556a266a2da7c04f0e87",
+        8
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-09.webp",
+        "042529d318cecc5813c937fcbade4f8e4c66ac6688f6a11eeb91d5d20bffcb17",
+        9
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-10.webp",
+        "4ab99af21a0dfb9d0ad14117275f97a3787eb48dbd5594fd91a473455029ff9f",
+        10
+      ],
+      [
+        "derived/icho-2026-practical-q2-solutions/q02-solution-11.webp",
+        "c3934875a257863d600241e127a1c93cb4eb1fcd80bec1ea66dc1cd4d28e34dc",
+        11
+      ]
+    ],
+    "icho-2026-practical-q3": [
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-01.webp",
+        "8bb3e09de1e1b1a8be92d35478406c407c8e37afebe13a5c8924c40dc699fc70",
+        1
+      ],
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-02.webp",
+        "2d6a1ea36bcd58bea0b52afa950408d126dd35ef3d53e4da83d01287071af1be",
+        2
+      ],
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-03.webp",
+        "c416937f98fc4cd55d9b4fa0b9b6a12fd7bfcc9ebf077e888bf24edd2563bd68",
+        3
+      ],
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-04.webp",
+        "30d062e82220bb9646f539a66a8ebe822239b6c039e62eaf7223fdab1dcf3dbe",
+        4
+      ],
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-05.webp",
+        "cbd4351447df538ebc7d74f4c92c65ab361d86f6dc353de678e5f64ff1a45c95",
+        5
+      ],
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-06.webp",
+        "2dae416811a1f309588ee5fe815bdee586c63bcc13ad2478678d4c726b2b6d7e",
+        6
+      ],
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-07.webp",
+        "695b1566e25cd41086eb520de22f7f4e6312a05681fd6b0ce4fbc8fef1e4b812",
+        7
+      ],
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-08.webp",
+        "6084ca3d563b7728bc887bbcf2e3110a0b974e950a579e1ab7fed8aabd2833b6",
+        8
+      ],
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-09.webp",
+        "102eb4d216afd537e1df263513e18b2ab53f45ab334a0039e71d30c68b072cc7",
+        9
+      ],
+      [
+        "derived/icho-2026-practical-q3-solutions/q03-solution-10.webp",
+        "6b9497a79147016bd65c5c70d6bd221e51e142b58007dc53f02eb68dab9f1d27",
+        10
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2026-practical-q1": {
+      "verdict": "partial",
+      "comparison": "1.1（评分 Q1-4）评分按实际提交的 A、干燥后称量、熔程及杂质状况给分，所有交接、签名和实测结果仍为空。评分以理论最高质量 1.7 g 和纯度系数 PC 计算 Y=100m×PC/1.7 g。起熔温度 195–200 °C 取 PC=1，190–195 °C 取 PC=0.2T_onset−38。87≤Y<105 给产率满分，评阅还看熔程宽度、杂质与外观。参考把熔程写成 onset−clear，却对超过 4 °C 的宽度扣分，应理解为 clear−onset 或绝对宽度，样品熔点未代填。\n1.2（Q1-5）原始读数和单次体积表的用途与盲稿一致，该表不评分。无实测数据，表留空。\n1.3（Q1-6）用学生实际采纳的终点体积。参考只有以 MV 为中心的评分曲线，MV±0.1 mL 满分，从 MV−0.2 和 MV+0.3 两端分别爬升或衰减。图中没有公开实测 MV，本稿不代填。\n1.4（Q1-6）1∶1 EDTA 计量和定容/取样倍数一致。用 v 的 mL 数写，盲稿给 n(X⁻)/n(M)=13.3766/v，最后保留两位小数。参考允许从 1.3 的错误体积连带，只算错舍入扣半分。\n1.5（Q1-7）官方参考现象 T1、T2 均为 d（红或粉），T3 为 b（有沉淀），可伴 c（溶液褪色）。盲稿保留实测空格，理论方向相容。上述为官方参考色，非本稿观察。\n1.6（Q1-8）参考 T4 下层有机相变色，选 c；上层水相可能变色或不变，a 或 b 二选一。与盲稿的密度判层和浓度依赖相容，无实测配色。\n1.7（Q1-9）评分具体勾选 T1=b、T2=a、T3=b+c、T4=b+c。前两项与盲稿一致。盲稿为后两项保留的单 X 或 Py 控制分支，在参考现象下由联合对照排除，要求 SCN⁻ 与 Py 同时在场。T4 的有机层显色对应萃取的中性 Cu(Py)₂(SCN)₂。\n1.8（Q1-10）标准指认 X⁻=SCN⁻、M=Zn²⁺，与盲稿的条件性候选相符。官方以 T1 红色及 T2 锌的代表性粉色，并可用氨缓冲或氢氧化物对照确认。评分接受与选手所报现象自洽的误差传递，不能把此条当作本稿的实测结果。\n1.9（Q1-10）评分根据 1.3、1.4 和所用配合物比判断过量，未报任一实测或换算不给分。例如官方示例 n_X/n_M=2.09、2.00、1.95 在 MX₂ 体系中分别对应 X⁻ 过量、计量、M 过量。盲稿采用同一 1% 判据，列出的三值仅是官方示例。\n1.10（Q1-11）标准式 [Zn(Py)₂(SCN)₂]，匹配盲稿示例的 d¹⁰ 加八个给体电子。官方同样接受用 NCS 表示配体。由其他符合所报现象的金属/阴离子正确应用 18e 规则，允许连带。没有实际样品数据，所述都为理论或标准答案。",
+      "checks": [
+        "0.0103 mol X⁻ 除以 10×0.0770×v×10⁻³ mol 金属给 13.3766/v，核验 v 必须用 mL。",
+        "Zn(II) 在第 12 族为 d¹⁰，两个吡啶和两个单齿 SCN⁻ 总给 8e，电荷也正好中和。",
+        "以纯度曲线核验 T_onset=195 °C 时线性 PC=1，和下一段连续。"
+      ],
+      "pitfalls": [
+        "熔程宽度应为正值；评分式的减号顺序与熔点读数定义相反。",
+        "T3/T4 需要同时有吡啶和硫氰酸根的对照，单纯看到一次铜盐沉淀不足以判定都是从样品中释放的。",
+        "实测 V_EDTA 与官方 MV 容差是不同对象。"
+      ],
+      "teaching": [
+        "先给匿名 v 算出初始配料比，再从 Fe、二硫腙和铜对照逐步确认各组分，最后用中性和 18e 两个约束同时核验配方。"
+      ]
+    },
+    "icho-2026-practical-q2": {
+      "verdict": "partial",
+      "comparison": "2.1（评分 Q2-4–5）观察格仍空。按官方参考色表，列 S1→S10、行 E1→E5 依次为 N PR N N PR｜N PR N N PR；G Y G Y Y｜Y G Y G Y；N N N PR PR｜N N PR PR N；N N PR PR N｜PR N N N PR；PR PR N N N｜PR N PR N N。每孔只选一色，参考中的 E2 阴性为黄，而非 N。\n2.2（Q2-4–5）依前五个已知样品指纹，评分固定 E1=iv、E2=ii、E3=v、E4=iii、E5=i。盲稿给的识别方法命中这些配对。参考允许依据实际报告的唯一阳性指纹连带评分。\n2.3（Q2-4–5）评分样品 S6–S10 依次为 i+iii、ii+iv、i+v、ii+v、iii+iv，与盲稿推导的剩余配对集合完全相同；编号顺序来自评分表，不是盲稿的实测。每个样品正好两种底物，允许按 2.2 的有效匹配连带。\n2.4（Q2-7）POD 与 NEZ 给强色报告物，与盲解一致。芳香显色组分氧化偶联生成长共轭结构，前级酶供底物识别或产生 H₂O₂、NH₃。\n2.5（Q2-8）官方 E1=CHE+CHO+POD，E2=URE+NEZ，E3=LIP+GLK+GPO+POD，E4=UOX+POD，E5=GOD+POD。与盲稿底物→组分映射一致，行顺序由参考的 2.2 确定。按原始配对自洽的组分仍可获连带分。\n2.6（Q2-9）官方参考浓度排序 F 为 M3<M1<M2，G 为 M2<M3<M1，H 为 M1<M2<M3。盲稿仅给同一显色行从浅到深定序的规则。该处没有本稿现场的颜色或测定数值。\n2.7（Q2-10）按官方参考，E2 对 W2/W7 为 G，其余五孔为 Y。E1、E3、E4、E5 均对 W5 为 PR，其余为 N。盲解给的 W2/W5/W7 化学干扰与此相容，但没有预填孔板。\n2.8（Q2-11）官方给三条正反应：W2 的铵盐与苯酚生成靛酚，W7 的对氨基酚也生成靛酚，W5 替过氧化氢作为 4-氨基安替比林与苯酚的氧化偶联受电子体。盲稿两条靛酚净式与官方一致，W2 写 NH₃ 时比评分的 NH₄Cl 形式少一分子 HCl；用水相 NH₄⁺⇌NH₃+H⁺ 连接两种写法，Cl⁻ 是旁观离子。W5 的四个六氰合铁(III)还原为四个六氰合铁(II)且释放四个 H⁺，与参考格式等价。评分接受正确全式或离子式。",
+      "checks": [
+        "由 S1–S5 的五个已知双阳组合取除，剩余正好五套配对，用以验证 S6–S10 参考表没有重复。",
+        "E2 的 NEZ 阴性格仍可因试剂本色显示黄色，判阳性应对同一酶行比色，不能把一切变色当阳性。",
+        "4-氨基安替比林和苯酚生成醌亚胺的净氧化脱四氢，对应四个一电子 Fe(III) 接受体，电荷守恒。"
+      ],
+      "pitfalls": [
+        "板表的 B 在本题是黑，不是蓝。同一格多选会失去该格得分。",
+        "以底物颜色本身或浑浊误判、跨不同检测剂比较颜色强度，都不能用于唯一归属或浓度定序。"
+      ],
+      "teaching": [
+        "把已知五个双阳列先变成底物的五条指纹，再用它们读未知五列。随后区分上游酶选择性与下游显色剂选择性，解释铵盐和氧化剂如何绕路导致假阳性。"
+      ]
+    },
+    "icho-2026-practical-q3": {
+      "verdict": "partial",
+      "comparison": "3.1（评分 Q3-3）官方最近整数勾 pH=3。此为评分预期，不代填任何电极实测值。\n3.2（Q3-4）原始表和作图不直接评分，盲稿保留空白。只能从实测绘制 pH 对累计加入体积曲线。\n3.3（Q3-5）官方预期 X3、X6 有两个明显突跃，X4、X5 各一个。基准仍写 Box、Box′，没有公开真实当量体积。公式按分段斜率和 0.5 mL 区间找峰，参考允许部分相邻格并扣额外格。评分同一页的 X6 概述与展开细则对 Box+1 是用于第一或第二跳写法不一致，可消歧的确定内容只有两个跳变和参照位置机制。本稿均未代填。若 3.3 留空而 3.2 记录足以识别点，官方允许从数据按半分规则给分。\n3.4（Q3-6–7）官方编号 X1=HB、X2=HA+H₂C、X3=H₂C、X4=HA+HB、X5=HA、X6=HB+H₂C。用评分预期共同 pH≈3，纯 HA 的估计末点为约 5 mL，辨出 X5。X3 的两次累计当量近 1∶2，结合强酸候选的浓度限制判二元酸；X6 的两跳近 2∶3，比较共同 pH 和强酸应给出的初始 [H⁺]，判 HB+H₂C；只剩同为 2∶3 的 X2 为另一个含 H₂C 的混合物。X1 单一偏碱突跃而需更多酸当量，判 HB，X4 是余下的 HA+HB。盲稿给 X1、X2 的候选和分析方法；编号映射是评分所载的标准批次结果。\n3.5（Q3-7）官方答 pH=3，并要求与自己 3.1/3.2 的资料一致。参考的严格 pH 不变推论要以实际初始 pH 完全相同为前提。原题仅保证四舍五入相同，盲稿用固定 pH 下混合前后平均电荷平衡推得混合液 pH 位于六瓶真实值间，因此同样舍入为 3。\n3.6（Q3-8）评分顺序 R<V<B<G<Y，与理论预测吻合。本稿没有实测颜色转折位置；官方计分用位置与相邻关系，也给反序有限分。\n3.7（Q3-9）B<A<D<C 与盲稿一致。B 为酸性的 flavylium 阳离子，A 中性，D 是更高 pH 的去质子式，C 是题给的开环水合阴离子。D/C 互换且其余正确得一分。\n3.8（Q3-10）官方一段选在 pH 4–5 和/或 5–6，另一段选在 8–9 和/或 9–10，额外选择扣分。盲稿仅提供观察及选格规则，所列区间是官方应有结果。\n3.9（Q3-10）官方预期酸端红、约 pH 5 橙、约 pH 6–9 黄、约 pH 10–12 绿，对应 MR 与 TB。若 3.8 把第二段记录在 6–7 或 7–8，评分允许用 BTB 代替 TB；这属于按观察的替代计分，不能推断官方混配批次改变。超过两选不得分。实测颜色未填写。",
+      "checks": [
+        "0.0100 mol L⁻¹×34.75 mL÷50.0 mL=0.00695 mol L⁻¹ 酸当量，与 X1 参考数据一致。",
+        "若共同读数约 3 且 X5 是单一强酸，则 50 mL 含约 0.050 mmol 可滴质子，对 0.0100 M 碱约为 5 mL，和评分判别相容。",
+        "等体积混合的理想电荷平衡函数在固定 h=[H⁺] 为各瓶函数平均，并随 h 单调增加，故根被初始极值夹住。",
+        "MR 由红转黄，TB 在高 pH 从黄转蓝，叠加得绿，能够检验两段官方色变的方向。"
+      ],
+      "pitfalls": [
+        "当量点看的是斜率跃升和酸当量。单看初始 pH 不能区分酸组成。两个区间勾选还要按 (左,右] 的题设。",
+        "混合物的实际 pH 不能从六个舍入整数当作精确相等；花青素的碱性开环可能慢于质子转移。"
+      ],
+      "teaching": [
+        "先让学生用近中性和偏碱终点区分强酸、弱酸，并以两步体积比提出混酸候选。再用 pH 计建立红甘蓝和 Y1 的色轴思路，比较缓冲区里肉眼色变与测得 pH 对应。"
+      ]
+    }
+  },
+  "blind_sha256": "045795b1ace8132066ba98a32b9ca1527b328d6779b2a9400fc40720bbe086c9"
+}

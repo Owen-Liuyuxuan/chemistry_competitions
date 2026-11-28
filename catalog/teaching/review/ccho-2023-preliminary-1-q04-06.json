@@ -1,0 +1,97 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-28T13:00:05+00:00",
+  "packet_sha256": "379f7f99e188d6f353d46a57e3a683e85564561603269f55109729d4455a748e",
+  "sources": {
+    "ccho-2023-preliminary-1-q4": [
+      [
+        "derived/ccho-2023-official-1-solutions/q04-solution-01.webp",
+        "1758d1987c9a23cf83357bb20ee834fae46b131f0736c75c3470832340345cd1",
+        3
+      ],
+      [
+        "derived/ccho-2023-official-1-solutions/q04-solution-02.webp",
+        "dcad8910797d9fc7ae47f5f4a8af2f92d51d602451d9c0cc37bb095d8ba8c6fb",
+        4
+      ]
+    ],
+    "ccho-2023-preliminary-1-q5": [
+      [
+        "derived/ccho-2023-official-1-solutions/q05-solution-01.webp",
+        "65a2241a1e2354c5c5fb0e8f54ee73ac680843199713fdc8da3ae8ac2a22acd8",
+        4
+      ],
+      [
+        "derived/ccho-2023-official-1-solutions/q05-solution-02.webp",
+        "55fe012f295d9e53d1496a1a485822c2b2bb84bc9275326ee44c87ef4f2bd631",
+        5
+      ]
+    ],
+    "ccho-2023-preliminary-1-q6": [
+      [
+        "derived/ccho-2023-official-1-solutions/q06-solution-01.webp",
+        "de8bc6fda956ff45e66b9b3990eaafd343a9281c583c34c0f5c271c6759b65c3",
+        5
+      ],
+      [
+        "derived/ccho-2023-official-1-solutions/q06-solution-02.webp",
+        "7db5561ace72d45ff19ff6d9e6b90881582d7cd4f6c0358ca3660e73f8bcdb22",
+        6
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2023-preliminary-1-q4": {
+      "verdict": "alternative",
+      "comparison": "评分第 3 页。4-1 同为 [Pt₃S₂(SO₃)₆]¹⁰⁻，4-2 同为两个 μ₃-硫化物、六个端基 κS-亚硫酸根。4-3 参考主式以 Na₂SO₄ 为含硫副产物，并明确接受配平的合理其他氧化产物。盲解的 Na₂SO₃ 总式属于参考点名的变体。",
+      "checks": [
+        "4-1 以铂(II)和两种二价负配体立出 78.1a+126.0b≈912.1，所得 a=2、b=6，A 有 10 Na。",
+        "4-2 每个 Pt 连两个共有的 μ₃-S 和自己的两个端基 S，总计 12 条 Pt–S 键。Pt–Pt 和 S–S 均缺席。",
+        "4-3 参考 12H₂Pt(OH)₆+17Na₂S₂O₃+10NaOH→4Na₁₀[Pt₃S₂(SO₃)₆]+2Na₂SO₄+53H₂O。盲解的亚硫酸钠式也使 Pt 还原电子数等于硫氧化数总升高。参考还举 Na₂S₄O₆、Na₂S₂O₆ 为可配平的变体。"
+      ],
+      "pitfalls": [
+        "A 的式量对应无结晶水的计量单位，别在拟合组成时加 nH₂O。",
+        "两个 μ₃-S 分别连全部三个 Pt，两硫之间没有键，三角形边也没有金属键。"
+      ],
+      "teaching": [
+        "先由电荷把 Na 系数写成配体数的函数，再用式量和成键数互相约束。最后让学生选一个合理硫氧化产物并用电子变化检查总式。"
+      ]
+    },
+    "ccho-2023-preliminary-1-q5": {
+      "verdict": "corrected",
+      "comparison": "评分第 4–5 页。5-1 三条净式、5-2-1 的 A 及共轭碱两个 Lewis 式、5-2-3 的 Kₐ=2.0×10¹ 均吻合。5-2-2 参考四个骨架都在盲解候选中，需移除另外两个仅具形式价态可行性的候选。5-3-1 的 B、C、D 三结构，5-3-2 的 B 生成与 B→D，以及 5-3-3 的 t₂g⁶ 和 t₂g⁵ 均吻合。盲解还写了守恒的 A→C 式，第 5 页未单列该式。",
+      "checks": [
+        "5-2-2 参考按连接次序接受 S–N–O–H、N–S–O–H、S–N(H)–O 和 O–S–N–H。评分未列盲解的 H–N–O–S、H–S–O–N。两个额外式的 Lewis 形式并不能确认题设所指异构体。",
+        "5-2-3 K₂=exp(8000/RT)≈25.2，相除保留正确的酸解离方向。",
+        "5-3 842.7−2×406.3=30.1，等于 2S−2OH；419.3−406.3=13.0，等于 NO−OH；451.4−419.3=32.1，等于 1S。故 B⁴⁻ 为 S–S 双核桥、C⁻ 羰基类似的亚硝酰配位、D²⁻ 为 SNO 配位。C 可用 Ru(II)–NO⁺ 形式得到低自旋 d⁶，D 为 Ru(III) 低自旋 d⁵。",
+        "5-3-2 将盲解 B 的生成式乘 2 得参考以 OH⁻ 为共生成物的版本。参考另给过量 HS⁻ 的 S²⁻ 计量式。A²⁻+NO→C⁻+OH⁻ 为守恒补充。"
+      ],
+      "pitfalls": [
+        "5-2-2 要列骨架，同一连接的共振式或几何异构不能重复算作骨架。",
+        "N–O 配体采用 NO⁺ 形式计数才能同时满足 C 的总电荷及抗磁性；D 含 SNO⁻，形式 Ru 价态随之改变。"
+      ],
+      "teaching": [
+        "先用质量差推出配体的元素数，再用电荷和磁性筛选金属 d 电子数。",
+        "用两条热力学反应逐项抵消 HSNO、HS₂⁻ 与 HS⁻，再把反应方向换成 K 的乘除。"
+      ]
+    },
+    "ccho-2023-preliminary-1-q6": {
+      "verdict": "matches",
+      "comparison": "评分第 6 页。6-1 的三条通式、6-2-1 的晶胞组成 Ti₆Al₂C₄、6-2-2 的 d=0.428 nm、6-2-3 坐标以及 6-2-4 和 6-2-5 的四条总式均吻合。6-2-6 一致指出 Ti–F 键明显更强，在题问的类似条件下不易置换。",
+      "checks": [
+        "6-2-2 参考用中心到面心距离 l=0.125 nm，盲解用层间距 h=2l。c=8l+2d 与 c=4h+2d 等价。",
+        "6-2-3 盲解采用的横坐标正是评分页并列给出的第二套，z=0.0673/0.433/0.567/0.933，互换横坐标可得第一套。",
+        "6-2-4 的氟端基步骤合并 F⁻、H⁺ 写成 2HF 即参考。6-2-5 一个 Se²⁻ 置换两个 Cl⁻，Ti₃C₂Cl₂+Li₂Se→Ti₃C₂Se+2LiCl。"
+      ],
+      "pitfalls": [
+        "d 只跨同注册 Ti 层间隔，c 中正八面体层隙有四个，同注册间隔两个。",
+        "层对的八面体中心在第三注册，不能把位于 c 轴上的 Al 坐标套给 C。",
+        "两外表面有两份一价端基，换为二价 Se 后按电荷计量为一份。"
+      ],
+      "teaching": [
+        "先把 Ti 层画成 B C C B A A B，标同注册与异注册层隙，再从示意数成分、正八面体中点与两层表面端基。"
+      ]
+    }
+  },
+  "blind_sha256": "fc4c0a664f46ec397de39007479028ce6d6ddf0fa8310bebb81ca15634d6e79a"
+}
