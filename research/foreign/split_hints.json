@@ -2739,7 +2739,7 @@
     "notes": "前 5 页为原题，随后是官方英文空白答题纸的选项或作答模板。"
   },
   {
-    "resource_id": "icho-2026-practical-q1-problems",
+    "resource_id": "icho-2026-practical-booklet-problem1",
     "role": "problems",
     "sections": [
       {
@@ -2747,14 +2747,97 @@
         "title": "P1. Synthesise and analyse (A new complex problem)",
         "page": 1,
         "y": 0.0,
-        "end_page": 6,
-        "end_y": 841.89
+        "end_page": 9,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 5,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 8,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 9,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Organizer-supplied individual question PDF; all original pages retained."
+    "notes": "逐题附入官方英文空白答题册页。"
   },
   {
-    "resource_id": "icho-2026-practical-q2-problems",
+    "resource_id": "icho-2026-practical-booklet-problem2",
     "role": "problems",
     "sections": [
       {
@@ -2762,14 +2845,115 @@
         "title": "P2. Atlas of Enzymes",
         "page": 1,
         "y": 0.0,
-        "end_page": 7,
-        "end_y": 841.89
+        "end_page": 11,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 5,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 8,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 9,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Organizer-supplied individual question PDF; all original pages retained."
+    "notes": "逐题附入官方英文空白答题册页。"
   },
   {
-    "resource_id": "icho-2026-practical-q3-problems",
+    "resource_id": "icho-2026-practical-booklet-problem3",
     "role": "problems",
     "sections": [
       {
@@ -2777,11 +2961,139 @@
         "title": "P3. The Adventures of Hodja Nasreddin",
         "page": 1,
         "y": 0.0,
-        "end_page": 6,
-        "end_y": 841.89
+        "end_page": 14,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 1,
+            "clip": [
+              0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 2,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 4,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 5,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 8,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 9,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 12,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 13,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 14,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Organizer-supplied individual question PDF; all original pages retained."
+    "notes": "逐题附入官方英文空白答题册页。"
   },
   {
     "resource_id": "icho-2026-practical-q1-solutions",
@@ -3800,6 +4112,15 @@
               594.96,
               841.92
             ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
           }
         ]
       },
@@ -3977,7 +4298,7 @@
     "notes": ""
   },
   {
-    "resource_id": "icho-2025-practical-mirror-problems",
+    "resource_id": "icho-2025-practical-problems-with-answer-booklet",
     "role": "problems",
     "sections": [
       {
@@ -3985,27 +4306,411 @@
         "title": "A complex problem",
         "page": 11,
         "y": 155.25,
-        "end_page": 18,
-        "end_y": 152.25
+        "end_page": 41,
+        "end_y": 841.92,
+        "segments": [
+          {
+            "page": 11,
+            "clip": [
+              0,
+              155.25,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 12,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 13,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 14,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 15,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 16,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 17,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 18,
+            "clip": [
+              0,
+              0,
+              594.96,
+              152.25
+            ]
+          },
+          {
+            "page": 40,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 41,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          }
+        ]
       },
       {
         "number": 2,
         "title": "Exploring the AminOasis",
         "page": 18,
         "y": 155.25,
-        "end_page": 29,
-        "end_y": 152.25
+        "end_page": 45,
+        "end_y": 841.92,
+        "segments": [
+          {
+            "page": 18,
+            "clip": [
+              0,
+              155.25,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 19,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 20,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 21,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 22,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 23,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 24,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 25,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 26,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 27,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 28,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 29,
+            "clip": [
+              0,
+              0,
+              594.96,
+              152.25
+            ]
+          },
+          {
+            "page": 42,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 43,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 44,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 45,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          }
+        ]
       },
       {
         "number": 3,
         "title": "R f  you ready to spot the answers?",
         "page": 29,
         "y": 155.25,
-        "end_page": 39,
-        "end_y": 841.92
+        "end_page": 50,
+        "end_y": 841.92,
+        "segments": [
+          {
+            "page": 29,
+            "clip": [
+              0,
+              155.25,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 30,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 31,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 32,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 33,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 34,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 35,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 36,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 37,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 38,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 39,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 46,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 47,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 48,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 49,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          },
+          {
+            "page": 50,
+            "clip": [
+              0,
+              0,
+              594.96,
+              841.92
+            ]
+          }
+        ]
       }
     ],
-    "notes": ""
+    "notes": "逐题附入官方英文空白答题册页。"
   },
   {
     "resource_id": "icho-2025-practical-mirror-solutions",
@@ -4047,75 +4752,615 @@
         "title": "Problem 1 Ammonia The Haber–Bosch process to produce ammonia from nitrogen and hydrogen is one of the most impactful industrial processes in history and estimated to sustain around half of today’s population. The process",
         "page": 5,
         "y": 0.0,
-        "end_page": 7,
-        "end_y": 841.89
+        "end_page": 12,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 5,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 8,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 9,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 12,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 2,
         "title": "Problem 2 Electronic nose Resistive gas sensors, especially those using semiconducting metal oxides (SMOX), are becoming increas- ingly popular. They can detect tiny amounts of impurities, are small and stable, and are easy to make",
         "page": 13,
         "y": 0.0,
-        "end_page": 15,
-        "end_y": 841.89
+        "end_page": 17,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 13,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 14,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 15,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 16,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 17,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 3,
         "title": "Problem 3 Tyrosinase The enzyme tyrosine 3-monooxygenase has an important biological role because it catalyzes the initial and rate-limiting step in the biosynthesis of the neurotransmitter dopamine. In this first step, L-DOPA is",
         "page": 18,
         "y": 0.0,
-        "end_page": 22,
-        "end_y": 841.89
+        "end_page": 26,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 18,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 19,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 20,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 21,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 22,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 23,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 24,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 25,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 26,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 4,
         "title": "Problem 4 Potassium Elementary potassium was the first metal synthesized by electrolysis (𝟣𝟪𝟢𝟩). Humphry Davy used voltaic cells and electrodes immersed into molten KOH.",
         "page": 27,
         "y": 0.0,
-        "end_page": 28,
-        "end_y": 841.89
+        "end_page": 31,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 27,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 28,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 29,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 30,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 31,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 5,
         "title": "Problem 5 Unknown Metal containing salt A can be prepared in a simple exchange reaction when the cold, saturated aqueous solutions of the two distinctly colored compounds, B and C are mixed in stoichiometric ratio. 𝟣𝟢.𝟢𝟢g B in",
         "page": 32,
         "y": 0.0,
-        "end_page": 33,
-        "end_y": 841.89
+        "end_page": 36,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 32,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 33,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 34,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 35,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 36,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 6,
         "title": "Problem 6 Penicillin Penicillins are a group of antibiotics that have played a crucial role in medicine since their discovery. N",
         "page": 37,
         "y": 0.0,
-        "end_page": 39,
-        "end_y": 841.89
+        "end_page": 41,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 37,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 38,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 39,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 40,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 41,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 7,
         "title": "Problem 7 SABIC The Saudi Basic Industries Corporation (SABIC) was established in the mid-1970s as part of Saudi Arabia's plan to diversify its economy. Today, SABIC is a global chemical giant, producing 69 million tons of",
         "page": 42,
         "y": 0.0,
-        "end_page": 46,
-        "end_y": 841.89
+        "end_page": 49,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 42,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 43,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 44,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 45,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 46,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 47,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 48,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 49,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 8,
         "title": "Problem 8 Safflower In Saudi culture, safflower drink is a traditional remedy used for its calming effects. One ingredient with health benefits is kaempferol. The following scheme shows its total synthesis.",
         "page": 50,
         "y": 0.0,
-        "end_page": 52,
-        "end_y": 841.89
+        "end_page": 54,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 50,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 51,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 52,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 53,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 54,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 9,
         "title": "Problem 9 Porphyrin complexes Part A. Metals in petroleum Saudi Arabian petroleum, primarily hydrocarbons, contains elements like vanadium in porphyrin com-",
         "page": 55,
         "y": 0.0,
-        "end_page": 58,
-        "end_y": 841.89
+        "end_page": 62,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 55,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 56,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 57,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 58,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 59,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 60,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 61,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 62,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Printed section headers; excludes interleaved blank answer booklets."
+    "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
   },
   {
     "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -4205,19 +5450,320 @@
         "title": "Task 1 Indicators (time 1 h 45 min) Equipment and materials Item",
         "page": 6,
         "y": 0.0,
-        "end_page": 11,
-        "end_y": 841.89
+        "end_page": 16,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 6,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 8,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 9,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 12,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 13,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 14,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 15,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 16,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 2,
         "title": "Task 2 Titration on a balance (time 3 h 15 min) Equipment and materials Item",
         "page": 17,
         "y": 0.0,
-        "end_page": 27,
-        "end_y": 841.89
+        "end_page": 38,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 17,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 18,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 19,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 20,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 21,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 22,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 23,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 24,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 25,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 26,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 27,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 28,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 29,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 30,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 31,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 32,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 33,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 34,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 35,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 36,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 37,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 38,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Printed section headers; excludes interleaved blank answer booklets."
+    "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
   },
   {
     "resource_id": "icho-2024-practical-mirror-solutions",
@@ -4251,83 +5797,877 @@
         "title": "Molecular Imaging",
         "page": 9,
         "y": 0.0,
-        "end_page": 11,
-        "end_y": 841.89
+        "end_page": 15,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 9,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 10,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 12,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 13,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 14,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 15,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 2,
         "title": "Electrochemical CO2 Reduction",
         "page": 16,
         "y": 0.0,
-        "end_page": 19,
-        "end_y": 841.89
+        "end_page": 24,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 16,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 17,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 18,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 19,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 20,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 21,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 22,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 23,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 24,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 3,
         "title": "Artificial Photosynthesis",
         "page": 25,
         "y": 0.0,
-        "end_page": 28,
-        "end_y": 841.89
+        "end_page": 34,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 25,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 26,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 27,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 28,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 29,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 30,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 31,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 32,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 33,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 34,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 4,
         "title": "Fluorinated and Hypervalent Compounds",
         "page": 35,
         "y": 0.0,
-        "end_page": 40,
-        "end_y": 841.89
+        "end_page": 44,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 35,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 36,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 37,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 38,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 39,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 40,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 41,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 42,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 43,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 44,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 5,
         "title": "Hydrodesulfurization",
         "page": 45,
         "y": 0.0,
-        "end_page": 47,
-        "end_y": 841.89
+        "end_page": 51,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 45,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 46,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 47,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 48,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 49,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 50,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 51,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 6,
         "title": "Direct conversion of methane to methanol",
         "page": 52,
         "y": 0.0,
-        "end_page": 54,
-        "end_y": 841.89
+        "end_page": 59,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 52,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 53,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 54,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 55,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 56,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 57,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 58,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 59,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 7,
         "title": "Enzyme Kinetics",
         "page": 60,
         "y": 0.0,
-        "end_page": 62,
-        "end_y": 841.89
+        "end_page": 67,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 60,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 61,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 62,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 63,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 64,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 65,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 66,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 67,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 8,
         "title": "Nazarov Reaction",
         "page": 68,
         "y": 0.0,
-        "end_page": 70,
-        "end_y": 841.89
+        "end_page": 73,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 68,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 69,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 70,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 71,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 72,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 73,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 9,
         "title": "Electrolysis in Organic Synthesis",
         "page": 74,
         "y": 0.0,
-        "end_page": 79,
-        "end_y": 841.89
+        "end_page": 84,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 74,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 75,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 76,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 77,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 78,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 79,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 80,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 81,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 82,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 83,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 84,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 10,
         "title": "Switzerland - The Country of Pharmaceuticals",
         "page": 85,
         "y": 0.0,
-        "end_page": 90,
-        "end_y": 841.89
+        "end_page": 94,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 85,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 86,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 87,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 88,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 89,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 90,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 91,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 92,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 93,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 94,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Printed section headers; excludes interleaved blank answer booklets."
+    "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
   },
   {
     "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -4425,27 +6765,330 @@
         "title": "Bleach, a Chameleonic Reagent",
         "page": 22,
         "y": 0.0,
-        "end_page": 32,
-        "end_y": 841.89
+        "end_page": 37,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 22,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 23,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 24,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 25,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 26,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 27,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 28,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 29,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 30,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 31,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 32,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 33,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 34,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 35,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 36,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 37,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 2,
         "title": "Titration Tango",
         "page": 38,
         "y": 0.0,
-        "end_page": 42,
-        "end_y": 841.89
+        "end_page": 47,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 38,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 39,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 40,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 41,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 42,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 43,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 44,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 45,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 46,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 47,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       },
       {
         "number": 3,
         "title": "Beauty in simplicity",
         "page": 48,
         "y": 0.0,
-        "end_page": 49,
-        "end_y": 841.89
+        "end_page": 54,
+        "end_y": 841.89,
+        "segments": [
+          {
+            "page": 48,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 49,
+            "clip": [
+              0.0,
+              0.0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 50,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 51,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 52,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 53,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          },
+          {
+            "page": 54,
+            "clip": [
+              0,
+              0,
+              595.28,
+              841.89
+            ]
+          }
+        ]
       }
     ],
-    "notes": "Printed section headers; excludes interleaved blank answer booklets."
+    "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
   },
   {
     "resource_id": "icho-2023-practical-mirror-solutions",

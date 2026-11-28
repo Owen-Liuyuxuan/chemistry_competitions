@@ -1,0 +1,104 @@
+{
+  "agent": "usnco",
+  "frozen_at": "2026-11-23T04:30:42+00:00",
+  "packet_sha256": "61a7c2fa1794999434e3c978bd23cc7a659bbe22952cd3577d84ec8c81ed9d4e",
+  "sources": {
+    "ccho-2024-preliminary-1-q1": [
+      [
+        "derived/ccho-2024-official-1-solutions/q01-solution-01.webp",
+        "db9d7ae851f8a994e3355f55a0f377604a2758710be85ca418ae1a19a38c03d3",
+        1
+      ],
+      [
+        "derived/ccho-2024-official-1-solutions/q01-solution-02.webp",
+        "fe30e27417969f0cb1c02bfaedec6c9f22f7a1e192d407e6d76b81d5fdbcfb5f",
+        2
+      ]
+    ],
+    "ccho-2024-preliminary-1-q2": [
+      [
+        "derived/ccho-2024-official-1-solutions/q02-solution-01.webp",
+        "d58a05eaadd0829daf851ebeaf503f8ad865dcc712b0a77be3caf0b993b6b8d5",
+        2
+      ],
+      [
+        "derived/ccho-2024-official-1-solutions/q02-solution-02.webp",
+        "1a0de6fe4538aa07f3e0ea2cba8ac812c74a24dbf1782519bb7b1594c6fac609",
+        3
+      ]
+    ],
+    "ccho-2024-preliminary-1-q3": [
+      [
+        "derived/ccho-2024-official-1-solutions/q03-solution-01.webp",
+        "b0438f4ee67caa187d69c5578d39fe7a222e4b6542698d210fdbaead1d36eda1",
+        3
+      ],
+      [
+        "derived/ccho-2024-official-1-solutions/q03-solution-02.webp",
+        "6c84eb3cebd6d1e4a618231b749e39121ab2c9ddeb01b0e41824d22dfc69d19d",
+        4
+      ],
+      [
+        "derived/ccho-2024-official-1-solutions/q03-solution-03.webp",
+        "7baa2e03e30de54b0a6a3c8f25d3f4c02baf6e984aa1df707c0621f99d838a46",
+        5
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2024-preliminary-1-q1": {
+      "verdict": "matches",
+      "comparison": "Q1 对照评分第 1–2 页。全部化学式和名称以及分解的 K°、E° 均相合。评分另接受 H 写氯化金或六氯化二金，G 写王水类的强酸。",
+      "checks": [
+        "1-1 评分细列 A=Sb₂S₃、B=Sb、C=CuS。冻稿用 Sb(III) 与 Cu(II) 的形式计量得 3Cu/2Sb，质量比约 0.783，与题值 0.7826 一致。",
+        "1-2 五个给分项分别为纯金、氯化铵、硝酸钾、王水类的强酸、三氯化金。最后一项允许化学名称或二聚形式六氯化二金。冻稿以 AuCl₃ 化学式单位处理。",
+        "1-3 按 AuCl₃→AuCl+Cl₂ 的式量反应，Au 降两价，每反应单元为 2 e⁻。523.15 K 的 ΔG°=−6.88 kJ/mol，K°≈4.86、E°≈0.03565 V，评分舍入 4.9 与 0.036 V。以二聚名称表示时，须把 1-3 各摩尔热力学量与电子数仍统一回同一反应方程式。"
+      ],
+      "pitfalls": [
+        "1:1 的不溶矿渣是 CuS，先由非金属价态守恒得到 Cu 的形式价。",
+        "若把反应计量整体加倍，ΔG° 和电子数都加倍，K° 则平方。题给焓熵按题述 1:1:1 反应使用。"
+      ],
+      "teaching": [
+        "先用质量比和化合价反推出元素，再分别检查其余物质的名称线索。",
+        "把 ΔG°=−RT ln K° 和 ΔG°=−zFE° 连用，让学生解释 K、E 和转移电子数之间的关系。"
+      ]
+    },
+    "ccho-2024-preliminary-1-q2": {
+      "verdict": "corrected",
+      "comparison": "Q2 对照评分第 2 页，所附第 3 页裁片为空白。酸性滴定及强碱下碘到 +5 均相合。2-2-2 冻稿已给溶液氧化还原和锰酸钡、碳酸钡的沉淀路径，参考还在首式中合并了碘酸钡沉淀。",
+      "checks": [
+        "2-1-1 酸性下 2MnO₄⁻ 对应 5I₂，再对应 10S₂O₃²⁻，故 (0.1020×26.43)/(5×5.00)=0.107834 mol/L，报 0.108 mol/L。",
+        "2-1-2 参考两式和冻稿逐项相同。2MnO₄⁻+10I⁻+16H⁺→2Mn²⁺+5I₂+8H₂O，I₂+2S₂O₃²⁻→2I⁻+S₄O₆²⁻。若以过量 I⁻ 下的 I₃⁻ 书写，电子数与滴定当量不变。",
+        "2-2-1 碱性 MnO₄⁻ 每摩尔到 MnO₄²⁻ 只受一电子。总锰为 0.002016 mol，甲酸根回滴对应 0.001281 mol，差额除以 0.0201/166.00 mol，得每摩尔 I⁻ 失约 6.07 mol 电子。评分和冻稿同判碘酸根。",
+        "2-2-2 评分合式为 12MnO₄⁻+2I⁻+12OH⁻+13Ba²⁺→12BaMnO₄(s)+Ba(IO₃)₂(s)+6H₂O，以及 HCOO⁻+2MnO₄⁻+3OH⁻+3Ba²⁺→BaCO₃(s)+2BaMnO₄(s)+2H₂O。冻稿的首式乘二后，合并 12BaMnO₄ 和额外的碘酸钡沉淀即可达到同式。"
+      ],
+      "pitfalls": [
+        "不要跨 pH 沿用 MnO₄⁻ 的同一得电子数。",
+        "测碘产物用初加的高锰酸根减甲酸根回滴得到的剩余量。沉淀入合式时要配齐 Ba²⁺。"
+      ],
+      "teaching": [
+        "分开列电子守恒、MnO₄²⁻ 沉淀和碘酸根或碳酸根沉淀，再合成为评分方程式。"
+      ]
+    },
+    "ccho-2024-preliminary-1-q3": {
+      "verdict": "source_issue",
+      "comparison": "Q3 对照评分第 3–4 页，所附第 5 页短片无答案。三种开环中间体、终产物、显色趋势与两个计算均可同冻稿对照。参考 3-4 的 −RT ln K 表头多写 K，末行从负斜率提取正伸长时少一个负号。",
+      "checks": [
+        "3-1 SP 的螺碳隔开 π 系统，MC 开环后有效共轭延长、跃迁能量降低，参考同给主吸收红移。",
+        "3-2-1 照冻稿从底往顶记横档 R₀–R₄。第一图断 R₀，a₀·、b₀· 带自由基点，余三个方环。第二图再去 R₁，生成 a₀=a₁、b₀=b₁，余两个方环。第三图断 R₂，余顶环，参考允许 a₂·、b₂· 双自由基写法，或各侧的烯丙共振式 a₀·–a₁=a₂ 与 b₀·–b₁=b₂。冻稿的逐键态对应参考直接结构。第四图再去 R₃，形成 a₂=a₃、b₂=b₃，保留原顶边 R₄ 双键和图中重复单元两端原有双键，得到连续共轭。评分的四步图是结构作答口径，冻稿的两次形式逆 [2+2] 则描述净变化。",
+        "3-2-2 参考从无色逐渐显色且加深，冻结稿相同。两页均未限定所见色相。",
+        "3-3 参考解 b≈25.2、φ≈6.85 pN，再代 I=10.0。冻稿在 ln I 坐标直接插值，得 40.98 pN，报 41.0 pN。",
+        "3-4 参考拟合 −RT ln K≈208705−14638F，F 数值用 pN，纵轴单位 J/mol。冻稿用未取整数的四个 ln K 拟合，得 ln K≈−84.1955+5.90512F，等价的能量截距 208717 J/mol。本模型给 ΔG°(0)≈208.7 kJ/mol、Δl=−斜率×10¹²/N_A≈24.3 nm。参考写 208 kJ/mol，保留三位有效数字规范取约 209 kJ/mol。"
+      ],
+      "pitfalls": [
+        "逐横档开环时检查每个碳的键级和自由基点。第三式的两个烯丙写法连接骨架相同。",
+        "拉力为单分子尺度，转换为摩尔功需乘 N_A。纵轴 −RT ln K 对力的负斜率对应正的伸长。"
+      ],
+      "teaching": [
+        "先标两个碳链和五条横档，再依次记录删除的横档、补上的双键和余下的方环数。",
+        "用四个数据点拟合 ln K 或 −RT ln K，分别标清斜率单位和截距意义。"
+      ]
+    }
+  },
+  "blind_sha256": "494aa3302bc7ffbf8c1334fd3e9353ca6f7f74554430307ec18ba407278cbce6"
+}

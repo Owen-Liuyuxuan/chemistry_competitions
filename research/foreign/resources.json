@@ -2495,5 +2495,215 @@
         "sha256": "f9872b0c74c65f400b9eba79c33fefffc37f703abadd0966b42a98d4ad27488f"
       }
     ]
+  },
+  {
+    "competition": "IChO",
+    "year": 2025,
+    "stage": "practical",
+    "kind": "problems",
+    "source_url": "https://www.pianetachimica.it/olimpiadi/57icho/57_IChO_2025_Practical_Exam.pdf",
+    "landing_url": "https://www.pianetachimica.it/olimpiadi/test_olimpiadi.htm",
+    "id": "icho-2025-practical-problems-with-answer-booklet",
+    "title": "IChO 2025 实验题卷与空白答题册",
+    "authority": "官方英文原件汇编",
+    "local_path": "originals/foreign/icho-2025-practical-problems-with-answer-booklet.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-23",
+    "notes": "保留原题卷，并逐题附上官方英文空白答题册的相关页。实验测量结果需现场记录。",
+    "source_materials": [
+      {
+        "url": "https://www.pianetachimica.it/olimpiadi/57icho/57_IChO_2025_Practical_Exam.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "sha256": "d6327146f660d275f54176f48c5a50dcbb5fe22ba4a517d4bd235eca1448aa16"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp57/Practical_tour_AS.pdf",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "sha256": "c77e582edc68670e94203de4fd72c9ee4b4c128e02508e9f216dd0402e1b5f3f"
+      }
+    ]
+  },
+  {
+    "competition": "IChO",
+    "year": 2026,
+    "stage": "practical",
+    "kind": "problems",
+    "source_url": "https://drive.google.com/uc?export=download&id=133rcrAAQD-eHuGLrf6zXWfdtd9Ab6Pk_",
+    "landing_url": "https://icho2026.uz/problems",
+    "id": "icho-2026-practical-booklet-problem1",
+    "title": "IChO 2026 实验第 1 题原题与空白答题页",
+    "authority": "官方英文原件汇编",
+    "local_path": "originals/foreign/icho-2026-practical-booklet-problem1.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-23",
+    "notes": "保留原题卷，并逐题附上官方英文空白答题册的相关页。实验测量结果需现场记录。",
+    "source_materials": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=133rcrAAQD-eHuGLrf6zXWfdtd9Ab6Pk_",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sha256": "2ce4d16d984e237a6641d0418efb0df2963597f6da7152b611e7b86654b5ec62"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Experiment_AS_official.pdf",
+        "pages": [
+          2,
+          3,
+          4
+        ],
+        "sha256": "e5ee2f267566e26c50fb7739e2a491d54704f4746c30129bc72be546c6eced65"
+      }
+    ],
+    "full_exam_component": "icho-2026-practical-q1-problems",
+    "question_number": 1
+  },
+  {
+    "competition": "IChO",
+    "year": 2026,
+    "stage": "practical",
+    "kind": "problems",
+    "source_url": "https://drive.google.com/uc?export=download&id=1GTM_EORElBwMZF0rgfseBkNhvSqFdg6e",
+    "landing_url": "https://icho2026.uz/problems",
+    "id": "icho-2026-practical-booklet-problem2",
+    "title": "IChO 2026 实验第 2 题原题与空白答题页",
+    "authority": "官方英文原件汇编",
+    "local_path": "originals/foreign/icho-2026-practical-booklet-problem2.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-23",
+    "notes": "保留原题卷，并逐题附上官方英文空白答题册的相关页。实验测量结果需现场记录。",
+    "source_materials": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=1GTM_EORElBwMZF0rgfseBkNhvSqFdg6e",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "sha256": "92bd494dcc2f7401a57790a021f9121fed5bdbc2c7425f4c094fff3ba4c4d214"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Experiment_AS_official.pdf",
+        "pages": [
+          5,
+          6,
+          7,
+          16
+        ],
+        "sha256": "e5ee2f267566e26c50fb7739e2a491d54704f4746c30129bc72be546c6eced65"
+      }
+    ],
+    "full_exam_component": "icho-2026-practical-q2-problems",
+    "question_number": 2
+  },
+  {
+    "competition": "IChO",
+    "year": 2026,
+    "stage": "practical",
+    "kind": "problems",
+    "source_url": "https://drive.google.com/uc?export=download&id=1S_uoToVm2vo-134GlPVprOd-Y4tUf3NE",
+    "landing_url": "https://icho2026.uz/problems",
+    "id": "icho-2026-practical-booklet-problem3",
+    "title": "IChO 2026 实验第 3 题原题与空白答题页",
+    "authority": "官方英文原件汇编",
+    "local_path": "originals/foreign/icho-2026-practical-booklet-problem3.pdf",
+    "status": "downloaded",
+    "language": "en",
+    "checked_at": "2026-11-23",
+    "notes": "保留原题卷，并逐题附上官方英文空白答题册的相关页。实验测量结果需现场记录。",
+    "source_materials": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=1S_uoToVm2vo-134GlPVprOd-Y4tUf3NE",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sha256": "3f9176942bd7f43a965a6352308f82fb5dfdb6b9d7d954a42c3ee5453c20eed3"
+      },
+      {
+        "url": "https://www.chem.msu.ru/rus/olimpiad/olimp58/Experiment_AS_official.pdf",
+        "pages": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "sha256": "e5ee2f267566e26c50fb7739e2a491d54704f4746c30129bc72be546c6eced65"
+      }
+    ],
+    "full_exam_component": "icho-2026-practical-q3-problems",
+    "question_number": 3
   }
 ]

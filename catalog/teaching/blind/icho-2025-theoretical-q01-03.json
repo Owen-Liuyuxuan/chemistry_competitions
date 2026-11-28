@@ -1,0 +1,311 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T04:29:01+00:00",
+  "packet_sha256": "cca05110d8e1552a6cf1075e6979f8263cef9c640e2f4faa1487f8fba1069978",
+  "sources": {
+    "icho-2025-theoretical-q1": [
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-01.webp",
+        "b57d35878f1f64b1966b167600f38db841b2b6847135983f1f574ca05de57238",
+        9
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-02.webp",
+        "7e86735145eded9da7b1c64c27c47499904654e2ad672d2ee67867d1508872bf",
+        10
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-03.webp",
+        "e71ed5ee72cece5bfb687736d4ae139cdfdd145d6c2ac53dcdd4b7bc5b97ef57",
+        11
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-04.webp",
+        "eec215b96442f91961779374a7adda79ba237d898f4efabb0ae9ecd3ba6a76b3",
+        12
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-05.webp",
+        "33743ae46dfcfe0a026e11e6677bbcb4e12ed28fd990ad06207adf4f07aeae71",
+        13
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-06.webp",
+        "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc",
+        14
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-07.webp",
+        "bd1baf52eae8304b1cd337f9eed6e1e93591bd3b39764c7d1573ac827e68d5eb",
+        52
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-08.webp",
+        "806ea4fc39b94e27b9b7c95765c75d514156d5262d2d49494387c0c3f17512bf",
+        53
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-09.webp",
+        "100d542812a3c636ddcd5da958cd643f3a82048781a644c63d619d1028fd619d",
+        54
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q01-problem-10.webp",
+        "d7ba509fb3e6f63cf947017d5c6e80dabcb3b7d33fa86612196f78be008a3297",
+        55
+      ]
+    ],
+    "icho-2025-theoretical-q2": [
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-01.webp",
+        "131168eea1a91c59522ace9d0b8aeab2da73ef4ad6ee18621c868ec815caf2d4",
+        14
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-02.webp",
+        "d736e7e6cce0dd5285615d8ad386e8e5b09ca2354e07f63225f3782a8aeb0924",
+        15
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-03.webp",
+        "2b42d9e3d6dc68ca939f5d082bade47d49efa3cdf64afc0c695502ad72923880",
+        16
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-04.webp",
+        "26c457c76bd8ddc998b5a3c4fd2d5c170365ed5d0ce38af296a61989e7df9d3c",
+        17
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-05.webp",
+        "17ef157952420b9ab95d2b32f9d9548f1ef45e6e540be79f8a338b9cbb053290",
+        18
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-06.webp",
+        "87f9b4e550605ca63cd645fb252a6b0964c84269db39018106e2fed8f98105f2",
+        19
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-07.webp",
+        "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc",
+        20
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-08.webp",
+        "fb24f595278599d56e46f945fbd0f3b43eeae0cd0cdc408fa1346fa04ada6d67",
+        56
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-09.webp",
+        "daa06dbf9079f8a544fb95085b03cead4d5486334779dc668baee1523ee38f14",
+        57
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-10.webp",
+        "d876790b1fe4696161fffaeaec7a8166347be310832a49e1b18f5c32170c3008",
+        58
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q02-problem-11.webp",
+        "5e667d189a7370bf877031ecb7a21dcce26b485212b1d16f3cbcf08e6de84c0b",
+        59
+      ]
+    ],
+    "icho-2025-theoretical-q3": [
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-01.webp",
+        "0f2f3265333038ee54975641294874c34d9c29009f061001a779df363e209cbf",
+        20
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-02.webp",
+        "f087ec29b866c5b1bbffbef3937edddcc355b5da70163d11a5fffbc36fd9524d",
+        21
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-03.webp",
+        "fd272063c4c63837062a8529c57d9c9042dbbb919324e35151cde6e1344e5aaf",
+        22
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-04.webp",
+        "ddf15f518724e6d8f89fbd795d6118501396d088eb4b00b8606973ea38290aa1",
+        23
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-05.webp",
+        "345ebc566e0011bfe1aa0c953fa3cb0cbcc7f47d4df1328eeb2554cac90af1b3",
+        24
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-06.webp",
+        "b14e291f8c68d4da8d9ac58ba3a1af22271136b9a2c9f78829228ff1d83b2d92",
+        25
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-07.webp",
+        "cd59c6a1c60048d141591dbe58b3790dea1cd8bf2958f83eec227c53f7cb0eb8",
+        26
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-08.webp",
+        "7ba8b33bcfb363e56c93de530c98c4ae2cee1e78257b32ea6049b11c8554e4e9",
+        27
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-09.webp",
+        "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc",
+        28
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-10.webp",
+        "12f11173ba63e9429af7921bf2c4e0cb1c801cdb0e36f2dfb581eff672b26a93",
+        60
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-11.webp",
+        "6e41418eeb1b50a02a96c0b2e7121e57bfa99932b2b794edb6798944060b6ee7",
+        61
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-12.webp",
+        "c22f236fb28ce90ff39d5df2ac072eb015a17a625d5d2d2abbb9286b7ac8cbe3",
+        62
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-13.webp",
+        "eff8fba31319da2ed05cf0f6bcc4558f7cd9eda013c04763852aecdb6ad5eb3c",
+        63
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q03-problem-14.webp",
+        "5ceb38c5dd59b07a45c4b79bdb2a0ef0d1c1f153317fcb3308b08c4c5d1ebe59",
+        64
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2025-theoretical-q1": {
+      "title": "倍半萜的结构反推、氧化还原与碳架重排",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "1.1 i-Cy、A、B 的骨架",
+          "body": "给 C 的四元环编号 q–r–t–s–q，q 为左上偕二甲基碳，r 是右上 CH₂，s、t 分别为左下和右下环接点。由 C 左边 s–CH₂–CH₂–C(=O)–Me 和右边 t–u(H)(CH₂OH)–CH₂–CH₂–CHO 反推。把末端醛的碳同左边酮的碳接成 C=C，去掉两羰基 O，得到 A，且保留 u–CH₂OH。A 完整骨架除四元环外还有九元环 s–CH₂–CH₂–C(Me)=CH–CH₂–CH₂–u(H)(CH₂OH)–t–s。i-Cy 则将 A 的 u(H)(CH₂OH) 改成 u(=CH₂)，也就是九元环上的环外亚甲基。直接臭氧分解的 CH₂O 正来自这个末端。B 将 i-Cy 的两个 C=C 都氢化，即九元环中的 C(Me)=CH 改作 CH(Me)–CH₂，u(=CH₂) 改为 u(H)(Me)，四元环仍在。"
+        },
+        {
+          "label": "1.2 C 的三个手性中心",
+          "body": "圈四元环左下 s、右下 t，及 t 环外紧邻的 u（三者的 H 在原图均有楔线）。s 处 CIP：偕二甲基的 q > 右边 t > 左边链 > H。H 向后，故 s=R。t 处：带 CH₂OH 的 u > 左边 s > 右上 CH₂ > H，两条首层同级的路径以随后出现 O 的 u 优先，H 朝前，故 t=S。u 处：CH₂OH > 四元环 t > 下方 CH₂ 链 > H，H 朝前，故 u=R。"
+        },
+        {
+          "label": "1.3 内酯 E 与二醇 F",
+          "body": "把 D 两个桥头称左 a（带 Me）和右 b（带 –CH₂CO₂Me）。两桥头既经一枚楔形 CH₂ 短桥相连，又经各含三个中间碳的上、下长桥相连。上桥从 a 向 b 为 –CH=CH–CH(OH)–，下桥三碳均为 CH₂。E 使靠 b 的上桥醇氧进攻 b 的 –CH₂CO₂Me，消去 MeOH，形成含 –CH–O–C(=O)–CH₂–b– 的五元内酯。原上桥烯键保留，C₁₂H₁₆O₂ 符合。F 经 LiAlH₄ 还原开内酯，恢复上桥的烯丙醇并将 b 的 –CH₂CO₂Me 相应位置变成 –CH₂CH₂OH，保留上桥原 C=C。"
+        },
+        {
+          "label": "1.4 步骤 1 的氧化剂",
+          "body": "只选 MnO₂。F 有上桥烯丙位仲醇及侧链末端饱和伯醇，G 只把前者变为与 C=C 共轭的酮。PCC 或酸性 K₂Cr₂O₇ 也会氧化侧链伯醇，OsO₄ 会作用于 C=C。"
+        },
+        {
+          "label": "1.5 步骤 2 的氧化剂",
+          "body": "只选 K₂Cr₂O₇、H₂SO₄、H₂O，使 G 的饱和末端 –CH₂OH 经醛继续氧化成 H 的 –CO₂H。PCC 通常将这种伯醇停在醛。"
+        },
+        {
+          "label": "1.6 I、J、K 的全结构",
+          "body": "沿用左桥头 a 和右桥头 b。I 保留 H 的上桥环酮，但上桥 C=C 被 H₂/Pd 饱和，相应路径为 a–CH₂–CH₂–C(=O)–b。b 的侧链羧酸在甲醇中转成 –CH₂CO₂Me。J 将 I 上桥酮的原羰基碳变为乙二醇形成的环状缩酮，两个 O 各与该原羰基碳连接，同时用水相碱将侧链甲酯水解为 b–CH₂CO₂H（碱中为其羧酸盐）。K 的侧链羧酸先变酰氯，再用二乙基铜酸锂接一个 Et 得 –CH₂C(=O)CH₂CH₃，最后除去缩酮保护，上桥在 b 邻位复原酮。K 保有桥头 a–Me、一碳短桥及三碳饱和下桥。"
+        },
+        {
+          "label": "1.7 X 的双键",
+          "body": "对 Hu 从偕二甲基碳 1 开始，沿图右边向下、左边向上依次编号 2–11。原 Hu 的双键为 2=3、5=6、9=10。X 在同一顺序上标 3=4、5=6、9=10，形成 3=4–5=6 共轭片段。可由 Hu 的 2=3 在 C2 加质子、再从 C4 去质子得到净双键迁移。随后 X 在 C6 加 H⁺，形成 C5⁺，经共振把正电换到 C3 并暂成 4=5。C10 进攻 C3，产生 3–10 和 C9⁺，然后 C4 进攻 C9 确立 4–9 和 C5⁺。"
+        },
+        {
+          "label": "1.8 Y 的碳正离子",
+          "body": "圈 Y 的 C5，即右侧较低、带一个横伸甲基、且不直接属于中央四元环的碳。上五元环按顺序为 1–2–3–10–11，中央四元环 3–4–9–10，下六元环 4–5–6–7–8–9。带 Me 的 C5 是上述末次环合留下的正电位。"
+        },
+        {
+          "label": "1.9 α-Ca 五个碳的去向",
+          "body": "Hu 五个圈是 3、4、5、9、10。Y 的 C3–C4 键向相邻碳正离子 C5 作 1,2-迁移，形成 C3–C5，C4 带正电，再捕获水。故 α-Ca 上五元环的底部两个稠合碳是 C10（左）和 C3（右），下部横伸甲基的左、右环接碳是 C9 和 C5，中间带 OH 的桥碳是 C4，共圈这五处，两个外伸 Me 自身均不圈。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2025-theoretical-q2": {
+      "title": "雷帕霉素的立体控制、聚酮组装与同位素追踪",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "2.1a 非螯合极性 Felkin–Anh 投影",
+          "body": "沿醛 C 朝 A 中邻位的手性碳看，前端 =O 放 12 点、醛 H 放 6 点。后面手性碳的 OMe 放约 9 点，其余 R¹ 在约 1 点、H 在约 5 点。OMe 的 C–O 键近平行投影横向，与 C=O 近垂直，Nu 由右略偏下的约 3–4 点方向接近羰基。该面与 OMe 近反式，并在两条可选进攻方向中靠近较小的后端 H。"
+        },
+        {
+          "label": "2.1b C 的全部连接和立体",
+          "body": "在醛 A 的原羰基碳和 B 原带 I 的烯碳之间接新 C–C，原羰基成为 CH(OH)，不改变 B 的双键几何。由原 A 左端起按连续链编 1–14，结构依次为 CH₂=CH–CH(Me)–CH₂–CH(Me)–CH(OPMB)–CH(OMe)–CH(OH)–C(Me)=CH–CH(Me)–CH(OPMB)–CH₂–CH₂OTBS。双键 9=10 为 E。原图 A、B 的构型逐个保留，按这一完整 C 连接计算，C3 S、C5 R、C6 R、C7 R、C11 R、C12 S。新 C8 的优先序 OH > C7（首层 O,C,H）> C9（C,C,C）> H，按 2.1a 进攻面得到 C8 R。"
+        },
+        {
+          "label": "2.2a 配硼椅式的 1–8 格",
+          "body": "E 在 N-酰基羰基的 α 位形成 Z 硼烯醇盐。令 Aux 为 E 中带 Me（靠 N 的环碳）和 Ph（靠 O 的环碳）的噁唑烷酮，令 R_E=–CH₂–Cy_E，Cy_E 为 E 原有的取代环己基。按原题椅式的 1–8 格填 (n-Bu,n-Bu,X,通过 N 接入的 Aux,H,R_E,–CH₂R²,H)。其中顶右碳是烯醇盐原羰基碳，只有一个外接 N-Aux，右下 α-C 的 R_E 取轴向。左下醛碳将较大的 –CH₂R² 放准赤道位，醛 H 放准轴向。择避开 Aux 带 Me、Ph 的阻挡面的一侧，Z 烯醇盐给 R_E 和新 OH 的 syn 关系。"
+        },
+        {
+          "label": "2.2b F 的键连和构型",
+          "body": "F 为 Aux–N–C(=O)–CH(–CH₂–Cy_E)–CH(OH)–CH₂–R²。Aux 和 E 图原有的取代环己烷取代方向保持。Aux 的 N 邻位 Me 碳为 R，O 邻位 Ph 碳为 S；Cy_E 上链、OMe、OTBS 保持原来的 1,3,4 位且分别朝前、朝前、朝后。新 α 位 R，CIP 为 C(=O)N > CH(OH) > CH₂Cy_E > H。新 β 位 S，CIP 为 OH > α-C > CH₂R² > H。把主链 C(=O)–Cα–Cβ–CH₂R² 画成正常平面锯齿，则 R_E 与 OH 一同取虚线或一同取实楔的等效表示须与具体绘图朝向相配，同时满足所给绝对构型。"
+        },
+        {
+          "label": "2.3a 四个延伸单体",
+          "body": "以 COO⁻–CH(R)–C(=O)SCoA 表示经脱羧缩合的单体。第 1、3、4 模块用甲基丙二酰-CoA（R=Me），第 2 模块用丙二酰-CoA（R=H）。编号 4 最终的甲基位恰在硫酯羰基邻位，来自本模块，不能从相邻模组的羰基推甲基来源。"
+        },
+        {
+          "label": "2.3b 酶的次序",
+          "body": "在 CoL 后的题给 ER 已使启动环中的双键成为单键。第 1 模块附加 KR→DH→ER，把前一酰基的羰基碳完全还原成 CH₂。第 2 模块附加 KR，把第 1 模块供应的羰基变成 CHOH。第 3 模块填 X，保留来自第 2 模块的酮。第 4 模块附加 KR→DH，留下相邻于新硫酯的 C=C。"
+        },
+        {
+          "label": "2.3c 三个中间体",
+          "body": "记 G 为题图盒 4 最下部的饱和环己基片段，保留原实楔、虚楔的两个 OH 及连链部位构型。由 G 向 ACP 的三个矩形依次为 (1) G–CH₂–CH(Me)–C(=O)S–ACP，(2) G–CH₂–CH(Me)–CH(OH)–CH₂–C(=O)S–ACP，(3) G–CH₂–CH(Me)–CH(OH)–CH₂–C(=O)–CH(Me)–C(=O)S–ACP。依盒 4 将同一侧链由 G 向上画，首个 Me 仍是实楔，继而 OH 是虚楔，第三盒新增的 Me 是虚楔。所有结构的剪裁终点是本模块新增的硫酯羰基。"
+        },
+        {
+          "label": "2.4 三种喂料的 ¹³C 标记",
+          "body": "在最终雷帕霉素图上，从右下环己基连出的第一个链 CH₂ 记 p₀，从 p₀ 沿下方经内酯 O 所接的 CH、左部共轭三烯、上部半缩酮碳一直数到酰接哌啶 N 的末端羰基 p₂₈。沿这条主碳链每走一个碳加一。明确校验位点：p₁ 是紧接 p₀ 的 CH(Me)，p₂ 是带内酯 O 的 CH，p₄ 是其左下方第一个酮羰基，p₁₄至p₁₉ 是共轭三烯，p₂₂ 是上六元半缩酮环左下方接 O 且标 H 的碳，p₂₆ 是同环右下带 OH 碳，p₂₇、p₂₈ 是连哌啶 N 前的两个相邻羰基。\n每个延伸模块 m 提供 p₂ₘ₋₁（脱羧后保留的 α 碳）与 p₂ₘ（单体硫酯羰基来源）。完整 ACP 链的带 Me α 位是 m=1、3、4、6、7、10、13，来源为丙酸经甲基丙二酰化，其余 m=2、5、8、9、11、12、14 来源为乙酸经丙二酰化。\n(a) 丙酸两个相邻烷基碳标记，圈 p₁、p₅、p₇、p₁₁、p₁₃、p₁₉、p₂₅，同时圈这些位置各连的 Me 自身，共 14 颗。\n(b) 乙酸羧基碳标记，圈 p₄、p₁₀、p₁₆、p₁₈、p₂₂、p₂₄、p₂₈，共七颗。\n(c) 乙酸甲基碳标记，圈 p₃、p₉、p₁₅、p₁₇、p₂₁、p₂₃、p₂₇，共七颗。羧化新增再脱羧的碳与三处 –OMe 的甲基均不计入这些标签。"
+        }
+      ],
+      "uncertainties": [
+        "2.2 立体推断采用常规 Z-硼烯醇盐与 Evans 辅基反面进攻模型，并用题图雷帕霉素的保留位点交叉检查。题面未展开 F 之后的变换。"
+      ]
+    },
+    "icho-2025-theoretical-q3": {
+      "title": "钯配位多面体与手性灯笼的对称计数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "3.1 A–C 的最小配位角",
+          "body": "A 勾 180°。两个对位吡啶经直线炔键相连，两个 N→Pd 沿同一轴指向相反。B 勾 120°，连接两只对位吡啶的中心苯环是间位二取代，扭动外侧吡啶不改变各自提供方向与外连轴重合。C 勾 60°。中心联苯两半的 N→Pd 方向各与本侧由联苯中心向外的轴成约 60°，绕联苯轴把两个横向分量同向排列即最小；两矢量夹角在此为 (180−60−60)°。"
+        },
+        {
+          "label": "3.2 D–F 的最小角排序",
+          "body": "F<D<E。沿对吡啶外连方向看是五元杂环两个 α-取代键之间的夹角。O 的 C–O–C 角较大，使两个外连方向弯得更明显。S 的 C–S–C 较小，Se 的 C–Se–C 更接近直角，两外连方向依序更接近反平行。"
+        },
+        {
+          "label": "3.3 Q=2 的计数",
+          "body": "(h,k)=(1,1)，V=6Q=12，F=V+2=14，三角面 F₃=8，故 F₄=F−F₃=6。Euler 方程给 E=V+F−2=24，也可用每顶点四配位得 E=4V/2。"
+        },
+        {
+          "label": "3.4 Q=4 的计数",
+          "body": "(h,k)=(2,0) 或 (0,2)，V=24，F=26，E=48，F₃=8，F₄=18。复算面边计数 3F₃+4F₄=96=2E。"
+        },
+        {
+          "label": "3.5 H、I、J、K、L 的连接",
+          "body": "将中心苯环上带 F 的碳记 1，原两个 NH₂ 在 2、6。H 在两个 NH₂ 上各加一分子丁炔二酸二甲酯，得到两条 –NH–C(CO₂Me)=CH–CO₂Me 臂。ArNH 与另一烯碳的酯同侧便于下一步闭合，可取 Z。H 的 C₁₈H₁₉FN₂O₈ 与反应加成数相合。\nI 由每条臂的远端酯羰基分别与苯环 3 位或 5 位成键，两次失 MeOH。第一臂的完整新增六元环路径是中心 Ar2–NH–C(CO₂Me)=CH–C(=O)–Ar3–Ar2，另一臂在 Ar6/Ar5 对称。可等效画作相应的芳香双羟基互变式，两条原近端甲酯保留。\nJ 的异丁醇在 Mitsunobu 步骤将两只 4-羟基以 O-异丁基化保护，选芳香互变式表示。上述各新环把 –NH–C(CO₂Me)=CH–C(=O)– 改写为相应芳香的 –N=C(CO₂Me)–CH=C[OCH₂CH(CH₃)₂]–。K 在每个邻 N 芳基碳处将 CO₂Me 水解为 CO₂H，碱中是相应的二羧酸盐。L 由 K 的两个酸基先成酰氯，分别与 3-氨基吡啶成酰胺，故将两个 CO₂H 换为 –C(=O)–NH–(pyridin-3-yl)，保留两个 O-异丁基及中心 F。"
+        },
+        {
+          "label": "3.6 四乘四手性表",
+          "body": "行按题图 (i) 全同、(ii) 一个不同、(iii) 相邻一对 R 与相邻一对 S、(iv) 交替 R/S，列按 (1) 全同向、(2) 三同一反、(3) 相邻二对、(4) 交替方向。四行依次填 C C C C / C C C C / A C A C / A C A A。\n具体检验。把每条灯杆在环周编号 0–3，并记其身份 r_i∈{R,S} 及顶部方向 h_i∈{H,T}。绕灯笼轴正旋转允许 i↦i+k 且保持两个标记。绕横向轴翻转两钯端的正旋转为 i↦k−i，同时把每条杆的顶部 H/T 取反，R/S 保持。用包含灯笼轴的反射得到镜像 i↦−i，换 R↔S、保留顶部 H/T。检查镜像能否用正旋转重合即可。R/S 数目不平衡的前两行肯定 C；第三、四行再按八个正旋转逐项比较。"
+        },
+        {
+          "label": "3.7 异构体数表",
+          "body": "使用 3.6 同一行列次序，四行填 2 2 2 2 / 2 8 4 2 / 1 4 3 2 / 1 2 1 1。算法是在 16 个 r 串与 16 个 h 串中取 256 个配对，按行、列所属图案分类。对每对配出轴向四旋转和翻端四旋转，以按固定字典序最小的一对串代表此轨道；每格去重后计数。镜像不能相合的两个轨道各计一种。\n例如 (ii,2) 在固定唯一少数 R/S 的位置之后，唯一反向的灯杆与它的相对位置有同位、相邻顺时针、相对、相邻逆时针四种。可选 R 或 S 为少数，并可用正旋转统一使大多数 H 朝顶，因此 8 种。(iii,3) 有三种相对配准，正旋转将翻端同时互补 H/T，给 3 种，均有镜像重合的旋转。已题给的 (i,2)=2、(ii,3)=4 可独立校验整个约定。"
+        }
+      ],
+      "uncertainties": [
+        "3.5 反应式和式量可以确知两端烷基化，但仅凭式量不能区分吡啶酮的 O-与 N-烷基化。此处按给定试剂和配体的芳香羟基互变表示选择 O-异丁基化。"
+      ]
+    }
+  }
+}

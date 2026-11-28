@@ -1,0 +1,266 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T04:35:49+00:00",
+  "packet_sha256": "fa39a6ab423b7cd2e1c62d45abfcc23fdcef2c6af6432c2f65fe099eaa5012a4",
+  "sources": {
+    "icho-2025-theoretical-q4": [
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-01.webp",
+        "56709044d87cb6c1fefcddd01ca163e41dea16cd741b3add3296d24910a2225f",
+        28
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-02.webp",
+        "e715c1dfbe2788d240392dfeddfc5acba19fac2f2772741968840133732cd488",
+        29
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-03.webp",
+        "88f0e667ef2c3a59c985bdb2bdc41bdde301cc6932f910966ac7b770f8be7a2f",
+        30
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-04.webp",
+        "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc",
+        31
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-05.webp",
+        "2df707b1a3a7482ec3b314f1a8463fe0a4039f5349cf69c145cb04597ce03b80",
+        65
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-06.webp",
+        "768592df24dc5a696e4e27cac60d7e64c9426551a4f94e158e09b4e509f0a2f3",
+        66
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-07.webp",
+        "6cbc76cc090b5120978648cd8723348c250e2f2993ddea3ed7ea02dabced3269",
+        67
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-08.webp",
+        "47f7c54cbaec2090f0ee0146872749fd4f2c2e16a4b252e772f89a6af7f7869e",
+        68
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-09.webp",
+        "95e5d9dc54ddcae3178aec678c954a9ce6ccb3d319d8522a61c775332c2c186a",
+        69
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-10.webp",
+        "dfa29d9b397dbbaffc0a2650ba74d428d1be3060b1d38d88446e568d6f69bed9",
+        70
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q04-problem-11.webp",
+        "1832dfb994337b680078ca720ef238816438a257f127468dbd92374287d50899",
+        71
+      ]
+    ],
+    "icho-2025-theoretical-q5": [
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-01.webp",
+        "1dc0f685d3ecde9df9a6f5035e1e491ee8df4604706bf67a875db1d04d857a3b",
+        31
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-02.webp",
+        "2f20c887d45b9041b94459fd4c2067cae936642c97514f5e6a6cc61bc556f4e1",
+        32
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-03.webp",
+        "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc",
+        33
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-04.webp",
+        "730af6bf824818bb6e08b9804cac3afa23f1d127b2339bc63d5c8fb77fb68f11",
+        72
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-05.webp",
+        "74533bea503c29e622c030b8ffa54e496d1db6cda6a3e26e529baa9ae31956b4",
+        73
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-06.webp",
+        "0603d852ab0913c3668d4b9a633977c3545dc29b32904d42cbef7d012689089e",
+        74
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-07.webp",
+        "09bee5b0d8fc237f8bfef74c6d077b80544ed95d5ec2d4aa97163c06f0cd6c41",
+        75
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q05-problem-08.webp",
+        "b31068f038d60915d338da4c0fbced6237cbe6a6fbf88d3dc6b136ff1eb038c7",
+        76
+      ]
+    ],
+    "icho-2025-theoretical-q6": [
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-01.webp",
+        "776ac48975ec913446bf3e30c9ad4a97b1ed0d627ce7f424ece4d4a3db443f67",
+        33
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-02.webp",
+        "a9dd04eae9ef2cb1cabb827c1c05631cb9b6e2f9aa885b60921d3ac6fdaccbbf",
+        34
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-03.webp",
+        "e972beaac178967b8434d61fa91f862e105a0dbba83e2566c6f06666aabdaa04",
+        35
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-04.webp",
+        "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc",
+        36
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-05.webp",
+        "9a9ae5ab4a0cccd43a3274ae54cafd9c8295e8b5a8a5fdd332db89730988cf0b",
+        77
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-06.webp",
+        "a6ebb08f939841e9d777a531ab7e5514ae57dee64ee64aee2d74755327017a7d",
+        78
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-07.webp",
+        "8eb0bea7b4487b00a78f4443b63a81e5b5db530d794320d011a695ebfd3b8222",
+        79
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-08.webp",
+        "f7ddbf37151e62b852348c2b4d2425936fdfcc51b92f19b185676ff791abe98c",
+        80
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q06-problem-09.webp",
+        "bd4a5beb92a0f5a255888f210e7b1bd0f81ee29b3031f71e573552a929194b6b",
+        81
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2025-theoretical-q4": {
+      "title": "网球中的气体、沉淀分析与泄压动力学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "4.1 旧网球中的空气质量",
+          "body": "内体积 V=(4π/3)(3.0 cm)³=113.097 cm³=0.113097 L。25 °C、1 atm 下 n=pV/RT=4.623×10⁻³ mol。体积分数等于摩尔分数，空气平均摩尔质量为 0.20×31.998+0.80×28.014=28.81 g mol⁻¹。球中空气质量约 0.1332 g，严格按半径两位有效数字约 0.13 g。"
+        },
+        {
+          "label": "4.2 推断 A、B、C、D",
+          "body": "加热残渣的白色银盐在 B 的碱性溶液溶解，符合 AgCl 在 NH₃ 中成配离子。B 是同时提供 Cl⁻、且加碱释放 NH₃ 的 NH₄Cl。酸性 I⁻ 使体系变褐且可被硫代硫酸盐褪色，表明生成 I₂；一种与 NH₄⁺ 配合生成 N₂ 且在酸中能氧化 I⁻ 的小阴离子是 NO₂⁻。在酸性 I⁻ 中它降为 NO。C=N₂（28.01 g mol⁻¹），D=NO（30.01 g mol⁻¹），同温同压密度差约 7.1%。\n球恢复 25 °C 后 Δp=0.600 atm，表示 n(C)=ΔpV/RT≈2.774×10⁻³ mol。每摩尔 N₂ 需 1 mol NH₄Cl 和 1 mol 亚硝酸盐，故两盐总摩尔质量为 0.3389/[2.774×10⁻³]≈122.19 g mol⁻¹。扣掉 53.49（NH₄Cl）与 46.01（NO₂⁻），每个阳离子当量约 22.7 g，吻合 Na⁺，故 A=NaNO₂。\n以已判定两盐的摩尔质量和 0.3389 g 反算各约 2.767×10⁻³ mol。原混合物加过量 Ag⁺，两种银盐 AgCl 和 AgNO₂ 总质量计算约 0.8223 g，与 0.8224 g 一致。只对加热余渣沉淀时仅有 AgCl，约 0.3965 g，前者约为它的 2.07 倍。小幅舍入差来自体积和压强输入的精度。"
+        },
+        {
+          "label": "4.3 五个反应的配平",
+          "body": "反应 1：NaNO₂+NH₄Cl → N₂+NaCl+2H₂O。反应 2：Ag⁺+Cl⁻→AgCl(s)。反应 3：NH₄⁺+OH⁻→NH₃+H₂O，随后 AgCl(s)+2NH₃⇌[Ag(NH₃)₂]⁺+Cl⁻；两式合并也可写 AgCl(s)+2NH₄⁺+2OH⁻⇌[Ag(NH₃)₂]⁺+Cl⁻+2H₂O。反应 4：2NO₂⁻+4H⁺+2I⁻→2NO+I₂+2H₂O，NH₄Cl 不变。反应 5：I₂+2S₂O₃²⁻→2I⁻+S₄O₆²⁻。若把过量 I⁻ 中的褐色碘写作 I₃⁻，反应 5 相应给 3I⁻。"
+        },
+        {
+          "label": "4.4a 用两点检验一级超压衰减",
+          "body": "题面指出压力衰减到大气压为止，定义超压 u=p−1.00 atm。一阶候选方程 du/dt=−ku 比较 u/u₀=e⁻ᵏᵗ。由 241 h 数据得 ln(0.80/0.40)/241=2.876×10⁻³ h⁻¹。由约 21 d=504 h 的数据得 ln(0.80/0.19)/504=2.852×10⁻³ h⁻¹。与给定时间精度相容，故 k_N₂≈2.87×10⁻³ h⁻¹。"
+        },
+        {
+          "label": "4.4b 氧气的有效泄压系数",
+          "body": "空气球和氮气球同初始总超压。按题给速率加和，空气中初始超压分给 N₂ 0.80u₀ 和 O₂ 0.20u₀，故 0.80k_N₂+0.20k_O₂=1.10k_N₂，得到 k_O₂=1.50k_N₂≈4.31×10⁻³ h⁻¹。若用题给备用 k_N₂=1.00×10⁻³ h⁻¹，得到 k_O₂=1.50×10⁻³ h⁻¹。"
+        },
+        {
+          "label": "4.4c 升温与比赛时刻的压力",
+          "body": "快速升温阶段视为体积及摩尔数不变，温度从 298.15 K 升到 303.15 K，初始压力成为 p′₀=1.80×303.15/298.15≈1.8302 atm。Arrhenius 式给 k_w/k₀=exp[(50000/R)(1/298.15−1/303.15)]=1.3947，正常 k_w≈4.01×10⁻³ h⁻¹。12.0 h 后 p_start=1+(p′₀−1)e^(−12k_w)≈1.791 atm。用题给备用 k₀=0.00100 h⁻¹ 改得约 1.816 atm。"
+        }
+      ],
+      "uncertainties": [
+        "4.4 采用题面的有效一级超压模型。4.4b 将空气的初始超压按体积分数分配；题面未给足独立的外侧分压、透过及补入模型来进一步刻画真实过程。"
+      ]
+    },
+    "icho-2025-theoretical-q5": {
+      "title": "海水沸点、闪蒸能量与太阳能面板估算",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "5.1 大气压下的海水沸点",
+          "body": "以 1.000 kg 海水为基准，NaCl 为 34.50 g，水为 0.9655 kg。盐的质量摩尔浓度 b=(34.50/58.44)/0.9655=0.61144 mol kg⁻¹。完全离子化 i=2，沸点升高 ΔT_b=iK_b b=0.62612 K，海水沸点约 100.63 °C，即 373.776 K。"
+        },
+        {
+          "label": "5.2 由沸点反求盐质量分数",
+          "body": "升高 378.00−373.15=4.85 K，盐的 b=4.85/(2×0.5120)=4.7363 mol kg⁻¹。1.000 kg 水对应盐 4.7363×58.44=276.79 g，总质量为 1276.79 g。所求是 276.79/1276.79×100%=21.68%，按三位有效数字 21.7%。"
+        },
+        {
+          "label": "5.3 2.50 atm 海水沸点",
+          "body": "把 5.1 的初始盐度海水用定焓近似，积分 Clausius–Clapeyron 式 ln(2.50/1.00)=(40716/R)(1/373.776−1/T)。得到 T≈401.88 K，即 128.73 °C。若按 5.1 给定备用 373.50 K，结果为 401.56 K，即 128.41 °C。"
+        },
+        {
+          "label": "5.4 闪蒸的水量",
+          "body": "原有 1.00 kg 液体由 90.0 到 97.0 °C 吸热，新增 1.00 kg 由 110.0 到 97.0 °C 放热。可用于汽化的热量为 Q=1.00×3.85×[(110.0−97.0)−(97.0−90.0)]=23.10 kJ。n=23.10/40.716=0.56734 mol，约 0.567 mol，等价于蒸发 0.01022 kg 水。"
+        },
+        {
+          "label": "5.5 闪蒸前后的气相压力",
+          "body": "海水密度 1.025 kg L⁻¹。初始气相体积 V_i=100−1.00/1.025=99.0244 L；最终液体 2.00−0.01022 kg，V_f=100−(2.00−0.01022)/1.025=98.0588 L。初始水蒸气 n_i=0.690V_i/(R×363.15)，最终 n_f=n_i+0.56734。代 p_f=n_f R×370.15/V_f 得约 0.886 atm。若用 5.4 备用 0.56 mol，并相应调整液体量，则约 0.884 atm。若粗略将两气相体积均固定为 100 L，会得约 0.876 atm。"
+        },
+        {
+          "label": "5.6 每千克海水所需热量",
+          "body": "Q=mC_p ΔT=1.00×3.85×(110.0−25.0)=327.25 kJ。1 kWh=3600 kJ，因此每 1.00 kg 海水需 0.09090 kWh。"
+        },
+        {
+          "label": "5.7 每日海水进料",
+          "body": "按纯水密度 1000 kg m⁻³，50 000 m³ 对应 5.00×10⁷ kg 纯水。海水水质量分数 0.9655，题给 85% 是整个 30 级流程的水回收率。故每日所需海水 m=5.00×10⁷/(0.9655×0.85)≈6.09×10⁷ kg。"
+        },
+        {
+          "label": "5.8 确定面板数",
+          "body": "每块面板每天有效能量 2.00 kW×12 h×0.67=16.08 kWh。整厂每日平均耗能 (6.09255×10⁷ kg)(0.0909028 kWh kg⁻¹)≈5.54×10⁶ kWh，商约 344421.23，取整需约 344422 块，按给定有效数字可报 3.4×10⁵ 块。分别代用题给备用值时，仅 m=6.0×10⁷ kg 得约 3.39×10⁵，仅 E=0.1 kWh kg⁻¹ 得约 3.79×10⁵，两者均代用得约 3.73×10⁵。"
+        }
+      ],
+      "uncertainties": [
+        "5.7 成品纯水密度题页未单列，采用常用的 1000 kg m⁻³。5.8 的取整按给定标称功率和效率，原始输入精度只支持报告约数。"
+      ]
+    },
+    "icho-2025-theoretical-q6": {
+      "title": "二氧化碳热化学循环、单碳还原产物和量子产率",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "6.1 CO₂ 平衡转化一半的温度",
+          "body": "按 CO₂(g)⇌CO(g)+½O₂(g) 的每摩尔反应，ΔH°=283.0 kJ mol⁻¹，ΔS°=197.7+0.5×205.1−213.8=86.45 J mol⁻¹ K⁻¹。以初始 1 mol CO₂ 计，转化 0.5 时各有 CO₂ 0.5、CO 0.5、O₂ 0.25 mol，总 1.25 mol。在总压 1 bar 下，按 1 bar 归一后的分压依次 0.40、0.40、0.20，故 K=0.40×√0.20/0.40=√0.20。ΔH°−TΔS°=−RTlnK，解得 T=283000/[86.45−Rln(√0.20)]≈3038 K。"
+        },
+        {
+          "label": "6.2 锌的两步循环",
+          "body": "反应 1：Zn(l)+CO₂(g)→ZnO(s)+CO(g)，1073 K 落在 Zn 熔点 692.7 K 和沸点 1180 K 之间。反应 2：ZnO(s)→Zn(g)+½O₂(g)，2000 K 高于 Zn 沸点且低于 ZnO 熔点 2247 K。实际循环可将第二步的锌冷却液化再返回，化学计量净式为 CO₂→CO+½O₂。"
+        },
+        {
+          "label": "6.3 1073 K 第一步平衡常数与转化率",
+          "body": "按 Zn(l)+CO₂→ZnO(s)+CO，ΔH°=(−350.5−110.5)−(6.5−393.5)=−74.0 kJ mol⁻¹，ΔS°=43.7+197.7−50.8−213.8=−23.2 J mol⁻¹ K⁻¹。1073 K 时 ΔG°=−49.106 kJ mol⁻¹，K=exp(−ΔG°/RT)≈2.46×10²。两凝聚相取单位活度，初始用纯 CO₂ 计 n_CO=x、n_CO₂=1−x，故 K=x/(1−x)，x≈0.99595，即 99.6%。"
+        },
+        {
+          "label": "6.4 2000 K 产氧分压",
+          "body": "按每 mol ZnO 的反应 2，ΔH°=130.4−(−350.5)=480.9 kJ mol⁻¹，ΔS°=161.0+0.5×205.1−43.7=219.85 J mol⁻¹ K⁻¹。ΔG°(2000)=41.20 kJ mol⁻¹，K≈0.08394。起始无 Zn 蒸气和 O₂，按生成计量 p_Zn=2p_O₂。设 q=p_O₂/(1 bar)，纯固体 ZnO 活度为 1，因此 K=(2q)q¹ᐟ²。得 p_O₂=(K/2)²ᐟ³ bar≈0.121 bar。"
+        },
+        {
+          "label": "6.5 依碳氧化数填入一个物种",
+          "body": "依空白表从左至右，+3 为 CO₂•⁻，+2 阴离子为 HCOO⁻，+2 中性为 CO，0 为 HCHO，−2 为 CH₃OH，−4 为 CH₄。按 H=+1、O=−2 并将各氧化数之和等于粒子总电荷即可逐格验算。"
+        },
+        {
+          "label": "6.6 可见光下可激发的半导体",
+          "body": "用 E(eV)≈1240/λ(nm)，400–700 nm 的光子能量约 3.10–1.77 eV。至少有一部分可见光能提供 E≥E_g 的选项是 CdS（2.4）、Ge（0.67）、Si（1.1）、WO₃（2.8）。CdS 达阈值需 λ≤约 517 nm，WO₃ 需 λ≤约 443 nm。SiC 与 ZrO₂ 最低分别需 3.2 与 5.0 eV，都超出给定可见光最高能量。本条件只判断能否带间激发。"
+        },
+        {
+          "label": "6.7 CO₂ 的总转化与表观量子产率",
+          "body": "送气 3.0 L min⁻¹、420 min，总体积 1260 L。在 298.15 K、1 atm，n_进料=1260/(0.082057×298.15)=51.50 mol。0.100 L 溶液含 1.00×10⁻⁴ mol HCHO 和 5.40×10⁻⁴ mol CH₃OH，都是一碳产品，对应总转化 6.40×10⁻⁴ mol CO₂，因此 η=1.243×10⁻⁵，等于 0.00124%。\n每个 HCHO 消耗 4e⁻，每个 CH₃OH 消耗 6e⁻，合计 n_e=0.00364 mol，N_e≈2.192×10²¹。照射总能量 500×7×3600=1.26×10⁷ J，每光子能量 hc/(365 nm)≈5.44×10⁻¹⁹ J，N_i≈2.315×10²⁵。按题定义 φ=N_e/N_i≈9.47×10⁻⁵，等于 0.00947%。"
+        }
+      ],
+      "uncertainties": [
+        "6.3 取过量锌且平衡时保有 Zn(l) 与 ZnO(s)，进料起初不含 CO。6.4 按 ZnO 单独分解决定两种新生气体分压；若初始另有 Zn 蒸气、O₂，需改用各自物料衡算。"
+      ]
+    }
+  }
+}

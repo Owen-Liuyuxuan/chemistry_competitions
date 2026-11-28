@@ -1,0 +1,276 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-28T12:50:30+00:00",
+  "packet_sha256": "8865a7b2dc939c52643628ab0f81a4b2c2086b1b0a3bf4a664cc7c7b65484ded",
+  "sources": {
+    "icho-2025-theoretical-q7": [
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-01.webp",
+        "e8d48f0e513ca21c6560b876d3418f4eb83b1fa3e4a935cd928c699437656f22",
+        36
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-02.webp",
+        "d8ed53c6190f3a44548f342d7521e9393e642d5de4cb51fd18d8c7ccef335436",
+        37
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-03.webp",
+        "0b2501d2b9e831120f5e31ef9ff72db9515cc9623bf77c75bf0180d694eb14a7",
+        38
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-04.webp",
+        "9ae5fcafda317c728f8638083fbf2b896b3ddb23429768d516641a26647de162",
+        39
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-05.webp",
+        "51c83bddb45d4608161b9437bf494a72213a904aa1a5ac2a0db0d3cb011152cf",
+        40
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-06.webp",
+        "52c0a29c1ecd2eee4e52290986608091df2b8c480b7dccddbda4e971863a8269",
+        41
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-07.webp",
+        "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc",
+        42
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-08.webp",
+        "a1e609514803f89de50efec41016127d77f7259e8a6554b3671e34d2392ef8c6",
+        82
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-09.webp",
+        "6e80ca9a0a23c2bd7d363dba028b1bb59820f7f2099c3bdbfd47ea058b7c4542",
+        83
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q07-problem-10.webp",
+        "ea70745081df786e594730cd1295f8598b26bdf0e30f76e6687b24231f5ad724",
+        84
+      ]
+    ],
+    "icho-2025-theoretical-q8": [
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-01.webp",
+        "fbca088251e6adcb3589a332962e5085c5ae57515717a85b09fa93abe471ab0d",
+        42
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-02.webp",
+        "d4c55fd39edf76c3dc34703292d44f052a5c1ada7eb502f1cbff91a44616d3a6",
+        43
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-03.webp",
+        "c9181eae15a822d0a2148da1d06afeb1682fae8974feb0972497567fb99fd98b",
+        44
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-04.webp",
+        "46ed463c1b781525e32bf477ec1feadae00afd3896a8566a69b2a28f3087aabd",
+        45
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-05.webp",
+        "8eb847c0f0fa231204cebd57ccee3c47111c9400737ad549ce12ec557e4c0a8e",
+        46
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-06.webp",
+        "6c5148fe1206a3a1744eb0bc9e79968f4dcea7121926737dacfe80b5684168fc",
+        47
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-07.webp",
+        "000c9fc2cfbf3e3d45e9f66089f3bbdc96508eaf185f5fd38e3cc805fe50f345",
+        85
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-08.webp",
+        "a3c810be481b75ecc5a89195fcdf158e44f611d1509be91c9b5c4dadddd2c126",
+        86
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-09.webp",
+        "a771bc9fce2efa4806ba27fde27022c06f4189ba4868f19429f456b5bb4eeb3c",
+        87
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-10.webp",
+        "ba7ffb929ea5599d0095b73bbd7b52a0c2ddb28ddef6191bc39885489875c8d4",
+        88
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-11.webp",
+        "3d7e0ccceaf720b864cefad56bcc10a84bd0f341bc57ee29d50425af56e55d49",
+        89
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-12.webp",
+        "91fbdfe1ac767be8b504eb666fe1ca764314509b77933eb92b90577d316e0982",
+        6
+      ]
+    ],
+    "icho-2025-theoretical-q9": [
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-01.webp",
+        "e668fcb6ca45f8ba6386abe09cab2de0dde7813c3d4a19cae1c525aa536dec87",
+        47
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-02.webp",
+        "79eced2b4dcc47b21b53a95cd5db788fbfc6652b43f57590c587a9b32abcc6fc",
+        48
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-03.webp",
+        "38618d341c7b1aab5e1300d5d9bc1974313dbe1279f8502fb4240ad82552c03b",
+        49
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-04.webp",
+        "d799c027873c60ed274d2c81c8cf955ce558e501e65a9b4f4a4dca06b11d17c4",
+        50
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-05.webp",
+        "dd3da087bee060eae31122a0469a2b3167225fedbbfddd625abc94b66895d904",
+        51
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-06.webp",
+        "322743462a22e476db7f1c48ba49ca43b3bbcf4f5d0161970ebfb0a5799d8ef0",
+        90
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-07.webp",
+        "d4f3f1c07fbec54714192806293e97d2c78311edd1d8a25196a977ff8c5b7b2a",
+        91
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-08.webp",
+        "7bd7a51f5c832b63f3f6d53b6dbcbdeaa2dacb7ff125d700ce4f16dc9af09923",
+        92
+      ],
+      [
+        "derived/icho-2025-theoretical-problems-with-answer-booklet/q09-problem-09.webp",
+        "8fb2ba91447aa02434346919293529fe3674bbe7d9bc105625ccd23cb841b3cc",
+        93
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2025-theoretical-q7": {
+      "title": "原油烃的质谱、总硫与硒形态色谱",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "7.1 四种烃及所标质谱离子",
+          "body": "谱 1 的分子离子为 m/z 112，属 C₈H₁₆。1′ 为 m/z 83，对应 C₆H₁₁⁺。从单取代环烷选择乙基环己烷（N），其分子自由基阳离子断开环碳与乙基连接，脱 C₂H₅•，给带正电的环己基离子 1′。\n谱 2 的分子离子为 m/z 114，线形烷烃应为正辛烷 CH₃(CH₂)₆CH₃（P）。2′ 的 m/z 43 对应 C₃H₇⁺，可画由直链切出的一端三碳正离子 CH₃CH₂CH₂⁺；其异丙基正离子式也是同组成的重排可能。\n谱 3 的分子离子为 m/z 112。无顺反异构的直链烯烃必有末端 =CH₂，因此为 1-辛烯 CH₂=CH(CH₂)₅CH₃（O）。3′ 的 m/z 70 对应 [CH₂=CHCH₂CH₂CH₃]•⁺。以烯端编号 1–8，环状 McLafferty 式重排将 C5 的 H 转给 C1，同时断 C3–C4 形成丙烯和 1-戊烯端，按观察的 m/z 取电荷在 C4–C8 的互补碎片。\n谱 4 为 m/z 106 的 C₈H₁₀ 芳烃，4′ 为 m/z 91 的 C₇H₇⁺。乙苯 Ph–CH₂CH₃（A）失 CH₃• 后直接给 PhCH₂⁺，可重排画为芳香七元环的环庚三烯鎓离子。其谱图强 m/z 91 与较低的分子峰符合乙苯。"
+        },
+        {
+          "label": "7.2 两种支化戊烷",
+          "body": "5 的分子离子 m/z 72 为 C₅H₁₂，且基峰 m/z 43 符合支链的一端形成 C₃H₇⁺，m/z 57 也明显，取 2-甲基丁烷 (CH₃)₂CHCH₂CH₃。6 的 M+1/M 的 5.4% 约为 5 个自然丰度约 1.1% 的 ¹³C 贡献，确定五碳。特别强的 m/z 57 为 C₄H₉⁺，符合新戊烷 C(CH₃)₄ 易失一个 CH₃• 形成叔丁基离子。"
+        },
+        {
+          "label": "7.3 由酸不溶沉淀得到总硫",
+          "body": "燃烧气的 CO₂ 在碱性钡盐中给 BaCO₃，含硫燃烧产物转为硫酸盐后给 BaSO₄。酸化溶去碳酸盐，剩 1.395(1−0.9895)=0.0146475 g BaSO₄，含硫质量为 0.0146475×32.06/233.39≈0.002012 g。油样质量 871 g dm⁻³×1.15×10⁻⁴ dm³=0.100165 g，w(S)≈2.01 wt%，超过题设分界 0.5 wt%。"
+        },
+        {
+          "label": "7.4 吸收检测的波长",
+          "body": "勾 350 nm。产品 Y 在该范围靠近强吸收峰，反应物 X 在这一波长也有可测吸收，且两者由不同保留时间分开。510 nm 两者均接近基线。"
+        },
+        {
+          "label": "7.5 亚硒酸根与硒酸根浓度",
+          "body": "选 HCl、HBr 各自在 pH 1.0 或 1.5 的平台。HCl 的 0.523 测可衍生的 Se(IV)，HBr 的 0.368 对应溴离子在酸中还原 Se(VI) 为 Se(IV) 后的总量。化学计量为 SeO₄²⁻+2H⁺+2Br⁻→SeO₃²⁻+H₂O+Br₂。另两酸缺相同的低比值平台。\n混合后未消耗的 X 初始浓度为 300×0.50/10.00=15.00 μM，空白给每 μM 的面积斜率 0.825/15=0.0550。每形成一份 Y 消耗一份 X。令 c 为待计算的溶液 2 中 Y 浓度，则 S_X/S_Y=0.0550(15.00−c)/(1.21c)，即 c=0.825/(1.21r+0.0550)。HCl 给 1.1994 μM，HBr 给 1.6491 μM。\n把 HCl 的量和两酸之差各乘 10.00/9.50，得到原水 c₀(SeO₃²⁻)=1.263 μM，c₀(SeO₄²⁻)=0.473 μM。"
+        }
+      ],
+      "uncertainties": [
+        "7.1 质谱是按题给候选类别和诊断碎片作归属，仅靠整数 m/z 并不能在一般情况下判定所有同组成母体或碎片的独特结构。",
+        "7.5 按分析液溶液 2 的产物浓度解释给定校准，平台解释同时要求 HCl 保留 Se(VI)、HBr 下 Se(VI) 定量转为可衍生的 Se(IV)。"
+      ]
+    },
+    "icho-2025-theoretical-q8": {
+      "title": "一氧化碳的氧化、金属表面成键与锰羰基配位",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "8.1 催化转化器中的净反应",
+          "body": "(a) CO + ½O₂→CO₂，碳 +2→+4，勾 Ox。(b) CₓHᵧ+(x+y/4)O₂→xCO₂+(y/2)H₂O，碳的平均氧化数由 −y/x 升到 +4，勾 Ox。(c) 2NOₓ→N₂+xO₂，氮从 +2x 到 0，勾 Red。各式按题意忽略废气物种相互参与。"
+        },
+        {
+          "label": "8.2 教材模型的化学计量气量",
+          "body": "同温同压下体积流率比等于摩尔流率比。由 CO+½O₂→CO₂ 有 v(O₂)=0.5v(CO)，题给空气氧体积分数 0.20，所以按题中数据计算 v(空气)=0.5×10/0.20=25 mL min⁻¹。"
+        },
+        {
+          "label": "8.3 每个表面 Pd 的 CO₂ 产量",
+          "body": "题给标准条件下 1 h 的 CO 计 0.600 L，即 0.02677 mol。乘净转化率 0.70 得 0.01874 mol CO₂。表面 Pd 的物质的量为 [0.10 g×0.10×0.10]/(106.42 g mol⁻¹)=9.40×10⁻⁶ mol。两个粒子数都乘 N_A 后比值不变，得 N≈1.99×10³ 个 CO₂/表面 Pd，约 2.0×10³。"
+        },
+        {
+          "label": "8.4 CO 价层分子轨道",
+          "body": "C 和 O 共 10 个价电子。依图由低至高编号，1、2、3、4、5 各放一对反向自旋电子，6、7、8 空。八个轨道类型依序为 σ、σ、π、π、σ、π、π、σ。沿轴的轨道保持 σ 对称，横向一对简并轨道属于 π。"
+        },
+        {
+          "label": "8.5 π 相互作用的键强变化",
+          "body": "(i) Ru–CO 勾 in，(ii) C–O 勾 dec。Ru 的适当 d 电子密度回馈给 CO 的 π*，因此金属–碳多一项键合作用，但 CO 的反键轨道占据增加。"
+        },
+        {
+          "label": "8.6 吸附构型与红外波数",
+          "body": "自由 CO 为 2143 cm⁻¹，端位单配位 A 为 2100 cm⁻¹，双金属桥 B 为 1930 cm⁻¹，三重桥 C 为 1850 cm⁻¹。按题图金属接点越多，回馈一般越强，C–O 力常数越低，故 ν̃∝√k 递降。"
+        },
+        {
+          "label": "8.7 由未吸附峰面积求镍分散度",
+          "body": "各脉冲的吸附分数为 0.96、0.90、0.80、0.50、0.20、0、0，和为 3.36 个脉冲当量。由题给理想气体数据每个脉冲有 n(CO)=100000×(50×10⁻⁹)×0.10/(R×298.15)=2.02×10⁻⁷ mol。故表面 Ni 按 1∶1 对应为 3.36 倍，即 6.78×10⁻⁷ mol。总 Ni 为 (0.015 g×0.10)/(58.69 g mol⁻¹)=2.56×10⁻⁵ mol，分散度约 2.65%。"
+        },
+        {
+          "label": "8.8 Mn(I) 羰基 A–D 的连接和空间方位",
+          "body": "记 terpy 为题图的 2,2′:6′,2″-三联吡啶，其式量约 233.27。用 54.94 除以 Mn 质量分数，四个单 Mn 配合物的式量分别约 275.0、452.2、414.3、424.2。卷首题卷第 6 页的表支持单卤代五羰基、面式三羰基和顺式二羰基各自的 IR 带数。下面用八面体的 ±x、±y、±z 六个位点给出一套可复画的方向。\nA 为 [MnBr(CO)₅]。把 Br 放 +z，其余五个位点全是经 C 配位的 CO。三条伸缩带与 M(CO)₅X 类相符。\nB 为 fac-[MnBr(CO)₃(κ²-N,N-terpy)]。在 +x,+y,+z 放三个 CO，彼此顺式，在 −x,−y 分别放配体的中央 N 和一个相邻末端 N，−z 放 Br。另一末端吡啶 N 未配位。形成的面式三个 CO 对面并非三个相同供体，三条带合理。\nC 为 fac-[Mn(N₃)(CO)₃(κ²-N,N-terpy)]，几何跟 B 相同，用端位 N 配位的叠氮基代替 −z 的 Br。2042 cm⁻¹ 对应卷首表叠氮基的反对称伸缩。\nD 为 cis-[MnBr(CO)₂(κ³-N,N,N-terpy)]。式量差 B−D 相当于少一 CO 气体配体，额外空位由第三个 N 补足。把两个末端 N 放 +x 和 −x、中央 N 放 +y，Br 放 +z，两个 CO 放 −y 和 −z。两 CO 顺式，给两条伸缩带。各式都由 Mn⁺ 与一个单阴离子配体相抵成为中性。"
+        },
+        {
+          "label": "8.9 E/F 的三唑配位与游离物 G",
+          "body": "叠氮的三个 N 与丁炔二酸二甲酯的两个炔碳构成一个 1,2,3-三唑酸根五元环，按 N1–N2–N3–C4–C5–N1 排列，C4/C5 各带 –C(=O)OMe。E 保留来自 C 的 fac-Mn(CO)₃(κ²-terpy) 六配位骨架，将原叠氮所占的 −z 位改为由该三唑酸根端位 N1 配位。此时酯基相对配位点不同，给两个酯羰基带。\nF 由相同的配体改从中央 N2 配位，仍在相同 −z 位，其他金属配位位点依 8.8C。两酯成为局部等效，从而只有一条酯羰基带。\nG 是游离的二甲基 2H-1,2,3-三唑-4,5-二羧酸酯，保持上述环及酯基，H 在中央 N2。按平面结构可见分子平面和穿过 N2 及 C4–C5 中点的垂直镜面；后一镜面互换两个端 N 和两酯。对应金属产物恢复 B 的 Br 配位。"
+        }
+      ],
+      "uncertainties": [
+        "8.8 带数用于交叉验证配位几何，未用它单独推出所有配体。8.9 把酯带合并按三唑基的局部等效性解读；配合物其他配体未必有交换两个酯的整体对称面。"
+      ]
+    },
+    "icho-2025-theoretical-q9": {
+      "title": "噻唑鎓极性反转、转酮酶与转醛酶的碳流",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "9.1 被氘替代的氢",
+          "body": "选空白答题册从左数第二个结构。噻唑鎓上 N 与 S 之间的 C2–H 被移去后可形成稳定的 N⁺–C⁻ 共振式或 C2 卡宾，D₂O 在同一碳补回 D，所以 R¹=D、R²=Me、R³=Me、R⁴=H。"
+        },
+        {
+          "label": "9.2 苯偶姻缩合的 3、6、8",
+          "body": "沿图用 T 表示 3,4-二甲基噻唑鎓骨架，C2 为 S 与 N 间的碳。3 是从 2 的该位去 H⁺，可画 T 的 N⁺/C2⁻ 两性式或中性 C2 卡宾式，环上 N-Me 与 C4-Me 保留。6 为 T⁺(C2)–CH(OH)Ph，来自 3 亲核加成第一分子苯甲醛，再使原羰基 O 带 H。去掉原醛碳的 C–H 质子可形成题给 7（环 C2 与原醛碳之间为烯键，N 中性）。8 为 T⁺(C2)–C(OH)(Ph)–CH(OH)Ph，最靠环的无 H 醇碳来自第一分子，第二醛的羰基碳成为邻接的 CH(OH)Ph。去质子后恢复首个醇碳的 C=O，断环 C2 与它的键，释放苯偶姻并重生 3。"
+        },
+        {
+          "label": "9.3 TK 净反应产物 13",
+          "body": "由七碳酮糖 10 的羰基端取 C1–C2 两个碳，接到醛糖 11 的醛碳。因此 13 = HOCH₂–C(=O)–CH(OH)–CH(OH)–CH₂OP，为五碳酮糖磷酸。"
+        },
+        {
+          "label": "9.4 转酮酶辅助因子的 15–17",
+          "body": "以 TPP 表示题图含 R¹、R²、Me 的完整噻唑骨架，配体磷酸自身电荷仍在。15 在噻唑鎓 C2 与 10 原 C2（羰基碳）新接单键，糖链写作 HOCH₂–C(OH)[C2(TPP 的噻唑鎓环)]–[CH(OH)]₄–CH₂OP。原羰基变 OH，局部噻唑正电恢复。断糖的 C2–C3，放出题给五碳醛 12。16 为 Breslow 型中间体，用环氮中性的烯胺式可画 (噻唑环 C2)=C(OH)–CH₂OH，或写相应 N⁺ 与外侧碳负电的共振式。17 在外侧烯性碳与 11 的醛碳接键，写作 HOCH₂–C(OH)[C2(TPP 的噻唑鎓环)]–CH(OH)–CH(OH)–CH₂OP。最后第二碳重成 C=O，噻唑鎓与它的外接键断开。"
+        },
+        {
+          "label": "9.5 转醛酶的 21–25",
+          "body": "用 R 表示 N 所接赖氨酸侧链的其余部分。21 为 RNH₂。它进攻 10 的羰基，脱水后 22 为中性亚胺 HOCH₂–C(=NR)–[CH(OH)]₄–CH₂OP。22 在 N 上质子化给 23，HOCH₂–C(=N⁺HR)–[CH(OH)]₄–CH₂OP。糖链 C3–C4 断裂放出 18（原 C4–C7），中心 π 键重排后 24 为烯胺 RNH–C(CH₂OH)=CH(OH)。24 的右端烯碳与 11 的醛碳相接，加一个质子给 25，HOCH₂–C(=N⁺HR)–CH(OH)–CH(OH)–CH(OH)–CH₂OP。25 同 23 都是含多羟基和磷酸末端的亚胺鎓，水解后得 19 与酶的游离胺。"
+        },
+        {
+          "label": "9.6 五个三碳糖变为三个五碳糖",
+          "body": "以 3 A3 和 2 K3 为进料，反应次序为：\n(1) TA 的单产物醛缩活性执行两次 A3+K3→K6，得两份 K6，余一份 A3。\n(2) TK：K6+A3→A4+K5，将第一份 K6 的两个碳给 A3，生成第一份 K5。\n(3) TA：K6+A4→A3+K7，把第二份 K6 的三个碳给刚得到的 A4。\n(4) TK：K7+A3→A5+K5，消耗前步两中间体。\n抵消 K6、A4、K7 和第 (3) 步再生的 A3 后，净式 3 A3+2 K3→A5+2 K5。所有中间体含 3–7 个碳。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

@@ -24999,7 +24999,7 @@
     ],
     "text_excerpt": "Experiment Q1-1 English (Official) P1. Synthesise and analyse (A new complex problem) Equipment Item Quantity Label Part A Magnetic stirrer bar 1 Steel spatula 1 Sintered funnel 1 Round bottom flask with ground-glass joint 1 Vacuum pump with hose connected to a bubbler at the back 1 Glass beaker, 100 mL 1 Pre-weighed glass vial with cap for product 1 A + student code Measuring cylinder, 10 mL 1 Magnetic rod 1 Yellow ",
     "problem": {
-      "resource_id": "icho-2026-practical-q1-problems",
+      "resource_id": "icho-2026-practical-booklet-problem1",
       "segments": [
         {
           "page": 1,
@@ -25009,8 +25009,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q1-problems/q01-problem-01.webp",
-          "sha256": "7daa211490ddce3da2a75fe72f66e2430233134288d475faf686b977fc6d18e1"
+          "image": "derived/icho-2026-practical-booklet-problem1/q01-problem-01.webp",
+          "sha256": "49104b6a611ea1e87e9025cb6799eae29e52fa6b44381a40643757300c65de75"
         },
         {
           "page": 2,
@@ -25020,8 +25020,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q1-problems/q01-problem-02.webp",
-          "sha256": "28a531faf3977bc347c537b230d2b50e15d69a5d6f1c4e213d563714b899eacb"
+          "image": "derived/icho-2026-practical-booklet-problem1/q01-problem-02.webp",
+          "sha256": "153583452a12b6eef077f581768f44a595b7868d6b381b5bc96acf077a735db3"
         },
         {
           "page": 3,
@@ -25031,8 +25031,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q1-problems/q01-problem-03.webp",
-          "sha256": "80d0bfc17a612177a572dbabf40688a06f21cf752780eba44e025b6fd4013959"
+          "image": "derived/icho-2026-practical-booklet-problem1/q01-problem-03.webp",
+          "sha256": "e2d2cf3432c900aff7e25d1c72e3dcba2dbed113cda5cc0e20447d73f6e58d5d"
         },
         {
           "page": 4,
@@ -25042,8 +25042,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q1-problems/q01-problem-04.webp",
-          "sha256": "e01b850ce531b8e36d33102bffe18da72ffca2f3fd6b07e299e32348c9cb8c08"
+          "image": "derived/icho-2026-practical-booklet-problem1/q01-problem-04.webp",
+          "sha256": "c22534b700acd449871c18f347a9fdfc2908c745ac2aa3d7fdf53f4d14018a0b"
         },
         {
           "page": 5,
@@ -25053,8 +25053,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q1-problems/q01-problem-05.webp",
-          "sha256": "355943f33677c1524a436e5fd076fb76c116959cd7fe11bf071089022ecd6f1f"
+          "image": "derived/icho-2026-practical-booklet-problem1/q01-problem-05.webp",
+          "sha256": "aca4a1ffca3294f5e8fe379c934b13a17eb827e866b462ec4664420f62c2fdee"
         },
         {
           "page": 6,
@@ -25064,11 +25064,44 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q1-problems/q01-problem-06.webp",
-          "sha256": "54627d459c2af8970bf57a7b3f5d708bd6693cd2f2edd1d71742d4b9e51b9592"
+          "image": "derived/icho-2026-practical-booklet-problem1/q01-problem-06.webp",
+          "sha256": "d55cf91219c94d607c666786993c3964c2af4f9ea24b0f2e0f38327187178f89"
+        },
+        {
+          "page": 7,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem1/q01-problem-07.webp",
+          "sha256": "12dafe6054b36247945590c175448d92ef01d30ce5b8601f2a08fa9e4a485d61"
+        },
+        {
+          "page": 8,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem1/q01-problem-08.webp",
+          "sha256": "e39e308c4d92badd90079df2aa8ff33f3cfc00793db3b1d9cf6680457c988c61"
+        },
+        {
+          "page": 9,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem1/q01-problem-09.webp",
+          "sha256": "dcae31cada7095ade8d89f658931b6342bd79a9e0f10c3fdedc27201a97f3096"
         }
       ],
-      "notes": "Organizer-supplied individual question PDF; all original pages retained."
+      "notes": "逐题附入官方英文空白答题册页。"
     },
     "solution": {
       "resource_id": "icho-2026-practical-q1-solutions",
@@ -25198,7 +25231,7 @@
       "notes": "Organizer-supplied individual question PDF; all original pages retained."
     },
     "review_status": "machine_checked",
-    "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 Organizer-supplied individual question PDF; all original pages retained.",
+    "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 逐题附入官方英文空白答题册页。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -25218,7 +25251,7 @@
     ],
     "text_excerpt": "Experiment Q2-1 English (Official) P2. Atlas of Enzymes Equipment Item Quantity Label Eppendorf tubes rack 2 Micropipette, 10-100 μL 1 Micropipette tips 40 Tips box 1 96-well plate 2 Experiment Q2-2 English (Official) Chemicals Name State Concentration Quantity Placed in Label Part A Mixture E1 aq - 4 mL Eppendorf tube, 5 mL E1 Mixture E2a aq - 4 mL Eppendorf tube, 5 mL E2a Mixture E2b aq - 4 mL Eppendorf tube, 5 mL ",
     "problem": {
-      "resource_id": "icho-2026-practical-q2-problems",
+      "resource_id": "icho-2026-practical-booklet-problem2",
       "segments": [
         {
           "page": 1,
@@ -25228,8 +25261,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q2-problems/q02-problem-01.webp",
-          "sha256": "d1edd4d17bfd3886c3448ba0450729cf2d7b110fe53c76fc52bd7b222685463b"
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-01.webp",
+          "sha256": "c4eec636025ef053bbfb0d72e6d2f7db2f3c0504cfb711b7d004cae38a8ebcb9"
         },
         {
           "page": 2,
@@ -25239,8 +25272,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q2-problems/q02-problem-02.webp",
-          "sha256": "bbb20dba1f0bb6bfe9a27de095f27210641f7b227ec6207633445de9ff0d0439"
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-02.webp",
+          "sha256": "4157374d5f9cd12f554929a6dc3fd96fcf9f59b9f62453fa5e71c0cbf284ccd4"
         },
         {
           "page": 3,
@@ -25250,8 +25283,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q2-problems/q02-problem-03.webp",
-          "sha256": "8cab13194b639f034cd1c70b0c2205fe2f212a7623d733b2219445f70bc6cc54"
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-03.webp",
+          "sha256": "b5335d325e203c388c088657ada5b1a865295ca256c473e380e7564b435f5090"
         },
         {
           "page": 4,
@@ -25261,8 +25294,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q2-problems/q02-problem-04.webp",
-          "sha256": "07d6237c041b7a20af0108ebc3ec149ed6c6a52896ef255d6417ca2dab511616"
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-04.webp",
+          "sha256": "db5dc7197a000ef2ed232d90505053dec2aa5d87b3da1704ab24e18fd76bc246"
         },
         {
           "page": 5,
@@ -25272,8 +25305,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q2-problems/q02-problem-05.webp",
-          "sha256": "8372ae2474211eb282feed65c73249f0b151c2628f282c754cf7c568f131669e"
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-05.webp",
+          "sha256": "892adadbebd5cd1451aa27fb5437c10ba532b8eee9b3c467484c750ceb0b5c1c"
         },
         {
           "page": 6,
@@ -25283,8 +25316,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q2-problems/q02-problem-06.webp",
-          "sha256": "68037c3f4a365312da022eeafb44d8e19f399edb55286007096d970b695d27c3"
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-06.webp",
+          "sha256": "0a9a60d7dc3253476445944080c7bb306eeecdc8f826cc59a23af8a4e0a5a176"
         },
         {
           "page": 7,
@@ -25294,11 +25327,55 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q2-problems/q02-problem-07.webp",
-          "sha256": "d0363abea7b8e1395deb900021800d492941767881c8c53b634c435304250040"
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-07.webp",
+          "sha256": "4c6f00d914d57b61dae590fdb4c442218361de665a00bbcc327d3d9c95bf8791"
+        },
+        {
+          "page": 8,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-08.webp",
+          "sha256": "1caad39cb267434d4346360718f86d64c99cd5a8cb00cd002ba7c1c90e1501e1"
+        },
+        {
+          "page": 9,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-09.webp",
+          "sha256": "4ead6f9e440bb0468b5ee1a3ec850b9bcbfcff8d2866e0e61b0abef2062cfa52"
+        },
+        {
+          "page": 10,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-10.webp",
+          "sha256": "e783d35131a502a5d83fa6b034bd2c38c10f2387c890020af33ff1ed164ea3aa"
+        },
+        {
+          "page": 11,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem2/q02-problem-11.webp",
+          "sha256": "94e44219f18241731e82a26ea024943ad38d4664767efe32db85120c65ca0031"
         }
       ],
-      "notes": "Organizer-supplied individual question PDF; all original pages retained."
+      "notes": "逐题附入官方英文空白答题册页。"
     },
     "solution": {
       "resource_id": "icho-2026-practical-q2-solutions",
@@ -25428,7 +25505,7 @@
       "notes": "Organizer-supplied individual question PDF; all original pages retained."
     },
     "review_status": "machine_checked",
-    "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 Organizer-supplied individual question PDF; all original pages retained.",
+    "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 逐题附入官方英文空白答题册页。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -25448,7 +25525,7 @@
     ],
     "text_excerpt": "Experiment Q3-1 English (Official) P3. The Adventures of Hodja Nasreddin Equipment Item Quantity Label Part A pH meter with stand and probe stored in 3 M KCl 1 Volumetric pipette, 50 mL 1 Glass rod 1 Part B Thermometer 1 Funnel for filtration 1 Cotton wool 1 Glass beaker, 200 mL 2 Measuring cylinder, 50 mL 1 Plastic Pasteur pipette, 3 mL 2 Plastic cup, 250 mL 20 Experiment Q3-2 English (Official) Chemicals Name State",
     "problem": {
-      "resource_id": "icho-2026-practical-q3-problems",
+      "resource_id": "icho-2026-practical-booklet-problem3",
       "segments": [
         {
           "page": 1,
@@ -25458,8 +25535,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q3-problems/q03-problem-01.webp",
-          "sha256": "8bb3e09de1e1b1a8be92d35478406c407c8e37afebe13a5c8924c40dc699fc70"
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-01.webp",
+          "sha256": "8bc2c284e547ede9fa4ce03790277348081e1df98a8dd25ee0db341a766200e6"
         },
         {
           "page": 2,
@@ -25469,8 +25546,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q3-problems/q03-problem-02.webp",
-          "sha256": "2d6a1ea36bcd58bea0b52afa950408d126dd35ef3d53e4da83d01287071af1be"
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-02.webp",
+          "sha256": "e348f34b839fb6197ffab03b3cbf1d5f774e934478ba677c0ace24bb87c37daf"
         },
         {
           "page": 3,
@@ -25480,8 +25557,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q3-problems/q03-problem-03.webp",
-          "sha256": "d6ea90a03cb0c239966b61d993add5d031d1a93b07fbe765714cade1be7641de"
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-03.webp",
+          "sha256": "dddaa5c42ea5a52f76901607552dd945909a58234416a4bf378ca434f40a0d59"
         },
         {
           "page": 4,
@@ -25491,8 +25568,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q3-problems/q03-problem-04.webp",
-          "sha256": "7a1e81c9f24fe8c7936f21ed290b4330deb86b101ce8e187f1933423392da7c1"
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-04.webp",
+          "sha256": "d74009764d5eb29b321baf2cdd778bc442c8ebdc592f9d3503d06a14e7a13bd2"
         },
         {
           "page": 5,
@@ -25502,8 +25579,8 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q3-problems/q03-problem-05.webp",
-          "sha256": "97763544864b3e058f1315832c78ed8284d54b98191d32aacc26c392f90c2138"
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-05.webp",
+          "sha256": "c5f919acb7bdc99b07d7516010d36147b067ddb1e5631e9a825dc5aa99c93cdf"
         },
         {
           "page": 6,
@@ -25513,11 +25590,99 @@
             595.28,
             841.89
           ],
-          "image": "derived/icho-2026-practical-q3-problems/q03-problem-06.webp",
-          "sha256": "b6371f6fab5c70b1f4f4d41cee73013f5c53f3233326f545beeea5578c13e15e"
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-06.webp",
+          "sha256": "f3afab6011f65661463b71b5e42d0174c3a0d8854c0e6bb46935fa97bcd4b881"
+        },
+        {
+          "page": 7,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-07.webp",
+          "sha256": "d744172b5842ac3e24649ccc220be1082ed3f130fbd1dafa1f87819041fce3f8"
+        },
+        {
+          "page": 8,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-08.webp",
+          "sha256": "f151f17ffabcb530cbbf2f2b434d2667fddda3b9ed21463288dc7e8dd953ac37"
+        },
+        {
+          "page": 9,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-09.webp",
+          "sha256": "fa744290707dde46377256a2d52d59c0cfd91d07366b7c81cdc2bf4d91736b0e"
+        },
+        {
+          "page": 10,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-10.webp",
+          "sha256": "87f679eae002489aff2b14eaad2465a0f601ec9822e05daa717884c58ea8162d"
+        },
+        {
+          "page": 11,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-11.webp",
+          "sha256": "0e547f1e44c929cdc0fb9932e2fa5eb0deae2ef2673a59392ab162b5b3eb6dac"
+        },
+        {
+          "page": 12,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-12.webp",
+          "sha256": "523a41b64190402aa04b746320237aeb2031916039a53bf1368d72ce043afcfd"
+        },
+        {
+          "page": 13,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-13.webp",
+          "sha256": "633e9d5e5ac768c62924fbfe625f1720864488847b392443a736b7f83b6ae69d"
+        },
+        {
+          "page": 14,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2026-practical-booklet-problem3/q03-problem-14.webp",
+          "sha256": "b369bbce415cd10508bc0297ac6ec617e806d65fb10a9a3888460c379c70b3ea"
         }
       ],
-      "notes": "Organizer-supplied individual question PDF; all original pages retained."
+      "notes": "逐题附入官方英文空白答题册页。"
     },
     "solution": {
       "resource_id": "icho-2026-practical-q3-solutions",
@@ -25636,7 +25801,7 @@
       "notes": "Organizer-supplied individual question PDF; all original pages retained."
     },
     "review_status": "machine_checked",
-    "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 Organizer-supplied individual question PDF; all original pages retained.",
+    "notes": "官方按单题发布；各题可打开其独立原件，下方下载提供整卷汇编。 逐题附入官方英文空白答题册页。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -27259,6 +27424,17 @@
           ],
           "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-11.webp",
           "sha256": "3d7e0ccceaf720b864cefad56bcc10a84bd0f341bc57ee29d50425af56e55d49"
+        },
+        {
+          "page": 6,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-theoretical-problems-with-answer-booklet/q08-problem-12.webp",
+          "sha256": "91fbdfe1ac767be8b504eb666fe1ca764314509b77933eb92b90577d316e0982"
         }
       ],
       "notes": "题卷在前，官方英文空白答题册在后；逐题附入相应答题册页。"
@@ -27583,7 +27759,7 @@
     ],
     "text_excerpt": "1. A complex problem Equipment Item Quantity Label Part A In a labelled bag: Magnetic stirring bar 1 Q1 Plastic Pasteur pipette 1 Steel spatula 1 Tweezers 1 Weighing paper 2 On/under the desk: Sintered funnel 1 Buchner flask with rubber sleeve 1 Vacuum pump with hose 1 Glass vial with cap for product 1 Fe-salen + student code Thermometer 1 125 mL plastic bottle 1 Q1 waste In the box: Q1 10 mL measuring cylinder 1 50 ",
     "problem": {
-      "resource_id": "icho-2025-practical-mirror-problems",
+      "resource_id": "icho-2025-practical-problems-with-answer-booklet",
       "segments": [
         {
           "page": 11,
@@ -27593,8 +27769,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q01-problem-01.webp",
-          "sha256": "115eafa81cf5af87fd2eddbea01f228199161a7bde6af5af705c489795f1ef99"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-01.webp",
+          "sha256": "16f8a0bd2e2e8256f3ea58a4b3394c9adcc1bbd452280107826365d3699a0d70"
         },
         {
           "page": 12,
@@ -27604,8 +27780,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q01-problem-02.webp",
-          "sha256": "a5b23352bde50cc14026df8c3696292c680c56125adea8bb6ba986050f4cf400"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-02.webp",
+          "sha256": "042fd00e4f41f9ce4331560f0c139853c059b3e9f5b1264d3b4f22be9d7f22b8"
         },
         {
           "page": 13,
@@ -27615,8 +27791,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q01-problem-03.webp",
-          "sha256": "6bdbf55da97e0a978c37d0e6547d4337e6855e8046f04c49119136654f49ac4e"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-03.webp",
+          "sha256": "21c8c58319e3450d490045a7b9c15f25deeb5c3dfea041d67171fadf2ed1a313"
         },
         {
           "page": 14,
@@ -27626,8 +27802,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q01-problem-04.webp",
-          "sha256": "d985b0343805e040e820f9229b2c6d9a8a6516f28da1278e95d51443491d5239"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-04.webp",
+          "sha256": "3f11721482a9f3bab2a69370984ce3f81bc8d5b07b4a4080a1a466c4edf4fd00"
         },
         {
           "page": 15,
@@ -27637,8 +27813,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q01-problem-05.webp",
-          "sha256": "b9f19e8eb28337a27d575fee86f4b39f9d11c0b845f0775883d08c38996c8f87"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-05.webp",
+          "sha256": "aec3a88f13b5477661e4ab654b037118704103cede0cd80df7ac16defa1ee804"
         },
         {
           "page": 16,
@@ -27648,8 +27824,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q01-problem-06.webp",
-          "sha256": "98a9b97300d501a1fdfd6020a7f24a5b5b14289ff3a7fef7c1b8dd92db24d932"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-06.webp",
+          "sha256": "e36f5289dc695efec207399fd6af83dca6b7b38a65b6b569098c777d4ab58d25"
         },
         {
           "page": 17,
@@ -27659,8 +27835,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q01-problem-07.webp",
-          "sha256": "d43e737bbcb34a83b6674e11afd216b17cf93a734d31de03112ca8c53c4a0e92"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-07.webp",
+          "sha256": "d43f71434f4dd5ffa83007a1498b38a06e59311c1702ad32ba4c8c3f49300e72"
         },
         {
           "page": 18,
@@ -27670,11 +27846,33 @@
             594.96,
             152.25
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q01-problem-08.webp",
-          "sha256": "7f71ec25f316955302a109fe714c4bf0a1b008d867a1565b28404f8b192555b3"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-08.webp",
+          "sha256": "1c24c08436efa1f6334836f2aa9a6a75606558632de09e11b513772bf9deead3"
+        },
+        {
+          "page": 40,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-09.webp",
+          "sha256": "6ca7575a3dcfe55b6aa5eb1e8899fdb50b24414e1018a96c0279cf7ccaac8368"
+        },
+        {
+          "page": 41,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-10.webp",
+          "sha256": "bfa75e9887037eb8364d0fa4eb1a050a7e07ba172f1e551a9ede21f8ebf59d59"
         }
       ],
-      "notes": ""
+      "notes": "逐题附入官方英文空白答题册页。"
     },
     "solution": {
       "resource_id": "icho-2025-practical-mirror-solutions",
@@ -27738,7 +27936,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 逐题附入官方英文空白答题册页。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -27761,7 +27959,7 @@
     ],
     "text_excerpt": "2. Exploring the AminOasis Equipment Item Quantity Label Part A In labelled bags: pH indicator paper 5 strips Q2 pH scale 1 Filter paper 1 TLC plate 1 Q2 TLC On the desk: Test tube rack 1 Glass test tube, 30 mL 25 Glass beaker for water bath, 250 mL 1 Q2 Water bath Test tube holder 1 TLC capillary (in a centrifuge tube) 5 Q2 Capillaries TLC chamber with a filter paper 1 Q2 TLC chamber Glass Petri dish 1 57th IChO 202",
     "problem": {
-      "resource_id": "icho-2025-practical-mirror-problems",
+      "resource_id": "icho-2025-practical-problems-with-answer-booklet",
       "segments": [
         {
           "page": 18,
@@ -27771,8 +27969,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-01.webp",
-          "sha256": "15e0717607ce4c103e2791780fbd695ae1f66537a3d19cf46bf2889f49fc07dd"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-01.webp",
+          "sha256": "f045faa6efa4dd5807fd02a29a0ea52a4ecc45ef4b665ef0fcc8bebeb8a6e35b"
         },
         {
           "page": 19,
@@ -27782,8 +27980,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-02.webp",
-          "sha256": "357ce403ead311d83be0c4a232158e02023fea54d45d7e8f7db0b63745696a46"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-02.webp",
+          "sha256": "3a27852a728d789bcbe4945367764e06896231e0120c4a9ff1fa8d2dd20fd9ff"
         },
         {
           "page": 20,
@@ -27793,8 +27991,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-03.webp",
-          "sha256": "94f0b92ae6454ed17b26713df20e5b80866ea6fc2b67398543efb817378cb46b"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-03.webp",
+          "sha256": "92c2dd4565b896692716a2bb3c4023472ce0571a2564135441b779532ac292d2"
         },
         {
           "page": 21,
@@ -27804,8 +28002,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-04.webp",
-          "sha256": "ceeba35ab8dfa7e730609004f932828f57ad30ee43033ee46a59ef887b7b79fd"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-04.webp",
+          "sha256": "8e4bde5c98e307613f7f781c01d604026a28c0477e43484f78961e4427f7d2f3"
         },
         {
           "page": 22,
@@ -27815,8 +28013,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-05.webp",
-          "sha256": "0b30ca42fb248b2e92b1bdd4b44812cae70c4adcb64010901f5786dd35f03daf"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-05.webp",
+          "sha256": "38eeee0def19ead0753dbf38bcececc2e837f493a362925a814e7aebf0c69b27"
         },
         {
           "page": 23,
@@ -27826,8 +28024,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-06.webp",
-          "sha256": "ee1267d055e074d5b3cbf41406560da1688d463df3c6d1238452f0c20b0dfe46"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-06.webp",
+          "sha256": "a1e01a0e10feedc27ac7497039542e956ba946014661e10fc2e8810e3d036bd9"
         },
         {
           "page": 24,
@@ -27837,8 +28035,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-07.webp",
-          "sha256": "fb8c802ba5945ba5da340734f17048a61746d6511ad5426c0def2fc7204c301d"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-07.webp",
+          "sha256": "a7090dc7439034c9dbf3a45764a88d0a313a4a3408bfced1d1e3b0ed263d20b6"
         },
         {
           "page": 25,
@@ -27848,8 +28046,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-08.webp",
-          "sha256": "efbe01191c146fd58b77610f7ba9cf1e64c694c4ea09c36f5c7df357142050d1"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-08.webp",
+          "sha256": "72fb88062af3aef005cbbe8bbaa41a153668ed67fc27e068bc32256cd6bb9169"
         },
         {
           "page": 26,
@@ -27859,8 +28057,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-09.webp",
-          "sha256": "e39bcb51a02f3a50a6ff19396629a651c459dc749ae58f29e2d7d2eb9bb31fc3"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-09.webp",
+          "sha256": "778f4e0a9205e03f1ff904bb7524f0a15697bc411b44bfa4de3339ac1d5aa30e"
         },
         {
           "page": 27,
@@ -27870,8 +28068,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-10.webp",
-          "sha256": "c7a10b950baf7cf8c87a7eab6a45779037c9bb8ff9c3941ad23cdece834b82fc"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-10.webp",
+          "sha256": "1c86efb30590f1b59764cb0c569357f0bce197053231639b3f9f6612ad7c7911"
         },
         {
           "page": 28,
@@ -27881,8 +28079,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-11.webp",
-          "sha256": "b6715e5e379f0b9ba00e3e341f2e252d284b8e4c004b632ba083757583e0f972"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-11.webp",
+          "sha256": "5404355b033410cf7c8f7fc04cf5bff8219652c977eb523ef8296c5886cdea54"
         },
         {
           "page": 29,
@@ -27892,11 +28090,55 @@
             594.96,
             152.25
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q02-problem-12.webp",
-          "sha256": "84425ef2201d2210addce80b3f90a7064dc10a3166ebe6f76ea95b89a2dd37c6"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-12.webp",
+          "sha256": "2c31645bb74b869609decc2719e2fa301a1ace557d46917a9437bb6e6a267cde"
+        },
+        {
+          "page": 42,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-13.webp",
+          "sha256": "f748c952f1e1ef7735d50c9589c7b716a026f4c12f7da535d3ab8c3d3b28f511"
+        },
+        {
+          "page": 43,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-14.webp",
+          "sha256": "f75ec93d22c0db17dde3f7df8dc61631e25af6b3b96706b38c62219322644ec4"
+        },
+        {
+          "page": 44,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-15.webp",
+          "sha256": "123c13e9b98186ba24a1854bb1ae8c149f25b1c3762c33a9ad5366631190a5b8"
+        },
+        {
+          "page": 45,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-16.webp",
+          "sha256": "4dff1fc130c560562971ce3881e85cb8b1a4878e7838c37fdd2ec6abb875600b"
         }
       ],
-      "notes": ""
+      "notes": "逐题附入官方英文空白答题册页。"
     },
     "solution": {
       "resource_id": "icho-2025-practical-mirror-solutions",
@@ -27993,7 +28235,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 逐题附入官方英文空白答题册页。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -28016,7 +28258,7 @@
     ],
     "text_excerpt": "3. Rf you ready to spot the answers? Equipment Item Quantity Label(s) PS stain chamber 1 PS AS stain chamber 1 AS TLC chamber, 250 mL with filter paper 2 Q3 TLC Petri dish 2 1:3 and 1:6 Bottle, 250 mL 1 Q3 waste Eppendorf tubes (2 mL) 8 + 2 extra E, F, G, H, EF, EG, FH, GH Vial stand (for Eppendorfs) 1 – Floating rack 1 In the box labelled Q3 In labelled bags: Non-UV TLC plate 2 Q3 TLC A + Student Code UV TLC plate 1",
     "problem": {
-      "resource_id": "icho-2025-practical-mirror-problems",
+      "resource_id": "icho-2025-practical-problems-with-answer-booklet",
       "segments": [
         {
           "page": 29,
@@ -28026,8 +28268,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-01.webp",
-          "sha256": "0d2baeb0548cd3585e8beae6bf2107d9d2662650a53991c0a17e1b6e5d879dc6"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-01.webp",
+          "sha256": "60acdadc6b6bd8063d907c7577b1be8f90173f52afac901b31e36d2036d3e48d"
         },
         {
           "page": 30,
@@ -28037,8 +28279,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-02.webp",
-          "sha256": "37816854e1ae7193df0564cc532b9080efa2b2d81981fbe689452c78b765bab5"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-02.webp",
+          "sha256": "0c4c2b16761a32be71bbb5b807e919a79346d73614ede89a3311108a9002328e"
         },
         {
           "page": 31,
@@ -28048,8 +28290,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-03.webp",
-          "sha256": "a00b592b3bbf74a912202ce4c9c6bbb40fe239fadd1f64ac8c0b3242a466d015"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-03.webp",
+          "sha256": "17b29ecbd63a56e3ac404a1c24bc6757fcf3d5ba8c2c88bc02fdeb01e5a542fc"
         },
         {
           "page": 32,
@@ -28059,8 +28301,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-04.webp",
-          "sha256": "c0b50c556f3b461414d8cd17d01bdf006996174463077a551f4c26f81636d228"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-04.webp",
+          "sha256": "542073c6ec85486720eee48603890d3bfdda6d0d53f8bf41b682c17640debf05"
         },
         {
           "page": 33,
@@ -28070,8 +28312,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-05.webp",
-          "sha256": "1796286590e200a55687d5c6ecf7c0e885a43e98b5139a0923497592ac973341"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-05.webp",
+          "sha256": "81d326d5575a04e7144e9c3649acd55c0310db0909740e28f8ff8618e84cac72"
         },
         {
           "page": 34,
@@ -28081,8 +28323,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-06.webp",
-          "sha256": "152cdaa541230861a0ded716f0ada3e3976fc73995d858e3d2466830cf1678f3"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-06.webp",
+          "sha256": "660e1820cf410a467350b2fb648c60bb8f6b942f3bc5cb193f317e902014fb11"
         },
         {
           "page": 35,
@@ -28092,8 +28334,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-07.webp",
-          "sha256": "5caeb0cb6802c187ae1095163d18c5274683abc6c71d60efc518528aeefccf5e"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-07.webp",
+          "sha256": "0d435c29f678ce7fcb15a78c178813dbc2d27940148fc35857d9f3b714ba55ca"
         },
         {
           "page": 36,
@@ -28103,8 +28345,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-08.webp",
-          "sha256": "0554f32a29ac664e15d5e76d536490697e31895b30953f55b2eed309756a2761"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-08.webp",
+          "sha256": "154e52fe004d0dec5e0c057fe5cb47754c5d0c44310ef30d21700ab4b3a6cbbf"
         },
         {
           "page": 37,
@@ -28114,8 +28356,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-09.webp",
-          "sha256": "30cf1224f029c76b08ccef5efd89df3f1d8389eb54ada365215dc3e4ac5b9928"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-09.webp",
+          "sha256": "6fbfa9a61d9ef4d95f25182d4fe402eed65d3cedb0f7518e17b1fca7e066a4ab"
         },
         {
           "page": 38,
@@ -28125,8 +28367,8 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-10.webp",
-          "sha256": "f018829aa9e6b8f47d57039df549d88a5798d42f7e6f517a3eb33543fe12d213"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-10.webp",
+          "sha256": "3a0041ae207fd47b78d6ae4f1c7721d3ca77e8006359a6ba1e41d6577cd9f004"
         },
         {
           "page": 39,
@@ -28136,11 +28378,66 @@
             594.96,
             841.92
           ],
-          "image": "derived/icho-2025-practical-mirror-problems/q03-problem-11.webp",
-          "sha256": "36899656617798397796de83fdded9467ec1e0825ff458a90035a0f708da1722"
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-11.webp",
+          "sha256": "d6ad9fa77ec9b4eccc954bd66d6c35e640b0a94e1a649d4d66034b8a0c58e08e"
+        },
+        {
+          "page": 46,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-12.webp",
+          "sha256": "1db33dc448b9aaf64e9d62fce22eebe5f8e3ad12627f40dda6f4a8d69f27fcb6"
+        },
+        {
+          "page": 47,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-13.webp",
+          "sha256": "0a188087a011cfdd6cf15cda06d03dc1bf0f2622e3ca6168b794e5e8c96fd70b"
+        },
+        {
+          "page": 48,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-14.webp",
+          "sha256": "72863ab3c61b7580ff64a800edac3b71f40335fd2c732b0b4c644ed15d647f81"
+        },
+        {
+          "page": 49,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-15.webp",
+          "sha256": "c68219eab621bf63eed8049b8552b63ae0f5f435c7b0a2373ef7229892b366e8"
+        },
+        {
+          "page": 50,
+          "clip": [
+            0.0,
+            0.0,
+            594.96,
+            841.92
+          ],
+          "image": "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-16.webp",
+          "sha256": "af93076df81c02e998df8a91c16e60f177f2c78013df6111264a6803cedf0d73"
         }
       ],
-      "notes": ""
+      "notes": "逐题附入官方英文空白答题册页。"
     },
     "solution": {
       "resource_id": "icho-2025-practical-mirror-solutions",
@@ -28226,7 +28523,7 @@
       "notes": ""
     },
     "review_status": "machine_checked",
-    "notes": "",
+    "notes": " 逐题附入官方英文空白答题册页。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -28284,9 +28581,64 @@
           ],
           "image": "derived/icho-2024-theoretical-mirror-problems/q01-problem-03.webp",
           "sha256": "9759cc19cabbb2cfb8c81026a7f578bf9274549d2698032e94521d2eec20de42"
+        },
+        {
+          "page": 8,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q01-problem-04.webp",
+          "sha256": "46ac9da037d9adfdbbdbe1bbca9c42c2f7001e623cb04a416ed7dfd99c415491"
+        },
+        {
+          "page": 9,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q01-problem-05.webp",
+          "sha256": "e9fffaffbc91927077c3d93535a75bd23c1bbb4ea97f67502760cc5fac7eb733"
+        },
+        {
+          "page": 10,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q01-problem-06.webp",
+          "sha256": "13656e49554eec8274cecfe45ea874173473f8e57401ba0df54a78241f3d117b"
+        },
+        {
+          "page": 11,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q01-problem-07.webp",
+          "sha256": "a4bd3241e63afeed1fa118cf0073b02275dc420bfda3957d38f85de14c96994e"
+        },
+        {
+          "page": 12,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q01-problem-08.webp",
+          "sha256": "0a1ac848410d7d06825fb3f13a6f60cd9dc5e732a0f5ca4c92b04591035185eb"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -28361,7 +28713,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -28417,9 +28769,31 @@
           ],
           "image": "derived/icho-2024-theoretical-mirror-problems/q02-problem-03.webp",
           "sha256": "1b6018614604ab88c6c43dbdcfd13b3eab2abedcc2e9210c1d99fe13619b6e1b"
+        },
+        {
+          "page": 16,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q02-problem-04.webp",
+          "sha256": "98305ad55397652f1bc1b5714cb4de11fdcf24b873052cf9daa1c5ff002ad978"
+        },
+        {
+          "page": 17,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q02-problem-05.webp",
+          "sha256": "c1fe4adaa55da9a1022d6084b791869d08b61f214845922903ed3a3498903b74"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -28461,7 +28835,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -28539,9 +28913,53 @@
           ],
           "image": "derived/icho-2024-theoretical-mirror-problems/q03-problem-05.webp",
           "sha256": "436bd4e4380a45b47bdfcef4088faaba13198d5e86176a5fc7da992fb8f11eaf"
+        },
+        {
+          "page": 23,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q03-problem-06.webp",
+          "sha256": "153a2b5bc84045847e1bf1a68fc4ee99803cbb23c948d43beaa993969bb738fb"
+        },
+        {
+          "page": 24,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q03-problem-07.webp",
+          "sha256": "460799989111f7457584c35961f341c8112f4897dd7945db9a83b886b0782bc7"
+        },
+        {
+          "page": 25,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q03-problem-08.webp",
+          "sha256": "90f4bcae207f33e4a03f5c0741933a116da3de3506cc9798c96e537dfacffa20"
+        },
+        {
+          "page": 26,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q03-problem-09.webp",
+          "sha256": "5c7e83a4f31b3c9bff24992441fcec198530b99b93aafc4d8fe0a91754eb422c"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -28638,7 +29056,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -28685,9 +29103,42 @@
           ],
           "image": "derived/icho-2024-theoretical-mirror-problems/q04-problem-02.webp",
           "sha256": "6e93734f9e958a9ef54ebc6e4dfaeea9ce25232ae01bc364732cc7b418cb9b99"
+        },
+        {
+          "page": 29,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q04-problem-03.webp",
+          "sha256": "7c32b227068ffef3183e699ceb4b5a86e0cfe819d0fd124a8f19523919a48b7d"
+        },
+        {
+          "page": 30,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q04-problem-04.webp",
+          "sha256": "a309616b58f00e5432e46e37a3d31a0457824fb499c5ad13316024b14c1acd36"
+        },
+        {
+          "page": 31,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q04-problem-05.webp",
+          "sha256": "4293e1baacf5ad8bfdae89b57ca3b763e09640401cb6e1841ee054435c9387ab"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -28729,7 +29180,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -28775,9 +29226,42 @@
           ],
           "image": "derived/icho-2024-theoretical-mirror-problems/q05-problem-02.webp",
           "sha256": "ae88583b699b00bfeac28976f780a641c3e9d4788bf7ea617d65953686964344"
+        },
+        {
+          "page": 34,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q05-problem-03.webp",
+          "sha256": "7796e0e3910e0f5b7edebc7b7f31c9c724b8717d4218f4bc80528f73683c6cc5"
+        },
+        {
+          "page": 35,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q05-problem-04.webp",
+          "sha256": "c89100e5dd6709bcfb48280e67732ac77ae93fd29d2f293d59c937edabbe212f"
+        },
+        {
+          "page": 36,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q05-problem-05.webp",
+          "sha256": "7e9a080658d1bdf50118da52d5552f51586f3c2437f62b279f397d8fc44d2539"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -28841,7 +29325,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -28898,9 +29382,31 @@
           ],
           "image": "derived/icho-2024-theoretical-mirror-problems/q06-problem-03.webp",
           "sha256": "184356a36e618a715e17cfe5410ea1d2c9ea472a53acb9a5a8b246af9e7ca970"
+        },
+        {
+          "page": 40,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q06-problem-04.webp",
+          "sha256": "be7a2607e2464733ff2872394f751df5b9ec5db6f56c97d9ae83213fd9f22101"
+        },
+        {
+          "page": 41,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q06-problem-05.webp",
+          "sha256": "79e0c4759f00d83c886698c583c782ce1aca099016129f19dd3e04ea3097ef9f"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -28975,7 +29481,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -29057,9 +29563,42 @@
           ],
           "image": "derived/icho-2024-theoretical-mirror-problems/q07-problem-05.webp",
           "sha256": "0fe67447dd67a05f841f6ccd670403b2590ffb90b9277a13a7718f8d20321733"
+        },
+        {
+          "page": 47,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q07-problem-06.webp",
+          "sha256": "1679802a20aa9e5cec81ea549a5046b5d6088b838431a6a021b50b2ba8f59646"
+        },
+        {
+          "page": 48,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q07-problem-07.webp",
+          "sha256": "d0a86253319951707e86a113bdba1321ee76224c3cd4e69dc79778998d30dc7d"
+        },
+        {
+          "page": 49,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q07-problem-08.webp",
+          "sha256": "3f831afa653cae3372f2cbc55ce779c3c0d004b0b3808e44612091cb4c351f1d"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -29156,7 +29695,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -29212,9 +29751,31 @@
           ],
           "image": "derived/icho-2024-theoretical-mirror-problems/q08-problem-03.webp",
           "sha256": "abc6e2f7aa597a34ba0c2c83bc628b1fb5bc575ee128cdbaf101e41605f63b11"
+        },
+        {
+          "page": 53,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q08-problem-04.webp",
+          "sha256": "115273666c317ade4515065333e0273fb5e08ba3316b7ee6548a439ffd4b6284"
+        },
+        {
+          "page": 54,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q08-problem-05.webp",
+          "sha256": "7fa031106a8a5cc86bf473e32c31d7a6cbd413f69a8479e2def5cda2b4565580"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -29278,7 +29839,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -29345,9 +29906,53 @@
           ],
           "image": "derived/icho-2024-theoretical-mirror-problems/q09-problem-04.webp",
           "sha256": "cee0f8a7078b4e70addf803f9af2303b412ea93234f1eaa055324cff316aeea7"
+        },
+        {
+          "page": 59,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q09-problem-05.webp",
+          "sha256": "b68af2a34eca81045b1610ab5e0bd40a1d7ef220a77967bf448c526b25fd216c"
+        },
+        {
+          "page": 60,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q09-problem-06.webp",
+          "sha256": "6ab7586a9538ddc89df40e2e50b213350ce7588f541d99128a03e0584152f6e8"
+        },
+        {
+          "page": 61,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q09-problem-07.webp",
+          "sha256": "027b853ad86e53fa001cea5952595db2638fc22723b56a73dd72763b1b30829a"
+        },
+        {
+          "page": 62,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-theoretical-mirror-problems/q09-problem-08.webp",
+          "sha256": "7c998de303d4ab9a39c2fb30797e018e7ef0dd4bd0341724a77a8a69ac48d619"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-theoretical-mirror-solutions",
@@ -29433,7 +30038,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -29521,9 +30126,64 @@
           ],
           "image": "derived/icho-2024-practical-mirror-problems/q01-problem-06.webp",
           "sha256": "7d601da07d3b84904c5da3d221f5ea6a2021e677e9cd78cc96d9dd79848168dc"
+        },
+        {
+          "page": 12,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q01-problem-07.webp",
+          "sha256": "325d3b6305f516071af7df64f5cbc887e164bddadf20eca7c8758077629bf6df"
+        },
+        {
+          "page": 13,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q01-problem-08.webp",
+          "sha256": "e250a868f737bc48ac19deba8689793dedc0ac448faf65c8f8b05d58f0900e6c"
+        },
+        {
+          "page": 14,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q01-problem-09.webp",
+          "sha256": "108c71b38931ecdd13eee900f5a0f16d1dd3cda2e1ca5f35d09ff94c9a0ed2af"
+        },
+        {
+          "page": 15,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q01-problem-10.webp",
+          "sha256": "40ef4e2227ec34168b71c7364fe33e567bfa90d98e00854c42f0ed1d830eb3d3"
+        },
+        {
+          "page": 16,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q01-problem-11.webp",
+          "sha256": "5e6d9a5d1fbc17857a7f23836b8e7ea7efa11183b40b9d963e85c51ac85efe72"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-practical-mirror-solutions",
@@ -29697,7 +30357,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -29846,9 +30506,130 @@
           ],
           "image": "derived/icho-2024-practical-mirror-problems/q02-problem-11.webp",
           "sha256": "dc5460e378588be9ad335aeef24654cd3be6d602a4adc66f4a3942009d14b283"
+        },
+        {
+          "page": 28,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-12.webp",
+          "sha256": "860e145ce9ad1b2d22d1ee8aaae6e05fb95a9f17411c519e05f77ca0ce27372c"
+        },
+        {
+          "page": 29,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-13.webp",
+          "sha256": "87cd4e501c07040ef12af94e42f5b8bd023e6b181b634901fd3170d0e3d3463e"
+        },
+        {
+          "page": 30,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-14.webp",
+          "sha256": "758d53748807d4eaade341076ea01b6fb84f6c4c25129475972556a00ef8fa93"
+        },
+        {
+          "page": 31,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-15.webp",
+          "sha256": "23676d01bd48ca9e06be55f0ff477cdbe6d569acaf864018becab16425ac54d6"
+        },
+        {
+          "page": 32,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-16.webp",
+          "sha256": "27f9ccfff61305fe3ba84559568d983c9a1343fbd097473dcef310cd9ab7f89a"
+        },
+        {
+          "page": 33,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-17.webp",
+          "sha256": "98c595fedc0e354d402435a9826f110436827df0ee61f6c1f78915b07ed82369"
+        },
+        {
+          "page": 34,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-18.webp",
+          "sha256": "1369725faeeb87be87f66178c36e1ed03f4b69c7f49330e69f9a02042a13207c"
+        },
+        {
+          "page": 35,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-19.webp",
+          "sha256": "8c5c389df8dcbaa8718c4baa7b08acbe9ad4225e3e178c0824c74a4501e70639"
+        },
+        {
+          "page": 36,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-20.webp",
+          "sha256": "b66e3b715386ad88af398a3a2081ed04d864b513f2e4340eb4658e8ca1c4a73c"
+        },
+        {
+          "page": 37,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-21.webp",
+          "sha256": "4245e64b84446ab6f376313eca71fd823ea0b543e221a7d4bf4eca2237c2c36e"
+        },
+        {
+          "page": 38,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2024-practical-mirror-problems/q02-problem-22.webp",
+          "sha256": "41ee3c0ac6a8804003298b569bd728167529baa9abe6449e866943784f4ada53"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2024-practical-mirror-solutions",
@@ -30000,7 +30781,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets. Solutions are embedded in the question text; this slice is an annotated original, not answer-only."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -30059,9 +30840,53 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q01-problem-03.webp",
           "sha256": "958c04f3ec92e3b1d03c9452268df6155044befcf1aef329b714989d109351b2"
+        },
+        {
+          "page": 12,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q01-problem-04.webp",
+          "sha256": "3ccbd251ce251f52fda91758456ecef0e5a1d7375ef01227e5efcc64194ba89c"
+        },
+        {
+          "page": 13,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q01-problem-05.webp",
+          "sha256": "2a07baf9228ba861cfd940615b688ef36f2ae28cf01371c3e01145cf00caee1b"
+        },
+        {
+          "page": 14,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q01-problem-06.webp",
+          "sha256": "06aafede65f09dde91ef9cb5c86a53ee9da919e345d19ad4dadebd771b6a524d"
+        },
+        {
+          "page": 15,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q01-problem-07.webp",
+          "sha256": "45012fd0c99db9d3e7807f27cd8956320ff5cd97ce073f1c1c6f28f24daa0d56"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -30136,7 +30961,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -30204,9 +31029,64 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q02-problem-04.webp",
           "sha256": "9d14a9d9197a297b53addda698f181cc2a6f980bd2027c790333844a49718f77"
+        },
+        {
+          "page": 20,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q02-problem-05.webp",
+          "sha256": "e680a066cfd419f97b13b3f7082c2a1a743a60d9cef2320182ae1f7dad8026f1"
+        },
+        {
+          "page": 21,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q02-problem-06.webp",
+          "sha256": "8f58929171334e7d09ec3975ede6c04ef716a9290ce7918f24f55c1b5157efdc"
+        },
+        {
+          "page": 22,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q02-problem-07.webp",
+          "sha256": "07f6848065fa76ab7a62b8d158c875a4912d6a498f1b04b4a4ad1e0324c1168a"
+        },
+        {
+          "page": 23,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q02-problem-08.webp",
+          "sha256": "9cd5c3dbe849144fc08af0715be733f6915c5b2dfb8a0b1726a48af3378d4bd7"
+        },
+        {
+          "page": 24,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q02-problem-09.webp",
+          "sha256": "aeae018621de4bbce04775cb547cad0e9e71f16a5ac6d15bed540f9bd9140d01"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -30270,7 +31150,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -30340,9 +31220,75 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q03-problem-04.webp",
           "sha256": "81d820e5ee4f3962bf1cca271aa2812bc903c88be935cd32f75ce4ba226162f8"
+        },
+        {
+          "page": 29,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q03-problem-05.webp",
+          "sha256": "16d3a31bf23b391e85fdccbab8b2f6565656164df06cb99b317b79d9e1987609"
+        },
+        {
+          "page": 30,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q03-problem-06.webp",
+          "sha256": "570759fd76a50b732cc2fad3429b5d3c610bcc0637bd7cd487b8accb1b731d25"
+        },
+        {
+          "page": 31,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q03-problem-07.webp",
+          "sha256": "bb3940d8ee35242bb65f355d272f40075d8318723c7e95579093b3f9967e0c6e"
+        },
+        {
+          "page": 32,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q03-problem-08.webp",
+          "sha256": "a86a1299d8f7d9f11c41d84f08a3a47ed1f200a0e946b57f3d9f3df680b6df40"
+        },
+        {
+          "page": 33,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q03-problem-09.webp",
+          "sha256": "425b9190e6158ad0dff783f55d08f948fa8a8aecac45dc660d50aad4fdf46d24"
+        },
+        {
+          "page": 34,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q03-problem-10.webp",
+          "sha256": "0bc89f91d4d7f5087978645b9417b5d8e0b99a660fe90a569d09795018271ef1"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -30417,7 +31363,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -30509,9 +31455,53 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q04-problem-06.webp",
           "sha256": "0b8495e826c03ca662eaf611ab48803b07d079ce9f262c151c846cad1565084a"
+        },
+        {
+          "page": 41,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q04-problem-07.webp",
+          "sha256": "457533e8f356c01421f50acc6b74ec87029e917e529ea30bbe1d3f9df3bea099"
+        },
+        {
+          "page": 42,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q04-problem-08.webp",
+          "sha256": "64cee2db5c7cdb5d95525fb915f5d4ecbc810f204cc268defbbba586cffd823e"
+        },
+        {
+          "page": 43,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q04-problem-09.webp",
+          "sha256": "096784a2c64a80ba6825c3b248499aa432f98fe7e4437090f5841a6e34a8fe28"
+        },
+        {
+          "page": 44,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q04-problem-10.webp",
+          "sha256": "69e39ebdd1aa060c00cc9799f295bfce5f3388cb907d27c7ba23fd00aebf8ede"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -30619,7 +31609,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -30673,9 +31663,53 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q05-problem-03.webp",
           "sha256": "84e050f44c5316dd6bc0008b4782a07f3baab1484bfe9f91b33482e778a8fd22"
+        },
+        {
+          "page": 48,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q05-problem-04.webp",
+          "sha256": "051c9c749e06f6996d0de872720fae400e111fdfecc7e5cf51cd158b0db1ce51"
+        },
+        {
+          "page": 49,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q05-problem-05.webp",
+          "sha256": "b824f33934c08745e6864123786d0c73ae9816c3ab5a97aa9e6b7bc3b5b07f7b"
+        },
+        {
+          "page": 50,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q05-problem-06.webp",
+          "sha256": "b7d18febe43b69659a5b9b7362f2fd7a7ce56741d9a969ddebcf4c9019aae9d3"
+        },
+        {
+          "page": 51,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q05-problem-07.webp",
+          "sha256": "b60dc6804487e54664556449dbf3b963c052b7a52f66eaf053e1e81a624221f2"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -30750,7 +31784,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -30808,9 +31842,64 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q06-problem-03.webp",
           "sha256": "fc2fea67165646ce4fe5271f7da1943a8ad29810014a889743d173a39d2aa9a8"
+        },
+        {
+          "page": 55,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q06-problem-04.webp",
+          "sha256": "e7c447ef2c24c01f6d6e269882019978389a4c748aa2c316ae073a2696c2f227"
+        },
+        {
+          "page": 56,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q06-problem-05.webp",
+          "sha256": "6823dd59c49caea6c5cafd73d41562bd82642e03b1f82a530c7a9ffa957d1a82"
+        },
+        {
+          "page": 57,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q06-problem-06.webp",
+          "sha256": "fc9cb67d4a4c238fb2b63170d24f5448626d240a2fcd535546767011b1bca539"
+        },
+        {
+          "page": 58,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q06-problem-07.webp",
+          "sha256": "4c050816d12769daff612b6d156dfb2b5c75e90a54fd5c7fcc976c0f7cd36677"
+        },
+        {
+          "page": 59,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q06-problem-08.webp",
+          "sha256": "bd7f8b12f9c1feb80b57f1a097a40398b03f791910e9a44c104e3c1786d1519a"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -30907,7 +31996,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -30962,9 +32051,64 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q07-problem-03.webp",
           "sha256": "21d80be021cc59ffc86723dd8d2b0933daef00bffa030f95ade02e8db7fc5cf7"
+        },
+        {
+          "page": 63,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q07-problem-04.webp",
+          "sha256": "58513b655af9ebe309397d3462656f29d8a5374ceeb3b24b90e746f56b77c689"
+        },
+        {
+          "page": 64,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q07-problem-05.webp",
+          "sha256": "ff02dd7326ac212cfc8e4284eab6784bc9cba25425bd000061989c4d82166567"
+        },
+        {
+          "page": 65,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q07-problem-06.webp",
+          "sha256": "e5e14d8dd6159aba0aa17532b0ace657f17e08880b69997ca57794b8b21cbe7a"
+        },
+        {
+          "page": 66,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q07-problem-07.webp",
+          "sha256": "3095b5095fa6680914e1171888263a16bf38222224d55e3e4877c9c0a9b3a8ca"
+        },
+        {
+          "page": 67,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q07-problem-08.webp",
+          "sha256": "8e9df819a547cbe7a75bc5873af16a7860d68a5a38b736b910cf3752acc6e5d4"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -31061,7 +32205,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -31118,9 +32262,42 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q08-problem-03.webp",
           "sha256": "390159c4c6739f33686287d9df727608cf8637f26bf5dfa9fe3353f4a3f8a363"
+        },
+        {
+          "page": 71,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q08-problem-04.webp",
+          "sha256": "44d1fc5420cba043caac7eeb9f91b111db6a3d80d2340b38180e05ed7d412831"
+        },
+        {
+          "page": 72,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q08-problem-05.webp",
+          "sha256": "b8328a78e4f78de44d9982050035c331e6c8720eb1e739c8df0496835ca61ea7"
+        },
+        {
+          "page": 73,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q08-problem-06.webp",
+          "sha256": "d7a06858ca7976cbc1fc8a465870d8eff5c90dcc56480604aba34f91303baadc"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -31184,7 +32361,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -31278,9 +32455,64 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q09-problem-06.webp",
           "sha256": "1061d2ca6c81a95f6b1ec95cde771b0aaec287e1f0f4adedeacd9c205c61c536"
+        },
+        {
+          "page": 80,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q09-problem-07.webp",
+          "sha256": "ee50a884d40f0cdc3fb7197d6948e1da1817d22b523bfe0c64cf2660efe70c34"
+        },
+        {
+          "page": 81,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q09-problem-08.webp",
+          "sha256": "541e251b64abcd50661a350a65b6435626569f552f6a0485bcaebe9afc454b36"
+        },
+        {
+          "page": 82,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q09-problem-09.webp",
+          "sha256": "473a1d15c05b553a0fb502b4230728c5415b54d2edd7f05a03815ddbda957b85"
+        },
+        {
+          "page": 83,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q09-problem-10.webp",
+          "sha256": "b1e92bbe515c9ff6112c3db56b212a315b4bf59861695e427808cf4ca2f3ce9c"
+        },
+        {
+          "page": 84,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q09-problem-11.webp",
+          "sha256": "3af26820c7d8c45a02b0fd31f6cf2fb553d5cb5cd9bd05661fb58aca4100af1c"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -31399,7 +32631,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -31487,9 +32719,53 @@
           ],
           "image": "derived/icho-2023-theoretical-mirror-problems/q10-problem-06.webp",
           "sha256": "293a3fea22c80bf60f9326afc483445d9b9a389ec4afce3d50ad5d435270f001"
+        },
+        {
+          "page": 91,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q10-problem-07.webp",
+          "sha256": "cd4d60e403a3a954928aa44e37a669c63135d5c6e3a676ddbc0ebb042959bf1c"
+        },
+        {
+          "page": 92,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q10-problem-08.webp",
+          "sha256": "f822c73868dfd5b74cd0a7593028705122a510512bab0562f0147795429b4fc1"
+        },
+        {
+          "page": 93,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q10-problem-09.webp",
+          "sha256": "ed7a4d7fe74aee8838eb98622882cc4a065f69368f9bf9492a5502ad2e4d9af4"
+        },
+        {
+          "page": 94,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-theoretical-mirror-problems/q10-problem-10.webp",
+          "sha256": "78be2c0fb2554e13dffc014bf3af9fa6565309d48641903e816bda12f536f4a7"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-theoretical-mirror-solutions",
@@ -31597,7 +32873,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -31744,9 +33020,64 @@
           ],
           "image": "derived/icho-2023-practical-mirror-problems/q01-problem-11.webp",
           "sha256": "d9912a9f94445a7945ff8b3cd030506ffad282547a2cfb2e535b842714e12c12"
+        },
+        {
+          "page": 33,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q01-problem-12.webp",
+          "sha256": "92bf5cbab89096a3b7d21d43704ef0ffd0c6f8bdff9e2d53bfd3975d636c15e1"
+        },
+        {
+          "page": 34,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q01-problem-13.webp",
+          "sha256": "afbd9bfa9ebccf8c67d733ccea1cae5b1b55babcd67f24d16528da2234ecd8a6"
+        },
+        {
+          "page": 35,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q01-problem-14.webp",
+          "sha256": "b138478cb97a47b7b294f2f73cf2e8bcb3ea7e85893f06a70b472e5d05fb059c"
+        },
+        {
+          "page": 36,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q01-problem-15.webp",
+          "sha256": "fe47163e266e4178757f2acaaeb58403abfbe55d8beb185e8c07925ddbc95ab5"
+        },
+        {
+          "page": 37,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q01-problem-16.webp",
+          "sha256": "f99ab0301b44531b8573983d023ceeb5707605b713aca5649aa256eb48668e72"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-practical-mirror-solutions",
@@ -31909,7 +33240,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -31924,6 +33255,7 @@
     "tags": [
       "化学计量",
       "酸碱平衡",
+      "氧化还原",
       "无机化学",
       "配位化学",
       "结构化学",
@@ -31989,9 +33321,64 @@
           ],
           "image": "derived/icho-2023-practical-mirror-problems/q02-problem-05.webp",
           "sha256": "2059938ba6b51077071ff25dee7b7be9ba84974145e5ae581d6938b74f5c2c90"
+        },
+        {
+          "page": 43,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q02-problem-06.webp",
+          "sha256": "2d2beb9815d073033a3bbca5f3cb2cb08126e768b8bd613dfd40e209ad266d0c"
+        },
+        {
+          "page": 44,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q02-problem-07.webp",
+          "sha256": "fd22a68da85d39a305de7762c13f3ec3785c008da71311d1e4ae21075bcb5db9"
+        },
+        {
+          "page": 45,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q02-problem-08.webp",
+          "sha256": "60cbea6846dd2d89ff4796a593aead8b10de8a6941c159ef214ace8cae0ab542"
+        },
+        {
+          "page": 46,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q02-problem-09.webp",
+          "sha256": "a03ba01f8abf1dc8940eb9654a5102c23d9311b40a42a0128c938759c69416c7"
+        },
+        {
+          "page": 47,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q02-problem-10.webp",
+          "sha256": "c27bb7d832787bfc49e4513e704fd622fbb8555bd14b0dfb5c5162f77e099f78"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-practical-mirror-solutions",
@@ -32088,7 +33475,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },
@@ -32131,9 +33518,64 @@
           ],
           "image": "derived/icho-2023-practical-mirror-problems/q03-problem-02.webp",
           "sha256": "857a7b61d21c08f630f09d7ae4b711443803cf38a77ae2085aab831163935be7"
+        },
+        {
+          "page": 50,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q03-problem-03.webp",
+          "sha256": "8b167c5ec3a4ba862f9ae878fc702c22d9fb63d3ff0ffc00ce1945a00abdc2f9"
+        },
+        {
+          "page": 51,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q03-problem-04.webp",
+          "sha256": "51305ee21910489c13d71a4fbd7dcc8d8eaf5647b9554e1b82d4420aa3d28b6c"
+        },
+        {
+          "page": 52,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q03-problem-05.webp",
+          "sha256": "196d532d3056c8cb10d27b2a0a411253b7136444ea846add2daf2359b430bb9e"
+        },
+        {
+          "page": 53,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q03-problem-06.webp",
+          "sha256": "7aa9347039a6bd70d6df33f8115be3f68f24c79d8b8b5628483f2adf4aa956af"
+        },
+        {
+          "page": 54,
+          "clip": [
+            0.0,
+            0.0,
+            595.28,
+            841.89
+          ],
+          "image": "derived/icho-2023-practical-mirror-problems/q03-problem-07.webp",
+          "sha256": "f09141d348d05015a999f0d9b113be53cd1e9d8de0b85d924f8b9451e0474302"
         }
       ],
-      "notes": "Printed section headers; excludes interleaved blank answer booklets."
+      "notes": "保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。"
     },
     "solution": {
       "resource_id": "icho-2023-practical-mirror-solutions",
@@ -32219,7 +33661,7 @@
       "notes": "Printed section headers; excludes interleaved blank answer booklets."
     },
     "review_status": "machine_checked",
-    "notes": " Printed section headers; excludes interleaved blank answer booklets.",
+    "notes": " 保留原题卷的题面范围，逐题附入同一官方英文原卷的空白答题页 A。",
     "classification_method": "keyword-assisted; unreviewed",
     "excerpt_method": "native"
   },

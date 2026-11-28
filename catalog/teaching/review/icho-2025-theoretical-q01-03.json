@@ -1,0 +1,167 @@
+{
+  "agent": "ukcho",
+  "frozen_at": "2026-11-23T04:32:04+00:00",
+  "packet_sha256": "2e22bf2c6d011911834cca7c4718612a4a1cac420f362715d34bcb48105fd91e",
+  "sources": {
+    "icho-2025-theoretical-q1": [
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q01-solution-01.webp",
+        "9376b23ad5ce9c8b20484ee1d2b01ec568bf581dffe636bb533adba2ff6574fc",
+        1
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q01-solution-02.webp",
+        "28ac520cf5a46afafc6837ad6dbabb8e252c42e5aebdbf33847a6dbc4df3104a",
+        2
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q01-solution-03.webp",
+        "39a0c1e254d793a08f940d4b09036262e6257b563ab01afc21f36bfc9f1175a9",
+        3
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q01-solution-04.webp",
+        "4adfea41dd939049e8db9d802946419fd83e0cf401fcba190220731f8ef758da",
+        4
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q01-solution-05.webp",
+        "ebcf259753ea0993b56443198626b4e18cb32b1cf5f64f71decf26131f72e7ec",
+        5
+      ]
+    ],
+    "icho-2025-theoretical-q2": [
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q02-solution-01.webp",
+        "89dde125290b093c0ae9a9fd784e496bd9a1e2be597ec0e329a0946670805571",
+        5
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q02-solution-02.webp",
+        "0519b684b08bd98f84441c994d1c9180c27c955927e764f9c99e0a1bb16ad8a6",
+        6
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q02-solution-03.webp",
+        "9273c1248520b15be6fd339302206e2d9384491f54afb51a588234be0a0d12e1",
+        7
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q02-solution-04.webp",
+        "c81a528a9f343839fffa3f0debcc9339c91452b20a7ab7f4cebff5b2b4249b8e",
+        8
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q02-solution-05.webp",
+        "8b5ed20f67e87d28243890a85b1ddda5ee8af6ca469dd783db5b56562bcb2336",
+        9
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q02-solution-06.webp",
+        "aaf433881478fe3015f4c9acfda26c72ce584b2caeec114d142fef8316eeef18",
+        10
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q02-solution-07.webp",
+        "ebcf259753ea0993b56443198626b4e18cb32b1cf5f64f71decf26131f72e7ec",
+        11
+      ]
+    ],
+    "icho-2025-theoretical-q3": [
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q03-solution-01.webp",
+        "3e202b8d306824012cbf9d4d278928d6aca948149834f590f0ec9096fcfba64a",
+        11
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q03-solution-02.webp",
+        "262a9a73c0afe702c48927a06c92652482560add53b9e9926aa71f773f0910a5",
+        12
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q03-solution-03.webp",
+        "dcbbd0b3738609107245ceb77969c14279440f4e4463c0c8aacc917a6938324a",
+        13
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q03-solution-04.webp",
+        "95a94bd85bf51d3baa5e72c6409e6760b389c9039c65b22e8c1d378c508635b1",
+        14
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q03-solution-05.webp",
+        "c5ce84cb22728834e70b652fcc230065556a47d5beac3dc65a6df389e98e1c34",
+        15
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q03-solution-06.webp",
+        "5c39112f27ad868440a5b54fe1bd48b2970533a7f6d3df13b33ee965a8dd3a3c",
+        16
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q03-solution-07.webp",
+        "92bafd44db20875c15aa1b5264561ae580f10ac4830930dc0ea4de860225d941",
+        17
+      ],
+      [
+        "derived/icho-2025-theoretical-mirror-solutions/q03-solution-08.webp",
+        "ebcf259753ea0993b56443198626b4e18cb32b1cf5f64f71decf26131f72e7ec",
+        18
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2025-theoretical-q1": {
+      "verdict": "matches",
+      "comparison": "1.1（评分第1页）i-Cy 与 A、B 的四元环和九元环键连逐一相同。A 的环外一碳端基是 CH₂OH，i-Cy 相应位置为 =CH₂，B 还原两个 C=C 后相应端基为 Me。三者均可省略立体。若 i-Cy 骨架出错而 B 正确反映该骨架加 2 H₂，评分允许 B 的连带分。\n1.2（第2页）C 从左到右的三个被圈点是盲稿 s、t、u，构型依次 R、S、R。每个正确中心和相应绝对构型独立计分，误圈另扣。\n1.3（第2页）E 为烯键保留的五元内酯，F 为环上烯丙醇和侧链末端醇，均与评分图一致且不考立体。E 只删除甲酯而不闭环，及 F 将还原停在醛，均会扣分。\n1.4（第2页）只勾 MnO₂，选择性氧化烯丙醇，盲解一致。\n1.5（第2页）只勾 K₂Cr₂O₇/H₂SO₄/H₂O，伯醇氧化至羧酸，盲解一致。两道选做题都不能多选。\n1.6（第3页）I 为去烯键的环酮甲酯，J 以环状乙二醇缩酮保护环酮并将侧链复为羧酸，K 是脱保护得到的二酮，侧链为 –CH₂C(=O)CH₂CH₃，均与评分图同。酸氯和后一步闭环醇都只是中间过程，评分各给有限部分分。\n1.7（第3页）按盲稿从偕二甲基碳 1 顺时针编号，评分第一种为 3=4、5=6、9=10，盲解命中。第二种也满分，为 2=3、4=5、9=10。可理解为 Hu 另一条靠 Me 的烯键向环内迁移；对该式在 C2 加 H⁺ 后直接给 C3⁺，随后两个成键步骤与盲解相同。三个双键同时画在镜像位置会失一分。\n1.8（第3–4页）C5 为下方右侧的带甲基碳，位于中间四元环之外，正电位置与评分相同。多加另一电荷或原子基团失分。\n1.9（第4页）五圈与评分一一对应，为上五元环下端左右两点、下方两个带甲基的环碳，以及带 OH 的桥碳。四圈正确且只缺错一处可获部分分，超过五圈不得分。",
+      "checks": [
+        "1.1 i-Cy 的两环两烯合计四个不饱和度，吻合 C₁₅H₂₄。B 的 C₁₅H₂₈ 只保留两环。",
+        "1.2 重点检查右下四元环碳 t。外链和另一环接点的相邻碳第一层相同，到下一层含氧分支优先。",
+        "1.7–1.9 两个认可的 X 经不同首次质子化而汇于 C3⁺，之后同样生成 3–10 与 4–9。最后把 3–4 迁移为 3–5，旧 C4 正电被水捕获，核对原子标记无增删。"
+      ],
+      "pitfalls": [
+        "还原臭氧分解得到甲醛在本题指向环外末端 =CH₂；若只把各羰基还原，无法恢复九元环。",
+        "MnO₂ 的选择性对应烯丙位仲醇，侧链饱和伯醇必须留到下一步；PCC 会把伯醇氧化后停在醛。"
+      ],
+      "teaching": [
+        "先给四元环和环外链统一编号，练习将成对羰基反合成为烯。再对 Hu 的两条获分迁移路线逐一画电子箭头，用同一套编号核对 Y 和最终桥醇。"
+      ]
+    },
+    "icho-2025-theoretical-q2": {
+      "verdict": "corrected",
+      "comparison": "2.1a（评分第5页）Newman 前端 O 上、H 下，后端 OMe 左、R¹ 右上、H 右下。Nu 从右下并靠小 H 进攻，和盲解一致。评分对错误后碳手性或 OMe 未垂直保留相应部分分，Nu 方向需另画。\n2.1b（第5页）完整 C 的骨架、保留的烯键几何以及原 A/B 手性与评分一致。按盲稿 1–14 编号，新 C8 为 R，原画法 OH 为虚楔；反向给 C′ 得两分。评分可据最终雷帕霉素立体反查，本小题不从错误 Newman 连带给分。\n2.2a（第6页）1–8 格正确为 n-Bu、n-Bu、经 N 连接的 Aux、X、H、–CH₂–Cy_E、–CH₂R²、H。盲稿误把 3、4 互换；应在右上烯醇盐碳的 3 位画 Aux，经其 N 相接，4 留 X。模板的这对位置由该碳仍参与烯醇盐 C=C 的几何决定，不能把烯醇盐碳按饱和椅式的通用赤道偏好处理。5/6 的 Z 构型和 7/8 的醛 H/大侧链位置与盲稿相同。交换 3、4 每格扣两分；评分把醛靠前/后、Z 烯醇盐和醛端构象分别处理。\n2.2b（第7页）F 的正确键连为 Aux–N–C(=O)–CH(–CH₂Cy_E)–CH(OH)–CH₂R²。参考图把酰基羰基画在 α 位向前，而 β-OH 向后，按盲稿优先次序复算 α R、β S，与盲稿一致。原 Aux、Cy_E 的楔线保持。评分不给 2.2a 立体错误连带分，另设绝对与相对立体部分分。\n2.3a（第8页）四个六边形依序为甲基丙二酰-CoA、丙二酰-CoA、甲基丙二酰-CoA、甲基丙二酰-CoA，均匹配。\n2.3b（第8页）四圈依序为 KR+DH+ER、KR、X、KR+DH，均匹配。圈内书写次序在评分中不影响得分。\n2.3c（第8页）三个矩形的碳链分别到第一、第二、第三模块硫酯羰基，Me、OH、酮及立体逐一符合评分图。矩形允许依据前面给出的合理反应连带计分。\n2.4（第9–10页）复按最终产品图核对盲稿 p₀→p₂₈ 编号。(a) p₁、p₅、p₇、p₁₁、p₁₃、p₁₉、p₂₅ 及各自产生的七个侧链 Me，共 14 个圈；(b) p₄、p₁₀、p₁₆、p₁₈、p₂₂、p₂₄、p₂₈；(c) p₃、p₉、p₁₅、p₁₇、p₂₁、p₂₃、p₂₇。三图与评分一致。每行按正确圈数减错误圈数换算得分，若仅把完整正确的 b 与 c 整行对调，两项合计仍给六分。",
+      "checks": [
+        "按盲稿编号，C8 的 OH 优先，C7 因直接连氧优先于烯碳 C9；结合评分楔线得到 R。",
+        "2.2a 逐沿 B–O(烯醇盐)–烯醇盐原羰基碳–α-C–原醛碳–O(原醛)–B 看六元过渡态，确定 Aux 只接烯醇盐原羰基碳的 3 号方向。",
+        "2.3 将盒 4 从远端开始逐次去掉最近 ACP 的一个双碳单元，依次恢复该模块前的羰基形式，能重建盒 3、2、1 的全部连接。",
+        "2.4 预成的大环碳链有 14 个双碳增量，其中七个 α-C 另带可追溯至丙酸的甲基，支持 a 有14圈、b/c各7圈。"
+      ],
+      "pitfalls": [
+        "2.2a 的编号图不是普通椅式产物，右上烯醇盐 C 只留一个外接取代基，Aux 接错方向会失分；2.2b 则要分别核对两个新手性中心。",
+        "标记追踪时，甲氧基中的甲基与甲基丙二酰单体带入的 C–Me 来源不同。原乙酸羧基碳留在每个乙酸双碳单元的羰基一端。"
+      ],
+      "teaching": [
+        "让学生先画箭头注明从哪端沿 C–C 轴观察，再在 Newman 正面标出大致的 Bürgi–Dunitz 方向。接着用三色标椅式上的硼烯醇盐、醛和辅助基。讲聚酮时每个模块用一对同色碳标记，追踪羰基变成羟基、烯烃或饱和碳后身份仍不变。"
+      ]
+    },
+    "icho-2025-theoretical-q3": {
+      "verdict": "corrected",
+      "comparison": "3.1（评分第11页）A=180°、B=120° 与盲稿相符，C 正确为 0°。盲稿把 C 的右臂简化成中心二苯的一个间位出口，忽略上方另一个间位连接苯环。用图的水平线为 0°，左端 N→Pd 向左上为约 120°，右端在平面所示构象向右为 0°。将最右两个环绕右侧向右上的联苯单键（约 60°）转 180°，右端方向在纸面内变为 2×60°−0°=120°，与左端平行同向。此 0° 为几何最小值。\n3.2（第11页）F<D<E 与评分一致。反写完整顺序 E<D<F 可得两分。\n3.3（第11页）Q=2 时 (h,k)=(1,1)，(V,E,F,F₃,F₄)=(12,24,14,8,6)，表格匹配。\n3.4（第11页）Q=4 时 (h,k)=(0,2) 或 (2,0)，(V,E,F,F₃,F₄)=(24,48,26,8,18)，表格匹配。\n3.5（第12–13页）H 的两条氨基丁烯二酸二甲酯臂与评分一致，E/Z 不计，亚胺互变式也给满分。I 的双六元环闭合和两条吡啶酮/吡啶醇互变结构均获满分；参考为某些张力四元环内酰胺或吲哚型五环画法给部分分。J 的两处 O-异丁基与评分的主路线相同。此前标注的 N-异丁基不确定性由评分消解：J 另列双 N-异丁基吡啶酮，同样给六分，但不代表两者是互变异构体。K 的两酯水解成二羧酸、L 两处接 3-吡啶基酰胺，与评分主路线相同。对 K/L 可沿前体错误作合理反应连带评分，配体几何和对称仍计分，草酰氯的碳不进入产物。\n3.6（第14–15页）按题给行列，C C C C / C C C C / A C A C / A C A A 与官方图每格相同。评分将正确格减错误格后统一换分，空白没有错格扣分。\n3.7（第16–17页）按原行列，2 2 2 2 / 2 8 4 2 / 1 4 3 2 / 1 2 1 1，与官方图每格相同。评分前一题不连带，调换行或列也不能据此得分。盲稿用四个轴向旋转和四个翻端旋转去重，显式把成对的对映体各计一次，和逐个绘制的结果相容。",
+      "checks": [
+        "3.1 单键旋转导致末端箭头改变方位但不改其到该转轴的 60° 夹角。在该转轴两侧的平面极端位置，箭头绝对方向是 0° 和 120°。",
+        "3.3/3.4 都独立验算 E=2V、F=V+2 和 3F₃+4F₄=2E。",
+        "3.5 H→I 两次失 CH₄O 与 C₁₆H₁₁FN₂O₆ 一致，I→J 每个 O–H/N–H 净换入 C₄H₈，故 O/N 两路有同一分子式 C₂₄H₂₇FN₂O₆。",
+        "3.6/3.7 把 16 个 R/S 串与 16 个端向串配对，以正旋转的八种写法去重。取镜像时还需将每条杆的 R/S 标签换位，和单纯翻转上下端不同。"
+      ],
+      "pitfalls": [
+        "3.1 在看配位角时需沿整条连杆追到最后的吡啶 N，小心省略末端之前的额外间位苯。",
+        "3.5 Mitsunobu 引入的是异丁基 –CH₂CH(CH₃)₂，不能画成直接连在 O 或 N 的异丙基。二甲酯的水解和新形成的酰胺也应画出羰基。",
+        "灯笼绕横轴翻转是正旋转，改变四位置的方位和 H/T 标记。镜像算子才同时改变每条杆的 R/S，本题计数不能把两种操作混合使用。"
+      ],
+      "teaching": [
+        "给长配体画刚性环和可扭单键，用一支箭头现场演示 C 的右端从 0° 翻到 120°。随后把灯笼的每条杆做成可翻动的双色牌，练习分别做整笼翻端、左右反射、R/S 互换，再复核 C/A 和计数表。"
+      ]
+    }
+  },
+  "blind_sha256": "b0561919008b5456e155f8ed30c34cbda936bd44b827814ba65704b84d755208"
+}
