@@ -1,0 +1,195 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:46:26+00:00",
+  "packet_sha256": "37fd26edda65ac3399e6ed0cabe2df57e9d4fd2aea97fdf4cc8feebce4cd7115",
+  "sources": {
+    "icho-2024-theoretical-q4": [
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q04-problem-01.webp",
+        "8ec15d7e9edfebb244859df1188a9173e29f1c192112334941230230d75e7ddc",
+        27
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q04-problem-02.webp",
+        "6e93734f9e958a9ef54ebc6e4dfaeea9ce25232ae01bc364732cc7b418cb9b99",
+        28
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q04-problem-03.webp",
+        "7c32b227068ffef3183e699ceb4b5a86e0cfe819d0fd124a8f19523919a48b7d",
+        29
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q04-problem-04.webp",
+        "a309616b58f00e5432e46e37a3d31a0457824fb499c5ad13316024b14c1acd36",
+        30
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q04-problem-05.webp",
+        "4293e1baacf5ad8bfdae89b57ca3b763e09640401cb6e1841ee054435c9387ab",
+        31
+      ]
+    ],
+    "icho-2024-theoretical-q5": [
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q05-problem-01.webp",
+        "b6d41ccbb489da81658566438d348c6f494d89b768da00a31edef54cc53658a5",
+        32
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q05-problem-02.webp",
+        "ae88583b699b00bfeac28976f780a641c3e9d4788bf7ea617d65953686964344",
+        33
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q05-problem-03.webp",
+        "7796e0e3910e0f5b7edebc7b7f31c9c724b8717d4218f4bc80528f73683c6cc5",
+        34
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q05-problem-04.webp",
+        "c89100e5dd6709bcfb48280e67732ac77ae93fd29d2f293d59c937edabbe212f",
+        35
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q05-problem-05.webp",
+        "7e9a080658d1bdf50118da52d5552f51586f3c2437f62b279f397d8fc44d2539",
+        36
+      ]
+    ],
+    "icho-2024-theoretical-q6": [
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q06-problem-01.webp",
+        "04f62e383ecabd37b08620b246ba8f8211899bdfa2271f2a143e26851e0e33b5",
+        37
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q06-problem-02.webp",
+        "2b4a1367b288559b170a2e8117c1a183550977c7cbbc3d6f71d1aaaa921ea366",
+        38
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q06-problem-03.webp",
+        "184356a36e618a715e17cfe5410ea1d2c9ea472a53acb9a5a8b246af9e7ca970",
+        39
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q06-problem-04.webp",
+        "be7a2607e2464733ff2872394f751df5b9ec5db6f56c97d9ae83213fd9f22101",
+        40
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q06-problem-05.webp",
+        "79e0c4759f00d83c886698c583c782ce1aca099016129f19dd3e04ea3097ef9f",
+        41
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q4": {
+      "title": "钾与环状氧碳酸根",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "4.1 电极半反应",
+          "body": "阴极K⁺+e⁻→K；阳极4OH⁻→O₂+2H₂O+4e⁻。熔融体系中以OH⁻为放电阴离子。"
+        },
+        {
+          "label": "4.2 总计量",
+          "body": "K₂CO₃+2C→2K+3CO，K、C、O分别守恒。"
+        },
+        {
+          "label": "4.3 95%中性酸",
+          "body": "设h=[H⁺]，二元酸中性分数α₀=h²/(h²+Ka₁h+Ka₁Ka₂)=0.95。Ka₁=10⁻⁰·⁸、Ka₂=10⁻²·²，解0.05h²−0.95Ka₁h−0.95Ka₁Ka₂=0，h=3.0176 mol/L，形式浓度模型pH=−0.480。这个高离子强度值按题设理想活度模型计算。"
+        },
+        {
+          "label": "4.4 盐的pH",
+          "body": "二价酸根是很弱的碱，Kb=Kw/Ka₂=1.585×10⁻¹²，单用√(KbC)所得OH⁻与水本底同量级，必须计入水。电荷平衡给[OH⁻]−[H⁺]≈[HA⁻]，且[HA⁻]≈C[H⁺]/Ka₂。故Kw/[H⁺]²=1+C/Ka₂，pH=7+½log(1+0.010/0.0063096)=7.206。HA⁻量约10⁻⁷M，二次质子化可忽略。"
+        },
+        {
+          "label": "4.5 X经验式",
+          "body": "二甲基衍生物170.12减去2CH₃的30.07得到酸根C₅O₅的140.05。每个同系物质量差28.01等于CO，四盐对应C₃O₃²⁻、C₄O₄²⁻、C₅O₅²⁻、C₆O₆²⁻。X=K₂C₅O₅·2H₂O，元素总式K₂C₅H₄O₇。"
+        },
+        {
+          "label": "4.6 游离酸Y",
+          "body": "Y为五元碳环croconic acid，五个环碳各接一个氧，其中两个相邻环碳各连OH且互以C=C连接，其余三个碳为羰基。可用O=C1C(=O)C(=O)C(O)=C1O描述一份局域结构，分子式C₅H₂O₅。"
+        },
+        {
+          "label": "4.7 四个酸根的共振式",
+          "body": "对n=3、4、5、6，画n元全碳环，依次编号C1至Cn。C1=C2，各连一个O⁻；其余C3至Cn各为C=O，环内其余键均单键。每个结构总电荷−2，各C满足八隅体。将C1=C2及对应负氧位置沿环轮换可得等价共振贡献。四个n分别对应114.10、142.11、170.12、198.13的二甲基衍生物。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2024-theoretical-q5": {
+      "title": "未知含铜含锰盐的分析计量",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "5.1 碘量分析",
+          "body": "反应1为I₂+2S₂O₃²⁻→2I⁻+S₄O₆²⁻。沉淀可由Cu²⁺与I⁻反应识别为CuI，反应2为2Cu²⁺+4I⁻→2CuI↓+I₂。柠檬酸络合Cu²⁺能使该反应逆移。"
+        },
+        {
+          "label": "5.2 由滴定量辨识金属组成",
+          "body": "第二滴定消耗0.05000×0.00541=0.0002705 mol硫代硫酸根，等于Cu的物质的量。第一次滴定消耗0.002706 mol电子当量，为每Cu约10电子当量；可由两个Mn(VII)还原至Mn(II)解释。末固体若为CuMn₂O₄，其氧质量分数64/(63.546+2×54.938+64)=26.96%，与27.0%一致。"
+        },
+        {
+          "label": "5.2 A–F 与制备前体",
+          "body": "原题明确低温即可爆炸并给出混合与热处理过程。为避免补全活性配合盐制备链，此处不确定A–F的具体制备前体配方，仅保留碘量分析与末固体G=CuMn₂O₄的非操作性分析。"
+        },
+        {
+          "label": "5.3 热分解路线",
+          "body": "保留题面给出的失重、质量比供对照，但不补全可用于该活性盐受控分解或制备的分步反应。此小问明确未完成。"
+        }
+      ],
+      "uncertainties": [
+        "5.2 A–F及5.3可补全活性爆炸盐制备或受控分解路线的部分未作答。"
+      ]
+    },
+    "icho-2024-theoretical-q6": {
+      "title": "青霉素的立体化学与合成转换",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "6.1 三个碳手性中心",
+          "body": "按青霉烷通常编号为2S、5R、6R。2为连COOK的噻唑烷环碳，5为同时邻N和S的稠合环碳，6为连酰胺侧链的β内酰胺环碳。双甲基所在碳连两个相同甲基，非手性中心。"
+        },
+        {
+          "label": "6.2 异构体总数",
+          "body": "三个相互独立手性碳，无内对称面可产生meso抵消，形式总数2³=8。计数针对构造确定的立体异构体，不要求它们都同样稳定。"
+        },
+        {
+          "label": "6.3 四步试剂",
+          "body": "1选f，引入硫并水解得到含巯基的氨基酸衍生物；2选d，使环NH甲酰化；3选a，酸水解解保护、释放青霉胺；4选e，肼解Phth保护基并酸处理。"
+        },
+        {
+          "label": "6.4 A与B",
+          "body": "A为N-(2-氯乙酰)缬氨酸，结构HOOC–CH(NHCOCH₂Cl)–CH(CH₃)₂，两异位甲基均为3H双峰，与提示相符。B由青霉胺H₂N–CH(COOH)–C(SH)(CH₃)₂和丙酮缩合，五元环依次S–C(CH₃)₂–NH–CH(COOH)–C(CH₃)₂–回S，即2,2,5,5-四甲基噻唑烷-4-羧酸，仍为外消旋。"
+        },
+        {
+          "label": "6.4 (+)-C与D",
+          "body": "C为B的环N甲酰衍生物，N连CHO替代N–H。Brucine拆分后的(+)-C，其连COOH的环碳取最终青霉素2位所需S构型。D是由其水解得到的(S)-青霉胺HOOC–CH(NH₂)–C(SH)(CH₃)₂。旋光正负不直接决定R/S，而由后续保构型连接回推。"
+        },
+        {
+          "label": "6.4 E",
+          "body": "D的NH₂/SH与醛基缩合成噻唑烷五元环。环顺序为S–CH[R]–NH–CH(COOH)–C(CH₃)₂–回S，R=CH(NPhth)COOtBu，保持醛原有α碳作为环外侧链碳。以题给去Phth产物的同一二维骨架为准，右上COOH为实楔，新生环CH的H为实楔，环外R的NPhth为虚楔。新中心的全部绝对R/S尚需逐项CIP复核，保留该可核验的相对楔向。"
+        },
+        {
+          "label": "6.4 F",
+          "body": "去Phth后的环外氨基酰化为NHCOCH₂OPh，浓HCl脱叔丁基酯，pyridine释放环NH。F的环顺序为S–CH[CH(NHCOCH₂OPh)COOH]–NH–CH(COOH)–C(CH₃)₂–回S，带两个COOH。右上COOH、环CH的H和侧链NH酰基的楔向沿用题给中间体。随后环外COOH与环NH形成四元β内酰胺，原青霉胺COOH成为COOK。"
+        },
+        {
+          "label": "6.5 丙酮作用",
+          "body": "选c，羰基作为亲电中心，氨基与巯基缩合形成五元环硫代缩醛胺保护体系。"
+        },
+        {
+          "label": "6.6 DCC作用",
+          "body": "选c，羧酸活化/缩合试剂，促进分子内酰胺键闭环。"
+        }
+      ],
+      "uncertainties": [
+        "6.4 E及F的三个手性中心均按题给前后骨架的楔向保持；新生环碳和侧链碳的全部绝对R/S尚未逐项锁定。"
+      ]
+    }
+  }
+}

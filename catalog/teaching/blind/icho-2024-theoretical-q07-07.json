@@ -1,0 +1,94 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:48:33+00:00",
+  "packet_sha256": "0120f8ae3d88acf64c46e8eba3752c032c79d7934a2f1510dbef9b632c4794bb",
+  "sources": {
+    "icho-2024-theoretical-q7": [
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q07-problem-01.webp",
+        "589653691008011fefe42d5f2fc36572eba7f421399c5326a96b709620d24c49",
+        42
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q07-problem-02.webp",
+        "b0c7e80fa4a7d2eed6c889476a15e0f30c8998a6126edffcbc072ad1c35d5645",
+        43
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q07-problem-03.webp",
+        "16c38cb7a34720d19761c5e518a37d25f1a394de067dc53a604db51389d644b8",
+        44
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q07-problem-04.webp",
+        "b2d07be231fa2ad6d5a49ddfa20cad733f1f8092146defcbd43703de67215848",
+        45
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q07-problem-05.webp",
+        "0fe67447dd67a05f841f6ccd670403b2590ffb90b9277a13a7718f8d20321733",
+        46
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q07-problem-06.webp",
+        "1679802a20aa9e5cec81ea549a5046b5d6088b838431a6a021b50b2ba8f59646",
+        47
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q07-problem-07.webp",
+        "d0a86253319951707e86a113bdba1321ee76224c3cd4e69dc79778998d30dc7d",
+        48
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q07-problem-08.webp",
+        "3f831afa653cae3372f2cbc55ce779c3c0d004b0b3808e44612091cb4c351f1d",
+        49
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q7": {
+      "title": "乙烯齐聚、硼酸酯交换与高分子接枝",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "7.1 三步速率",
+          "body": "由图Z结合乙烯成为X，X成金属杂环Y，Y生成增长后的配位烯烃Z。r₁=k₁[Z][C₂H₄]^ρ，r₂=k₂[X]，r₃=k₃[Y]。后两步没有自由乙烯作为独立反应物。"
+        },
+        {
+          "label": "7.2 终止",
+          "body": "配位烯烃Z→LnM+CH₂=CH–CH₂–CH₂–R，烯烃从金属配位球解离。r_t=k_t[Z]，与Z继续结合乙烯的反应1竞争。"
+        },
+        {
+          "label": "7.3 分布与ρ",
+          "body": "每遇Z时继续增长概率α=r₁/(r₁+r_t)=k₁[C₂H₄]^ρ/(k₁[C₂H₄]^ρ+k_t)。封闭体系消耗乙烯，若分布比α须在反应历程中不随乙烯浓度变化，应ρ=0。此时α=k₁/(k₁+k_t)，Tn+1/Tn=α，n从2起。k₂、k₃控制中间体停留及总速率，但不改变此竞争分支比。"
+        },
+        {
+          "label": "7.4 Q结构",
+          "body": "Q为对正丁基甲苯，即1-methyl-4-n-butylbenzene，p-CH₃–C₆H₄–CH₂CH₂CH₂CH₃。芳氢两组各2H双峰识别对位二取代；2.34s为环甲基，2.60t为苄位CH₂，两个内部CH₂为多重峰，0.9t为末端CH₃。总式C₁₁H₁₆。"
+        },
+        {
+          "label": "7.5 I–IV",
+          "body": "硼酸芳基与二醇片段交叉组合。按质量从小到大，I=苯硼酸与1,2-丙二醇的环酯；II=苯硼酸与1,2-丁二醇的环酯；III=3,5-二甲基苯硼酸与1,2-丙二醇的环酯；IV=3,5-二甲基苯硼酸与1,2-丁二醇的环酯。二醇增加CH₂为+14，芳环两个甲基替代H共+28，顺序唯一。"
+        },
+        {
+          "label": "7.6 A–C",
+          "body": "A为呋喃与马来酸酐的Diels–Alder环加成物，7-氧杂双环[2.2.1]庚-5-烯-2,3-二羧酸酐，酸酐两羰基在相邻同面。B为H₂N–CH₂–CH(OH)–CH₂OH（3-氨基-1,2-丙二醇），使酸酐形成N-(2,3-二羟丙基)酰亚胺。C是该呋喃保护的酰亚胺上二醇与PhB(OH)₂生成的五元硼酸酯，保留呋喃加成保护骨架；后续升温逆Diels–Alder脱去呋喃，释放maleimide双键。"
+        },
+        {
+          "label": "7.7 接枝条件",
+          "body": "选a，过氧化二异丙苯，O–O均裂产生自由基，可从聚乙烯夺H并促其与maleimide双键接枝。Pt/H₂是加氢体系，454nm光自身未给光敏体系，d为碱性杂环。"
+        },
+        {
+          "label": "7.8 接枝密度",
+          "body": "Beer–Lambert中同一膜厚l消去。接枝imide数Ng·l=0.451/2.67=0.168914；CH₂数NCH₂·l=0.904/0.021=43.0476，乙烯单元数=CH₂/2。Xg=0.168914/(43.0476/2)=0.007848，即每100个乙烯单元约0.785个接枝基。"
+        },
+        {
+          "label": "7.9 未参与交联比例",
+          "body": "单取代苯对应未交换的单苯硼酸酯接枝端，Nmono·l=.022/.28=.078571；二取代苯对应保留在聚合物上的双硼酸酯连接剂，Nlink·l=.042/.68=.061765。连接剂可单端悬挂或双端桥连。记n₁、n₂为两类连接剂数，有n₁+n₂=Nlink、n₁+2n₂=Ng−Nmono。得n₂·l=Ng·l−Nmono·l−Nlink·l=.028578，n₁·l=.033187。真正位于双端桥的接枝基占2n₂/Ng；未参与交联pnc=1−2n₂/Ng≈0.6616=66.2%。仅用单取代苯/总接枝得到46.5%会漏掉单端悬挂连接剂。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

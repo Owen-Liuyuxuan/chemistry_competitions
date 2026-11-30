@@ -1,0 +1,98 @@
+{
+  "agent": "ccho_theory",
+  "frozen_at": "2026-11-30T00:49:19+00:00",
+  "packet_sha256": "def4198aabe3ec6f4cee48e6bce8c92dc7f17cfa51cb455200a8a39abb9b0393",
+  "sources": {
+    "ccho-2022-preliminary-2-q4": [
+      [
+        "derived/ccho-2022-official-2-solutions/q04-solution-01.webp",
+        "07c6a0791281716dd71b83788143b4349f369347f8600e270d8615d9b7fe1795",
+        2
+      ],
+      [
+        "derived/ccho-2022-official-2-solutions/q04-solution-02.webp",
+        "58bd26d073c9e0654d84c279ab72618fcbede07712860ae2b50280ba702d7cc5",
+        3
+      ]
+    ],
+    "ccho-2022-preliminary-2-q5": [
+      [
+        "derived/ccho-2022-official-2-solutions/q05-solution-01.webp",
+        "eb6347dec6ebf51900ddd222c41c0a606aa36c55bb069239eaac67b2fc85f456",
+        3
+      ],
+      [
+        "derived/ccho-2022-official-2-solutions/q05-solution-02.webp",
+        "0b62f5baee471ae1907f9abfb902a78ceaadfeda8c9f092cf27466e3db138981",
+        4
+      ]
+    ],
+    "ccho-2022-preliminary-2-q6": [
+      [
+        "derived/ccho-2022-official-2-solutions/q06-solution-01.webp",
+        "ffa6adea735a2c9b9b1ecf8d4c5285f871c179aaa1402a38b33f820c302c3993",
+        4
+      ],
+      [
+        "derived/ccho-2022-official-2-solutions/q06-solution-02.webp",
+        "78a859ab987040984c8424a544f47f9609b8471191c0ea4ccbb2f8e3f6a5c4bf",
+        5
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-preliminary-2-q4": {
+      "verdict": "corrected",
+      "comparison": "4-1 初段IO₃⁻+5I⁻+6H⁺→3I₂+3H₂O及总式IO₃⁻+2I⁻+6H⁺+3Cl⁻→3ICl+3H₂O均与评分相符。紫色消失的独立式须纠正为IO₃⁻+2I₂+6H⁺+5Cl⁻→5ICl+3H₂O，盲稿误写的2IO₃⁻+I₂式不守恒碘原子。4-2 2.000 mmol碘酸根对应4.000 mmol原样碘、SnI₄，及4-3 [(CH₃)₃S]₂[SnI₆]全部一致。",
+      "checks": [
+        "消紫色式左右I均5、O均3、H均6、Cl均5，总电荷−1+6−5=0。",
+        "消紫色式两个I₂中的4I各由0升+1共失4e，一个IO₃⁻中的I由+5降+1恰得4e。",
+        "总式原样I⁻每个失2e，故1IO₃⁻接受4e需2I⁻，样品碘质量0.5076g。",
+        "金属原子量与碘配位数关系A=29.675n，n=4给118.7锁定Sn。"
+      ],
+      "pitfalls": [
+        "总滴定式对了也不能跳过分段式的独立守恒检查，碘酸根自带的碘也必须计入。",
+        "若把终点误设为I₂，会用1:5的碘酸根/样品碘比得错误金属。"
+      ],
+      "teaching": [
+        "将原样碘、滴定剂中的碘分色标记，分别检查I⁻→I₂与I₂→ICl的电子数，再组合消去中间体。"
+      ]
+    },
+    "ccho-2022-preliminary-2-q5": {
+      "verdict": "partial",
+      "comparison": "5-1 A=K₃[NiF₆]、磁矩1.73μB，B=K₂[NiF₆]、t₂g⁶e_g⁰均匹配。5-2反应1–7的主净式与评分全部相同，评分另接受HF₂⁻相关的酸碱等价式，分别将KF+HF写为KHF₂。反应8继续只保留Lewis酸结合F⁻与Ni价态降低的课堂概念，推进剂配比和引发分支未纳入复核，因此partial。",
+      "checks": [
+        "A低自旋d⁷为t₂g⁶e_g¹，有一个未配对电子；B低自旋d⁶全部成对。",
+        "反应1十二F从0降−1得12e，两个Ni(II)升III与十Cl⁻升0共失12e。",
+        "反应3和4各生成一O₂，对应水失4e并分别还原四Ni(III)或两Ni(IV)。",
+        "反应5由三个Ni(IV)形成两Ni(III)+一Ni(II)，共得4e，和F⁻氧化的计量一致；反应6则NiIII→NiII/NiIV歧化。",
+        "反应7不改变Ni价态，BF₃接收F⁻生成BF₄⁻。"
+      ],
+      "pitfalls": [
+        "不能只按氟是弱场配体套用高自旋，题给B抗磁与两者分裂能相近是关键约束。",
+        "将KF+HF改成KHF₂时要先检查两种物质是否有足够计量。"
+      ],
+      "teaching": [
+        "先由抗磁约束锁定d电子排列，再将每个转化分为价态变化和配体/酸碱变化，分别作电子与原子账本。"
+      ]
+    },
+    "ccho-2022-preliminary-2-q6": {
+      "verdict": "matches",
+      "comparison": "6-1 SPS+2ME⇌2MPS+DE、四种平衡浓度及K=1.00与评分完全相同。6-2 E°=0.153V相同。6-3 评分同样写2Cu²⁺+4MPS→2Cuᴵ(MPS)+SPS+4H⁺以及Cuᴵ(MPS)+H⁺+e⁻→Cu+MPS，与盲稿明确用去质子化硫醇盐L⁻表示的两式一致。",
+      "checks": [
+        "MPS每分子β氢2个，SPS每分子β氢4个，故等积分给浓度比2而非1。",
+        "SPS初始10.0mM，消耗5.00mM后生成10.0mM MPS及5.00mM DE，ME剩10.0mM。",
+        "K=(0.0100²×0.00500)/(0.00500×0.0100²)=1，两个还原电对的标准电势相等。",
+        "两铜配位反应合并得2Cu²⁺+2MPS+2e⁻→2Cu+SPS+2H⁺，为沉积与硫醇氧化的耦合净式。"
+      ],
+      "pitfalls": [
+        "忽略每分子等效氢数量会使NMR浓度和电势两问连锁出错。",
+        "Cu(I)配合物中MPS已失一个硫醇质子，生成和释放配体时必须把H⁺计入。"
+      ],
+      "teaching": [
+        "先画每分子的β氢数，再建立反应进度表，最后把平衡常数转为电势差。"
+      ]
+    }
+  },
+  "blind_sha256": "196fe10f5b795c599c9649369e894c1560a192d8a0b2b664bd7b27ed49a93847"
+}

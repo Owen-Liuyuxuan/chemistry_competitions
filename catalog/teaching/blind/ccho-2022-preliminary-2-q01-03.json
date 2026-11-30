@@ -1,0 +1,107 @@
+{
+  "agent": "ccho_theory",
+  "frozen_at": "2026-11-30T00:46:26+00:00",
+  "packet_sha256": "7c77d32f6a71997f3cac3b3c3c738be242588202b0fbc6246c5c7e8df64bec03",
+  "sources": {
+    "ccho-2022-preliminary-2-q1": [
+      [
+        "derived/ccho-2022-official-2-problems/q01-problem-01.webp",
+        "b28326b4974bdb331c17a1921a94865669525dcc960d2bd5a451f255a3b3d7ed",
+        1
+      ]
+    ],
+    "ccho-2022-preliminary-2-q2": [
+      [
+        "derived/ccho-2022-official-2-problems/q02-problem-01.webp",
+        "781def610bdfacb03ff03cff08a6887a64979d802450c0e2a00894cbe77d00d1",
+        1
+      ]
+    ],
+    "ccho-2022-preliminary-2-q3": [
+      [
+        "derived/ccho-2022-official-2-problems/q03-problem-01.webp",
+        "6078ebce995444f97b7589f36fa58f4bf47ece1a034cf1e6656f2b80cfe4a680",
+        1
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-preliminary-2-q1": {
+      "title": "按现象配平的无机转化",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "1-1 铝铁合金",
+          "body": "3FeCl₂+8Al→3Al₂Fe+2AlCl₃。还原三个 Fe(II) 需6e，两 Al 氧化供电子，另六 Al 进入合金。NaCl 是熔融介质。"
+        },
+        {
+          "label": "1-2 羟胺氧化",
+          "body": "4CuO+2NH₂OH→2Cu₂O+N₂O+3H₂O。Cu(II)→Cu(I) 共得4e，两 N 从−1到平均+1共失4e，砖红色为 Cu₂O。"
+        },
+        {
+          "label": "1-3 光照氧化物／银盐",
+          "body": "2ZnO+4AgNO₃→2Zn(NO₃)₂+4Ag↓+O₂↑。氧化物氧从−2到0共失4e，四Ag(I)得4e成黑色银。可写净离子式2ZnO+4Ag⁺→2Zn²⁺+4Ag+O₂。"
+        },
+        {
+          "label": "1-4 锑与亚硫酰氯",
+          "body": "3Sb₂O₃+17SOCl₂→6SbCl₅+2S₂Cl₂+13SO₂。六Sb从+3到+5共失12e，四S从+4到S₂Cl₂中的平均+1共得12e，其余13S仍为+4。"
+        },
+        {
+          "label": "1-5 长石分解",
+          "body": "以无水铝酸钾表示，KAlSi₃O₈+6KOH→KAlO₂+K₆Si₃O₉+3H₂O。环状三聚偏硅酸根为[Si₃O₉]⁶⁻，三个SiO₄四面体首尾共三个角。若把铝酸根作[Al(OH)₄]⁻，等价式为KAlSi₃O₈+6KOH→K[Al(OH)₄]+K₆Si₃O₉+H₂O。"
+        }
+      ],
+      "uncertainties": [
+        "1-5 题目未给分解的含水状态，保留无水AlO₂⁻与水合Al(OH)₄⁻两种相应配平。"
+      ]
+    },
+    "ccho-2022-preliminary-2-q2": {
+      "title": "六氟磷酸锂及混合卤化磷异构",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "2-1 A–F 与 X",
+          "body": "A=PCl₃，B=HF，C=PF₃，D=Cl₂，E=PF₃Cl₂，F=PF₅，X=LiPF₆。PCl₃、PF₃ 为AX₃E三角锥，PF₅ 为三角双锥，PF₆⁻ 为正八面体。"
+        },
+        {
+          "label": "2-1 反应计量",
+          "body": "PCl₃+3HF→PF₃+3HCl；PF₃+Cl₂→PF₃Cl₂；PF₃Cl₂+2HF→PF₅+2HCl；PF₅+LiF→LiPF₆。第二步P从+3升至+5，Cl₂得2e。"
+        },
+        {
+          "label": "2-2 PF₃Cl₂ 异构体",
+          "body": "以三角双锥五位置固定作几何异构，Cl–Cl 可轴/轴（180°）、轴/赤道（90°）、赤道/赤道（120°），故3种。分别用两轴Cl、余三赤道F；一轴Cl一赤道Cl、其余F；两赤道Cl、剩余一赤道F及两轴F。赤道内或两轴的对称置换不产生新异构体。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ccho-2022-preliminary-2-q3": {
+      "title": "碳化铍、氯桥与叠氮桥的四核组装",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "3-1 A、B、C",
+          "body": "A=Be(OH)₂，Be₂C+4H₂O→2Be(OH)₂+CH₄。B=(CH₃)₂Hg，两甲基和Hg构成C–Hg–C直线；C=BeCl₂。C由Be(OH)₂+2HCl→BeCl₂+2H₂O得到。"
+        },
+        {
+          "label": "3-1 D 双核阴离子",
+          "body": "D=[Be₂Cl₆]²⁻，两个BeCl₄四面体共用一条Cl–Cl棱。两颗Cl作μ₂桥，每个Be另连两颗端Cl，Be均四配位。"
+        },
+        {
+          "label": "3-1 E 四核阴离子",
+          "body": "D与TMSN₃的1:3给每两Be引入3N₃，因此四核含6N₃。E=[Be₄(μ-N₃)₆Cl₄]²⁻：四Be在正四面体四顶点，六条边各由同一个叠氮端N桥连两个Be，每个Be再连一端Cl。共四Be、六桥N₃、四端Cl，每Be四配位，总电荷8−6−4=−2。可抽象成以六桥N替代四面体六条边的金刚烷式笼，端Cl沿四面体向外，具有Td对称。"
+        },
+        {
+          "label": "3-2 反应1",
+          "body": "2Be₂C+HgCl₂+6H⁺+6Cl⁻→(CH₃)₂Hg+4BeCl₂。若显式全部电离的BeCl₂，净式2Be₂C+HgCl₂+6H⁺→(CH₃)₂Hg+4Be²⁺+2Cl⁻，原子与总电荷均守恒。碳化物C(−IV)在甲基中仍−IV，Hg保持+II，无净氧化还原。"
+        },
+        {
+          "label": "3-2 反应2",
+          "body": "2[Be₂Cl₆]²⁻+6(CH₃)₃SiN₃→[Be₄(N₃)₆Cl₄]²⁻+6(CH₃)₃SiCl+2Cl⁻。两边Be4、Cl12、N18、六个TMS基均守恒，总电荷皆−4。"
+        }
+      ],
+      "uncertainties": [
+        "D、E 的叠氮桥采用单端N同时连两Be，符合题给“只有一个N作为配位原子”。尚未凭二维原图确认其绘图投影，但拓扑与计量闭合。"
+      ]
+    }
+  }
+}

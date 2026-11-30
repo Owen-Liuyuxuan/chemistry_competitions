@@ -1,0 +1,70 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:49:08+00:00",
+  "packet_sha256": "9a4297cdf2e787dd0d7b52d1df5e51e7ef05c3650721e2e4aca9307aec4bb27e",
+  "sources": {
+    "icho-2024-theoretical-q7": [
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q07-solution-01.webp",
+        "589653691008011fefe42d5f2fc36572eba7f421399c5326a96b709620d24c49",
+        55
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q07-solution-02.webp",
+        "563934b2354dc6876e1546e0972b91bb4def8277aaf806349c2900066752dcd5",
+        56
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q07-solution-03.webp",
+        "ca924871203c611822a58f2d836d9adeadbce901b51d70363b730fe1bb025282",
+        57
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q07-solution-04.webp",
+        "d5118e6f0714ff96cb9c1e9301879ba4d818247ea20e505cc6eaaeecb3cd2e7f",
+        58
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q07-solution-05.webp",
+        "b9777d2194ff775b2bff296f85265580682380a3efc736001e0e52a13aab03c1",
+        59
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q07-solution-06.webp",
+        "acd067d6a8df7ef85455e35a3c33f3a2630a6b55c6cb074c97cba153073aade4",
+        60
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q07-solution-07.webp",
+        "0d58fad2875d3399239965991dbb111821fb02d336493c20666577e5bc8fd76b",
+        61
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q07-solution-08.webp",
+        "d6f98eb5ec0ab71da075f766690099bf8fa6d1b0d54248be706a8c66150f7830",
+        62
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q7": {
+      "verdict": "matches",
+      "comparison": "7.1–7.3 三步速率、解离终止、ρ=0及α=k₁/(k₁+k_t)与评分一致。7.4对正丁基甲苯与参考图一致，四个芳氢分成两组2H双峰。7.5 I至IV的四种硼酸酯顺序经质量差和参考图核实一致。7.6 A呋喃Diels–Alder加成物、B氨基丙二醇、C硼酸酯化后的呋喃保护maleimide与参考图相合。7.7 a一致。7.8 Xg=0.007848与评分0.0078一致。7.9盲稿用单端/双端连接剂的两个守恒方程得66.16%，评分按全部硼酸基数扣掉maleimide数得单端悬挂组数，再加单官能组得0.66，代数等价。",
+      "checks": [
+        "双端桥连接剂数×膜厚为0.028578，单端悬挂为0.033187，两者相加等于二取代芳环数0.061765。",
+        "2×0.028578+0.033187+0.078571=0.168914，正好等于maleimide接枝总数×膜厚。",
+        "四种模型硼酸酯质量以最小组合为基准依次+0、+14、+28、+42，相邻峰排序唯一。"
+      ],
+      "pitfalls": [
+        "把传播周期的所有步骤速度相加再计算α会混淆停留时间和真正竞争分支。",
+        "红外CH₂基团数量是乙烯单元数的两倍。",
+        "未交联接枝基包括单官能硼酸酯和只连接一端的双官能连接剂，忽略后一类会算成46.5%。"
+      ],
+      "teaching": [
+        "在Z处画出两个竞争出口，用条件概率得到链长比，再考虑封闭体系浓度随时间变化。",
+        "对网络分别计数接枝端、单苯环、双苯硼酸连接剂，再用n₁+n₂与n₁+2n₂两个方程分清连接剂个数和连接端个数。"
+      ]
+    }
+  },
+  "blind_sha256": "5696cbf35d2cb6059cf0770b8a93d685c655b17b374d32f7f3a52b5eea42cd70"
+}

@@ -1,0 +1,128 @@
+{
+  "agent": "ccho_theory",
+  "frozen_at": "2026-11-30T00:48:24+00:00",
+  "packet_sha256": "7646825f16da1bed3d51a2c36d4f5ba553bd69a3a3aeb1fc155686dabbf0a4f3",
+  "sources": {
+    "ccho-2022-preliminary-2-q4": [
+      [
+        "derived/ccho-2022-official-2-problems/q04-problem-01.webp",
+        "e365859c3a8f37d0ecf42e7e7cbf23e8be282ec87d4e9a5082daf572496670e7",
+        1
+      ]
+    ],
+    "ccho-2022-preliminary-2-q5": [
+      [
+        "derived/ccho-2022-official-2-problems/q05-problem-01.webp",
+        "f515daa3e0c9bb00def8e969ba379c39c44d12004c8cb89090e78edca0643bc1",
+        1
+      ],
+      [
+        "derived/ccho-2022-official-2-problems/q05-problem-02.webp",
+        "367c86b40b54384b767997d876b74ddb4a37d5041a716815c4c69edccdfbaf07",
+        2
+      ]
+    ],
+    "ccho-2022-preliminary-2-q6": [
+      [
+        "derived/ccho-2022-official-2-problems/q06-problem-01.webp",
+        "7d8a944ba8076b89e4b92007ac2b6eb579ba199bc18d541ec810c9ac3754a007",
+        2
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-preliminary-2-q4": {
+      "title": "浓盐酸中碘酸盐终点和四碘化锡",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "4-1 紫色出现",
+          "body": "紫色为I₂，初段IO₃⁻+5I⁻+6H⁺→3I₂+3H₂O。"
+        },
+        {
+          "label": "4-1 紫色消失",
+          "body": "浓盐酸中碘最终氧化为+1的ICl，呈黄色。2IO₃⁻+I₂+12H⁺+6Cl⁻→6ICl+6H₂O。合并的总式为IO₃⁻+2I⁻+6H⁺+3Cl⁻→3ICl+3H₂O。"
+        },
+        {
+          "label": "4-2 元素与组成",
+          "body": "n(IO₃⁻)=0.1000×0.02000=0.002000 mol，起始I⁻=0.004000 mol，碘质量≈0.5076 g，金属质量0.6263−0.5076=0.1187 g。故M原子量/n=0.1187/0.004000=29.675。n=4对应M=118.7，即Sn，化合物SnI₄，且熔点144.5℃符合分子型锡(IV)碘化物。"
+        },
+        {
+          "label": "4-3 T",
+          "body": "两个三甲基硫碘化物向SnI₄提供两个额外I⁻，T=[(CH₃)₃S]₂[SnI₆]，阴离子[SnI₆]²⁻与两个硫鎓阳离子平衡。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ccho-2022-preliminary-2-q5": {
+      "title": "高价镍氟配合物的价态与计量",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "5-1 A、B与磁性",
+          "body": "B为抗磁低自旋Ni(IV)的K₂[NiF₆]，d⁶排成t₂g⁶e_g⁰；A为K₃[NiF₆]，Ni(III)d⁷。在近似相同的八面体分裂能下A也取低自旋t₂g⁶e_g¹，只有一个未配对电子，磁矩√3=1.73 μ_B。C为金红石型NiF₂，Ni为+II。"
+        },
+        {
+          "label": "5-2 反应1",
+          "body": "课堂净计量为6KCl+2NiCl₂+6F₂→2K₃NiF₆+5Cl₂。两个Ni由+2到+3共失2e，十个Cl⁻共失10e，十二个F共得12e，原子与电子数均相等。"
+        },
+        {
+          "label": "5-2 反应2",
+          "body": "2KCl+NiCl₂+3F₂→K₂NiF₆+2Cl₂。Ni失2e，四Cl失4e，六F得6e。"
+        },
+        {
+          "label": "5-2 反应3",
+          "body": "4K₃NiF₆+2H₂O→4NiF₂+12KF+4HF+O₂。四Ni(III)还原到II，水的两氧失4e。"
+        },
+        {
+          "label": "5-2 反应4",
+          "body": "2K₂NiF₆+2H₂O→2NiF₂+4KF+4HF+O₂。两个Ni(IV)共得4e。"
+        },
+        {
+          "label": "5-2 反应5",
+          "body": "3K₂NiF₆→2K₃NiF₆+NiF₂+2F₂。A∶C=2∶1；三个Ni的总价态由12降到8，四F⁻共失4e。"
+        },
+        {
+          "label": "5-2 反应6",
+          "body": "2K₃NiF₆→K₂NiF₆+NiF₂+4KF，Ni(III)各一份歧化为IV和II，F、K守恒。"
+        },
+        {
+          "label": "5-2 反应7",
+          "body": "K₂NiF₆+2BF₃→NiF₄+2KBF₄，BF₃接受F⁻成为BF₄⁻，红色沉淀为NiF₄。"
+        },
+        {
+          "label": "5-2 反应8 边界",
+          "body": "题目这一分支直接指向混合物固体推进剂与引发释氟，盲稿仅记录高价Ni可接受电子、F⁻可被氧化为F₂，以及Lewis酸接受F⁻的课堂概念，不补该推进剂的反应配比或引发细节。"
+        }
+      ],
+      "uncertainties": [
+        "反应8保留为一般配位/氧化还原概念，未写推进剂配比，故整体partial。"
+      ]
+    },
+    "ccho-2022-preliminary-2-q6": {
+      "title": "NMR积分推算二硫键电势",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "6-1 交换反应",
+          "body": "SPS+2ME⇌2MPS+DE。SPS的两个硫各连一个丙磺酸链，ME被氧化成相应羟乙基二硫化物DE。"
+        },
+        {
+          "label": "6-1 浓度与K",
+          "body": "每MPS只有一个β-CH₂即2H，每SPS有两个β-CH₂即4H。积分相等意味着[MPS]=2[SPS]。设SPS转化x M，则2x=2(0.0100−x)，x=0.00500 M。平衡SPS=DE=0.00500 M，MPS=ME=0.0100 M。K=[MPS]²[DE]/([SPS][ME]²)=1.00。"
+        },
+        {
+          "label": "6-2 标准电势",
+          "body": "总体反应的ΔG°=−RTlnK=0，且n=2。E°cell=E°(SPS/MPS)−E°(DE/ME)=0，所以E°(SPS+2H⁺+2e⁻→2MPS)=0.153 V。"
+        },
+        {
+          "label": "6-3 铜反应",
+          "body": "将MPS的配位形式作去质子的硫醇盐L⁻，MPS=HL。反应1为2Cu²⁺+4HL→2Cu(I)L+SPS+4H⁺，其中两HL氧化成SPS供2e，另两HL失质子并配位Cu(I)。反应2为Cu(I)L+H⁺+e⁻→Cu(s)+HL。若评分以完整MPS分子作中性配体，需显式标明其配合离子电荷并调整H⁺，两种记号不能混用。"
+        }
+      ],
+      "uncertainties": [
+        "6-3 题面Cuᴵ(MPS)未标总电荷，盲稿以常见硫醇盐配位写成中性Cu(I)L并说明HL记号，待评分核验记法。"
+      ]
+    }
+  }
+}

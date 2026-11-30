@@ -17438,7 +17438,7 @@
         "酸碱平衡",
         "生物化学"
       ],
-      "text_excerpt": "em doen (149) RENAN, CATE HD RAMSAR ODF, OE RA FHOH 2 TORBEN Fe, CHTURAIRI Et OFF, HRA esO: AGG MTE (0) Raman HEFT LL AE RARER aN RENMLSE, HO A) Raman EE 844 car SEA ANRUCH. Hi AI 2awev. On. 0; OF HE RB 3 Raman ACA BSI B78, 11071835 ca\" 5 Ont FRMF MMU On 0170.0; UR. 1412 MR O2. O10 0F fh 0-0 MIRNA REA INOR, 1413 PR O;, “OMO AOL EBA, 0-0 HHEIE AMALIA REOCNM oa 12 HOUR Cam) ORETUR HO. 13 MPH FeRAM FeO: HREM, AO MME.",
+      "text_excerpt": "em doen (149) RENAN, CATE HD RAMSAR ODF, OE RA FHOH 2 TORBEN Fe, CHTURAIRI Et OFF, HRA esO: AGG MTE (0) Raman HEFT LL AE RARER aN RENMLSE, HO A) Raman EE 844 car SEA ANRUCH. Hi AI 2awev. On. 0; OF HE RB 3 Raman ACA BSI B78, 11071835 ca\" 5 Ont FRMF MMU On 0170.0; UR. 1412 MR O2. O10 0F fh 0-0 MIRNA REA INOR, 1413 PR O;, “OMO AOL EBA, 0-0 HHEIE AMALIA REOCNM oa 12 HOUR Cam) ORETUR HO. 13 MPH FeRAM FeO: HREM, AO MME. 2m",
       "problem": {
         "resource_id": "ccho-2024-final-theory-1",
         "segments": [
@@ -17448,10 +17448,10 @@
               0.0,
               26.5,
               259.2,
-              130.0
+              138.0
             ],
             "image": "derived/ccho-2024-final-theory-1/q01-problem-01.webp",
-            "sha256": "7f16fac34734bd7a8b732a4753fa6eda374f890b2979667420cee948ea713f5e"
+            "sha256": "6e579f3c950f02308252eea497b2485f9b620a3480c09fe7370fb79e3aae916e"
           }
         ],
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -17487,13 +17487,12 @@
       "number": 2,
       "title": "第2题多彩的铝配合物",
       "tags": [
-        "酸碱平衡",
         "光谱与表征",
         "配位化学",
         "有机化学",
         "分析化学"
       ],
-      "text_excerpt": "13 MPH FeRAM FeO: HREM, AO MME. 2m seIeRe (159) (FERPA (AIQ) 配合 物 的 化 间 式 为 CoHaNyOsAl, 是 一 和 人 办 的 小 分 子 导 体 持 料 可 用 于 有 机 旺 示 竺 久 域 - @ ‘ 四 tere’ a a - PELE. M ioy gg 了 Wi 和 Aioy 人 了 有 有 和信 , 加 图 了 1 所 和 未。 写 册 它们 分- 22 RM AQRAME AMOS ANEREAIRK, RAE 2300 SFTRNEMEARRS TAR. 1, URBENEOOA TOM \"EAA (OTMM Lema ne PERT Oak He RAT ROZMOER, 0M OSNAT ORM. HEED —ORRE, preven 214A) $F HEB AERBM, PEREGO AT. KANE Waa 6IM A, b= 1",
+      "text_excerpt": "2m seIeRe (159) (FERPA (AIQ) 配合 物 的 化 间 式 为 CoHaNyOsAl, 是 一 和 人 办 的 小 分 子 导 体 持 料 可 用 于 有 机 旺 示 竺 久 域 - @ ‘ 四 tere’ a a - PELE. M ioy gg 了 Wi 和 Aioy 人 了 有 有 和信 , 加 图 了 1 所 和 未。 写 册 它们 分- 22 RM AQRAME AMOS ANEREAIRK, RAE 2300 SFTRNEMEARRS TAR. 1, URBENEOOA TOM \"EAA (OTMM Lema ne PERT Oak He RAT ROZMOER, 0M OSNAT ORM. HEED —ORRE, preven 214A) $F HEB AERBM, PEREGO AT. KANE Waa 6IM A, b= 127K, CMA, 66506, P8856, 784 AQF ",
       "problem": {
         "resource_id": "ccho-2024-final-theory-1",
         "segments": [
@@ -17501,12 +17500,12 @@
             "page": 3,
             "clip": [
               0.0,
-              130.0,
+              138.0,
               259.2,
               333.36
             ],
             "image": "derived/ccho-2024-final-theory-1/q02-problem-01.webp",
-            "sha256": "a647252d28f031e88f020f3129025f14271c1ac33be34107c6c4ddad4f2742d4"
+            "sha256": "cf8b4c8ae78a7f2fbadbae20c0d589cc25990669e0f0c93d8f007d06b97738ad"
           },
           {
             "page": 4,
@@ -17514,10 +17513,10 @@
               0.0,
               0.0,
               259.2,
-              81.0
+              87.5
             ],
             "image": "derived/ccho-2024-final-theory-1/q02-problem-02.webp",
-            "sha256": "fba781b3f45e274f0f881c4daa66ecb3d4c74bd71071bdd80df411fa8c16e589"
+            "sha256": "7a12fe10cc3f4646d1e2b1f387a07fd84475fe753d8622b750305f82cc1698ed"
           }
         ],
         "notes": "题号定位经顺序与连续性校验；OCR题名待人工逐字审校。"
@@ -17588,12 +17587,12 @@
             "page": 4,
             "clip": [
               0.0,
-              81.0,
+              87.5,
               259.2,
               335.52
             ],
             "image": "derived/ccho-2024-final-theory-1/q03-problem-01.webp",
-            "sha256": "c5c694e2a16e696a93f17e4f66674ebf9f785323260610c141d151c0545b0ef5"
+            "sha256": "0a9141ea03d3a366b3e7d6e4bc244517c9b0e3bdd872e716410ae02c455dd2e6"
           },
           {
             "page": 5,

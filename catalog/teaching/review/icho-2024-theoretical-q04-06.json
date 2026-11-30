@@ -1,0 +1,135 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:47:38+00:00",
+  "packet_sha256": "0e4c692499ec0da8a3fbf73c1739ab646edf991f9439a893686998686e9d048f",
+  "sources": {
+    "icho-2024-theoretical-q4": [
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q04-solution-01.webp",
+        "d94a552d732b9969b6bc32a106b1c6782f4f299691c9012ff7298222dc10ce04",
+        33
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q04-solution-02.webp",
+        "68b0278ffdf612099ceb3cea16b7de88d86fa2f7e92f7a3bc6dce27b3ff0b4f9",
+        34
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q04-solution-03.webp",
+        "b66d4a4822f27d90c384f594ffa56e1610e594b501cc62ce7f28d7c6700445a6",
+        35
+      ]
+    ],
+    "icho-2024-theoretical-q5": [
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q05-solution-01.webp",
+        "ce02188469e53b363090d06410cbda33efae4a33820c162d4ddf12ab229202ed",
+        39
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q05-solution-02.webp",
+        "7d8c6bd935c0953e4fa95d6e2f2f5eb4425f4a5f7094006cf5130ebefd35acf4",
+        40
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q05-solution-03.webp",
+        "2956b94754692f9cb9bbe7fb3fac2e991d9272d7bf5d6ee8b0c7e0416810c442",
+        41
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q05-solution-04.webp",
+        "89f59d6e2674f150e14e667de8daa0eefe6de0b997316fe47dff94405559a934",
+        42
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q05-solution-05.webp",
+        "d1950aa48b2dc00bd3378fbcf8df8f453f42b2cb1f6ffb3b26feec017b247507",
+        43
+      ]
+    ],
+    "icho-2024-theoretical-q6": [
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q06-solution-01.webp",
+        "5c118ce7c91fa8862ffca5aa785e6d89aebfba8e2e572b78b4a5af5f275b7d73",
+        47
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q06-solution-02.webp",
+        "2bc2ddeeadb1671f0310fd001068acba25fa9f6e7ee62cfb94ac67d68e8ea706",
+        48
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q06-solution-03.webp",
+        "b93a424da7cb30e65e2acb97c18c052af9c3b27b8bdbc51d9907fdd75b40edec",
+        49
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q06-solution-04.webp",
+        "58fc7602675aacf890ea71307975b05a2eb70962764e077741109ddd9a747979",
+        50
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q06-solution-05.webp",
+        "9bbce5796fd57e39dddd7e1e29c39e4e93984c871d0f4e5e7062dda1f6be64c9",
+        51
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q06-solution-06.webp",
+        "ca6b0b741a0fee915f7ab7a9effb5a52b9c56e740368fff67f8610d7c8f84fb5",
+        52
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q4": {
+      "verdict": "matches",
+      "comparison": "4.1、4.2电极式与总反应均与评分Q4-1一致。4.3盲稿完整分布式得pH−0.47966，评分两种算法均取−0.5，精度一致。4.4盲稿计入水自解离得7.206，评分7.21。4.5 K₂C₅O₅·2H₂O一致。4.6盲稿相邻二烯醇/三羰基五元环与参考图一致。4.7已视觉核验四份局域共振图，均为两个相邻负氧及其间C=C，其余外接羰基，与冻稿按n=3–6给出的逐原子构造一致。",
+      "checks": [
+        "pH7.206时OH⁻约1.608×10⁻⁷M，H⁺约6.22×10⁻⁸M，差约9.86×10⁻⁸M与HA⁻相合。",
+        "各CnOn²⁻局域式含n−2个C=O、2个C–O⁻和1个环C=C，总电荷均−2且每个碳八隅体。"
+      ],
+      "pitfalls": [
+        "弱碱水解产生的OH⁻与10⁻⁷M同量级时，忽略水自解离会给明显的pH偏差。",
+        "甲基衍生物的30.07g/mol属于两个CH₃，需要同时去掉两个甲基后才识别酸根质量。"
+      ],
+      "teaching": [
+        "先估算√(KbC)与水本底比较，再决定保留哪些平衡项；用电荷平衡核查近似。",
+        "先用同系物质量差辨识CO单元，再把分子式、环大小、氧数和电荷逐项映射到Lewis式。"
+      ]
+    },
+    "icho-2024-theoretical-q5": {
+      "verdict": "partial",
+      "comparison": "5.1两条碘量反应均与评分一致。5.2盲稿第二滴定给nCu=2.705×10⁻⁴mol，第一次的10倍电子当量和G=CuMn₂O₄与评分非操作性分析段相合。评分G的氧质量分数、Cu∶O=1∶4也确认盲稿。A–F的具体配方及5.3活性盐制备/受控分解反应沿用盲稿缺口，未补入复核。",
+      "checks": [
+        "100mg样品中Cu质量0.2705mmol×63.546g/mol=17.19mg。",
+        "CuMn₂O₄的O质量分数26.96%，Cu∶Mn∶O=1∶2∶4。",
+        "反应2每2Cu²⁺产生1I₂，反应1每1I₂消耗2S₂O₃²⁻，故第二滴定nCu与n硫代硫酸根相等。"
+      ],
+      "pitfalls": [
+        "柠檬酸使Cu²⁺络合，首段铜引发的碘反应逆移；第二次加酸后的独立滴定才对应Cu的量。"
+      ],
+      "teaching": [
+        "把两次滴定分别画成电子当量流向，再用金属质量、固体氧分数和电中性核查未知元素分析。"
+      ]
+    },
+    "icho-2024-theoretical-q6": {
+      "verdict": "corrected",
+      "comparison": "6.1 2S、5R、6R与评分星号三中心一致。6.2 8种、6.3 f/d/a/e、6.5 c、6.6 c全部一致。6.4 A的N氯乙酰开链结构、B的五元环、(+)-C的N甲酰、D青霉胺开链均与评分图吻合。D评分画NH₂·HCl，盲稿给游离碱，评分说明允许中性结构及合理两性离子。E与F的楔向及环外CH(N保护/酰基)COOR侧链与盲稿放大图后的最终记录一致。补全盲稿保留的绝对构型：以噻唑烷环通常编号，E/F均为2R、4S，环外含氮侧链α碳R；(+)-C环4位S，D为S。F已经脱叔丁基酯，是二羧酸，评分对残留叔丁基酯仅给部分分。",
+      "checks": [
+        "E/F新生环2位CIP为S>N>侧链C>H；原青霉胺环4位为N>C(S,C,C)>COOH>H。",
+        "侧链α碳CIP为N>环C(S,N,H)>羧基C(O,O,O)>H，给R。闭β内酰胺后分别对应天然青霉素5R、6R，原4S对应2S。",
+        "A保留异丙基的两个非等价CH₃，均与相邻CH偶合成双峰。"
+      ],
+      "pitfalls": [
+        "醛的α碳是环外侧链，新生环碳来自CHO，不能把NPhth和COOtBu直接一起放在环内新碳上。",
+        "旋光符号(+)与R/S没有通用对应，必须逐原子追踪并用CIP排序。",
+        "DCC闭环使用的是环外侧链羧基与环NH，另一羧基保留为最终COOK。"
+      ],
+      "teaching": [
+        "用两种颜色分别追踪青霉胺骨架与手性醛的CHO/α碳，先核对五元环连通，再核对三个楔向。",
+        "在每个手性碳旁写四条CIP优先级，将结构旋转造成的视觉差异与真正构型变化分开判断。"
+      ]
+    }
+  },
+  "blind_sha256": "4c37db61825ea9b9ca5870fced25d441e397d609a63e9eca9bd98c2ba30129a8"
+}

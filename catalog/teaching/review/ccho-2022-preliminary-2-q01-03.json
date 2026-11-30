@@ -1,0 +1,85 @@
+{
+  "agent": "ccho_theory",
+  "frozen_at": "2026-11-30T00:47:34+00:00",
+  "packet_sha256": "09b177141dd93c75f2964d1fe9d10d6d00b4abcb214c51f163bbbaec9d6d332d",
+  "sources": {
+    "ccho-2022-preliminary-2-q1": [
+      [
+        "derived/ccho-2022-official-2-solutions/q01-solution-01.webp",
+        "2b5887ad8df07f9f42570c312b9e1b25959696786d913b06a490f8fee4ef6e69",
+        1
+      ]
+    ],
+    "ccho-2022-preliminary-2-q2": [
+      [
+        "derived/ccho-2022-official-2-solutions/q02-solution-01.webp",
+        "6d95cb7858fcad4974176251a45b09f85045dd3e230629e076d7adfd3e4fdaa4",
+        1
+      ],
+      [
+        "derived/ccho-2022-official-2-solutions/q02-solution-02.webp",
+        "52d4a3724a717d825d92c54b33a5524c9d212e8184cd079d5b355f0ea6620de9",
+        2
+      ]
+    ],
+    "ccho-2022-preliminary-2-q3": [
+      [
+        "derived/ccho-2022-official-2-solutions/q03-solution-01.webp",
+        "7de5230394f0f020fb0624d0b650b4ac8263ec735bc271dee903c3b81dad032f",
+        2
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-preliminary-2-q1": {
+      "verdict": "corrected",
+      "comparison": "1-1 评分把NaCl熔体的配位作用写入净生成物，正确式8Al+3FeCl₂+2NaCl→2Na[AlCl₄]+3Al₂Fe。盲稿把NaCl仅作介质、写成AlCl₃，需补AlCl₃+Cl⁻→AlCl₄⁻。1-2、1-3、1-4的系数全部相同。1-5评分采用水合铝酸钾K[Al(OH)₄]，即盲稿明确列出的第二式；无水KAlO₂式只能作失水等价表达。",
+      "checks": [
+        "1-1 八Al中六个进3Al₂Fe，两个变Al(III)提供还原3Fe(II)的6电子；AlCl₄⁻需额外两个Cl⁻来自NaCl。",
+        "1-2 4Cu(II)得4电子，两N从−1至平均+1失4电子。",
+        "1-4 六Sb各失2e、四S由+4降+1各得3e，总12电子相等。",
+        "1-5 环Si₃O₉带−6，需六K；铝酸根另需一个K，和起始长石一个K及六KOH吻合。"
+      ],
+      "pitfalls": [
+        "熔融盐并不总是旁观介质，Lewis酸性AlCl₃可用熔体Cl⁻形成四氯合铝酸根。",
+        "要将水合/无水铝酸盐的选择和方程中水的系数同时调整。"
+      ],
+      "teaching": [
+        "先平电子和合金组成，再检查介质能否进入配合离子，对每一个额外卤离子追踪其来源。"
+      ]
+    },
+    "ccho-2022-preliminary-2-q2": {
+      "verdict": "matches",
+      "comparison": "2-1 评分A=PCl₃、B=HF、C=PF₃、D=Cl₂、E=PF₃Cl₂、F=PF₅、X=LiPF₆全匹配。2-2三角双锥中两Cl的轴轴、轴赤、赤赤三类与冻稿相同，评分的旋转等价图不另计。",
+      "checks": [
+        "PF₃和Cl₂的1:1将P(III)变为P(V)，得到PF₃Cl₂。",
+        "PF₃Cl₂再换掉两个Cl后成为PF₅，接收F⁻才变六配位PF₆⁻。",
+        "两Cl位置对的总组合C(5,2)=10，在三角双锥对称下分为轴轴1、轴赤6、赤赤3，共10。"
+      ],
+      "pitfalls": [
+        "把三角双锥全部五位当作等价位置会漏异构，逐对画图又容易将旋转等价重复计数。"
+      ],
+      "teaching": [
+        "把五位置先分为二轴和三赤道，再按两个Cl各自所处位置分三类，并用组合数复核没有漏对。"
+      ]
+    },
+    "ccho-2022-preliminary-2-q3": {
+      "verdict": "matches",
+      "comparison": "3-1 A=Be(OH)₂、B=Hg(CH₃)₂、C=BeCl₂全部相符。D的两BeCl₄共棱六Cl骨架、E的四Be六条单端N₃桥及四端Cl均与评分图一致。3-2评分反应1写2Be₂C+Hg²⁺+6H⁺+8Cl⁻→4BeCl₂+Hg(CH₃)₂，和盲稿将HgCl₂拆为Hg²⁺+2Cl⁻后的式子等价；反应2完全相同。",
+      "checks": [
+        "D的两个Be四配位共棱，独立Cl数8−2=6，总电荷+4−6=−2。",
+        "E的四Be各3桥1端配位，六桥各被2Be共享，总配位数6×2+4=16。",
+        "反应1两碳各取得3H并接Hg，Hg保留+II，C保持−IV，整体无净氧化还原。",
+        "反应2十二Cl分配为E中4Cl、6个TMSCl和2游离Cl⁻，两边总电荷−4。"
+      ],
+      "pitfalls": [
+        "题给一个N作配位原子仍可由同一个N同时桥连两个Be，不能误解为每个N₃只允许一条Be–N键。",
+        "Hg直线构型指C–Hg–C，两甲基自身的碳仍四面体。"
+      ],
+      "teaching": [
+        "用配位位点总数减去共享位点计数，先锁定D和E的配体数，再把四面体六边作为六个桥配体的连通模板。"
+      ]
+    }
+  },
+  "blind_sha256": "ba2bbf64b682904bcb2846b61e5302aecb93f926511d3f37f7b04866fe87d3b5"
+}
