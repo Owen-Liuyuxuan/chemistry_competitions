@@ -1,0 +1,96 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:42:53+00:00",
+  "packet_sha256": "0e82f18d3a765ae2fca60c0ae0d3dffe8b97510a49efa624d154ab6a1b71455c",
+  "sources": {
+    "icho-2024-theoretical-q1": [
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q01-solution-01.webp",
+        "72883b5184a4b255f56bb7aa594a714489815c769389d747bf6cd338e8ee8fe0",
+        5
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q01-solution-02.webp",
+        "9c12d720b276f44c7f3c2002d56651ee359647758dedc9974e445e9f756611db",
+        6
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q01-solution-03.webp",
+        "aa808b200ff2a4dee476294606bf3f66a64f3a18ed12ce4aca37c6a560d88983",
+        7
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q01-solution-04.webp",
+        "9d46d5eb141e399f76796bd63a0438669efc927a90055f5a809f8f366e4596ab",
+        8
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q01-solution-05.webp",
+        "36daeb9bfa2425b1a66e372a383ab6d13331358bc76fc8f68b5599831638dba4",
+        9
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q01-solution-06.webp",
+        "152fb39072c79742fecceaac655a4f5754201baa87937451e3ca45cd741c19f5",
+        10
+      ]
+    ],
+    "icho-2024-theoretical-q2": [
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q02-solution-01.webp",
+        "ed2cce63b832e127ccffaff261a311a40631001e348c98ca5c214e479e3f403d",
+        16
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q02-solution-02.webp",
+        "8499bf01b994337ff1713aae2d684f25173d6231d3887969baf34ae2b55bbb27",
+        17
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q02-solution-03.webp",
+        "54c8b9d57e8d89cbe23a52bf4c5c1594b3e12162e0aa427463adae31734a5037",
+        18
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q1": {
+      "verdict": "matches",
+      "comparison": "1.1 评分Q1-2给51%，与冻稿51.046%一致。评分先将ΔG取41.6 kJ/mol得K=5.92×10⁻⁴，冻稿保留位数得5.97×10⁻⁴，两者转化率均51%。\n1.2 方程一致，评分采用整数原子量给5.5 kg CO₂/kg H₂，冻稿5.46约成5.5。\n1.3 两者都先按实际氢耗，再除平衡转化率。评分经过2.4×10⁶、3.5×10⁶、6.9×10⁶ mol的中途舍入给96600 kg，冻稿保留原子量及中间位数得97395 kg，均约9.7×10⁴ kg。\n1.4 两反应进度0.22、0.08完全相同，K₁=2.264×10⁻⁵、K₂=0.01052与评分2.3×10⁻⁵、0.011一致。\n1.5 冻稿2.52、3.54按两位有效数字为评分2.5、3.5。\n1.6 评分先沿用1.5已舍入结果得41、20 h⁻¹；直接用原始表格得41.6、20.1 h⁻¹，评分明确列出这种直接算法。\n1.7 选a完全相同。",
+      "checks": [
+        "以x=0.51046回代分压式，得到K≈5.965×10⁻⁴，反应物物质的量仍均为正。",
+        "甲醇体系碳守恒0.70+0.22+0.08=1，氧守恒0.70×2+0.22+0.30+0.08=2。",
+        "A、B表面Cu分散度为2×0.30/5.0=0.12、2×0.70/4.0=0.35。通过表面Cu直接归一化与先除总Cu再除分散度给同一TOF。"
+      ],
+      "pitfalls": [
+        "把平衡体系总物质的量固定成初始值，会漏掉反应气体收缩及平衡常数中的压力因子。",
+        "计算蓝氨所需重整氢时，题设是单次平衡进料；不能直接只用已转化的氢量。",
+        "Cu(II)还原与Cu(I)还原耗氢计量不同，表面位点需要乘2。"
+      ],
+      "teaching": [
+        "先画出反应进度表，再用分压除标准压构造无量纲K。把进料、转化量和产品量分别写成符号，可避免循环使用不相同的基准。",
+        "将催化剂质量、总铜质量、表面铜物质的量列成三列换算，说明不同归一化指标比较的是不同层面的效率。"
+      ]
+    },
+    "icho-2024-theoretical-q2": {
+      "verdict": "source_issue",
+      "comparison": "2.1 评分明确用773 K换算CO₂，确认冻稿对500°C的解释。评分先把0.05990 mol取0.060 mol得M(X)=240.7 g/mol、M(Co)=58.9；冻稿保留位数得到241.10及59.03，均识别Co₃O₄、k=2。\n2.2 12.5%一致。\n2.3 Fe₃O₄、NiFe₂O₄与评分完全相同。原卷和评分沿用M′表示八面体位，却称其离子构型为d⁰/d⁵/d¹⁰；这种概括不适用于两例中的全部八面体离子。冻稿给出的实际反位分配更清楚，两种结构均有四面体Fe³⁺，八面体分别混占Fe²⁺/Fe³⁺或Ni²⁺/Fe³⁺。\n2.4 b、a、a、b完全相同。\n2.5 Ea(III)>Ea(I)>Ea(II)完全相同，图横轴为1/T，必须把左右区段逆温度对应。",
+      "checks": [
+        "由Co原子量58.933与k=2反算失水分数36.03/(58.933+88.018+36.03)=19.69%。",
+        "反尖晶石Fe³⁺[Fe²⁺Fe³⁺]O₄与Fe³⁺[Ni²⁺Fe³⁺]O₄均满足总阳离子价数+8且四面体∶八面体=1∶2。",
+        "对lnσ=lnσ₀−Ea/(RT)直接求对1/T的导数为−Ea/R，Ea由斜率绝对值判定。"
+      ],
+      "pitfalls": [
+        "CO₂体积没有标成标准状况，忽略同句500°C会导致金属原子量错误。",
+        "四面体空隙占有率的分母是空隙数8，而不是氧数4或全部阳离子数3。",
+        "p型半导体中给电子气体会消耗空穴，电阻升高，需与n型的方向区分。"
+      ],
+      "teaching": [
+        "先用物料守恒把nCO₂与nZ₃O₄的6∶1关系写出来，再做气体计算与元素识别。",
+        "用显式圆括号和方括号分别表示四面体与八面体占位，逐个检查价态、d电子数及总电荷。",
+        "将温度从高到低写在1/T图上方，再读三段斜率，可同时检验温度区间和活化能次序。"
+      ]
+    }
+  },
+  "blind_sha256": "50845995290be292bd6d1fbb70ad9dccde391f23f59b99613f4b7ebc10c88928"
+}

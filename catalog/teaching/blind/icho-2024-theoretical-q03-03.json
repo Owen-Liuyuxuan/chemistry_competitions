@@ -1,0 +1,95 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:43:33+00:00",
+  "packet_sha256": "b1d4dcfcd0dee95a2ba2b366bb3593001ad895a2f8399fd8212a6fe051fa41f5",
+  "sources": {
+    "icho-2024-theoretical-q3": [
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q03-problem-01.webp",
+        "86499aa42e7e4fe6bcf5e84d0c18f4a80d4ece1443ae3bc4a77ef15539cedbb0",
+        18
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q03-problem-02.webp",
+        "47c9ef81d94da5d3965bb699a546e3b0917f3c6d3c0ef84e4f6405a74c730dc2",
+        19
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q03-problem-03.webp",
+        "0a40e945cf612a61a1b558ea6be4bca57efe8c4868deae766d56f8182ed04d15",
+        20
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q03-problem-04.webp",
+        "1980650c6b2310621aedf247219a0f52ed2d25d0ccbf4d4e6e642aa4afda513f",
+        21
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q03-problem-05.webp",
+        "436bd4e4380a45b47bdfcef4088faaba13198d5e86176a5fc7da992fb8f11eaf",
+        22
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q03-problem-06.webp",
+        "153a2b5bc84045847e1bf1a68fc4ee99803cbb23c948d43beaa993969bb738fb",
+        23
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q03-problem-07.webp",
+        "460799989111f7457584c35961f341c8112f4897dd7945db9a83b886b0782bc7",
+        24
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q03-problem-08.webp",
+        "90f4bcae207f33e4a03f5c0741933a116da3de3506cc9798c96e537dfacffa20",
+        25
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q03-problem-09.webp",
+        "5c7e83a4f31b3c9bff24992441fcec198530b99b93aafc4d8fe0a91754eb422c",
+        26
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q3": {
+      "title": "儿茶酚氧化及酶失活动力学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "3.1 氧化计量",
+          "body": "20 min内儿茶酚与O₂各减少0.030 mmol/L，邻苯醌增加0.030 mmol/L，故三者计量比1∶1∶1。儿茶酚C₆H₆O₂到邻苯醌C₆H₄O₂失2H，O₂只还原二电子，唯一副产物为H₂O₂。总式C₆H₆O₂+O₂→C₆H₄O₂+H₂O₂。后续各行在末位舍入内符合。"
+        },
+        {
+          "label": "3.2 初速",
+          "body": "最初20.0 min产生30 μmol/L邻苯醌，r₀≈30/20.0=1.5 μmol L⁻¹ min⁻¹（或1.5×10⁻⁶ mol L⁻¹ min⁻¹）。"
+        },
+        {
+          "label": "3.3 儿茶酚氧化速率律",
+          "body": "初速与儿茶酚浓度成正比，独立改变O₂无影响，故r=k_catechol[Cat][O₂]⁰。k_catechol=(0.75 μmol L⁻¹ min⁻¹)/(1.0 mmol/L)=7.5×10⁻⁴ min⁻¹。在氧没有耗尽且所测浓度窗口内适用。"
+        },
+        {
+          "label": "3.4 活性酶反演",
+          "body": "活性测定只持续τ=2.0 min，底物10.0 mmol/L，而DOPA仅μmol/L，底物消耗可忽略。r_assay=[DOPA]/τ=k[E][S]/(KM+[S])，所以[E]=[DOPA](KM+[S])/(k[S]τ)。代入得[E](nmol/L)=2.098×[DOPA](μmol/L)。t=0测得4.196 nmol/L，与给定4.2一致。"
+        },
+        {
+          "label": "3.5 抛物线系数",
+          "body": "各时点[E]依次4.196、3.9862、3.5666、2.7274、2.098、1.51056、0.79724 nmol/L。固定E₀=4.2并对[E]₀−[E]与t²作过原点最小二乘，kobs=4.203×10⁻⁴ nmol L⁻¹ min⁻²，即4.203×10⁻¹³ mol L⁻¹ min⁻²。单个后期点反算约(4.1–4.3)×10⁻⁴，数值舍入造成散布。"
+        },
+        {
+          "label": "3.6 第一半衰期",
+          "body": "[E](t₁/₂)=E₀/2=E₀−kobs t₁/₂²，故t₁/₂=√(E₀/(2kobs))。取回归值得70.7 min；实测DOPA在t=70 min已约为初始的一半，因此以数据精度表述约70 min。后续半衰期不具有一级反应那样的恒定性。"
+        },
+        {
+          "label": "3.7 失活速率方程",
+          "body": "数据给t₁/₂[Cat]₀≈140 mmol L⁻¹ min，即t₁/₂∝[Cat]₀⁻¹。相同E₀时kobs∝[Cat]₀²，因此−d[E]/dt=2kobs t=K[Cat]₀²t。儿茶酚仅少量氧化时[Q]≈k_catechol[Cat]₀t，代入可写−d[E]/dt=k_inact[Cat][Q]，其中Q为邻苯醌。积分得E=E₀−(k_inact k_catechol/2)[Cat]₀²t²。由2mM那组算k_inact≈2.80×10⁻⁴ L mol⁻¹ min⁻¹。这个浓度窗口表现为对活性酶零级，不能将该模型外推到E耗尽后。"
+        },
+        {
+          "label": "3.8 限速步骤反应物",
+          "body": "选B，catechol+o-quinone。儿茶酚单独与无氧酶不反应；邻苯醌、H₂O₂各自或共同均不直接使酶失活；需儿茶酚与逐渐生成的邻苯醌一起产生新的失活中间体，速率与[Cat][Q]相乘。后续该中间体快速消耗酶，在已测范围产生对E近零级与t²衰减。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

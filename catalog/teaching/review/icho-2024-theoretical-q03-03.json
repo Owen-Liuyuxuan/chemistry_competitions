@@ -1,0 +1,72 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:44:18+00:00",
+  "packet_sha256": "4cd48b2c14a3c433bf2dd03e7896ce4265bc3882409e3fdd617fca76e450a332",
+  "sources": {
+    "icho-2024-theoretical-q3": [
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q03-solution-01.webp",
+        "86499aa42e7e4fe6bcf5e84d0c18f4a80d4ece1443ae3bc4a77ef15539cedbb0",
+        21
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q03-solution-02.webp",
+        "75bd55f78e4f0848ff0f3b68b4d41b8393663a8b40df6d120b275ce1710480d4",
+        22
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q03-solution-03.webp",
+        "fe8069ffac193078107fbcff1c37d6ed1a2e50c9149d33d539cbe06b4e82d96a",
+        23
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q03-solution-04.webp",
+        "449023613d97fa52d3d4d8ca8f25879089d8279a8945a672d02e973207e43b67",
+        24
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q03-solution-05.webp",
+        "0b2a45addd792f0f395530e7784da061f47d1d1959cd66454f8376bc153ced7e",
+        25
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q03-solution-06.webp",
+        "c12021e14bd4f8e9af625fc341e1b6e7c7d7a938362afafe92ab3dd92d8705da",
+        26
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q03-solution-07.webp",
+        "76578c8566a718ce75c460721b2e51b19cf20c1754fc1d90b3144e9cfc5650ed",
+        27
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q03-solution-08.webp",
+        "2d8a462055d719f48ca8c1adeea325ff89e84e4e030ba0191e1b2829554d0afe",
+        28
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q3": {
+      "verdict": "source_issue",
+      "comparison": "3.1 H₂O₂及1∶1∶1反应计量与评分相同。3.2 初速1.5 μmol L⁻¹ min⁻¹一致。3.3 对儿茶酚一级、对氧零级以及7.5×10⁻⁴ min⁻¹一致。3.4 E=[DOPA](KM+[S])/(k[S]τ)一致。3.5 冻稿对所有非零时间点回归得4.203×10⁻⁴ nmol L⁻¹ min⁻²，与评分4.2×10⁻⁴一致。3.6 冻稿70.7 min与评分71 min一致，评分同时接受直接读表70 min。3.7 冻稿−dE/dt=k_inact[Cat][Q]与评分最终式相同，系数2.80×10⁻⁴ L mol⁻¹ min⁻¹，与评分E₀(7.1)²/k_catechol≈2.82×10⁻⁴相合。评分中间一行把正定义的r_inact写成−E₀(k_cat[Cat]₀)²t，但紧随其后的差商推导与最终双分子式均为正，视觉核验此为中间式符号误印。3.8 B一致。",
+      "checks": [
+        "以r_inact=−dE/dt定义对E=E₀−kobs t²微分，必得+2kobs t，且t>0时活性酶减少。",
+        "k_inact k_catechol[Cat]₀²/2量纲为mol L⁻¹ min⁻²，等于kobs。",
+        "以儿茶酚浓度2mM和时间70min算Q≈105μM，占原儿茶酚5.25%，常浓度近似在数据窗口内合理，但不支持无限时外推。"
+      ],
+      "pitfalls": [
+        "mM、μM和nM三种单位在同题中出现，直接用0.75/1.0会把氧化速率常数算大1000倍。",
+        "酶活性检测的2min属于每次测定时长，失活时间t是另一变量。",
+        "抛物线的系数单位包含min⁻²，不能当作一级反应常数，半衰期也不能套ln2/k。",
+        "经验式[Cat]₀²t要消去显式t并体现氧化产物Q的累积，才能与无氧时不失活的观察相容。"
+      ],
+      "teaching": [
+        "先从同一时间区间的三列浓度差识别原子收支，再用独立初速实验确定级数。强调化学计量系数与反应级数来自不同证据。",
+        "将两段时间标作失活时间t和活性检测时长τ，再从Michaelis–Menten式逐步反演E。",
+        "由半衰期对初始儿茶酚浓度的依赖得到kobs比例关系，再用Q的形成过程替代显式时间；所有等式都用量纲和速率正负检查。"
+      ]
+    }
+  },
+  "blind_sha256": "2ce256ede2f9421a954348248469eb5adeaeb231adbd0bb3b15e5871d21f31ea"
+}

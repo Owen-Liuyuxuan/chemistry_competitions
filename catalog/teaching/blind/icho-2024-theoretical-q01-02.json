@@ -1,0 +1,143 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:41:46+00:00",
+  "packet_sha256": "f9e2311eaa0efaae656ac037a3500b35f080b2e4254fa96be35583c0dcfbd633",
+  "sources": {
+    "icho-2024-theoretical-q1": [
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q01-problem-01.webp",
+        "a305747a512d6cf5eb144b34b6f14313d2bc9583cbc77000ce66fe9d500fb740",
+        5
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q01-problem-02.webp",
+        "df8465a76e43f2d554188a8c6e731b718b49fb368963356eb3dc88a0a0323269",
+        6
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q01-problem-03.webp",
+        "9759cc19cabbb2cfb8c81026a7f578bf9274549d2698032e94521d2eec20de42",
+        7
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q01-problem-04.webp",
+        "46ac9da037d9adfdbbdbe1bbca9c42c2f7001e623cb04a416ed7dfd99c415491",
+        8
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q01-problem-05.webp",
+        "e9fffaffbc91927077c3d93535a75bd23c1bbb4ea97f67502760cc5fac7eb733",
+        9
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q01-problem-06.webp",
+        "13656e49554eec8274cecfe45ea874173473f8e57401ba0df54a78241f3d117b",
+        10
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q01-problem-07.webp",
+        "a4bd3241e63afeed1fa118cf0073b02275dc420bfda3957d38f85de14c96994e",
+        11
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q01-problem-08.webp",
+        "0a1ac848410d7d06825fb3f13a6f60cd9dc5e732a0f5ca4c92b04591035185eb",
+        12
+      ]
+    ],
+    "icho-2024-theoretical-q2": [
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q02-problem-01.webp",
+        "8dbd50a67d3df87bc8dfa741c36a2d3b649c3e1e03ac8c01dea23dfe98818661",
+        13
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q02-problem-02.webp",
+        "31ac7f6bbf9f07ddd6c08c156c17b07f13737c95b2727483d2284ba4ec4a74a9",
+        14
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q02-problem-03.webp",
+        "1b6018614604ab88c6c43dbdcfd13b3eab2abedcc2e9210c1d99fe13619b6e1b",
+        15
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q02-problem-04.webp",
+        "98305ad55397652f1bc1b5714cb4de11fdcf24b873052cf9daa1c5ff002ad978",
+        16
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q02-problem-05.webp",
+        "c1fe4adaa55da9a1022d6084b791869d08b61f214845922903ed3a3498903b74",
+        17
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q1": {
+      "title": "氨合成平衡、碳排放与铜催化位点",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "1.1 氮转化率",
+          "body": "以初始 1 mol N₂、3 mol H₂ 为基准，平衡为 1−x、3−3x、2x，总量 4−2x。N₂+3H₂⇌2NH₃ 的 ΔH°=−91.8 kJ mol⁻¹、ΔS°=−198.1 J mol⁻¹ K⁻¹。T=673.15 K 时 ΔG°=41.55 kJ mol⁻¹，K=exp(−ΔG°/RT)=5.97×10⁻⁴。取标准压 p°=1 bar，K=16x²(2−x)²/[27(1−x)⁴(100)²]，解得 x=0.51046，即 51.0%。"
+        },
+        {
+          "label": "1.2 蒸汽重整",
+          "body": "CH₄+2H₂O→CO₂+4H₂。每 1.0 kg H₂ 对应 (44.01/8.064)=5.46 kg CO₂，按题目 1.0 kg 精度约 5.5 kg。"
+        },
+        {
+          "label": "1.3 蓝氨捕集量",
+          "body": "40000 kg NH₃ 对应氢实际消耗量 40000×3.024/17.031≈7102 kg。题设按化学计量进料且在平衡产出，进料氢量再除转化率 x=0.51046，约 1.391×10⁴ kg。以真实重整 7.0 kg CO₂/kg H₂ 计，需捕集约 9.74×10⁴ kg CO₂。此为题设单次平衡进料，不附加未给出的未反应气体回收。"
+        },
+        {
+          "label": "1.4 两反应平衡常数",
+          "body": "初始 CO₂=1、H₂=4 mol。甲醇反应进度 a、CO反应 b，a+b=0.30，3a+b=4×0.185=0.74，故 a=0.22、b=0.08。平衡组成为 CO₂ 0.70、H₂ 3.26、CH₃OH 0.22、H₂O 0.30、CO 0.08，总量4.56 mol。50 bar分压分别7.6754、35.7456、2.4123、3.2895、0.87719 bar。K₁=(pMeOH/p°)(pH₂O/p°)/[(pCO₂/p°)(pH₂/p°)³]=2.264×10⁻⁵；K₂=(pCO/p°)(pH₂O/p°)/[(pCO₂/p°)(pH₂/p°)]=0.01052，均为无量纲。"
+        },
+        {
+          "label": "1.5 单位铜质量生产率",
+          "body": "Cu(II)还原到Cu消耗1 mol H₂/mol Cu。A、B每克催化剂含Cu分别5.0、4.0 mmol，即0.31773、0.25418 g。0.80/0.31773=2.52、0.90/0.25418=3.54 gMeOH gCu⁻¹ h⁻¹。"
+        },
+        {
+          "label": "1.6 TOF",
+          "body": "表面Cu(I)还原至Cu(0)每2 mol Cu消耗1 mol H₂，因此表面位点分别0.60和1.40 mmol/gcat。甲醇生成量为0.80/32.042与0.90/32.042 mol gcat⁻¹ h⁻¹。TOF_A=41.6 h⁻¹，TOF_B=20.1 h⁻¹。"
+        },
+        {
+          "label": "1.7 位点效率",
+          "body": "选 a，A 的单位表面Cu位点效率更高，虽然 B 单位催化剂总质量产率更高。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2024-theoretical-q2": {
+      "title": "钴尖晶石气敏材料与导电活化能",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "2.1 组成及水合数",
+          "body": "把题述500 °C作为CO₂体积测量的温度，nCO₂=pV/RT=0.05990 mol。3 ZC₂O₄+2O₂→Z₃O₄+6CO₂，故nX=0.009983 mol，M(X)=241.10 g/mol，金属原子量≈59.03，识别为Co，X=Co₃O₄（Co²⁺Co³⁺₂O₄）。脱水分数0.197=18.015k/(58.933+88.018+18.015k)，得k≈2.00。若将气体体积误当标准状况会给不合理的金属原子量，故500°C必须参与该体积换算。"
+        },
+        {
+          "label": "2.2 四面体空隙占比",
+          "body": "每4个O²⁻构成的密堆积有8个四面体空隙；A²⁺只占1个，故占比1/8=12.5%。B³⁺占八面体空隙，与四面体分母无关。"
+        },
+        {
+          "label": "2.3 反尖晶石",
+          "body": "选Fe₃O₄、NiFe₂O₄。分别可写(Fe³⁺)tet[Fe²⁺Fe³⁺]octO₄与(Fe³⁺)tet[Ni²⁺Fe³⁺]octO₄。Fe³⁺高自旋d⁵占四面体，Fe²⁺d⁶或Ni²⁺d⁸有更明显八面体晶场稳定能。Mn₃O₄为(Mn²⁺)[Mn³⁺₂]O₄，FeCr₂O₄为(Fe²⁺)[Cr³⁺₂]O₄。题文称M′位特征为d⁰/d⁵/d¹⁰与此通常占位表述有张力，暂按实际正常/反位结构判断。"
+        },
+        {
+          "label": "2.4 p型电阻响应",
+          "body": "图(a)在通入分析气时R下降，图(b)R上升。O₃、NO₂为受电子气体，使空穴增加，R下降，选a；H₂S、NH₃为给电子/还原性气体，使空穴减少，R上升，选b。依序H₂S b，O₃ a，NO₂ a，NH₃ b。"
+        },
+        {
+          "label": "2.5 活化能次序",
+          "body": "lnσ对1/T的斜率为−Ea/R。横轴向右表示温度下降，所以图左段是III（800–905 K）、中段II、右段I。绝对斜率左最大、右次之、中最小，故Ea(III)>Ea(I)>Ea(II)。"
+        }
+      ],
+      "uncertainties": [
+        "2.1 气体温度未另写，采用同句500°C；与Co₃O₄和二水合物形成数值自洽。",
+        "2.3 题文对M′位d构型的概括与反尖晶石实际分配不完全一致，需对照原评分的说明。"
+      ]
+    }
+  }
+}
