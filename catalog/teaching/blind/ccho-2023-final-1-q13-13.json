@@ -1,0 +1,51 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T12:11:18+00:00",
+  "packet_sha256": "6bbeec142981136aa7076b08fa8f401a0262237aa89c2331bc1bc0d60fa8be55",
+  "sources": {
+    "ccho-2023-final-1-q13": [
+      [
+        "derived/ccho-2023-juesai-1/q13-problem-01.webp",
+        "18c0b77bb68b1e43b35f3472ee0153914a417ba22ba091a5f5cd9442cc3cb4dc",
+        12
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2023-final-1-q13": {
+      "title": "含氮杂环串联环加成构筑长春碱骨架",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "13-1 B/C：羰基二咪唑活化与取代",
+          "body": "设R=(1-甲基吲哚-3-基)CH2CH2−。B候选RNH−C(=O)−N(imidazolyl)，由末端伯胺进攻CDI并失一分子咪唑形成。加入H2N−NH−C(=O)−CO2Me，得到C=RNH−C(=O)−NH−NH−C(=O)−CO2Me，羰基二咪唑引入一个羰基，不把它视作简单脱水剂。"
+        },
+        {
+          "label": "13-1 D/E：脱水成噁二唑及酰化",
+          "body": "TsCl/NEt3促C环化脱水，D候选为1,3,4-噁二唑：依次环原子O−C(NHR)−N−N−C(CO2Me)−O闭合。C15H16N4O3与给定分子式一致，C到D净失H2O。EDCI/DMAP用HOOC−CH2−CH2−C(=CH2)−CH2Me酰化外环NHR，E为同一噁二唑环上N(R)−C(=O)−CH2−CH2−C(=CH2)−CH2Me。"
+        },
+        {
+          "label": "13-2 E1/E2：串联环加成候选",
+          "body": "高温时缺电子1,3,4-噁二唑与系链末端烯烃发生分子内逆电子需求[4+2]，E1为保留N−N桥的双环加成物；继而脱N2，E2为由原噁二唑O及两碳组成的羰基叶立德，随后与吲哚C2=C3发生分子内[3+2]给F。这解释脱N2、环数增长及F后续含氧桥的来源。E1/E2的具体区域取向和F完整连键未确定，未提交伪精确的唯一结构。"
+        },
+        {
+          "label": "13-3 F1：选择性还原所暗示的亚胺鎓",
+          "body": "由给出的G反推，NaBH3CN/HCl应还原NMe邻位的亚胺鎓，F1候选是在G的NMe−CH位置改为NMe+=C，去掉该碳的H，其它OH、酯及内酰胺保持。F若为含氧桥缩醛，酸促断该C−O键便留下OH并给F1；因F拓扑未确认，此反推仅作条件性结构。"
+        },
+        {
+          "label": "13-4 H：用已给G标号描述可检验结构",
+          "body": "以题图G的多环碳骨架为参照，a=同时带OH和CO2Me的碳。H候选保持G骨架，将酰胺C=O还原成CH2，将a上CO2Me还原成CH2OH，同时a−OH保留，NMe邻位为已还原的CH。由F需假定LiAlH4同时打开可还原的N,O缩醛桥，故H不视为已确认答案。"
+        },
+        {
+          "label": "13-4 I/J：邻二醇断裂与酮还原",
+          "body": "H含a(OH)−CH2OH的邻二醇，NaIO4断a−CH2OH键，CH2OH碳成为甲醛，a成为环酮C=O，得到I；NaBH4将该环酮还原为a−CHOH，得J。后续CS2/MeI将该OH制成黄原酸酯，Bu3SnH/AIBN自由基脱氧为a−CH2，与终产物K一致。这一尾段计量需净失原酯羰基碳，而不是把酯还原后保留在K中。"
+        }
+      ],
+      "uncertainties": [
+        "D的1,3,4-噁二唑判定由脱水计量支持，但无参考材料尚未确认。",
+        "E1/E2区域结构、F完整结构和F到F1的精确桥开裂尚未解决；F1及H为有明确前提的候选。",
+        "I/J尾段仅以题图G为拓扑参照标出变换，并非独立画出的全结构，网页应明确部分解答。"
+      ]
+    }
+  }
+}

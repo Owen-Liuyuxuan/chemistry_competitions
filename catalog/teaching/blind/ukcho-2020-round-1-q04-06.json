@@ -1,0 +1,228 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:09:06+00:00",
+  "packet_sha256": "fbfeea9d3c256601d25ae569488bd14647c127aec9975fb57b6ee2a1d277a308",
+  "sources": {
+    "ukcho-2020-round-1-q4": [
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q04-problem-01.webp",
+        "ffb6dcf5f0f5023c99142ad7e3c3df825e593bcf05ffb6fb6a22fa5f8d40bb3f",
+        8
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q04-problem-02.webp",
+        "33330234b64b00fc30adc4ee9271195d1c0a9a64aa16aec4bb651acbbd7ac808",
+        9
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q04-problem-03.webp",
+        "921f6a29dafc8fa98dfdbc20c61ae4bb6b4cede378b40914450d77cc50283a27",
+        23
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q04-problem-04.webp",
+        "2c3d8372a2846614cf01477bce2e8cbeb3e1e0ecd4dc7cfe5f70c83e6291a5c9",
+        24
+      ]
+    ],
+    "ukcho-2020-round-1-q5": [
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-01.webp",
+        "08a4ce7bf5f648b787a142dcc1eab399dfef772f2485d41122d0d1f2bf8bd177",
+        10
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-02.webp",
+        "d40b2b8b4f57f7444546708941d1d5f4e0079abf8772c2099a596443701a1271",
+        11
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-03.webp",
+        "38957ff65bcc8b07b7940a9210c4cc99805a2ca2be716b93f4e61dd450aa682a",
+        25
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-04.webp",
+        "ef13189b4be13228019ebdd894c1882f2c0fb45bb35cac2bf5e401f52b4e8798",
+        26
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-05.webp",
+        "1057dd2ae48933b72a67103c7bc70716410a9e6fe23ba935c0a77779f5788585",
+        27
+      ]
+    ],
+    "ukcho-2020-round-1-q6": [
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-01.webp",
+        "d9a95e4d61791c64f72052f980aa02bebe7c4fd3b8599a8618816e172c2eda59",
+        12
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-02.webp",
+        "5adaf29f08944b38c5ac41e40b75a0cf4a488382fecfd7a4a8ef9d4d9e786942",
+        13
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-03.webp",
+        "21d4cb82f8dda493ca1375c146053c6922a90688838a1e5141cb837b9072ac06",
+        28
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-04.webp",
+        "fedb5fa693adc7bc7185f707a1e9605f29a7d7be30d7081ae184d2a270446291",
+        29
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-05.webp",
+        "cc6ca743a07c72b0ba06ebe7b02ee9fdb2373a78946aef51f4139cfaf1dc5c68",
+        30
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2020-round-1-q4": {
+      "title": "硅氧四面体连接与混合矿物组成",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a",
+          "body": "Y=CO2；X阴离子[SiO4]⁴⁻，中心Si四个Si–O单键呈四面体，四O各−1。SiO2+2Na2CO3→Na4SiO4+2CO2。"
+        },
+        {
+          "label": "b",
+          "body": "CaSiO3+2HCl+10H2O→CaCl2+SiO2·11H2O，右边水合物含13O22H，左边3+10=13O、2+20=22H。"
+        },
+        {
+          "label": "c",
+          "body": "石英每个四面体四个角全共享，每个通过四个O连接四个其他四面体。"
+        },
+        {
+          "label": "d(i)",
+          "body": "[Si3O9]⁶⁻为三硅六元Si–O交替环，各Si两个桥O和两个末端O⁻；共3桥O+6末端O。"
+        },
+        {
+          "label": "d(ii)",
+          "body": "绿柱石[Si6O18]¹²⁻，六硅十二元Si–O交替环，各Si仍两个桥O、两个末端O⁻。电荷由3Be²⁺+2Al³⁺=+12验证。"
+        },
+        {
+          "label": "e",
+          "body": "Mg3Si4H2O12分出2OH⁻，剩[Si4O10]⁴⁻；3Mg²⁺共+6，2OH⁻抵2，硅酸根抵4。层状网络各四面体三个桥O一个末端O。"
+        },
+        {
+          "label": "f",
+          "body": "设滑石摩尔分数x、温石棉1−x，两者每式都3Mg，Si平均4x+2(1−x)=2+2x。元素mol比Si/Mg=(28.18/28.09)/(20.32/24.31)=(2+2x)/3，x=.8003，故约80.0mol%滑石、20.0mol%温石棉。"
+        },
+        {
+          "label": "题包完整性",
+          "body": "已重读正式input及对应官方空白答题页；框架与选项完整纳入，未读取评分。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2020-round-1-q5": {
+      "title": "共轭吸光模型与非Arrhenius隧穿",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a",
+          "body": "丁-1,3-二烯骨架CH2=CH–CH=CH2，四碳折线、1/3位双键。"
+        },
+        {
+          "label": "b(i)",
+          "body": "ΔE=hc/λ=6.62607015e−34×299792458/(210e−9)=9.4593e−19J，单个光子/电子跃迁不是每摩尔。"
+        },
+        {
+          "label": "b(ii)",
+          "body": "n=2，L=√(5h²/(8meΔE))=5.643Å。"
+        },
+        {
+          "label": "c(i)",
+          "body": "dMg=2×2.052=4.104Å，λ=5714Å，ε=5714/4.104²=339.3Å⁻¹（4有效数字）。"
+        },
+        {
+          "label": "c(ii)",
+          "body": "N–Zn=.5√(5687/339.2544)=2.047Å。"
+        },
+        {
+          "label": "c(iii)",
+          "body": "λ=ε×4.112²=5736.30Å=573.6nm。"
+        },
+        {
+          "label": "d",
+          "body": "ln(k493/k393)=Ea/R(1/393−1/493)，Ea=14.8086kJ/mol。"
+        },
+        {
+          "label": "e",
+          "body": "原指数−α(2−αRT/Ea)=−2α+(α²R/Ea)T，故β=α²R/Ea。前因子T√(2Ea/μ)αR/Ea平方后为T²(2α²R²/(μEa))，须β/γ=2α²R²/(μEa)，故γ=μ/(2R)。"
+        },
+        {
+          "label": "f",
+          "body": "β=[ln(8.74e10/83)−ln(6.23e10/61)]/(83−61)=1.389414e−3K⁻¹。不能直接用lnk2，必须除以T。"
+        },
+        {
+          "label": "g",
+          "body": "Ea=α²R/β=2.235²×8.314/.001389414=29.89kJ/mol。隧穿通道参数不必等于前面经cis态路径的14.81kJ/mol。"
+        },
+        {
+          "label": "题包完整性",
+          "body": "已重读正式input及对应官方空白答题页；框架与选项完整纳入，未读取评分。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2020-round-1-q6": {
+      "title": "厌氧氨氧化与梯状脂质的合成",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "a",
+          "body": "N2中N0；NH4⁺中N−3；NO2⁻中N+3；N2H4中每N−2；NH2OH中N−1。"
+        },
+        {
+          "label": "b(i)",
+          "body": "NO2⁻+5H⁺+4e⁻→NH2OH+H2O（N+3降−1）。"
+        },
+        {
+          "label": "b(ii)",
+          "body": "NH4⁺+NH2OH→N2H4+H2O+H⁺。总N氧化数−4到−4，无电子。"
+        },
+        {
+          "label": "b(iii)",
+          "body": "N2H4→N2+4H⁺+4e⁻。"
+        },
+        {
+          "label": "c",
+          "body": "三式抵消N2H4/NH2OH及4e⁻/5H⁺，总NH4⁺+NO2⁻→N2+2H2O。"
+        },
+        {
+          "label": "d A/B",
+          "body": "原酸酐还原两个羰基成邻位CH2OH，A=环丁烷-1,2-二甲醇C6H12O2；B两OH均转甲磺酸酯CH2OS(=O)2CH3，C8H16O6S2。"
+        },
+        {
+          "label": "d C/D",
+          "body": "Na2S通过两个CH2亲核取代闭成与环丁烷共边的五元硫醚C（环路径S–CH2–C环–C环–CH2）。氧化成题给亚砜后，SO2Cl2在一个α-S的CH2处单氯化给D，C6H9ClOS；一个Cl给约3:1 M/M+2=164.01/166.00，吻合。"
+        },
+        {
+          "label": "d E/F/X/G",
+          "body": "E⁻强碱除去另一个α-S的CH2上的H，负电在该碳。其攻击带Cl的另一个α碳并离Cl⁻，F形成由S(O)与两个α碳组成三元环（S两边键保留、两α碳间新σ键）；同时碳骨架变为两个共边四元环。排气X=SO，Mr48.06，S与两碳的键断裂、新两碳σ键升为双键，G=bicyclo[2.2.0]hex-2-ene，三个等价碳组对应烯碳141.7、桥头44.1、饱和20.8ppm。"
+        },
+        {
+          "label": "d H/I",
+          "body": "G铜催化二聚给题示四个直线共边四元环。H在末端四元环外侧一个CH2上氯化为CHCl；tBuOK与该末端相邻CH2消HCl，I在末端外侧两碳之间成C=C。端烯四梯环关于水平中线对称，12C分六组，与给定六个13C峰一致。H氯化具体碳位若选内侧将不能给此对称末端烯，故选外侧。"
+        },
+        {
+          "label": "d J/K",
+          "body": "以题给侧链加成产物的全部碳连通为准，J仅将末端tBuMe2Si–O保护基换成H–O，侧链烯键和五梯环保留。K为J经H2/Ni把侧链C=C还原成C–C，其余骨架及末端伯醇不变。CrO3/H2SO4再将K末端CH2OH氧化COOH得到题示[5]-ladderanoic acid。"
+        },
+        {
+          "label": "题包完整性",
+          "body": "已重读正式input及对应官方空白答题页；框架与选项完整纳入，未读取评分。"
+        }
+      ],
+      "uncertainties": [
+        "H氯化端位由I对称性及后续加环推断；J/K以原图逐键变换表达，未独立给完整侧链系统命名，保留绘图转写局限。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T12:09:46+00:00",
+  "packet_sha256": "d48ee1d804342cdddb614c25dc05878c5a60913441144fff64f293a5a6e067a5",
+  "sources": {
+    "ccho-2023-final-1-q10": [
+      [
+        "derived/ccho-2023-juesai-1/q10-problem-01.webp",
+        "65cfea121814086202861d8ce38fe7cbeb75a6db538d2935aae0d1ad81400d0c",
+        9
+      ],
+      [
+        "derived/ccho-2023-juesai-1/q10-problem-02.webp",
+        "067fd40fb453dd308b01ac4ee4cf0165a7cdd0beab7bc9991ec4712647a9bd4b",
+        10
+      ]
+    ],
+    "ccho-2023-final-1-q11": [
+      [
+        "derived/ccho-2023-juesai-1/q11-problem-01.webp",
+        "0a3d9014bd9110700d285ca00b689c41e01c827f289d02729deaec7036195a53",
+        10
+      ],
+      [
+        "derived/ccho-2023-juesai-1/q11-problem-02.webp",
+        "e36188eb71ea9350d0cdec6c31af48bec31d41c251cb538b44a7912394e5da4f",
+        11
+      ]
+    ],
+    "ccho-2023-final-1-q12": [
+      [
+        "derived/ccho-2023-juesai-1/q12-problem-01.webp",
+        "7f9de721dd23e5f13269b1e7caca4a6f269a0067a03c0568e509b51982d97fb9",
+        11
+      ],
+      [
+        "derived/ccho-2023-juesai-1/q12-problem-02.webp",
+        "a92eaa6923c3f1d6d07db8b4e7f49334b9b72914f168a17a9960dc7d862caf57",
+        12
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2023-final-1-q10": {
+      "title": "正丁酯合成中的回流分水和装置检查",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "10-1 三处错误",
+          "body": "冷凝水应下口进、上口出，图上标反；冷凝管顶端不应以塞子封闭，加热回流体系须与大气连通；温度计球部图示悬在蒸气通道内，题设需控制反应液温度，应使球部接触烧瓶内液体并避免贴壁。"
+        },
+        {
+          "label": "10-2 选择",
+          "body": "①C水：预充集水支管，使冷凝后的上层有机相经侧臂回流，水留在下层。②C，60 mmol冰醋酸，相对55 mmol正丁醇略过量促进转化；③A，0.05 mL浓硫酸，仅作少量强酸催化，避免引入额外水及酸性副反应；④C，80°C，先在低于90.7°C共沸沸点的温度保温促反应，然后升至回流分水。"
+        },
+        {
+          "label": "10-3 平衡与回流",
+          "body": "酯化是可逆反应，连续移除产物水降低其活度，推动平衡向酯移动；共沸带出的醇/酯冷凝后回流，避免把有机原料和产物一并大量损失。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ccho-2023-final-1-q11": {
+      "title": "活化酰胺的α胺化与酰基膦光重排",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "11-1-1 B与C",
+          "body": "以NR2为题图吲哚啉酰胺N。A=R2N−C(=O)−CH2−CH2Ph。B候选为O-三氟甲磺酰化亚胺鎓[R2N+=C(OTf)−CH2−CH2Ph]；碱消去得C=[R2N+=C=CH−CH2Ph]OTf，即烯酮亚胺鎓（keteniminium），符合C17H16N+。"
+        },
+        {
+          "label": "11-1-1 F/G",
+          "body": "E的NH去质子化，F按R2N−C[O−S+(tBu)−N−(CHPh2)]=CH−CH2Ph表示，N上的负电荷与S上正电荷相抵，符合由E少一个H。随后[2,3]迁移断O−S、成α-C−N并恢复C=O，G候选R2N−C(=O)−CH[N(CHPh2)−S−tBu]−CH2Ph；需保留题设手性S控制的α构型，未独立确定完整楔线。"
+        },
+        {
+          "label": "11-1-2 形成快慢",
+          "body": "候选E较快：与D相比，E使α-CH2Ph基团与O−S侧的较大基团分居C=C两侧，减小烯醇化加成过程的位阻。此处是位阻模型推断，尚未严格比较两个成键过渡态。"
+        },
+        {
+          "label": "11-1-3 G到H",
+          "body": "G中N−S键断裂和N质子化得到α-NHCHPh2产物；2-I-py进攻硫，形成题图N-硫代吡啶鎓副产物。过渡态候选以Py···S(tBu)···N(α-C)(CHPh2)近共线排列、两个虚线键表达硫上取代，另标PyH+→N的质子转移；确切质子穿梭及几何未确认。"
+        },
+        {
+          "label": "11-2-1 L",
+          "body": "Michaelis–Arbuzov型酰基膦酸酯：L=Ph−C(=O)−P(=O)(OEt)2，伴随EtCl离去，C和P间为直接键而非O桥。"
+        },
+        {
+          "label": "11-2-2 M/N/O",
+          "body": "M候选为L羰基nπ*激发双自由基：Ph−C·(O·)−P(=O)(OEt)2。羰基O抽取一个P−O−CH2Me上的H，N为Ph−C·(OH)−P(=O)(OEt)(O−C·HMe)。两C自由基偶联，O为四元环P−C(OH)(Ph)−CH(Me)−O（末端O闭合至P），P外连=O和OEt。按光激发、分子内H迁移、自由基重合三步构造。"
+        },
+        {
+          "label": "11-2-3 O1到S",
+          "body": "OiPr情形O1为四元环P−C(OH)(Ph)−C(Me)2−O，P外连=O、OiPr。目标S为PhCO−C(Me)2−P(=O)(OH)(OiPr)。原子追踪要求：断P−C(Ph)(OH)及O−CMe2，成P−CMe2，原OH恢复C=O，其H转移至原环O。可视为伴C−P迁移和环开裂的重排候选；未确定逐箭头过渡态，暂不声称完整机理。"
+        },
+        {
+          "label": "11-2-4 还原产物",
+          "body": "NaBH4优先还原S的酮羰基，得到Ph−CH(OH)−C(Me)2−P(=O)(OH)(OiPr)，不将P=O写成被常规硼氢化钠还原。由平面羰基产生外消旋的新手性醇中心（若无其它手性来源）。"
+        }
+      ],
+      "uncertainties": [
+        "B/F/G及光反应中间体为依据计量和功能团推导的候选；G的α楔线和11-1-3完整过渡态尚未确认。",
+        "11-1-2 E优先的位阻理由待进一步核查，不能视作已获标准答案。",
+        "11-2-3仅给出可核对的净键变化，尚未完整解决逐步机理。"
+      ]
+    },
+    "ccho-2023-final-1-q12": {
+      "title": "Ru乙烯叉中间体与亲核/氧转移反应",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "12-1 B",
+          "body": "B候选为(1-甲基环戊基)−C(=O)−CH=C:，由末端炔H迁移到内侧炔C形成乙烯基卡宾。末端卡宾插入环戊烷邻近C−H，生成题图5/5稠环烯酮，满足C9H12O及净H守恒。"
+        },
+        {
+          "label": "12-2 D/E/F",
+          "body": "设R=CH2CH2Ph，D=[Ru]=C=CH−R（乙烯叉金属卡宾）；水进攻连Ru的亲电C并脱H+，E=[Ru]−C(OH)=CH−R（金属烯基）；质子解金属化得HO−CH=CH−R，互变异构F=OHC−CH2−CH2−CH2Ph，反马氏水合的醛。"
+        },
+        {
+          "label": "12-3 G",
+          "body": "底物为邻位苄醇取代的氘代末端芳炔，预计先成[Ru]=C=C(D)−Ar，邻CH2OH对卡宾C分子内进攻，再质子解金属化，G候选为苯并六元含氧环的烯醚：闭环序列Ar(邻两碳)−CH2−O−CH=C(D)−Ar，D停留原芳基所连炔碳上。未引入题目未给的水作主要反应物。"
+        },
+        {
+          "label": "12-4 I/J",
+          "body": "乙烯叉H=[Ru]=C=CH−CH2CH2Ph，吡啶N-氧化物的O进攻卡宾碳，I候选[Ru]−C(O−N+Py)=CH−CH2CH2Ph；氧转移、脱Py和Ru得到J=O=C=CH−CH2CH2Ph（烯酮）。PhNH2进攻烯酮并质子转移，得PhCH2CH2CH2CONHPh，与图吻合。"
+        },
+        {
+          "label": "12-5 L/M",
+          "body": "以Q表示原中心季碳C(Me)(CH2SPh)(OCH2C(Me)=CH2)。K=[Ru]=C=CH−Q，系链亚砜O进攻卡宾碳，L候选为[Ru]−C(O−S+(Ph)−CH2−Q)=CH−Q的分子内O桥硫鎓中间体（两个Q为同一原子）。脱Ru、硫氧键断裂转氧得M=O=C=CH−Q；侧链烯烃与烯酮分子内[2+2]，给题图五元醚环/四元酮稠环，原SPh保留在CH2上。"
+        },
+        {
+          "label": "12-6 O/P和环系差别",
+          "body": "可确定乙烯叉卡宾与邻位环氧O发生分子内作用，后续环氧开裂、氧转移及碳骨架重排。两种环氧的受取代碳一者有H、一者为CMe2，改变H转移/碳迁移以及芳构化机会；终产物分别是取代萘酚和外烯基茚酮。O和P的准确连键、电荷及解释性逐箭头过程尚未解出，不以终产物反推的唯一性冒充完整答案。"
+        }
+      ],
+      "uncertainties": [
+        "12-3 G的六元烯醚和D定位是依据乙烯叉机理的候选，需独立确认环闭合路径。",
+        "12-4 I与12-5 L的金属络合物净电荷取决于省略的Ru配体电荷，已标氧硫/氧氮内部形式电荷；不能仅凭[Ru]缩写赋整体电荷。",
+        "12-6 O/P结构及不同环系的严谨原因未解决。"
+      ]
+    }
+  }
+}

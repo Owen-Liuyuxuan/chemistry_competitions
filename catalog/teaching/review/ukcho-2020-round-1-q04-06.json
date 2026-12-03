@@ -1,0 +1,113 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:11:11+00:00",
+  "packet_sha256": "ab65f352051a6eb92bd34d2868e90a79c68b2080332268c3cd15fe72c5664ebb",
+  "sources": {
+    "ukcho-2020-round-1-q4": [
+      [
+        "derived/ukcho-2020-round-1-solutions/q04-solution-01.webp",
+        "4ab477c9b0e4ada92017e267d75b0938d09752173767600c9dfb0c2326da977d",
+        8
+      ],
+      [
+        "derived/ukcho-2020-round-1-solutions/q04-solution-02.webp",
+        "3e69cba41ee97b0621d102d1c2757806db67fcf44799dfab0736e56679e0ed56",
+        9
+      ]
+    ],
+    "ukcho-2020-round-1-q5": [
+      [
+        "derived/ukcho-2020-round-1-solutions/q05-solution-01.webp",
+        "1f3ca89075e77e359842014ec525704d1453fc6fee2a443961fc94db43da905b",
+        10
+      ],
+      [
+        "derived/ukcho-2020-round-1-solutions/q05-solution-02.webp",
+        "91ad86683016f02215c78cc1abeba7827ce58ce84eefcb4504abfbbc80738162",
+        11
+      ],
+      [
+        "derived/ukcho-2020-round-1-solutions/q05-solution-03.webp",
+        "9404e8d8709cfacc96d6d0d568ecbe51f16ee3b7150c9910ada444263a1f2ab9",
+        12
+      ]
+    ],
+    "ukcho-2020-round-1-q6": [
+      [
+        "derived/ukcho-2020-round-1-solutions/q06-solution-01.webp",
+        "920831e2364fe38f2b589b1c71222b4e22c2e6b8b0b5a117830a4673ead55e29",
+        13
+      ],
+      [
+        "derived/ukcho-2020-round-1-solutions/q06-solution-02.webp",
+        "b8cd9e0351b2a665d7d10600b0c35b5e259cef87280c83710bb98d0f780f9340",
+        14
+      ],
+      [
+        "derived/ukcho-2020-round-1-solutions/q06-solution-03.webp",
+        "f40f3097f7c0b2570ccba050dc41ea145fb74ca17d79944709046e6bb5b26791",
+        15
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2020-round-1-q4": {
+      "verdict": "matches",
+      "comparison": "a–f结构、电荷和方程均吻合，混合矿物80%滑石/20%温石棉。评分文本Si原子量写28.035，但其最终只取80%，不影响结论；盲稿用28.09。",
+      "checks": [
+        "a CO2及SiO4⁴⁻，SiO2+2Na2CO3→Na4SiO4+2CO2。",
+        "b外加10H2O，不是11：原硅酸钙和2HCl已提供形成一水的O/H。",
+        "c四连接；d三元及六元Si–O交替环，各Si四配位，电荷6−及12−。",
+        "e扣2OH⁻后Si4O10⁴⁻；fSi/Mg=(2+2x)/3，解x≈.800。"
+      ],
+      "pitfalls": [
+        "不画Si=O、Si–Si或O–O；硅酸盐网络只用Si–O单键。",
+        "摩尔百分数不是质量百分数，本题可用Mg/Si元素摩尔比消去总质量。"
+      ],
+      "teaching": [
+        "每个桥O算半个、末端O算一个，结合每Si四配位可快速推环/链/层的Si:O比。"
+      ]
+    },
+    "ukcho-2020-round-1-q5": {
+      "verdict": "matches",
+      "comparison": "a–g吻合：ΔE9.46×10⁻¹⁹J、L5.64Å、ε339.3Å⁻¹、N–Zn2.047Å、Ea14.8/29.9kJ mol⁻¹、β1.389×10⁻³。c(iii)盲稿保留ε全精度得573.6nm，评分先取ε339.3再代入得573.7nm，差异来自中间舍入。",
+      "checks": [
+        "b n=2且L开平方、单位转Å。",
+        "c d=2倍金属–N键长，571.4nm=5714Å。",
+        "d两温度取比消前因子；eβ=α²R/Ea、γ=μ/(2R)。",
+        "f ln(k2/T)对T斜率，g Ea=α²R/β。",
+        "c(iii)全精度573.6299nm；将ε舍为339.3得573.7069nm，差约.077nm。"
+      ],
+      "pitfalls": [
+        "β横轴是T，不是1/T；去掉除T会破坏模型。",
+        "nm和Å混用使ε差10倍；每分子光子能不能直接按每摩尔处理。"
+      ],
+      "teaching": [
+        "参数替换先比指数，再平方比较前因子，并用量纲检验β/γ。",
+        "记录中间量舍入规范；小末位差要追溯而非直接判化学错误。"
+      ]
+    },
+    "ukcho-2020-round-1-q6": {
+      "verdict": "corrected",
+      "comparison": "a–c及d主要官能团路线吻合，E⁻去另一未带Cl的α位正确。重要纠正：G二聚后题图为五个四元环、12个碳，盲稿称四环且后称加环为五环错误；H/I和后续始终保持五梯环，侧链引入不新增梯环。J/K盲稿只说依图保留，复核须明确侧链恰八碳，避免将文字替代完整结构当满分。",
+      "checks": [
+        "a氧化态0/−3/+3/−2/−1。",
+        "b NO2⁻+5H⁺+4e⁻→NH2OH+H2O；NH4⁺+NH2OH→N2H4+H2O+H⁺；N2H4→N2+4H⁺+4e⁻；c抵消得NH4⁺+NO2⁻→N2+2H2O。",
+        "d A邻二羟甲基环丁烷，B二甲磺酸酯，C五元硫醚；Dα单氯亚砜。",
+        "E⁻位于未氯化的另一个α碳，F三元S(O)环，脱SO（48.06）成双环G；与评分图一致。",
+        "G两个共边四元环6C；二聚后五个共边四元环12C（线性n梯环C=2n+2）。H在五环末端外侧碳氯化，I同边两末端碳成双键，六个13C环境。",
+        "J=HO–(CH2)6–CH=CH–五梯环骨架，K=HO–(CH2)8–五梯环骨架；八个侧链碳全部明确，随后末端氧化成HOOC–(CH2)7–梯环。"
+      ],
+      "pitfalls": [
+        "画梯环要按顶点计碳，不凭方框视觉印象数环。",
+        "“按原图不变”不足以证明已经准确转写；评分要求K八个侧链碳明确。",
+        "E⁻若误放在带Cl碳只能部分分，必须考虑后续三元环闭合。"
+      ],
+      "teaching": [
+        "把直线梯状骨架写成2×(n+1)格点图，环数n、碳数2n+2立即可验证。",
+        "为合成路线维护碳守恒与质谱同位素约束，最后单独清点侧链，再检查保护/脱保护和烯键还原。"
+      ]
+    }
+  },
+  "blind_sha256": "d7f058fa5aa82fe8f95326952f6e9dc0081591cfe43ef3760234ca1b90007317"
+}

@@ -1,0 +1,130 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:12:32+00:00",
+  "packet_sha256": "8d9efc6df1d755ce07b7b1de451e22eb9bb2fc0c248a46a4c161fce86ae74c53",
+  "sources": {
+    "ccho-2020-final-2-q1": [
+      [
+        "derived/ccho-2020-juesai-2/q01-problem-01.webp",
+        "57675a0449a805bf8ee694e47d325b2b1d055839bc47736821bc494f1a3eb581",
+        1
+      ]
+    ],
+    "ccho-2020-final-2-q2": [
+      [
+        "derived/ccho-2020-juesai-2/q02-problem-01.webp",
+        "e2e876b0137b5b017d66c18e9722b34c3bb9e1bc373b2f25bc717ae941beb156",
+        1
+      ],
+      [
+        "derived/ccho-2020-juesai-2/q02-problem-02.webp",
+        "fc9985da641fa78e5dbbd1a7202c81ea73bcea5d07c21b520cc8f9e2c1042b12",
+        2
+      ]
+    ],
+    "ccho-2020-final-2-q3": [
+      [
+        "derived/ccho-2020-juesai-2/q03-problem-01.webp",
+        "b27fd30c1b8c744b3c7ce30ca0d56b33f11a6f6348fc33e2e2a2ff60bc252775",
+        2
+      ],
+      [
+        "derived/ccho-2020-juesai-2/q03-problem-02.webp",
+        "ab670ddd8585c5298f6a57adcc0f99f922e6ac419c6eaa5e472ba757754f4058",
+        3
+      ],
+      [
+        "derived/ccho-2020-juesai-2/q03-problem-03.webp",
+        "eb3948800dc9c792799545b39c6a7b6153d724c72b8c51ddced98430feeeda65",
+        4
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2020-final-2-q1": {
+      "title": "硅的刻蚀、硅铝酸与含硅配位聚合物",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "1-1",
+          "body": "反应1按酸性重铬酸盐将Si氧化为SiO2：3Si+2Cr2O7²⁻+16H⁺→3SiO2+4Cr³⁺+8H2O（12电子转移）。反应2浓硝酸还原为NO2、HF络合Si(IV)：Si+6HF+4HNO3→H2SiF6+4NO2+4H2O。题目未明确反应1酸度，若非酸性强酸形式不能直接适用，保留条件限定。"
+        },
+        {
+          "label": "1-2-1",
+          "body": "Si–O不是弱极性纯单键：O电负性高使键有显著离子性与强静电吸引，O孤对向Si相关受体轨道的离域使键有部分多重键特征，故实际键长短于简单共价半径相加。传统可称O(2p)→Si(3d)的pπ–dπ作用，但3d贡献及定量不能只靠该模型证明。"
+        },
+        {
+          "label": "1-2-2",
+          "body": "选模型B。图中B的桥O同时与Si/Al/H成键，O带形式正电、Al带负电；O–H断裂释放H⁺后电子留O，可消除O正电并保留稳定的带负电硅铝骨架，较A的普通中性OH更利于脱质子。A是O对Al配位较弱的Lewis酸相互作用模型，B更强调已形成桥氧键和电荷分离。"
+        },
+        {
+          "label": "1-3-1",
+          "body": "单体为[1]silaferrocenophane：同一个Fe夹在两片η5-C5H4环之间，两片环各一碳经同一SiMe2相连，形成strained Cp–SiMe2–Cp桥。开环打开一条Si–C(Cp)键，聚合重复单元为[–SiMe2–(η5-C5H4)–Fe–(η5-C5H4)–]n；此处Fe–Cp表示夹心配位，两个Cp彼此不直接成C–C键，聚合链经Si–Cp键连续延伸。"
+        },
+        {
+          "label": "1-3-2",
+          "body": "B正丁基侧链更长更柔软，增加自由体积及链段可动性，起内增塑作用，预计B的Tg较低；相同聚合度排除了主链长度差异。"
+        },
+        {
+          "label": "1-3-3",
+          "body": "把原图五元N–Si–N杂环硅烯记L，N两端tBu及环内C=C保持，Si孤对作中性二电子供体。C=Ni(CO)3(L)，D=Ni(CO)2(L)2，均Ni0四配位四面体，由Si与Ni成配位键，每加一L放一CO。四面体D不另分cis/trans。"
+        }
+      ],
+      "uncertainties": [
+        "1-1重铬酸盐溶液未指明pH，采用常见酸性刻蚀反应；1-2-1需区分传统pπ–dπ语言与真实成键，不把3d参与定量当已证事实。"
+      ]
+    },
+    "ccho-2020-final-2-q2": {
+      "title": "二氧化碳的金属键插入与协同加成",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "2-1",
+          "body": "一分子CO2插入一根Ti–Me，原Me变CH3C(=O)O–，另Me保留，产物Cp2Ti(Me)(O2CMe)。可画Ti–O–C(=O)–Me；早过渡金属Ti亲氧，η2-O,O螯合乙酸根可能，候选画两O都接Ti但尚不确定题目要求单齿/双齿。"
+        },
+        {
+          "label": "2-2",
+          "body": "CpRu(NH2)(dcpe)中NH2为亲核端，先N进攻CO2碳并使一C=O转O⁻，得Ru–NH2⁺–C(=O)O⁻两性中间体（Ru–N仍保留）。随后负O向Ru配位并断Ru–N，形成CpRu[OC(=O)NH2](dcpe)的O配位氨基甲酸根；Cp与双膦保持。全过程CO2把Ru–N变为Ru–O–C–N。"
+        },
+        {
+          "label": "2-3",
+          "body": "Zr比Fe电正，Fe–Zr键电子更偏Fe，CO2的C接Fe、O接Zr。过渡态以Fe–Zr–O–C四元环画虚线，Fe–Zr及C=Oπ逐渐削弱、新Fe–C/Zr–O形成。产物Cp(CO)2Fe–C(=O)–O–Zr(Cl)Cp2，原金属–金属键断裂。"
+        },
+        {
+          "label": "2-4-1",
+          "body": "Hb的Ir–H较长较弱，优先插入CO2，Hb转为甲酸根H–C(=O)O–接原Hb位置的Ir，Ha原位保留；PNPyP钳形配体及X不变，产物(PNPyP)Ir(Ha)(OCHO)X。原图Hb与X trans，Ha与吡啶N trans。"
+        },
+        {
+          "label": "2-4-2",
+          "body": "候选A(Me)更易插入；Me强σ给电子和trans影响增大反位Hb的亲核氢化物特征、削弱Ir–Hb键，利于氢转移给CO2碳。OH也能强给电子，具体动力学还涉及氢键/配体协同，单靠键长提示只能给此定性候选，保留不确定。"
+        },
+        {
+          "label": "2-5",
+          "body": "按原图将左侧双N稳定的P记P1，中间与Ga双键的P记P2。由P–P缩短、P–Ga增长推P1–P2升为双键，P2=Ga变单键；候选CO2跨P1/Ga加成，CO2的C与P1成键、一个O与Ga成键，保留另一C=O，成P1–P2–Ga–O–C五元环，P1仍连原两N、Ga仍连原螯合两N。尚未由电荷/电子计数唯一排除CO2在P2/Ga形成四元环的另一连接，故此小问只给候选。"
+        }
+      ],
+      "uncertainties": [
+        "2-1乙酸根单齿或双齿；2-2两性中间体确切配位步序；2-4 Me/OH活性比较与2-5五元环连接为定性候选，需独立核查，不能称已确定。"
+      ]
+    },
+    "ccho-2020-final-2-q3": {
+      "title": "MOF-5簇单元、孔内溶剂与框架稳定性",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "3-1",
+          "body": "图中结点为Zn4O簇，中心O²⁻连四Zn²⁺，六个羧酸根桥联簇上六条边；结点总+6需三个BDC²⁻平衡。MOF-5=Zn4O(C8H4O4)3=Zn4O(BDC)3。有机连杆每个连接两个簇，六连接结点故每簇计六个半连杆即3BDC。"
+        },
+        {
+          "label": "3-2",
+          "body": "V=1.69132×10¹⁰pm³=1.69132×10⁻²⁰cm³。每mol晶胞质量ρVNA≈11743.7g，8个框架式量8×769.86≈6158.85。Cl仅来自氯苯，n(C6H5Cl)=.0242×11743.7/35.45≈8.02，取每晶胞8个。剩余溶剂质量11743.7−6158.85−8×112.56≈4684.4g，对DMF Mr73.10得64.08，取64个。故正当晶胞8氯苯+64DMF，平均每框架式1氯苯+8DMF；残差来自密度、组成舍入。"
+        },
+        {
+          "label": "3-3",
+          "body": "堆积论适用于以非定向近程相互作用为主的粒子致密堆积，MOF为强方向性Zn–O配位键、刚性芳香二羧酸连杆构成三维贯通框架。结点高连接度和刚性连杆约束稳定开放网络，移除孔内客体不必断开框架键，故高孔隙率可在动力学/热力学上保持。不以55%空隙直接推断必坍塌，也不声称在任意湿度和温度均稳定。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

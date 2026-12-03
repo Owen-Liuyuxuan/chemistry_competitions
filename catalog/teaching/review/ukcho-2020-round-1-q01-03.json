@@ -1,0 +1,102 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:11:11+00:00",
+  "packet_sha256": "8aff3cb5c0398f9a3f86d8d6e8defdcca0f6e2a5ed1ee9783e84764505b55489",
+  "sources": {
+    "ukcho-2020-round-1-q1": [
+      [
+        "derived/ukcho-2020-round-1-solutions/q01-solution-01.webp",
+        "c41e98e7d6d9daf11db43cab237dc568b9a6bfe6fef8c20e05977d2a451860a4",
+        2
+      ]
+    ],
+    "ukcho-2020-round-1-q2": [
+      [
+        "derived/ukcho-2020-round-1-solutions/q02-solution-01.webp",
+        "c1713683664615e8614a7224270de10ed12849de980c065e82fba27c1dcf2207",
+        3
+      ],
+      [
+        "derived/ukcho-2020-round-1-solutions/q02-solution-02.webp",
+        "9b576d8b8ee93ac83bae1f23970c4748ab5697edf095343fa465fc0c16abe487",
+        4
+      ]
+    ],
+    "ukcho-2020-round-1-q3": [
+      [
+        "derived/ukcho-2020-round-1-solutions/q03-solution-01.webp",
+        "fa4380316d76039bbe8162d847384491559da3fe23ea69cefdcd7a95862f3f31",
+        5
+      ],
+      [
+        "derived/ukcho-2020-round-1-solutions/q03-solution-02.webp",
+        "748174e179b0915ba0e7041dd08738d4f85ede57bef95107e3c834fdcd7f2c81",
+        6
+      ],
+      [
+        "derived/ukcho-2020-round-1-solutions/q03-solution-03.webp",
+        "e13b9a5dea89d2cc5767d849c8eb5771a2e695975868938b4dcfcf79d7ea6bd5",
+        7
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2020-round-1-q1": {
+      "verdict": "matches",
+      "comparison": "a/b反应、碳负离子电子计数、c纯度92.2%、d晶胞2Ca/4C、e z6.43Å全吻合。",
+      "checks": [
+        "CaO+3C→CaC2+CO，CaC2+2H2O→C2H2+Ca(OH)2。",
+        "C2²⁻三键及各一孤对，总10价电子。",
+        "滴定HCl=.008650mol，Ca(OH)2取半，再乘50/20；纯CaC2=.693g。",
+        "晶胞m=2M/NA、V=m/ρ、z=V/(xy)，得到6.43Å。"
+      ],
+      "pitfalls": [
+        "20cm³分取样必须扩回50cm³，且Ca(OH)2与HCl为1:2。",
+        "晶胞质量按2个式量；Å到cm乘10⁻⁸，体积对应10⁻²⁴。"
+      ],
+      "teaching": [
+        "滴定计量与晶体密度互不依赖，可分别沿数量链和单位链检查。"
+      ]
+    },
+    "ukcho-2020-round-1-q2": {
+      "verdict": "corrected",
+      "comparison": "a–d及f/g吻合。e评分按给出的氧化半反应1取−1.23V，盲稿首先写通用还原电势+1.229V并说明氧化方向负号；最终答题应直接按题给反应方向写−1.23V。h评分使用整数Mr=2/16得.908，盲稿小数Mr得.9055并已给整数版本.908。",
+      "checks": [
+        "a+252.9kJ，c+571.6kJ。",
+        "d ΔS+326J K⁻¹、ΔG474.5kJ，n=4使E−1.23V。",
+        "e氧化电势与对应还原电势相反，评分使用前者；勿只写无方向的正值。",
+        "f−890.3、g−285.8kJ mol⁻¹。",
+        "h H2/CH4=(285.8/√2)/(890.3/√16)=.908，方向不得倒置。"
+      ],
+      "pitfalls": [
+        "题目给半反应方向时必须标清电势所对应反应；否则正负号解释可能造成丢分。",
+        "不能把ΔH代入−nFE而忽略TΔS。"
+      ],
+      "teaching": [
+        "电化学先写反应方向、ΔG与电子数再求E；热功率题先做无量纲比例并检查比值方向。"
+      ]
+    },
+    "ukcho-2020-round-1-q3": {
+      "verdict": "corrected",
+      "comparison": "a–g全吻合。h环骨架分类与评分吻合：四同面No、三同面两类Yes，二同面三类为两Ar同面且两R反面No，其余相邻/对角组合Yes。盲稿保留完整R既有手性的解释疑问；本题评分明确按简化R/Ar图中新环构型处理，应限定结论作用范围。",
+      "checks": [
+        "a酮/醚/酚；b圈酚H与羰基O，已对照评分图。",
+        "c苯甲酸/苯甲酰氯/间苯二酚/间甲氧基苯酚，d E双键+反转唯一手性碳得对映体（S）；Z双键得非对映体。",
+        "e丁醛→2-乙基己-2-烯醛，f完全还原成2-乙基己醇再乙酸酯化，全部与图一致。",
+        "g只勾分子式相同。",
+        "h顺序TL Ar/TR R/BR R/BL Ar，(+,+,−,−)Yes，(+,−,+,−)Yes，(+,−,−,+)No。冻结前已修正第一类判定，不能以早期草稿代替最终盲稿。",
+        "评分忽略R内部已有手性；若研究完整分子对映关系，必须展开R并跟踪既有R/S中心，不能机械套用新环镜面对称。"
+      ],
+      "pitfalls": [
+        "立体异构体不是构象；仅旋转单键不产生新构型。",
+        "缩写手性侧链可能隐藏立体信息，题图简化分类与完整分子结论需要区分。",
+        "二同面不只一种，按位置组合再用对称关系去重。"
+      ],
+      "teaching": [
+        "对四元环使用固定顶点与±面符号，列举组合并找保持Ar/R身份的镜面。",
+        "解释氢键时明确供体D–H、受体A及真正H···A两端，避免圈错供体O。"
+      ]
+    }
+  },
+  "blind_sha256": "14469126cc6f5dca3a4e7135fb0a46b0f17f033ab427762b3a4ab81ba52f88ae"
+}

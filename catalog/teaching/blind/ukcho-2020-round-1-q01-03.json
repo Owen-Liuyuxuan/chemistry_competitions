@@ -1,0 +1,201 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:09:05+00:00",
+  "packet_sha256": "bbb9d8bf40badad2c5dbcae990d0744f62bfd4c9a640f399ff3b0fc71b8a4775",
+  "sources": {
+    "ukcho-2020-round-1-q1": [
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q01-problem-01.webp",
+        "cf05fda423e7ad587403da7bfb2596234530c1ec6f12039c3d0c1ec1a0dd3fa0",
+        2
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q01-problem-02.webp",
+        "1b585331f1f8215c6a4da2ca426dcad319e08f12577e230f347b31629a793c60",
+        18
+      ]
+    ],
+    "ukcho-2020-round-1-q2": [
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q02-problem-01.webp",
+        "aee655e50e4beb9f1a5da4c352acdfafa4bc80ed4ab73704e54ed487c1b3e34a",
+        3
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q02-problem-02.webp",
+        "1d2e1180431b78fba54fcc5e65d207d1247f7f9bc201a3de84ea2c75c252ddf2",
+        4
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q02-problem-03.webp",
+        "40b9b884e54f8fd1d175bb1e0576ccae404002bccfca594f5e0312f395a6a49f",
+        19
+      ]
+    ],
+    "ukcho-2020-round-1-q3": [
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-01.webp",
+        "8d91e7af5c4954ff3e87f4fd9b024945cd43c817a4065361b3593597c78d321e",
+        5
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-02.webp",
+        "8fb696b7acb5b5b32fee7bcfc10736cf74711b28f8cfa9c187e88e7bba425ef1",
+        6
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-03.webp",
+        "9a94c23ad7b605255b33d0ec179c8c168d1e36c2741841a098e299d421f2a50c",
+        7
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-04.webp",
+        "43a505b6ec52a1b1c71722ff51a27f5d47967b2cfbfe5dbae43a955c5b4e585a",
+        20
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-05.webp",
+        "f9eedc30f8113b940380d96c072bd97e3a061b78827218e46e80a726b8fd8850",
+        21
+      ],
+      [
+        "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-06.webp",
+        "7b93d0602e875de37ed59ef57535bba6f6f05361402971575947b4bdde35107b",
+        22
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2020-round-1-q1": {
+      "title": "碳化钙滴定纯度与晶胞",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a(i)",
+          "body": "CaO+3C→CaC2+CO。"
+        },
+        {
+          "label": "a(ii)",
+          "body": "[⁻:C≡C:⁻]，10价电子，三对成键电子、两碳各一孤对，总电荷−2，两碳均八隅体。点叉区分各碳与外来电子。"
+        },
+        {
+          "label": "b",
+          "body": "CaC2+2H2O→C2H2+Ca(OH)2。"
+        },
+        {
+          "label": "c",
+          "body": "20cm³样品耗HCl=.250×.03460=.008650mol，对应Ca(OH)2=.004325mol；总体50cm³乘2.5，CaC2=.0108125mol。纯CaC2质量=.0108125×64.10=.693081g，纯度=.693081/.752×100%=92.17%。"
+        },
+        {
+          "label": "d",
+          "body": "Ca八顶点各1/8，加体心1，共2。C在四竖棱上各两个，8×1/4=2；上下各一原子在晶胞内，其配对另一原子在外，内部合计2，所以C共4，符合Ca:C=1:2。"
+        },
+        {
+          "label": "e",
+          "body": "每晶胞2CaC2，m=2×64.10/NA；V=m/2.20，横截面积(3.88×10⁻⁸cm)²，z=6.43×10⁻⁸cm=6.43Å。"
+        },
+        {
+          "label": "题包完整性",
+          "body": "已重读正式input及对应官方空白答题页；框架与选项完整纳入，未读取评分。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2020-round-1-q2": {
+      "title": "制氢、标准电势与燃烧供热",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a",
+          "body": "ΔH°=−393.5−[−74.8+2(−285.8)]=+252.9kJ/mol。"
+        },
+        {
+          "label": "b",
+          "body": "阴极还原，选半反应2，2H⁺+2e⁻→H2。"
+        },
+        {
+          "label": "c",
+          "body": "2H2O(l)→2H2+O2，ΔH°=+571.6kJ（按方程2mol水）。"
+        },
+        {
+          "label": "d",
+          "body": "ΔS°=−2ΔSf°(水)=+326.0J K⁻¹，ΔG°=571.6−298×.326=474.452kJ。转移4mol电子，E°=−474452/(4×96485)=−1.229V。"
+        },
+        {
+          "label": "e",
+          "body": "标准电极电势一般按还原方向定义，O2+4H⁺+4e⁻→2H2O为+1.229V；若明确按题给半反应1氧化方向写氧化电势则−1.229V。应标清方向以免歧义。"
+        },
+        {
+          "label": "f",
+          "body": "CH4+2O2→CO2+2H2O，ΔHc°=−393.5−571.6+74.8=−890.3kJ/mol。"
+        },
+        {
+          "label": "g",
+          "body": "H2+.5O2→H2O，ΔHc°=−285.8kJ/mol。"
+        },
+        {
+          "label": "h",
+          "body": "供热率取放热绝对值，H2/CH4=(285.8/√2.016)/(890.3/√16.04)=.9055，约0.906；按整数Mr为.908。同压氢流得快但每摩尔放热低。"
+        },
+        {
+          "label": "题包完整性",
+          "body": "已重读正式input及对应官方空白答题页；框架与选项完整纳入，未读取评分。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2020-round-1-q3": {
+      "title": "防晒剂合成、共轭与光二聚立体化学",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "a",
+          "body": "oxybenzone含酮、醚、酚，勾ketone/ether/phenol。"
+        },
+        {
+          "label": "b",
+          "body": "氢键为邻位酚OH的H与酮羰基O，圈H和羰基O；供体酚O参与O–H但非直接氢键的两个端点之一。"
+        },
+        {
+          "label": "c",
+          "body": "A苯甲酸PhCOOH，SOCl2生成B苯甲酰氯PhCOCl；C间苯二酚，硫酸二甲酯/NaOH单甲基化给D间甲氧基苯酚；B与D Friedel–Crafts酰化给酚邻位、甲氧基对位苯甲酰产物。"
+        },
+        {
+          "label": "d(i)",
+          "body": "保持肉桂酸酯E双键，2-乙基己基中唯一手性碳将乙基实楔与H虚楔交换，其他所有连接及构型不变，得到对映体。"
+        },
+        {
+          "label": "d(ii)",
+          "body": "把芳环与CO2R的E双键改Z，侧链手性保持原图，得非对映立体异构体；不能只旋转单键冒充异构。"
+        },
+        {
+          "label": "e",
+          "body": "E为丁醛CH3CH2CH2CHO，9.7ppm1H醛峰及.9ppm3H/1.6ppm2H/2.5ppm2H支持直链。两分子羟醛缩合脱水给F=OHC–C(CH2CH3)=CH–CH2CH2CH3，2-乙基己-2-烯醛，C8H14O。"
+        },
+        {
+          "label": "f",
+          "body": "H2/Pd将F的C=C及CHO都还原，G=HOCH2CH(CH2CH3)CH2CH2CH2CH3，2-乙基己醇。与乙酸甲酯酯交换给H=CH3COOCH2CH(CH2CH3)(CH2)3CH3，随后乙酸酯α位与对甲氧基苯甲醛缩合形成目标共轭肉桂酸酯。"
+        },
+        {
+          "label": "g",
+          "body": "共同仅分子式相同，为两个单体直接[2+2]加成无小分子损失；不同异构体熔点及旋光方向不必相同。"
+        },
+        {
+          "label": "h(i)",
+          "body": "先把R/Ar按题图视为各自相同的整体取代基考察新环骨架：全四同面具有沿水平中线镜面，无环手性；三同面两种均无镜面/反心，均有对映体。但R内部原本已有手性中心，若完整分子解释，固定相同R构型会破坏某些镜像关系，题目可能意在仅比较新生成环构型；此点保留不确定。"
+        },
+        {
+          "label": "h(ii)",
+          "body": "按左上Ar、右上R、右下R、左下Ar顺序列面向+/−，二同面三类：①(+,+,−,−)（两上楔两下虚），②(+,−,+,−)（两对角楔），③(+,−,−,+)（两Ar楔、两R虚）。重新检查保持Ar/R身份的空间对称：①②仅有适当旋转而无镜面/反心，均判有对映体；③水平中线镜面对称，判无对映体。R内部既有手性的完整分子问题仍保留题意不确定，以上均以题目新环骨架分类。"
+        },
+        {
+          "label": "题包完整性",
+          "body": "已重读正式input及对应官方空白答题页；框架与选项完整纳入，未读取评分。"
+        }
+      ],
+      "uncertainties": [
+        "h保留R内手性是否纳入的题意不确定；二同面①/②的镜面与S4检查未完全定论，不能算完全盲解。"
+      ]
+    }
+  }
+}
