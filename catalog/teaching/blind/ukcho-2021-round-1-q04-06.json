@@ -1,0 +1,211 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:04:16+00:00",
+  "packet_sha256": "2c6bc1582dcdbf2e54cec332348db27485e3d5fd4677d652d522b48393b54268",
+  "sources": {
+    "ukcho-2021-round-1-q4": [
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-01.webp",
+        "9b023dd1b8d6d8c818d11ea1b5b1ee4a9dcff45ade40b84720e8095c3c00ea7f",
+        7
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-02.webp",
+        "f27e6f54da5b966125d3f75fbfe1a91b5ae0bcbf729ab3e16bd0be0e89b1a93e",
+        8
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-03.webp",
+        "1fecaa8616fd66a2feb90ddbf52bf5a376800bbd5a98e6917230b0aefab469e5",
+        9
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-04.webp",
+        "912f61438c8e26c7e0abb752c3b60499d2ea3e9bc5f8baeffffa234d665c8a12",
+        24
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-05.webp",
+        "402c478980f02496835084ef07cd5782025caa035e19ee9f50fad2e27cbb41dd",
+        25
+      ]
+    ],
+    "ukcho-2021-round-1-q5": [
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-01.webp",
+        "626062c2549eb35332f06f4ae768e8f50d1e35f48be57928f53be94b0584e2c2",
+        10
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-02.webp",
+        "21ecbeb9ea14b5458f937e9f21c597302731562ac5fbff79a7d39db8c88f2dc0",
+        11
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-03.webp",
+        "acc3699de975affef76fa89378477fb18f71bc286a2c6fb61c6999cfa99a05da",
+        26
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-04.webp",
+        "a9810ea22d8c3b6897e42be27f6ba06e0dc9f3c18a80ee7a717a8f04d218d0a6",
+        27
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-05.webp",
+        "119c73b5e17aaf9e6af40ee6714f3522e1898325c0657537ef57bc35f7c3867c",
+        28
+      ]
+    ],
+    "ukcho-2021-round-1-q6": [
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-01.webp",
+        "b11491af80353eb8312823fc51b19e5e6b9547a149220494d73d6d1fd74e50f2",
+        12
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-02.webp",
+        "ef98a4344adb8c07bb99d5e6d67ad9490da68643bde4c97ca4f61b79aa864d55",
+        13
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-03.webp",
+        "67ffc3fbc2de76f70d502681eb1a19213b3262199a2dad0920e64db6cf721a62",
+        29
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-04.webp",
+        "26631fde927d50491179e8c167a747c4636ef6e60fc8b3d618646980f035033f",
+        30
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-05.webp",
+        "c7ce6ad0d8421cd60bfbcc12d5234dba13b2a1f2d50d4d3a991035f2ce8dabd6",
+        31
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2021-round-1-q4": {
+      "title": "构象能量、统计权重与刚性模拟物",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "a",
+          "body": "五框按120、180、240、300、360°依次E、S、E、S、E。峰为重叠、谷为交错。"
+        },
+        {
+          "label": "b",
+          "body": "按保持前碳不动、后碳每次旋转60°的一种对应：A2、B6、C3、D4、E1、F5。2/3是后Me与一个前Me anti的两个等能最低交错式；1是后Me同时邻接两个前Me的较高谷；6只有Me–H重叠为低峰；4/5含Me–Me重叠为高峰。旋转方向反取可有A3、B6、C2、D5、E1、F4。"
+        },
+        {
+          "label": "c(i)",
+          "body": "G1→AP ΔG°=−3.63kJ/mol，K=exp(3630/(8.314×298))=4.328；AP→G2 ΔG°=+3.63，K=.23104；G2→G1 ΔG°=0，K=1。"
+        },
+        {
+          "label": "c(ii)",
+          "body": "设每个gauche概率权重1，AP权重4.328，故AP%=4.328/(1+4.328+1)×100%=68.40%。必须计入两个等能gauche态。"
+        },
+        {
+          "label": "d",
+          "body": "7=11为±60°gauche；8=10为±120°重叠；9为180°anti；12为0°同向重叠。等能组(7,11)、(8,10)、9、12。"
+        },
+        {
+          "label": "e",
+          "body": "以沿环左下碳到右下碳观察并保留立体楔线：W/Z两基团同面对应同向重叠12；X/Y反面对应相反的约±120°，候选X→8、Y→10；7/9/11无模拟。X/Y具体投影方向仍待独立核对，不能只因反式就判anti。"
+        },
+        {
+          "label": "空白册核查",
+          "body": "已逐页重读正式新增官方空白册，勾选框和结构空框均已纳入；无新增官能团位置提示。"
+        }
+      ],
+      "uncertainties": [
+        "e中X/Y相对8/10的正负投影仍保留候选；正式空白册已读，不再存在缺题面限制。"
+      ]
+    },
+    "ukcho-2021-round-1-q5": {
+      "title": "羟氯喹合成中的官能团与杂环构筑",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "a",
+          "body": "A=5-氯戊-2-酮，CH3COCH2CH2CH2Cl。按羰基最低位次编号。"
+        },
+        {
+          "label": "b",
+          "body": "B=CH3CO(CH2)3N(CH2CH3)(CH2CH2OH)，仲胺取代末端Cl成三级胺。C=CH3C(=NH)(CH2)3N(Et)(CH2CH2OH)，NH3将酮缩合成亚胺。"
+        },
+        {
+          "label": "c",
+          "body": "step(i)为C=N加氢，选H2/Ni，得CH3CH(NH2)(CH2)3N(Et)(CH2CH2OH)。"
+        },
+        {
+          "label": "d",
+          "body": "D硝基苯；E间氯硝基苯（NO2间位定位）；F间氯苯胺，H2/Pt将NO2还原为NH2。"
+        },
+        {
+          "label": "e",
+          "body": "V⁻=EtO2C–C⁻H–CO2Et，负电可离域至羰基O。W⁺=HC(OEt)2[O(H)Et]⁺，原甲酸三乙酯某O质子化。脱EtOH后X⁺=HC⁺(OEt)2，可写OEt给电子的氧鎓共振。Y=(EtO2C)2CH–CH(OEt)2，为碳负离子与碳正离子成C–C键中性产物。Y再脱EtOH（取丙二酸酯中间C的H）成Z=(EtO2C)2C=CH–OEt。"
+        },
+        {
+          "label": "f",
+          "body": "G为7-氯-4-羟基喹啉-3-甲酸乙酯，可写相应4-氧代1,4-二氢喹啉互变异构体，环化消去乙醇；选择将Cl定位为最终7位的邻位成环。H将3-CO2Et水解成3-CO2H（若严格NaOH未酸化应为CO2⁻Na⁺，原题未画后处理，保留两种酸碱形式的不确定），4-OH与7-Cl保持。I脱羧得7-氯-4-羟基喹啉/4-喹啉酮。POCl3将4-OH换Cl，J=4,7-二氯喹啉。最终侧链伯胺亲核取代4-Cl，7-Cl保留。"
+        },
+        {
+          "label": "空白册核查",
+          "body": "已逐页重读正式新增官方空白册，勾选框和结构空框均已纳入；无新增官能团位置提示。"
+        }
+      ],
+      "uncertainties": [
+        "H在NaOH条件下画羧酸还是钠盐，取决于题设是否默认酸化后处理；不通过评分补全。"
+      ]
+    },
+    "ukcho-2021-round-1-q6": {
+      "title": "氙氟化物的VSEPR与修正Arrhenius动力学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a",
+          "body": "Xe+2F2→XeF4。"
+        },
+        {
+          "label": "b",
+          "body": "Xe中心四Xe–F单键及两孤对；每F三孤对，总价电子8+4×7=36。点叉按Xe与F来源标注。"
+        },
+        {
+          "label": "c",
+          "body": "六电子域为八面体；两孤对可能cis或trans，采用trans以使孤对最远，四F位于同一平面，分子为平面正方形。cis候选将两孤对放相邻顶点即可。"
+        },
+        {
+          "label": "d",
+          "body": "五电子域三角双锥，三孤对可为三赤道、二赤道一轴、一赤道二轴，共三类。采用三赤道孤对，F占两轴，XeF2线性；每赤道孤对比轴孤对少受90°相互作用。"
+        },
+        {
+          "label": "e",
+          "body": "倍增F2量而Xe不变，速率不变：F2零级；再倍增Xe速率倍增：Xe一级。rate=k[Xe]，同体积所以可用物质的量比判级数；不能将量直接当绝对浓度求k。"
+        },
+        {
+          "label": "f",
+          "body": "kcat/k=(Acat/A)exp[(Ea−Ecat)/(RT)]=(Acat/A)exp(ΔE/(RT))。"
+        },
+        {
+          "label": "g",
+          "body": "ln(23/13)=ΔE/R×(1/373.15−1/393.15)，故ΔE=34.7946kJ/mol，催化降低活化能。温度降低时催化倍数增大符合正ΔE。"
+        },
+        {
+          "label": "h",
+          "body": "ln(k/√T)=ln(β/√μ)−Ea/(RT)。温度换K，用五点对1/T线性回归，斜率≈−1.1150×10⁴K，Ea≈92.70kJ/mol。若直接lnk对1/T会把√T项误并入活化能。"
+        },
+        {
+          "label": "i",
+          "body": "μXe=MXe MF/(MXe+MF)。原131.29与F18.998得μ约16.60，假28得μ约11.32；k随μ⁻¹/²，故100°C新k=1.70×10⁻⁸√(μ原/μ新)=2.0586×10⁻⁸dm³mol⁻¹s⁻¹。质量减小速率增大。"
+        },
+        {
+          "label": "空白册核查",
+          "body": "已逐页重读正式新增官方空白册，勾选框和结构空框均已纳入；无新增官能团位置提示。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

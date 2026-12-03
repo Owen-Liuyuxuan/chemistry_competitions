@@ -1,0 +1,106 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:06:45+00:00",
+  "packet_sha256": "ca79cd680a88932f92b0545f5752af81a060b2f6c19d3cf60b6aad38cee58870",
+  "sources": {
+    "ukcho-2021-round-1-q4": [
+      [
+        "derived/ukcho-2021-round-1-solutions/q04-solution-01.webp",
+        "5299494e348f889ad8556b485114a98eea98064866c144642027785a70dcd48a",
+        6
+      ],
+      [
+        "derived/ukcho-2021-round-1-solutions/q04-solution-02.webp",
+        "1aa8729a249a65b33f3a79174755d1e47d02b80188d6ba79a89cdfaae1cd02bd",
+        7
+      ]
+    ],
+    "ukcho-2021-round-1-q5": [
+      [
+        "derived/ukcho-2021-round-1-solutions/q05-solution-01.webp",
+        "623dfaeeb4c3d4712668d40369ec51397f4cc5bcf2b5fa0e4155855fed4539a5",
+        8
+      ],
+      [
+        "derived/ukcho-2021-round-1-solutions/q05-solution-02.webp",
+        "fe708bcc348b86ae8888069ac2e79afa1f6e82a53f300d734eb8ed1e28ad0bda",
+        9
+      ]
+    ],
+    "ukcho-2021-round-1-q6": [
+      [
+        "derived/ukcho-2021-round-1-solutions/q06-solution-01.webp",
+        "499b1ae1cac4704fb65bf0ae58e139276b064cf63a367d942c320cb75ab15aa9",
+        10
+      ],
+      [
+        "derived/ukcho-2021-round-1-solutions/q06-solution-02.webp",
+        "4b947256b0567cb40d1ce6c62fbe8c78c481329e3472b084589522ef45e27c56",
+        11
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2021-round-1-q4": {
+      "verdict": "corrected",
+      "comparison": "a–d均吻合；b给的两套连续旋转序列恰为评分接受的两套。e盲稿X→8、Y→10仍标候选，现由评分确认；W/Z→12，7/9/11均None，不需改数值但须消除未完成核验状态。",
+      "checks": [
+        "a五格E/S/E/S/E。",
+        "b A2 B6 C3 D4 E1 F5；反向A3 B6 C2 D5 E1 F4，不能任意混搭两套。",
+        "c K4.33/.231/1，AP68.4%；两个gauche分量都进入归一化。",
+        "d (7=11)、(8=10)、9、12。",
+        "e评分表确认8选X、10选Y、12选W/Z，其他None；刚性环反式并不对应180°anti。"
+      ],
+      "pitfalls": [
+        "只按峰谷能级匹配而忽略连续旋转顺序，会把4/5与2/3配错。",
+        "AP概率不能用K/(1+K)，须加两个简并gauche态。",
+        "将cis/trans直接等同0/180°会忽略环约束。"
+      ],
+      "teaching": [
+        "固定前碳，后碳每转60°记录一次；用同一观察方向把楔线结构转换为Newman图。",
+        "先列每个微态的Boltzmann权重，再按能级简并度求和。"
+      ]
+    },
+    "ukcho-2021-round-1-q5": {
+      "verdict": "corrected",
+      "comparison": "a–e所有连接、正负电荷及f G/I/J吻合。盲稿对H酸/盐形式保留疑问，评分明确羧酸、阴离子或钠盐都给分，因此结构候选均属可接受表述，复核后澄清。",
+      "checks": [
+        "a5-氯戊-2-酮；b末端氯被三级胺取代，羰基再成亚胺；c H2/Ni。",
+        "d硝基苯→间氯硝基苯→间氯苯胺。",
+        "e V为丙二酸二乙酯中心碳负离子及其共振；W氧质子化，X二乙氧基碳正离子；Y成C–C键，Z消EtOH成(EtO2C)2C=CHOEt。",
+        "f G为7-Cl/4-OH/3-CO2Et喹啉，H水解3位酯，I脱羧，J4,7二氯喹啉；评分均接受4-OH与4-氧代NH互变体。",
+        "H酸/盐不确定由评分直接解除，不需修改冻结盲稿。"
+      ],
+      "pitfalls": [
+        "互变异构与共振要区分：前者H位置改变，后者原子骨架及H位置不变。",
+        "画W/X必须保留正电荷；漏电荷会把合理中间体画成价态错误结构。",
+        "最终取代4-Cl，7-Cl继续保留，不能调换杂环和苯环位置。"
+      ],
+      "teaching": [
+        "沿路线跟踪每个羰基、活泼亚甲基及离去基团，逐步检查碳数守恒。",
+        "酸碱条件与后处理可能改变离子形式；复核时引用评分允许范围，避免把格式差异误称化学错误。"
+      ]
+    },
+    "ukcho-2021-round-1-q6": {
+      "verdict": "matches",
+      "comparison": "a–i与评分一致。ΔE34.8kJ mol⁻¹、修正动力学Ea92.7、假想轻Xe的k=2.06×10⁻⁸；五点回归结果符合评分92.4–93.0范围。",
+      "checks": [
+        "a Xe+2F2→XeF4；b36价电子、Xe两孤对。",
+        "c两孤对cis/trans，选trans平面正方；d三角双锥三种孤对分布，选三赤道孤对使F线性。",
+        "e一级Xe、零级F2；f(kcat/k)=(Acat/A)exp(ΔE/RT)。",
+        "g两温度取比抵消Acat/A；h ln(k/√T)对1/T斜率为−Ea/R。",
+        "i只改变μ⁻¹/²项，新旧k比1.211，质量较小速率较大。"
+      ],
+      "pitfalls": [
+        "忽略√T会得约94.3kJ/mol，落在评分允许区间之外。",
+        "Arrhenius温度必须用K，活化能计算统一J/mol后再转kJ/mol。",
+        "电子域几何与分子几何不同，孤对不能画成原子。"
+      ],
+      "teaching": [
+        "先用浓度倍增实验判级数，再用温度数据求活化能，二者回答不同问题。",
+        "对修正速率式先取对数并显式移除所有随T变化的前因子。"
+      ]
+    }
+  },
+  "blind_sha256": "3296d0af5c35d51343a37ede2816b5a91cb543b69f919288fa09a3793af2ae9b"
+}

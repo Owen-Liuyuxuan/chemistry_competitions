@@ -1,0 +1,91 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:06:45+00:00",
+  "packet_sha256": "e4edff57f228ca6b713060f4c64c845f2ff8578028feff40e6cdcaf165747959",
+  "sources": {
+    "ukcho-2021-round-1-q1": [
+      [
+        "derived/ukcho-2021-round-1-solutions/q01-solution-01.webp",
+        "a96bc883638d7ad5a6e75c8a8cf578b57e465c6c051705b347755c210f537da7",
+        2
+      ]
+    ],
+    "ukcho-2021-round-1-q2": [
+      [
+        "derived/ukcho-2021-round-1-solutions/q02-solution-01.webp",
+        "f4cb68f9748b6df708a60f47df7ed44504919f386316bf9a2306b7ab9789180c",
+        3
+      ]
+    ],
+    "ukcho-2021-round-1-q3": [
+      [
+        "derived/ukcho-2021-round-1-solutions/q03-solution-01.webp",
+        "24ba6419eda54922d3e7caacbcc7fdb14f2c40e180c90104d00caf906a12b8d7",
+        4
+      ],
+      [
+        "derived/ukcho-2021-round-1-solutions/q03-solution-02.webp",
+        "7176fb033c9969f8e50b1b8f1d7af59fa17722c589d66755e5b4adc7c53517fc",
+        5
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2021-round-1-q1": {
+      "verdict": "matches",
+      "comparison": "a三角锥；b氧化态−3/+5及PH3+2O2→H3PO4；c三条制备反应；d SO4²⁻与[P(CH2OH)4]⁺均吻合。盲稿由两倍阳离子质量加硫酸根验证406.272，正确区分了HSO4⁻。",
+      "checks": [
+        "a中心P三键一孤对；b失八电子与两O2得八电子相抵。",
+        "c水解允许CaO或Ca(OH)2两种配平，盲稿给后者；H3PO3歧化1个P还原、3个氧化。",
+        "d四个等价羟甲基解释13C单峰、1H两类且OH可交换，盐须两阳离子配一硫酸根。"
+      ],
+      "pitfalls": [
+        "盐中阳离子+1不表示阴离子必为−1；先做电荷守恒。",
+        "磷酸与亚磷酸的P氧化态及酸性氢数不是同一概念。"
+      ],
+      "teaching": [
+        "将元素守恒、电荷守恒、总相对分子质量和核磁等价性作为四个独立约束联立。"
+      ]
+    },
+    "ukcho-2021-round-1-q2": {
+      "verdict": "matches",
+      "comparison": "a–e反应全部吻合；f−193.9kJ mol⁻¹；g标准焓总和0；h宇宙熵增、捕集过程熵减，与评分勾选完全一致。",
+      "checks": [
+        "a/b互逆，CaO/CO2/CaCO3计量1:1:1。",
+        "c H2S完全燃烧产SO2和水；d硫被O2进一步氧化成硫酸盐。",
+        "e再生KOH；f用生成焓产物减反应物，KOH系数2。",
+        "g四反应总和化学物种为CO2→CO2，标准焓变0；h去混合降低过程熵，但外界能量驱动带来更大熵增。"
+      ],
+      "pitfalls": [
+        "标准反应焓为零不等于设备不需能量；分离自由能、损耗与标准焓应分开。",
+        "体系熵减并不违反热力学第二定律，判据针对体系加环境。"
+      ],
+      "teaching": [
+        "画循环物料箭头并逐项抵消，再区分状态函数总变化与实际工艺消耗。"
+      ]
+    },
+    "ukcho-2021-round-1-q3": {
+      "verdict": "matches",
+      "comparison": "a–j全部与评分吻合。d(ii)冻结前已排除四取代C2=C3，三个其他三取代烯与评分图逐一对应。e C/D无需指定标签；h另两种八面体且三者均无对映体；j七个耦合全部正确。",
+      "checks": [
+        "a酮与羧酸，b C5H8O3；c新键为C5羟基O到C2羰基C。",
+        "d A为C2=C1外环烯醇；其他三种为C3=C4的两种保留OH位置、以及C4=C5；对应评分图左/中/右。",
+        "e先形成C2=C3或C4=C5的单烯，再消去另一水得呋喃；f副产甲酸由元素平衡与IR共同支持。",
+        "g Ru+2；h一个fac-P3及两个mer-P3（H cis/trans）共三种，镜面对称排除光学异构。",
+        "i等价PX/PW被PY裂为双峰，PY被两等价P裂为三重峰。",
+        "j HJ–HK6，HJ–PW/PX31，HJ–PY15，HK–PW/PX28，HK–PY74Hz。"
+      ],
+      "pitfalls": [
+        "复杂消去要逐对检查相邻OH和H，C2原本无H，不能任意消去。",
+        "等价核互不裂分；两个等价P影响另一个核时产生三重峰。",
+        "有三个不同配体种类也不保证手性，必须找镜面对称或其他不正旋转。"
+      ],
+      "teaching": [
+        "使用固定碳编号列出每个OH的相邻H，再按剩余烯键H数过滤三取代候选。",
+        "八面体用±x/±y/±z坐标消除绘图视角差异；以trans配对分类避免漏画。",
+        "从最大trans耦合74Hz先定位HK，再用共同6Hz与等价P成对耦合补齐全表。"
+      ]
+    }
+  },
+  "blind_sha256": "f48cd0a952f676c268cdf1292c756bbbc4b6cc79f037e0d36c70465741c53e95"
+}

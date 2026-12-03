@@ -1,0 +1,191 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:04:16+00:00",
+  "packet_sha256": "8514aca6ebef6526ec8716a2bc5ed42c118d53b783956fd887bfccb59e49560a",
+  "sources": {
+    "ukcho-2021-round-1-q1": [
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q01-problem-01.webp",
+        "a4594a4a9594faecf66fdaeeefa197fb3041cee5106eae05fcf9579bf7417d3a",
+        2
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q01-problem-02.webp",
+        "073c7c6fcb21cfdbfc843aee663c5dfd0d9b9653fcab61ab9e03862f5a791626",
+        18
+      ]
+    ],
+    "ukcho-2021-round-1-q2": [
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q02-problem-01.webp",
+        "3d153cec3b003e44d1b7be1fb60bd11eb16b0f38b11424c89e6b50fee9d452f3",
+        3
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q02-problem-02.webp",
+        "9f172ba69ecda948a0179a30b577caecd759c5535d0f1bd44a90683b7cb536a3",
+        4
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q02-problem-03.webp",
+        "ed8f4b91bbb99ca901c53c1a8414bc21b5fdb854c22a69a85cb527931eaeee8a",
+        19
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q02-problem-04.webp",
+        "2d22d5c078c5f7dfd48400ce098ef43cfad6ad43cd12fa7c1046a1bba9c89e07",
+        20
+      ]
+    ],
+    "ukcho-2021-round-1-q3": [
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-01.webp",
+        "b43d82b1bb634d9160197fd0bd76cee0d25fa3c5b4ce575f7af830c715f3eca4",
+        5
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-02.webp",
+        "5dada5ce39062eeca24cd4e9e1b4d7ba904955ebc937d721b00435aa2e18ca91",
+        6
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-03.webp",
+        "6570537a648beba0721664cbf61ab96e2ec489044bbe6e6ad5c229306b623113",
+        21
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-04.webp",
+        "1ca14e9bc03546ee972c100029621bce9a50aadb1bf576f916ecc81374863935",
+        22
+      ],
+      [
+        "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-05.webp",
+        "efd415677ff72512aa900158d501480ab30bf38aef73e2b403a937706092676d",
+        23
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2021-round-1-q1": {
+      "title": "金星磷化氢与四羟甲基鏻盐",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a",
+          "body": "PH3为三角锥，P三个P–H键和一孤对，四电子域，不能画成平面三角。"
+        },
+        {
+          "label": "b(i)",
+          "body": "P在PH3中为−3，在H3PO4中为+5。"
+        },
+        {
+          "label": "b(ii)",
+          "body": "PH3+2O2→H3PO4，P失8电子，两个O2得8电子。"
+        },
+        {
+          "label": "c(i)",
+          "body": "PCl3+3LiH→PH3+3LiCl。"
+        },
+        {
+          "label": "c(ii)",
+          "body": "Ca3P2+6H2O→2PH3+3Ca(OH)2。"
+        },
+        {
+          "label": "c(iii)",
+          "body": "4H3PO3→PH3+3H3PO4。P(+3)中1个还原至−3、3个氧化至+5，电子6=3×2。"
+        },
+        {
+          "label": "d",
+          "body": "候选阳离子[P(CH2OH)4]⁺，四个等价羟甲基，13C一个峰，1H的CH2与OH两个环境且OH可D2O交换。阳离子Mr≈155.11；2×155.11+96.06=406.28，对应题给406.272，故阴离子SO4²⁻，盐为[P(CH2OH)4]2SO4。若HSO4⁻一对一则Mr≈252，排除。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2021-round-1-q2": {
+      "title": "碳捕集循环的守恒与热力学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a",
+          "body": "CaO+CO2→CaCO3。"
+        },
+        {
+          "label": "b",
+          "body": "CaCO3→CaO+CO2。"
+        },
+        {
+          "label": "c",
+          "body": "2H2S+3O2→2SO2+2H2O。"
+        },
+        {
+          "label": "d",
+          "body": "2CaCO3+2SO2+O2→2CaSO4+2CO2，硫从+4氧化至+6，钙保持+2。"
+        },
+        {
+          "label": "e",
+          "body": "K2CO3+Ca(OH)2→CaCO3+2KOH，KOH在循环中再生。"
+        },
+        {
+          "label": "f",
+          "body": "空气接触器CO2+2KOH→K2CO3+H2O，ΔH°=[−1151.2−285.8]−[−393.5+2(−424.8)]=−193.9 kJ mol⁻¹。"
+        },
+        {
+          "label": "g",
+          "body": "已读正式空白册，g勾The standard enthalpy change is zero。四反应标准态中间物抵消，CO2→CO2，标准反应焓0；实际分离仍需能耗。"
+        },
+        {
+          "label": "h",
+          "body": "已读选项，h勾The entropy change of the universe is positive，以及The entropy change of this direct air capture process is negative。把稀CO2从空气混合物分离成较纯物流，混合熵下降；实际不可逆过程必须由外界更大熵增补偿。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2021-round-1-q3": {
+      "title": "乙酰丙酸脱水与钌氢配合物谱学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a/b",
+          "body": "乙酰丙酸为CH3COCH2CH2COOH，官能团酮及羧酸，分子式C5H8O3。羧酸OH不额外归为醇。"
+        },
+        {
+          "label": "c",
+          "body": "线性果糖按CH2OH为C1、羰基为C2编号，成五元环时C5上羟基O与C2羰基碳成键，圈这两个原子。"
+        },
+        {
+          "label": "d(i)",
+          "body": "定义果糖呋喃环O–C2–C3–C4–C5–O，C2带OH与C1H2OH，C3/C4各OH，C5带C6H2OH。A由C2的OH与C1的H脱水，生成外环C2=C1(H)(OH)，其他位置不变。C1烯醇OH互变为CHO，C2获H，即题图B。"
+        },
+        {
+          "label": "d(ii)",
+          "body": "另三个三取代烯，保持原五元环：①C3=C4，去C3OH与C4H，保留C4OH；②C3=C4，去C4OH与C3H，保留C3OH；③C4=C5，去C4OH与C5H，保留C5CH2OH。此处按题意非H取代基计数。C2=C3去C2OH后两烯碳都无H（四取代），排除；C5=C6为末端CH2（二取代），排除。正式答题册未额外给位置框架，已重读。"
+        },
+        {
+          "label": "e",
+          "body": "沿B环定义C2带CHO，C5带CH2OH。两条通向芳香呋喃E的路径分别先脱去C3OH+C2H形成C2=C3（保留C4OH），或先脱C4OH+C5H形成C4=C5（保留C3OH）。两单烯中间体即C/D，随后另一对再脱H2O得两烯键；C/D两名字可互换但结构须全。 已读空白册C/D共用无编号结构框，二者可交换标签。"
+        },
+        {
+          "label": "f",
+          "body": "E为羟甲基糠醛C6H6O3，水解生成C5H8O3及F；配平E+2H2O→乙酰丙酸+HCOOH，F甲酸，含宽OH及羰基IR峰符合。"
+        },
+        {
+          "label": "g",
+          "body": "两个氢为H⁻，CO与PPh3中性，Z=+2。"
+        },
+        {
+          "label": "h",
+          "body": "用八面体±x、±y、±z表示，P简称A、H简称B、CO为C。已给异构体A在±z及+x，B在−x/+y，C在−y，为mer-A、cis-B。另两种：①fac-A取+x/+y/+z，B取−x/−y，C取−z；②mer-A取±z/+x，B取±y，C取−x，为trans-B。三者均有镜面对称而无对映异构体；不把镜像重复计数。 已读空白册，已有一种加另两种，各均勾No，最后一框可留空。"
+        },
+        {
+          "label": "i",
+          "body": "图中PX/PW等价，PY独立，为A2B的31P体系。等价两P互不裂分，各被PY裂为双峰（积分2）；PY被两等价P裂为三重峰（积分1），故一组双峰及一组三重峰，积分2:1。 已读选项，勾one triplet and one doublet。"
+        },
+        {
+          "label": "j",
+          "body": "HJ与CO trans、与三个P cis；HK与PY trans。故HK对应−8.80ppm，74Hz为HK–PY；其与PX/PW各28Hz形成triplet。HJ对应−6.83ppm，与PX/PW各31Hz形成triplet、与PY15Hz形成doublet。共用HJ–HK=6Hz。表依题序6、31、31、15、28、28、74Hz。 已读正式表按左右两列填：左列HJ–HK6、HJ–PW31、HJ–PX31、HJ–PY15；右列HK–PW28、HK–PX28、HK–PY74。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

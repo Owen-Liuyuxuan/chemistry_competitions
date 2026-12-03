@@ -1,0 +1,76 @@
+{
+  "agent": "theory_final_resume",
+  "frozen_at": "2026-12-03T12:05:37+00:00",
+  "packet_sha256": "4dfefc569e36bf601ae4fde42e7ed9644e7b7cd105cf05503c8a142ff8cbc915",
+  "sources": {
+    "ccho-2021-final-2-q7": [
+      [
+        "derived/ccho-2021-juesai-grading-2/q07-solution-01.webp",
+        "414d777c26110750cea4e76a42fcbf12470788c2c09002b23c759d2d0d3cc838",
+        15
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q07-solution-02.webp",
+        "30194d96dd11cc667df149e059d35c778ee42978d82915aad68571a4fdeafeef",
+        16
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q07-solution-03.webp",
+        "7eca341b076495122cb03930dd285810ee3de03d722ec65fa77f08639156bc3a",
+        17
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q07-solution-04.webp",
+        "f44d7f81017273d302463b07e171b0cda875b60a15d2eb5550eb372bd99315d2",
+        18
+      ]
+    ],
+    "ccho-2021-final-2-q8": [
+      [
+        "derived/ccho-2021-juesai-grading-2/q08-solution-01.webp",
+        "8a2a1e3220c78dbcd3b175caed3313a5f81e98d906840631aa4c2a900cfc84f2",
+        18
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q08-solution-02.webp",
+        "6e78a37b74c681e82ec117b3c31d6003dc3b485d50e7c44e763788817c528e23",
+        19
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2021-final-2-q7": {
+      "verdict": "corrected",
+      "comparison": "7-1-1环状五元膦鎓D及开环癸氧基膦鎓E与官方结构相同，A可形成五元活性环而B/C不能的解释一致。7-1-2二正癸醚F及7-1-3邻C–Cσ参与形成非经典降冰片基正离子、外面进攻保持exo，与官方完全相合。7-2-1 Aα亚甲基四氢萘酮、Bα膦酸酯再氨甲基化、C四元N–O–CH₂–CH₂环、D NsNH₂，全部与独立候选相符。7-2-2官方甲醛与盲稿净C+H₂O→D+2HCHO相容，图中也显示一份来自环裂解、一份来自亚胺水解。7-2-3 Bα碳缺可去质子化H、不能再走四元HWE消除生成A相符。对盲稿尚未锁定的C具体环及非经典阳离子桥连现由官方图补确认，故按已补完整结构处理。",
+      "checks": [
+        "D阳离子P连Ph₂、CH₂和环酚O，总四σ形式P⁺，配OTf⁻，符合分子式。",
+        "E打开P–OAr后恢复酚OH，同时P–O癸链保留，18O转入P=O与示踪吻合。",
+        "C的N–O–CH₂–CH₂四元环裂解成HCHO和NsN=CH₂，后者加H₂O再生NsNH₂与HCHO。",
+        "B的α碳有两个环C邻键、P和CH₂NHNs，不能再失α-H生成HWE碳负离子。"
+      ],
+      "pitfalls": [
+        "分离到的B不代表主反应中间体，需用独立转化实验检验。",
+        "计量和同位素给的是成键限制，应一起核对，单看分子量不够。",
+        "邻基参与可使总体构型保持，不能以Mitsunobu名词机械判必反转。"
+      ],
+      "teaching": [
+        "把实验一、二、三分别转换成“可作为中间体”“旁路”“不稳定供体”的逻辑约束，再用原子账统一。"
+      ]
+    },
+    "ccho-2021-final-2-q8": {
+      "verdict": "partial",
+      "comparison": "与官方参考对照时保持该强毒性神经毒素具体合成部分的限制。8-1特定B/F、8-2具体路线关键中间体及8-3该目标的精确构型控制图继续留缺口。仅核对普适概念：酸在反应初期促进手性胺与醛形成亚胺/亚胺鎓，并在后期促进中间体水解使催化剂再生，官方文字与盲稿的一般酸共催化判断相符。该概念核对不能代表整道合成题已解。",
+      "checks": [
+        "催化循环需同时解释活化与再生，酸对缩合和水解的催化作用均需列入。",
+        "不对称催化依靠两条非对映过渡态的能差实现面选择，普适原理不等于特定目标路线的可执行构型图。"
+      ],
+      "pitfalls": [
+        "不能只写酸使反应更快，而应指出它作用于循环的哪些一般步骤。"
+      ],
+      "teaching": [
+        "以普通不饱和醛的抽象模型讲亚胺鎓活化、面选择与水解再生，保持概念学习范围。"
+      ]
+    }
+  },
+  "blind_sha256": "2613621869532b3fe51e66408e53fed57dc035be5972bdd8540480b7038fab40"
+}
