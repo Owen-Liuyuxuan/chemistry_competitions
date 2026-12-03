@@ -1,0 +1,136 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T03:37:19+00:00",
+  "packet_sha256": "a77cdb565b67ef967bd0b80bb3fcbb8ac5916dc5c7b5752e45a0156f21bb9692",
+  "sources": {
+    "ccho-2022-final-1-q7": [
+      [
+        "derived/ccho-2022-juesai-1/q07-problem-01.webp",
+        "4b9c153938ca421d89aec68d01523a2a9efd2b37a68fb6d26ad768f36c1a89d9",
+        5
+      ],
+      [
+        "derived/ccho-2022-juesai-1/q07-problem-02.webp",
+        "d25887c42c31873a212e968cc4e38e38198074b353c49b83fcb3f318a747cdad",
+        6
+      ]
+    ],
+    "ccho-2022-final-1-q8": [
+      [
+        "derived/ccho-2022-juesai-1/q08-problem-01.webp",
+        "5c2f9b72bb5665fa4eed76c52a40b0f2170ac2120909889a1a5be130af5a9789",
+        6
+      ],
+      [
+        "derived/ccho-2022-juesai-1/q08-problem-02.webp",
+        "d764ff7890bbdd752ea45ccdffff326d114af4418ab554a6eb5a76f12f621f5b",
+        7
+      ]
+    ],
+    "ccho-2022-final-1-q9": [
+      [
+        "derived/ccho-2022-juesai-1/q09-problem-01.webp",
+        "a9e5fd0892b36163886574b21b50c58f6d0ced0d5d6ee61269367679903c3f3a",
+        7
+      ],
+      [
+        "derived/ccho-2022-juesai-1/q09-problem-02.webp",
+        "5b5f966faefa569afb9e65181abfc899839dd1c0060ab76c86fe716c18806e6e",
+        8
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-final-1-q7": {
+      "title": "芳构化驱动的卤化氢转移",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "7-1-1",
+          "body": "B可分解给甲苯、乙烯及HI，总计C₉H₁₃I→C₇H₈+C₂H₄+HI，芳构化提供驱动力。HI加苯乙炔按Markovnikov给PhC(I)=CH₂。候选步骤为环二烯受质子化形成环己二烯基正离子，再经侧链C–C断裂与β-I消除释放乙烯，I⁻捕获苯基稳定的烯基正离子。C/D/E三张的准确发生先后与正电荷位置未独立锁定。"
+        },
+        {
+          "label": "7-1-2",
+          "body": "Ph₃C⁺先从环饱和CH₂夺H⁻，得C₉H₁₂I⁺二烯基正离子；1,2侧链迁移并去H⁺恢复芳香性，H候选为邻-(2-碘乙基)甲苯，分子式C₉H₁₁I。侧链/Me哪一个迁移及其精确连键尚未唯一判定。"
+        },
+        {
+          "label": "7-2-1",
+          "body": "trans-J为偕二氯双环[3.1.0]骨架，可经消除HCl及三元环开环增大共轭，L候选为带Me和两个Cl的六元环二烯。根据J分子式失HCl后仍保留两个Cl，具体双键/氯位置尚未锁定。"
+        },
+        {
+          "label": "7-2-2",
+          "body": "反式与顺式区别影响可消除H/Cl相对反式共平面条件及三元环σ轨道开环配合。trans更能进入有利的协同开环消除几何，cis需要不利构象或竞争过程，因此慢、收率低。尚未确定题图关键断键对应哪一对。"
+        },
+        {
+          "label": "7-2-3",
+          "body": "M缺少J三元环端的Me，其相应环开裂不能生成同程度稳定的取代正离子/共轭产物，不能顺利触发HCl转移。需进一步核实是碳正离子稳定性还是特定邻位H几何主导，保留解释缺口。"
+        }
+      ],
+      "uncertainties": [
+        "C/D/E和L精确结构、H迁移方向及7-2专属开环机理均未独立唯一确定。"
+      ]
+    },
+    "ccho-2022-final-1-q8": {
+      "title": "硝基芳烃光氧化裂解",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "8-1-1 A/B",
+          "body": "硝基N=O受光与烯烃形成含N/O加成物，候选A为五元N(Ar)–O–CH(ArF)–CMe₂–O环，候选B为四元N(Ar)(O⁻)–O–CH(ArF)–CMe₂的氮氧化物，二者均能断原C=C形成两羰基。A/B身份与N–O/C–O准确连键尚未独立确定。"
+        },
+        {
+          "label": "8-1-1 C",
+          "body": "C₁₄H₉FN₂O含p-CNC₆H₄、p-FC₆H₄和一个CH，候选为p-CNC₆H₄–N⁺(O⁻)=CH–C₆H₄F(p)硝酮。总C为7+7=14，总H为4+4+1=9，N为腈N与硝酮N，O1。"
+        },
+        {
+          "label": "8-1-2",
+          "body": "硝酮受光可闭为三元氧氮杂环D（N–O–CHArF环，N连p-CNC₆H₄），再重排为N-(p-氰基苯基)-p-氟苯甲酰胺E，三个同分异构体均可满足题给分子式。未独立确定酰胺迁移是否恰为此方向。"
+        },
+        {
+          "label": "8-2-1",
+          "body": "F的两个金刚烷烯碳可形成与A同类的N/O环加成物H，位阻保护使加成物低温可分离。水解分支J的C₁₂H₁₁F₃N₄O₃与G骨架相同，候选为一个NO₂被还原成NHOH的芳羟胺，其余NO₂和吡唑不变。无水MeCN分支K比J多C₁₂H₁₅N，说明MeCN也可能参与捕获一个金刚烷含N中间体，未独立写定K与H精确结构。"
+        },
+        {
+          "label": "8-2-2",
+          "body": "通过可稳定H把光加成和后续裂解分开，并改变是否有水以判断水是否参与O转移或中间体捕获。不能由终产物羰基单独判断最初是几元N/O环。"
+        }
+      ],
+      "uncertainties": [
+        "A/B环结构及K连键未锁定，C/D/E与J为分子式一致候选，待评分。"
+      ]
+    },
+    "ccho-2022-final-1-q9": {
+      "title": "尿素导向的氨基酸α芳基化",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "9-1 B",
+          "body": "亮氨酸N甲酰胺的αNH₂与tBuCHO先成亚胺，末端NHMe加成封成五元咪唑烷酮。按环顺序N1(Me)–C2(=O)–C3(H)(iBu)–N4(H)–C5(H)(tBu)–N1。iBu=CH₂CHMe₂。"
+        },
+        {
+          "label": "9-1 C",
+          "body": "N4被(对氟苯基)(甲基)氨基甲酰氯酰化，C为B的N4–C(=O)–N(Me)–ArF衍生物，环N1仍Me，C3仍H。"
+        },
+        {
+          "label": "9-1 D",
+          "body": "KHMDS去除C3-H，α碳负离子在分子内进攻NMe连接的ArF ipso位，C3–Ar成键并断Ar–NMe，产生N4–C(=O)–NHMe，D保留五元环且C3改为同时连iBu与p-FC₆H₄。C/D同分子式符合只迁移。"
+        },
+        {
+          "label": "9-2",
+          "body": "中间体顺序候选为①C3负离子/与羰基O离域的烯醇盐，②C3–Aripso新键形成、芳环失芳香性的螺Meisenheimer加成体（原Aripso–NMe仍在），③切Ar–NMe恢复芳香性，负电荷留尿素NMe，再质子化得到D。若未活化芳基通过协同Smiles过渡态则第二项可能非真实极小中间体，需评分核对。"
+        },
+        {
+          "label": "9-3-1",
+          "body": "NaH/MeI将D尿素末端NHMe甲基化成NMe₂，其余环与C3-Ar/iBu不变。该N失去N–H后可抑制后续不期望环化。"
+        },
+        {
+          "label": "9-3-2",
+          "body": "F的4芳H、NH1、NMe3及iBu9个H指向一个NMe、一个NH的5-(对氟苯基)-5-异丁基海因候选，环为N(Me)–C(=O)–NH–C(ArF)(iBu)–C(=O)五元环。tBuCH缩醛保护基水解脱去，尿素NHMe进攻原酰胺羰基并脱甲胺可形成海因；NMe与NH在环上的具体相邻编号需进一步核。"
+        }
+      ],
+      "uncertainties": [
+        "9-2三中间体的加成体/消除先后和F海因NMe位置待评分确认。"
+      ]
+    }
+  }
+}

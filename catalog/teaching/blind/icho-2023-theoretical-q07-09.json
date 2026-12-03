@@ -1,0 +1,239 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T03:38:10+00:00",
+  "packet_sha256": "9235770017c79e6e9661517672480c506c23b90a1ff38706c7bd11c88ca8ef8c",
+  "sources": {
+    "icho-2023-theoretical-q7": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q07-problem-01.webp",
+        "9911352cb67906e4b76682ed86e43b378bcf01666da2078b54e772b379a1a1f8",
+        60
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q07-problem-02.webp",
+        "78f270a90d7f3054d52fb1d5661e67fe1c778a7136cd50c8010a8661716f262d",
+        61
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q07-problem-03.webp",
+        "21d80be021cc59ffc86723dd8d2b0933daef00bffa030f95ade02e8db7fc5cf7",
+        62
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q07-problem-04.webp",
+        "58513b655af9ebe309397d3462656f29d8a5374ceeb3b24b90e746f56b77c689",
+        63
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q07-problem-05.webp",
+        "ff02dd7326ac212cfc8e4284eab6784bc9cba25425bd000061989c4d82166567",
+        64
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q07-problem-06.webp",
+        "e5e14d8dd6159aba0aa17532b0ace657f17e08880b69997ca57794b8b21cbe7a",
+        65
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q07-problem-07.webp",
+        "3095b5095fa6680914e1171888263a16bf38222224d55e3e4877c9c0a9b3a8ca",
+        66
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q07-problem-08.webp",
+        "8e9df819a547cbe7a75bc5873af16a7860d68a5a38b736b910cf3752acc6e5d4",
+        67
+      ]
+    ],
+    "icho-2023-theoretical-q8": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q08-problem-01.webp",
+        "c75524694d32ec193bd5172a6c2d31e2d9ff2c1c2523f76ef2531475031e61ca",
+        68
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q08-problem-02.webp",
+        "85766cdafc4440a55c6dd52b5d59f5c82109436f71417f3c9f569c3f490a6aad",
+        69
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q08-problem-03.webp",
+        "390159c4c6739f33686287d9df727608cf8637f26bf5dfa9fe3353f4a3f8a363",
+        70
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q08-problem-04.webp",
+        "44d1fc5420cba043caac7eeb9f91b111db6a3d80d2340b38180e05ed7d412831",
+        71
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q08-problem-05.webp",
+        "b8328a78e4f78de44d9982050035c331e6c8720eb1e739c8df0496835ca61ea7",
+        72
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q08-problem-06.webp",
+        "d7a06858ca7976cbc1fc8a465870d8eff5c90dcc56480604aba34f91303baadc",
+        73
+      ]
+    ],
+    "icho-2023-theoretical-q9": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-01.webp",
+        "952dc9da8bd9f76c08ebf81d64597154888591bdde52077db092da6a433e85b3",
+        74
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-02.webp",
+        "0058a6f174b4c058446874150b14a2cb94887e6656712cb86554a0709ad38102",
+        75
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-03.webp",
+        "ef8012e921b1b68356bdca86b9200b24a5cc455a0c1cfe7738a28e4b54cc4197",
+        76
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-04.webp",
+        "a035472e694bc51de4f760758c44d1e7e89080c6e5b64fe80d3010858568dcb5",
+        77
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-05.webp",
+        "7ddd070f8309de4216bd242f5511852bb2f635aec1cbfad5d4794a252d7de8e6",
+        78
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-06.webp",
+        "1061d2ca6c81a95f6b1ec95cde771b0aaec287e1f0f4adedeacd9c205c61c536",
+        79
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-07.webp",
+        "ee50a884d40f0cdc3fb7197d6948e1da1817d22b523bfe0c64cf2660efe70c34",
+        80
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-08.webp",
+        "541e251b64abcd50661a350a65b6435626569f552f6a0485bcaebe9afc454b36",
+        81
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-09.webp",
+        "473a1d15c05b553a0fb502b4230728c5415b54d2edd7f05a03815ddbda957b85",
+        82
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-10.webp",
+        "b1e92bbe515c9ff6112c3db56b212a315b4bf59861695e427808cf4ca2f3ce9c",
+        83
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q09-problem-11.webp",
+        "3af26820c7d8c45a02b0fd31f6cf2fb553d5cb5cd9bd05661fb58aca4100af1c",
+        84
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2023-theoretical-q7": {
+      "title": "酶动力学的等价表达、双底物与多位点反演",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "7.1",
+          "body": "vmax=k3[E]0且[ES]max=[E]0。勾左上k3[E]0[S]0/([S]0+KM)、中下k3[E]0/(1+KM/[S]0)、右上j[ES]max。其余的游离[E]、多乘ESmax或额外浓度分母均不等价。"
+        },
+        {
+          "label": "7.2",
+          "body": "勾上排中间v0对v0/KM（y=KM x恒正比）和下排右侧[S]0/v0对[S]0（y=x/vmax+KM/vmax）。题目没禁止横轴含纵轴，故不能因中间选项没有实验拟合用途而排除其数学线性。"
+        },
+        {
+          "label": "7.3",
+          "body": "令[B]0=c0，v0=[k[E]0c0/(K+c0)]×[A]0/(K+[A]0)。所以对A的KM=K，vmax=k[E]0c0/(K+c0)。"
+        },
+        {
+          "label": "7.4",
+          "body": "两个独立结合位点、随机次序结合，E+A⇌EA，E+B⇌EB，EA+B⇌EAB，EB+A⇌EAB，各解离常数K。只有EAB以k转为E+PA+PB。快速预平衡[E]0=[E](1+A/K)(1+B/K)，故[EAB]=[E]0AB/[(K+A)(K+B)]，恢复题式。"
+        },
+        {
+          "label": "7.5",
+          "body": "Eadie图上两条平行陡线的KM相等，第三条较平缓。C亲和力高于B，故KM,C<KM,A=KM,B。C的k3=10200/60=170s⁻¹。总PA+PB≤5.94e6/3600=1650s⁻¹，PC≥373，至少需3个C位点，且A/B至少各1，所以位点A/B/C=1/1/3。于是k3,A+k3,B=2023−510=1513。按题面明说εA:εB:εC=3:2:5，且KA=KB，得k3,A=907.8、k3,B=605.2s⁻¹。k2,C=170exp[−1266/(RT)]=102.010s⁻¹，KC=(170+102.010)/1.57e7=1.73255e−5M。εC=9.812e6，KA=KB=1.54197e−4M。两个k2相等只能A和C相等，若B=C则k2,A为负。故k2,A=102.010，k2,B=404.610s⁻¹；k1,A=k1,B=6.54884e6M⁻¹s⁻¹。表格A为1/6.54884e6/102.010/907.8/1.54197e−4，B为1/6.54884e6/404.610/605.2/1.54197e−4，C为3/1.57e7/102.010/170/1.73255e−5。这里把3:2:5按题文当每位点效率比；若是未归一的总产物浓度，因C有3位点须另除3，KA/KB及k1,A/B会改变，待核对题意。"
+        }
+      ],
+      "uncertainties": [
+        "7.5明确采用题面给出的每位点催化效率3:2:5；若产物比是总浓度而非每位点归一，C三位点因子需要另计，物理解释仍有歧义。"
+      ]
+    },
+    "icho-2023-theoretical-q8": {
+      "title": "Nazarov电环化与Capnellene的连键追踪",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "8.1",
+          "body": "五p轨道开链Hückel解ψm(j)∝sin(mjπ/6)。从低到高相位为ψ1+++++、ψ2++0−−、ψ3+0−0+、ψ4+−0+−、ψ5+−+−+，节点数0/1/2/3/4。五碳正离子共4π电子，ψ1和ψ2各↑↓，HOMOψ2、LUMOψ3。"
+        },
+        {
+          "label": "8.2",
+          "body": "4π热电环化顺旋conrotatory允许，光激发后对旋disrotatory允许。按端基p相位同/异向连续重叠判断，热对旋和光顺旋不选。"
+        },
+        {
+          "label": "8.3",
+          "body": "给初始五原子链编号C1=C2–C3(=O)–C4=C5，C1带Me、C5相邻环碳带OH。闭C1–C5键形成中央五元环，保留两侧六元环及OH，随后形成C4=C5烯酮（该侧有H，C1为甲基取代季碳不能作对应脱氢位）。A顺旋、B对旋使新C1/C5相对构型相反，可各给一对映成员。预计A两外环稠合按顺旋得到异面，B同面；这一具体楔线指认仍未独立完全确定。6.7ppm来自中央环共轭烯氢。"
+        },
+        {
+          "label": "8.4",
+          "body": "D选列表第1项CH2=CHMgBr，对醛1,2加成得二烯丙醇，再MnO2氧化为E。第2项NaBH4先耗掉醛羰基，第3项乙烯溴/Pd缺交叉偶联所需配对官能团，第4项CuI使反应偏1,4加成不形成所需乙烯基醇，故其余不选。"
+        },
+        {
+          "label": "8.5",
+          "body": "沿E的烯酮链编号a=b–c(=O)–d=e，其中a为原环中不连羰基的烯碳，b为原环连羰基碳，d为右侧乙烯CH，e为末端CH2。F闭a–e形成第二五元环，中央c=O保留，b有H可脱质子形成b=a或d=e之一；倾向新五元环中c–d共轭双键以供后续1,4甲基加成。G由F共轭加Me到β位，对应后续I下桥头Me，上桥头H与其同面。H由G羰基c加入乙炔负离子成c(OH)(C≡CH)，末端酸重排成I的乙酰侧链。最终I给定cis稠合H/Me可反推G同关系，但F确切双键迁移及H乙炔醇新中心构型尚未唯一确认。"
+        },
+        {
+          "label": "8.6",
+          "body": "I右环按顶桥头u、乙酰所连α碳v、β烯碳w、CH2 x、底桥头z编号，uH与zMe同面。J由乙烯基铜1,4加到w，v质子化，保留v–COCH3。K使w–CH=CH2臭氧断裂为w–CHO，原末端C放出甲醛，9.61ppm属于该醛。K乙酰CH3烯醇化攻w–CHO，闭v–C(=O)–CH2–CH(OH)–w五元环，脱水得L的三环共轭烯酮；Pt氢化该新C=C得M，最后MeLi加羰基再脱水把此羰基转成环外=C H2，符合给定Capnellene。J/K新v/w相对楔线及L/M跨环稠合构型需评分确认，不能仅由条件唯一写出。"
+        }
+      ],
+      "uncertainties": [
+        "8.3 A/B的具体楔向、8.5 F双键/加成位点与H新中心、8.6 J–M精确相对构型尚未独立锁定；已保留连键追踪与条件推导。"
+      ]
+    },
+    "icho-2023-theoretical-q9": {
+      "title": "Kolbe脱羧与烯醚氧化偶联",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "9.1",
+          "body": "初酸为C8H17CH2COOH，脱羧得到九碳基团，A=n-C18H38正十八烷。B=CO2使石灰水反应，C=H2可燃。"
+        },
+        {
+          "label": "9.2",
+          "body": "令R=C8H17CH2。阳极2RCOO⁻→R–R+2CO2+2e⁻。阴极2MeOH+2e⁻→H2+2MeO⁻。总式2RCOO⁻+2MeOH→R–R+2CO2+H2+2MeO⁻。如以酸写，则2RCOOH→R–R+2CO2+H2，碱为酸碱媒介。"
+        },
+        {
+          "label": "9.3",
+          "body": "RCOO⁻失e形成RCOO•，断C–CO2得到R•+CO2，两R•耦合R–R。这里所见PhCH2CH2Ph对应后文苄基自由基偶联。"
+        },
+        {
+          "label": "9.4",
+          "body": "D=PhCH2COOH或其苯乙酸根，E=PhCH2•，F=PhCH2⁺，G=PhCH2C(=O)OCH2Ph苯乙酸苄酯，H=PhCH2OCH3。苄正离子共振稳定使第二次氧化易发生。"
+        },
+        {
+          "label": "9.5",
+          "body": "I的酸碳脱羧后链端自由基•CH2–CH2–O–CH2–CH=CH–CO2Et，5-exo加到靠近醚的烯碳，形成四氢呋喃环，末端α酯自由基与乙酸根产生的Me•偶联。K/L为EtO2C–CH(CH3)–(tetrahydrofuran-2-yl)，环C2和外链CH各一新中心，两非对映异构体（每种可能外消旋），cis/trans相对关系不同，使外链Me双峰和乙氧基Me三重峰略异。"
+        },
+        {
+          "label": "9.6",
+          "body": "N的M108为苯甲醇PhCH2OH，O的M214为氢化苯偶姻PhCH(OH)CH(OH)Ph。O由两个106苯甲醛加2H偶联，强吸附表面更有利于两分子相遇。"
+        },
+        {
+          "label": "9.7",
+          "body": "P为原N-酰基噁唑烷酮侧链的TIPS烯醇硅醚，将原N–C(=O)–CH2–CH(Me)–CH2–CH2–furan改成N–C(OTIPS)=CH–CH(Me)–CH2–CH2–furan，其余手性辅助基保持。Q由原酰基α碳与呋喃3位形成新键闭六元环，酸处理恢复酰基，形成与呋喃2/3边稠合的环己烷，带Me和N-酰基噁唑烷酮。R是该酰基被LiBH4还原成CH2OH并切去辅助基，保留稠合呋喃、Me，式C11H16O2。R氧化/HWE/还原延长成题给ring–CH2CH2CO2Me，随后Tebbe反应为ring–CH2CH2C(OMe)=CH2。最后S应经氧化分子内烯醚/呋喃偶联成三环，分子式不变意味着净形式环加成或π键重分布；候选在末端CH2与融合呋喃3位之间成新键，但第二新键或甲氧基重排方式未能唯一确定，保留缺口。"
+        }
+      ],
+      "uncertainties": [
+        "9.7最后S三环精确连通及P烯醇双键E/Z未独立唯一确定，Q/R连键按后续题给中间体倒推，需对照。"
+      ]
+    }
+  }
+}

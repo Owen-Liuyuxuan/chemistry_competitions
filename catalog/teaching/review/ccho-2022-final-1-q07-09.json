@@ -1,0 +1,104 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T03:38:31+00:00",
+  "packet_sha256": "4af69606675e94b6217f00ee4e842af28fca057fd0ab48930bcc667a93fc3a4d",
+  "sources": {
+    "ccho-2022-final-1-q7": [
+      [
+        "derived/ccho-2022-juesai-grading-1/q07-solution-01.webp",
+        "347c50ec60bf58f72f6a12e412ee19829ddc9c0036e4f8351df4e3578143bbe4",
+        16
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q07-solution-02.webp",
+        "0245e5fe2e6b1eb02cf50c59af8f15a7b6bbf63c86b91a517c2b68fe4c2fbea5",
+        17
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q07-solution-03.webp",
+        "8835a237e29c02ba016da2df4e5793ac5bc040df49985570acc6900e08c0509e",
+        18
+      ]
+    ],
+    "ccho-2022-final-1-q8": [
+      [
+        "derived/ccho-2022-juesai-grading-1/q08-solution-01.webp",
+        "8714d30ec77925c15afafe98121503f2e1e4bcec508a909f9672a597e06a44ac",
+        18
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q08-solution-02.webp",
+        "cf92978f7393cfb6088d402ee47cce567536b618f3067d6459005a808cb04136",
+        19
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q08-solution-03.webp",
+        "8835a237e29c02ba016da2df4e5793ac5bc040df49985570acc6900e08c0509e",
+        20
+      ]
+    ],
+    "ccho-2022-final-1-q9": [
+      [
+        "derived/ccho-2022-juesai-grading-1/q09-solution-01.webp",
+        "7bf16a904634d044178d4c93f3c962f861d90bd801f0c526d81fc4392ade3b50",
+        20
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q09-solution-02.webp",
+        "1b22dd5be25cb1f3b7dad1bb5ddd645c05e3ae2edd2fbee5f5b472e0681c2351",
+        21
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-final-1-q7": {
+      "verdict": "corrected",
+      "comparison": "对照评分第16–17页。7-1-1 C为苯乙炔质子化的Ph–C⁺=CH₂与TsO⁻离子对；其从B夺I形成F及D，D是原环C1仍带Me而侧链变–CH₂CH₂⁺的二烯，随后断环C1–侧链键放乙烯，E为带Me的离域环己二烯基正离子，最后去H⁺芳构化为甲苯。盲稿总产物计量正确，先环质子化的猜测须订正。7-1-2 H确为邻-(2-碘乙基)甲苯，与候选匹配。7-2-1 L为邻氯甲苯，盲稿仅失一HCl的含两个Cl二烯不对，末产物已芳构化。7-2-2慢的原因是cis-J的额外直立C4–Cl增加C6偕二氯周围位阻，阻碍B(C₆F₅)₃靠近夺Cl；盲稿反式共平面消除解释需换为Lewis酸接近的位阻。7-2-3 M开三元环后为较不稳定的无Me取代碳正离子O，J相应N有Me稳定，与盲稿稳定性思路一致。",
+      "checks": [
+        "C的C⁺在苯基相邻碳，捕I得题给Markovnikov产物。",
+        "D断C–C时侧链两碳成为乙烯，E去H后恢复芳环。",
+        "L只保留一个Cl，芳构化过程中比盲稿假设更多地释放卤化氢，J用量0.65eq小于炔烃1eq也提示可不止一当量HCl。"
+      ],
+      "pitfalls": [
+        "顺反速率差需定位到本题决速夺Cl，不可仅套反式消除。",
+        "追踪中间体必须同时跟踪正电荷和离去I，不能只列总副产物。"
+      ],
+      "teaching": [
+        "从炔烃质子化开始画离子对，沿I转移、C–C断裂和去质子逐步移动电荷。将椅式中额外直立Cl标出再比较Lewis酸可接近方向。"
+      ]
+    },
+    "ccho-2022-final-1-q8": {
+      "verdict": "corrected",
+      "comparison": "对照评分第18–19页。8-1-1 A为盲稿所列的五元N–O–CH(ArF)–CMe₂–O环；B仍是五元环，但连键为N–O–CMe₂–O–CH(ArF)–N，属于1,3,4型相邻关系变化，盲稿把B设为四元氮氧化物须订正。C为p-CNC₆H₄–N⁺(O⁻)=CH–C₆H₄F(p)，8-1-2 D为该硝酮的三元氧氮杂环、E为N-(对氰基苯基)-对氟苯甲酰胺，均与候选相符。8-2-1 H与A同样是N–O–C–C–O五元环，两个碳各为金刚烷骨架原烯碳；J为一NO₂被还原成NHOH的G衍生物，与候选一致。K保留一个金刚烷碳，构成Ar–N–O–C(Ad)–N=C(Me)–环的五元杂环，新增N及CMe来自MeCN，原另一金刚烷碳以酮I离去。8-2-2具体探针是邻位3,5-二甲基吡唑的吡啶型N，可分子内捕获氮宾形成N–N键；盲稿只讨论水参与，漏掉本题设计的氮宾捕获目的。",
+      "checks": [
+        "A中两个原烯碳彼此仍相邻，B中其中一个原烯碳与N成键，不能把两者都称同一加成环。",
+        "C/D/E逐项保留C₁₄H₉FN₂O，同分异构而非改变含氧量。",
+        "K比J多C₁₂H₁₅N，来自一个保留的金刚烷片段加MeCN参与，新增N提示腈捕获。"
+      ],
+      "pitfalls": [
+        "同分子式不能确定环连键，必须逐根数N–O、C–O和C–N键。",
+        "机理探针的特殊官能团是设计线索，不能把溶剂效应作为唯一实验目的。"
+      ],
+      "teaching": [
+        "用两种颜色标原C=C的两个碳，再比较五元环A/B的邻接表。识别G的邻位吡唑N为何可捕获氮宾，连接探针设计与机理判别。"
+      ]
+    },
+    "ccho-2022-final-1-q9": {
+      "verdict": "corrected",
+      "comparison": "对照评分第20–21页。9-1 B实际为开链亚胺tBuCH=N–CH(iBu)–C(=O)NHMe，盲稿提前把B画成环，须订正；在后续酰化步骤才形成C所示N1(Me)–C2(=O)–C3(H)(iBu)–N4(CO–NMeArF)–C5(H)(tBu)五环。C与D的连键候选均匹配，D为芳基从尿素N迁移到C3且尿素末端变NHMe。9-2评分三中间体正是C3烯醇盐、形成C3–Aripso键的Meisenheimer螺加成体及切Ar–N恢复芳香性后的尿素NMe负离子，与盲稿三候选相符。9-3-1 NHMe甲基化为NMe₂正确。9-3-2 F为5-(对氟苯基)-5-异丁基-3-甲基海因，环连接N(H)–C(=O)–N(Me)–C(=O)–C(ArF)(iBu)–N(H)，与盲稿给出的NMe同时邻两羰基的连接吻合，评分确认其位置。",
+      "checks": [
+        "B只脱一H₂O生成C=N，不能仅因NHMe可成环就把独立中间体提前闭环。",
+        "C→D分子式不变，只有Ar–N断与Ar–C形成及质子位置变化。",
+        "F有四芳H、一个NH、一个NMe和iBu九H，与给定积分17H逐项对应。"
+      ],
+      "pitfalls": [
+        "分步反应题应按每个箭头给出的条件判断何时闭环，不能把后续稳定结构提前放到B。",
+        "Meisenheimer加成体需标芳环负电荷，而终态负电荷回到离去的尿素N。"
+      ],
+      "teaching": [
+        "先用脱水关系写开链B，再加入新羰基画C的保护环。用C/D同式量验证芳基迁移，并将F核磁信号逐组对应海因NH、NMe与异丁基。"
+      ]
+    }
+  },
+  "blind_sha256": "d612b5305462d030205a31b1a4a2562d58ca6f0086602cc69c2ff738e06bdb85"
+}

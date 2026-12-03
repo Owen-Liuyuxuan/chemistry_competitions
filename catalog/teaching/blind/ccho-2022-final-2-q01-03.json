@@ -1,0 +1,94 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T03:39:30+00:00",
+  "packet_sha256": "411020c87fd04e85f70ba824755dae5e3899d1b165f8d00f9bb0af80cb33d667",
+  "sources": {
+    "ccho-2022-final-2-q1": [
+      [
+        "derived/ccho-2022-juesai-2/q01-problem-01.webp",
+        "3f2337f69edddb88085f5faf1524f3834afb2c4e038f44a6fcad65b92cc1bc3a",
+        1
+      ]
+    ],
+    "ccho-2022-final-2-q2": [
+      [
+        "derived/ccho-2022-juesai-2/q02-problem-01.webp",
+        "7c04ee5b4c251f5d0df526e80af03ae6141ec2793343b8712b05eb105511aa1f",
+        1
+      ]
+    ],
+    "ccho-2022-final-2-q3": [
+      [
+        "derived/ccho-2022-juesai-2/q03-problem-01.webp",
+        "1a1522a53768d16032ccaeb170ef67e176db31a693472f243868bcda11f7ff06",
+        1
+      ],
+      [
+        "derived/ccho-2022-juesai-2/q03-problem-02.webp",
+        "2aec07f9294c5e3346e03b86aee0d0183fbed5b8ccc61b5eb2cb50819e16ee99",
+        2
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-final-2-q1": {
+      "title": "甲醛肟显色与示差分光",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "1-1",
+          "body": "NH₂OH·HCl+HCHO→CH₂=NOH+H₂O+HCl。按1:1为肟缩合，盐酸保留在溶液中；离子写法NH₃OH⁺+HCHO→CH₂NOH+H₂O+H⁺。"
+        },
+        {
+          "label": "1-2",
+          "body": "六个去质子化甲醛肟配位，棕色候选为Mn(IV)的[Mn(CH₂NO)₆]²⁻，Mn²⁺由溶解O₂氧化。配平方程2Mn²⁺+12CH₂NOH+O₂+8OH⁻→2[Mn(CH₂NO)₆]²⁻+10H₂O。两Mn共失4e，O₂得到4e；2Mn、12配体和总电荷−12两边一致。题目未直给配合物电荷或氧化数，MnIV为合理候选但不能仅由棕色独立唯一识别，留待评分。"
+        },
+        {
+          "label": "1-3",
+          "body": "ε=.880/(8.00×10⁻⁵×1)=1.10×10⁴L mol⁻¹ cm⁻¹。示差吸光度=.200=ε(c样−c参比)，浓缩样c=1.60×10⁻⁴+.200/11000=1.78182×10⁻⁴mol/L。原水浓度除100，锰质量浓度=1.78182×10⁻⁶×54.938×1000=.09789mg/L，略低于.1mg/L判合格。"
+        }
+      ],
+      "uncertainties": [
+        "1-2氧化数与有色络合物电荷需评分确认；最终限值结论是按给定理想测量值比较。"
+      ]
+    },
+    "ccho-2022-final-2-q2": {
+      "title": "金氧化物电池与标准水相变",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "2-1",
+          "body": "液水与饱和蒸气平衡时ΔG_vap=0=ΔG°_vap+RTln(p_sat/p°)，ΔG°_vap=−RTln(.03167)=8.5593kJ/mol（p°=100kPa）。所以液水生成自由能−228.6−8.5593=−237.1593kJ/mol。"
+        },
+        {
+          "label": "2-2",
+          "body": "电池净反应Au₂O₃+3H₂→2Au+3H₂O(l)，每AuIII得3e，总n=6，ΔGcell=−6F×1.362=−788.4754kJ/molAu₂O₃。ΔGcell=3ΔfG°(H₂O,l)−ΔfG°(Au₂O₃)，故氧化物生成自由能+76.9976kJ/mol，2Au₂O₃→4Au+3O₂的ΔrG°=−153.9952kJ。"
+        },
+        {
+          "label": "2-3",
+          "body": "Au₂O₃标准生成反应2Au(s)+1.5O₂(g)→Au₂O₃(s)，ΔfG°=+77.00kJ/mol。正号表示相对元素为热力学不稳定，并不排除动力学可存。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ccho-2022-final-2-q3": {
+      "title": "快速交换NMR测酸解离常数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "3-1",
+          "body": "低pH纯HA³⁻平台δ_HA≈−10.8ppm，高pH A⁴⁻平台δ_A≈−6.0ppm。"
+        },
+        {
+          "label": "3-2",
+          "body": "χ_A=(δobs−δ_HA)/(δ_A−δ_HA)，χ_HA=(δ_A−δobs)/(δ_A−δ_HA)，比值[A]/[HA]=(δobs−δ_HA)/(δ_A−δobs)。Henderson关系pKa=pH−lg[(δobs−δ_HA)/(δ_A−δobs)]。"
+        },
+        {
+          "label": "3-3",
+          "body": "取图pH7.0，δobs≈−7.3ppm，则比值=3.5/1.3=2.6923，pKa≈6.570，Ka≈2.69×10⁻⁷。取pH6.5、δ≈−8.6得到pKa≈6.573，互相核对；图读数允许约2.7×10⁻⁷的合理误差。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

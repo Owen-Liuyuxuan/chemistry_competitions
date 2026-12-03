@@ -1,0 +1,144 @@
+{
+  "agent": "theory_final_resume",
+  "frozen_at": "2026-12-03T03:39:21+00:00",
+  "packet_sha256": "9a576bf0ff65190037dea161f1a493082312234989a67ecdd7a23aa299f2b223",
+  "sources": {
+    "ccho-2021-final-1-q1": [
+      [
+        "derived/ccho-2021-juesai-1/q01-problem-01.webp",
+        "bae98ceb2e86e27d9787ecb5d47ddff9b962dbef38fdf35c0584dfaf012684b8",
+        1
+      ]
+    ],
+    "ccho-2021-final-1-q2": [
+      [
+        "derived/ccho-2021-juesai-1/q02-problem-01.webp",
+        "5884c00aab8c931ab27e0b97948b892dda493d25c4efa1c0ac9f61f6778a0459",
+        1
+      ],
+      [
+        "derived/ccho-2021-juesai-1/q02-problem-02.webp",
+        "40485cb75a05d44cc4167cfcd30f2f5cd90c488bd69d7c791f2b0bf59102dddb",
+        2
+      ]
+    ],
+    "ccho-2021-final-1-q3": [
+      [
+        "derived/ccho-2021-juesai-1/q03-problem-01.webp",
+        "182873faeec7303b566337abd91ac55c88e321a6da0a0302a80730f95bf05805",
+        2
+      ],
+      [
+        "derived/ccho-2021-juesai-1/q03-problem-02.webp",
+        "9f6622d5a22dc3dbde0f333a43e7dd0fabe8afcaabe4d132a9d40c6131295f48",
+        3
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2021-final-1-q1": {
+      "title": "阳极泥硒的转化与硒镓卤氧盐",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "1-1 Ag₂Se",
+          "body": "Ag₂Se+Na₂CO₃+O₂→2Ag+Na₂SeO₃+CO₂，银保留为金属。"
+        },
+        {
+          "label": "1-1 Cu₂Se",
+          "body": "Cu₂Se+Na₂CO₃+2O₂→2CuO+Na₂SeO₃+CO₂，铜在空气中形成CuO。两式逐一核氧与电子守恒。"
+        },
+        {
+          "label": "1-2",
+          "body": "H₂SeO₃+2SO₂+H₂O→Se↓+2H₂SO₄，SeIV受4e、两SIV各失2e。"
+        },
+        {
+          "label": "1-3",
+          "body": "⁸²₃₄Se→⁸²₃₆Kr+2e⁻+2反电子中微子，质量数82不变，核电荷增加2。"
+        },
+        {
+          "label": "1-4-1 R",
+          "body": "GaCl₃为Lewis酸接受Cl⁻，R=[SeCl₃]⁺[GaCl₄]⁻，SeCl₃⁺为三角锥，GaCl₄⁻为四面体。"
+        },
+        {
+          "label": "1-4-1 P/Q",
+          "body": "总料Se₂GaO₂Cl₇，若Q为SeOCl₂（Se周围O与2Cl、一个孤对，三角锥），每单位P剩SeOGaCl₅。单独SeOCl⁺只有两个配位原子不能满足题给三角锥，故以Se₂O₂四元环的[Se₂O₂Cl₂]²⁺与2[GaCl₄]⁻构成P，各Se连2桥O和1Cl。写P=[Se₂O₂Cl₂][GaCl₄]₂，Q=SeOCl₂，反应2SeO₂+2SeCl₄+2GaCl₃→P+2Q。P/Q数目按一个P化学式应1:2；题目说等摩尔更可能用经验单位[SeOCl][GaCl₄]计P，因此须注明经验式与二聚结构计量口径。"
+        },
+        {
+          "label": "1-4-2",
+          "body": "耐高温残渣取Ga₂O₃，SeCl₄、GaCl₃及SeO₂均可挥发，按经验式配平为5(SeOCl·GaCl₄)→Ga₂O₃+3GaCl₃+4SeCl₄+SeO₂。左Ga5Se5O5Cl25，右各同。残留比187.44/(5×341.94)=10.96%吻合约11%。若P写二聚结构，则5P→2Ga₂O₃+6GaCl₃+8SeCl₄+2SeO₂。"
+        }
+      ],
+      "uncertainties": [
+        "P的经验式与二聚离子结构的摩尔计量口径存在差别，已明确说明，题给等摩尔应按经验单位处理。"
+      ]
+    },
+    "ccho-2021-final-1-q2": {
+      "title": "OCP阴离子的配位与聚合",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "2-1",
+          "body": "2Na+2PH₃→2NaPH₂+H₂；NaPH₂+CO→NaOCP+H₂。仅作题给物料计量，两反应的P/C/O与电荷均守恒。"
+        },
+        {
+          "label": "2-2",
+          "body": "[Na₂(OCP)₂(dme)₄]，两OCP的O各桥连两个Na，形成Na–O–Na–O四元环；每个Na再由两个dme的四个O螯合，总六配位。OCP末端P朝外。"
+        },
+        {
+          "label": "2-3",
+          "body": "Na[{B(C₆F₅)₃}PNb(N[Np]Ar)₃]+CO₂→NaOCP+ONb(N[Np]Ar)₃+B(C₆F₅)₃。CO₂一O转Nb为强Nb=O，另一O与C和原P组成OCP⁻，B路易斯酸游离。"
+        },
+        {
+          "label": "2-4",
+          "body": "给两个五元环共用P1–P2边的候选，第一环P1–P2–C1(=O)–P3–C2(=O)–P1，第二环P1–P2–C3(=O)–P4–C4(=O)–P1。共4P4C4O。P1/P2三配位相同，P3/P4二配位各负一，同样为另一环境。符合双五元环、P–P键、总二负和两类P，但仍需评分确认是否其他异构。"
+        },
+        {
+          "label": "2-5 Y",
+          "body": "(ipc)₂BCl捕获OCP的O后可使三单元环三聚，候选六元交替C₃P₃环，每个C连O–B(ipc)₂，C=P交替，每个P同类，符合B₃C₃P₃O₃(ipc)₆。"
+        },
+        {
+          "label": "2-5 Z",
+          "body": "叔丁醇可促重排或质子转移，Z的三重旋转和P均同类不足以仅由题面唯一确定具体互变连通。候选为P₃三元环、每个P连C(=O)–B(ipc)₂，但其形成过程及元素是否含外来tBuO未能独立锁定，保留缺口。"
+        },
+        {
+          "label": "2-6-1",
+          "body": "W(ODipp)₄中WIV、d²，四配位可取四面体。由OCP⁻断CO形成末端P³⁻，候选Q阴离子[W(P)(ODipp)₄]⁻，WVI d⁰，五配位以四个ODipp赤道方锥底面、末端W≡P轴向，缺电子故CO释放。几何究竟方锥或三角双锥尚需参考确认。"
+        },
+        {
+          "label": "2-6-2",
+          "body": "IrCl(PDIᴹᵉ)取中性PDI、Cl⁻，IrI d⁸。OCP断CO后两个P桥连双Ir，若两个P各P³⁻且R为中性，则Ir应平均+3 d⁶。富电子Ir保留CO，候选R=[Ir₂(μ-P)₂(CO)₂(PDIᴹᵉ)₂]，每Ir由3N、1CO、2P为六配位。桥P的键级/配体非惰性氧化态仍待参考确认。"
+        }
+      ],
+      "uncertainties": [
+        "2-4融合双环和2-5六元环/三元环是符合计数的结构候选，未能唯一确证。",
+        "W几何及Ir产物桥键电子计数需评分核对，不能以形式氧化态当作实验结构。"
+      ]
+    },
+    "ccho-2021-final-1-q3": {
+      "title": "氮碳二维材料晶胞与Au位点几何",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "3-1",
+          "body": "图为heptazine（七嗪）单元构成的g-C₃N₄网络。取连接相邻孔中心的两条60°/120°平移矢量围成菱形正当晶胞，含两个C₆N₇七嗪单元及桥N，候选总C₁₂N₁₆，化学比C:N=3:4。尚须对原图每个边界原子共享进一步精确计数。"
+        },
+        {
+          "label": "3-2",
+          "body": "改为triazine（三嗪）环网络，用三级N桥接相邻三嗪，菱形晶胞候选C₆N₈。七嗪网络的重复距离由三段键单元决定，三嗪网为两段，边长比2/3、面积比4/9，符合题设。"
+        },
+        {
+          "label": "3-3",
+          "body": "预计C有两类（七嗪内/外位置），N有三类（中心、环上、桥接），合5种对称不等价位点。除图示一个C位点，另4种。该分类尚未完整做平面群轨道检查，保留partial。"
+        },
+        {
+          "label": "3-4",
+          "body": "取Au原点、N1=(203,0)pm，Cl=(233cos100°,233sin100°)pm。Au–N1–H=90°且Cl–Au–N1–H二面角0°使H=(203,102)pm，与Cl同侧。d(H,Cl)=sqrt[(203−233cos100°)²+(102−233sin100°)²]=274.807pm，约275pm。另两Au–N只作结构背景，不进入该四原子定距。"
+        }
+      ],
+      "uncertainties": [
+        "3-1/3-3晶胞共享和对称不等价位点数未独立完全锁定，候选12C16N及另4类需核对。"
+      ]
+    }
+  }
+}

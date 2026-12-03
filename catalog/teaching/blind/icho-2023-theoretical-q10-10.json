@@ -1,0 +1,96 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T03:39:12+00:00",
+  "packet_sha256": "76ae679b4fc5bb669db2893c47f05bff947a06c6c6bcf1c57b2d963039be7af6",
+  "sources": {
+    "icho-2023-theoretical-q10": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-01.webp",
+        "cbac9f48183e5564d76c9853d6c36009636e40e7f231edd1a804e3139fe08892",
+        85
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-02.webp",
+        "b1357f4567dd681e324a2a367e3d96461ffab2a90cf38b72db80b4031f6198a3",
+        86
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-03.webp",
+        "be9921192e205fe4ee4efbdce65d0c7d4356bf1eec7a7b888aed32dbe6971b68",
+        87
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-04.webp",
+        "e8fb965608429548d4673dc7545cc62b93dab82855b2c46cfdfb92084204d3d7",
+        88
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-05.webp",
+        "72f52ea019fc54beee57ac80403239ba41702196fbade7dd813e9580b753b543",
+        89
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-06.webp",
+        "293a3fea22c80bf60f9326afc483445d9b9a389ec4afce3d50ad5d435270f001",
+        90
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-07.webp",
+        "cd4d60e403a3a954928aa44e37a669c63135d5c6e3a676ddbc0ebb042959bf1c",
+        91
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-08.webp",
+        "f822c73868dfd5b74cd0a7593028705122a510512bab0562f0147795429b4fc1",
+        92
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-09.webp",
+        "ed7a4d7fe74aee8838eb98622882cc4a065f69368f9bf9492a5502ad2e4d9af4",
+        93
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q10-problem-10.webp",
+        "78be2c0fb2554e13dffc014bf3af9fa6565309d48641903e816bda12f536f4a7",
+        94
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2023-theoretical-q10": {
+      "title": "环肽的正交保护与固相合成",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "10.1",
+          "body": "六个氨基酸α碳均手性，4-羟脯氨酸另有OH取代碳，总n=7。骨架无可交换残基导致的内消旋对称，t=2⁷=128。"
+        },
+        {
+          "label": "10.2",
+          "body": "A为苄基卤化物，可选PhCH2Br，使羧酸与酚羟基均苄基化。KOH先水解苄酯而保留芳醚，B=BocNH–CH(CH2–p-C6H4–OCH2Ph)–COOH，α构型沿用7。强TFA去Boc得C=H2N–CH(CH2–p-C6H4–OCH2Ph)–COOH（酸性时为铵三氟乙酸盐）。D=FmocCl，即芴9基CH2–O–C(=O)Cl，NaHCO3使胺成Fmoc氨基甲酸酯，保留羧酸和苄醚。"
+        },
+        {
+          "label": "10.3",
+          "body": "选a 2-氯三苯甲基氯及d SASRIN氯。两者能在DIPEA下由羧酸根取代Cl上树脂，1%TFA温和脱链而释放游离羧酸。b/c/e为含氮接头，偏酰胺释放且需不同活化；f WangOH在仅DIPEA条件不能酯化，通常需额外缩合剂且酸解条件也不同。"
+        },
+        {
+          "label": "10.4",
+          "body": "PG1=i Boc，保护Lys胺和Trp吲哚N，经弱酸短时切树脂后仍保留，最终强酸可脱而保留Tyr苄醚。PG2=l Trt，羟脯氨酸O-三苯甲基在1%TFA可选择性脱除。Fmoc会在反复胺解时失去，Cbz最终需氢解会危及Tyr苄醚，不合题设正交性。"
+        },
+        {
+          "label": "10.5",
+          "body": "勾第1和第4项。HBTU类偶联试剂的四甲基脲鎓可被游离N端胺进攻，出现9的胍化副产物。稀溶液提高分子内环化相对分子间聚缩合的选择性。Boc在碱中不应脱，因此第2项所述Lys侧链误环化不由此条件促成；高浓度增加聚合，不选第3项；哌啶是亲核胺，会竞争活化酯/缩合而非适合惰性碱，不选第5项。"
+        },
+        {
+          "label": "10.6",
+          "body": "E为简写(vii)的原羟基被转成O–C(=O)Cl氯甲酸酯，原C–O键及羟脯氨酸OH碳的虚楔构型保持，改变的是氧上的H。F=H2N–CH2–CH2–NH–PG1，游离末端胺与氯甲酸酯成氨基甲酸酯，得到(vii)–O–C(=O)NHCH2CH2NH–PG1。"
+        },
+        {
+          "label": "10.7",
+          "body": "12为双(三氯甲基)碳酸酯，形式上一分子可提供3个光气COCl2单元。每个8→13需要一个新增氨基甲酸羰基，所以理论最低12为1/3 mol当量。该值为理想完全利用的计量下限。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}
