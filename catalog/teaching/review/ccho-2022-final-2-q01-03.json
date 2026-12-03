@@ -1,0 +1,98 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T06:37:23+00:00",
+  "packet_sha256": "ab686eb006cb16b74afff8f47cee491fff9b3e9ce712439849f57215d4d18926",
+  "sources": {
+    "ccho-2022-final-2-q1": [
+      [
+        "derived/ccho-2022-juesai-grading-2/q01-solution-01.webp",
+        "81c9ae71964f81f3f6f34e5a9e71073531b64a18cd2a3c597457610f0a2466a9",
+        2
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q01-solution-02.webp",
+        "f7f37f8e2a1e7496639565483424a68dadb17581f2a1a43dd51f700a3f1265b6",
+        3
+      ]
+    ],
+    "ccho-2022-final-2-q2": [
+      [
+        "derived/ccho-2022-juesai-grading-2/q02-solution-01.webp",
+        "8e87bc5408d2dda17c835f120d82cb378b438a33e65b1909875497b30222a202",
+        3
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q02-solution-02.webp",
+        "ddb6ee6de5f2f54c1816038ebcaba7b3b75bd67f55bc7db711bf7cc3fdef8e5c",
+        4
+      ]
+    ],
+    "ccho-2022-final-2-q3": [
+      [
+        "derived/ccho-2022-juesai-grading-2/q03-solution-01.webp",
+        "8fef44d84ff1ffa2dd33fe58ecfd976bbbd193cc58c4a07ebdb1777f732cc605",
+        4
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q03-solution-02.webp",
+        "88cbe98d44752045660e8aa80c6ffcb252bc2089f62e586d1d2f3326a5310882",
+        5
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q03-solution-03.webp",
+        "0b53aa7272c2a8d00d2965a1eec8b541f04e3eee1cabdede213204c886bd8ade",
+        6
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-final-2-q1": {
+      "verdict": "corrected",
+      "comparison": "对照评分第2页。1-1甲醛肟缩合式、1-2氧气氧化形成[Mn(CH₂NO)₆]²⁻的总式均与盲稿一致，评分确认盲稿中MnIV及电荷候选。1-3示差测量须加参比浓度，ε=1.10×10⁴、浓缩液c=1.78×10⁻⁴mol/L、原水锰约.0979mg/L，与评分接受的.0977/.098mg/L相合且小于题定.1。原盲题标题10分，评分原件标题6分，现按实际小问核对，不据转载分值推定得分。",
+      "checks": [
+        "2MnII→2MnIV共失4e，O₂得4e，配位后每个Mn与六L⁻合−2。",
+        "示差ΔA=.200给Δc=1.81818×10⁻⁵mol/L，须加1.60×10⁻⁴而非直接作为总浓度。",
+        "1L→10mL浓缩100倍，原样c除100，得到.09789mg/L。"
+      ],
+      "pitfalls": [
+        "参比有锰时仪器读的是浓度差；遗漏参比将把浓度算低一个数量级。",
+        "从氧化产物电荷回算金属价态，再检查空气O₂的电子计量。"
+      ],
+      "teaching": [
+        "用空白参比与含标准参比各画一条Beer定律直线，说明示差吸光度只对应两者差值，最后统一回原样体积。"
+      ]
+    },
+    "ccho-2022-final-2-q2": {
+      "verdict": "matches",
+      "comparison": "对照评分第3页。2-1标准汽化ΔG=8.56kJ/mol，2-2电池反应Au₂O₃+3H₂→2Au+3H₂O(l)、n=6及2-3生成自由能为正均匹配。评分使用F=9.65×10⁴并逐步舍入，得电池ΔG−788.6、分解−154.2、ΔfG=77.1kJ/mol。盲稿使用96485且保留相变精度，依次为−788.4754、−153.9952、+76.9976kJ/mol，属于相同热力学循环的精度分支。",
+      "checks": [
+        "汽化平衡K=p_sat/p°=.03167，标准汽化ΔG°=−RTlnK。",
+        "H₂O气态生成自由能减汽化ΔG得液态−237.1593kJ/mol。",
+        "两份电池反应减六份水生成反应消掉H₂和H₂O，得到所问氧化物分解反应。"
+      ],
+      "pitfalls": [
+        "电池电动势为强度量，改变总反应倍数时只改变n及ΔG，E不乘倍数。",
+        "标准液水与饱和气水平衡并不意味着标准汽化ΔG=0，必须带p_sat/p°。"
+      ],
+      "teaching": [
+        "先列水相变和电池总反应，再用Hess循环相消物种；每条边标清反应系数与电子数。"
+      ]
+    },
+    "ccho-2022-final-2-q3": {
+      "verdict": "matches",
+      "comparison": "对照评分第4–5页。3-1 −10.8及−6.0ppm与盲稿相同。3-2 pKa=pH−lg[(δobs−δHA)/(δA−δobs)]与评分写成加lg逆比等价。3-3盲稿两点交叉核对pKa6.57、Ka约2.7×10⁻⁷，评分以pH6.5和δ−8.6近似得6.6，并允许6.4–6.7，故匹配。",
+      "checks": [
+        "pH7、δ−7.3给比例3.5/1.3；pH6.5、δ−8.6给2.2/2.6，两组pKa分别6.570和6.573。",
+        "δobs等于两平台中点时两形态等量，pH=pKa，可在图上直接检查转变中心约6.6。"
+      ],
+      "pitfalls": [
+        "负化学位移代差时需保留括号，比例应为正。",
+        "平台附近比值对读数误差敏感，评分要求在pH6.0–7.5转变段取值。"
+      ],
+      "teaching": [
+        "先用两平台建立加权平均，再解形态分数，比死记化学位移版Henderson式更易避免符号错误。"
+      ]
+    }
+  },
+  "blind_sha256": "d6dd8f50e1f83c577e777a872cdc4af5fc406ff0ca9a06ebcd97a11912c6e54b"
+}

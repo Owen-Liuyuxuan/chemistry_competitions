@@ -1,0 +1,115 @@
+{
+  "agent": "theory_final_resume",
+  "frozen_at": "2026-12-03T06:37:28+00:00",
+  "packet_sha256": "2590419ce9d7ec781c69fee628abf1a9570a1e33cf5c2ab2e9558fcaf87a1e83",
+  "sources": {
+    "ccho-2021-final-1-q1": [
+      [
+        "derived/ccho-2021-juesai-grading-1/q01-solution-01.webp",
+        "3ca8e785f7db921a2a2991351b428beece6efb408bbd3a8e294cdbec273bad45",
+        1
+      ]
+    ],
+    "ccho-2021-final-1-q2": [
+      [
+        "derived/ccho-2021-juesai-grading-1/q02-solution-01.webp",
+        "fc090350f5f2eeb7d69587170e6f277c688d2d0a1c5aea0921cb510d623ca2fe",
+        1
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q02-solution-02.webp",
+        "26cfd72955d90a803721e0e6ac99b4ebff14218e73df56d8e88bbf674fd7ede4",
+        2
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q02-solution-03.webp",
+        "100fe9a11fd036fcce9be0f95adc9123e47fa171aa9589587492e224906b4e54",
+        3
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q02-solution-04.webp",
+        "65d95099f4e4d82eae7f9e9acb02f97a50cbc23bee22ec61dd35e667afe83370",
+        4
+      ]
+    ],
+    "ccho-2021-final-1-q3": [
+      [
+        "derived/ccho-2021-juesai-grading-1/q03-solution-01.webp",
+        "060ef2586a6e57f490df35e6c2d3086447f133a541a2d3fc16c6cf3bf004d95d",
+        4
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q03-solution-02.webp",
+        "0bc73ada6c6d1eeef1093accee776c95420ae8944ec809407e8d98cd619bbe5d",
+        5
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q03-solution-03.webp",
+        "a7f5e672f52c90c5fcd41a5fa4ff53f8bc2324226ead6afa64de8c2206a1a649",
+        6
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q03-solution-04.webp",
+        "e35aa4c5674f0b8c6ebd68a1126f5dbe74f2ccf68cac0160d64e7c2f1cb2d943",
+        7
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2021-final-1-q1": {
+      "verdict": "corrected",
+      "comparison": "官方题解对照。1-1两式、1-2硒沉淀、1-3双β衰变均与盲稿一致，盲稿另补反中微子。1-4-1 R=[SeCl₃][GaCl₄]、P经验式GaSeCl₅O、Q=SeOCl₂完全相合。官方只要求P化学式，没有画二聚结构，因此盲稿用二聚环满足Se三角锥是结构候选，不能作为已证实结构。1-4-2 Ga₂O₃残渣及全部气相产物与盲稿相合，10.96%独立复算一致。按题目P使用经验式计摩尔即可符合等摩尔P/Q，不需强行引入二聚化学计量。",
+      "checks": [
+        "Ag式O左3+2=5、右3+2=5；Cu式左3+4=7、右2+3+2=7。",
+        "双β过程82不变，核电荷34→36，两电子带−2使总电荷守恒。",
+        "5GaSeCl₅O→Ga₂O₃+3GaCl₃+4SeCl₄+SeO₂在Ga5、Se5、O5、Cl25均守恒。",
+        "187.44/(5×341.93)=10.96%，吻合约11%。"
+      ],
+      "pitfalls": [
+        "经验化学式与结构基元不能在摩尔数上随意混用。",
+        "残渣必须结合挥发性筛选，不能只凭某一元素最耐热判断。"
+      ],
+      "teaching": [
+        "把各可能挥发物先列出，再解线性原子守恒，最后用残渣比例验算。"
+      ]
+    },
+    "ccho-2021-final-1-q2": {
+      "verdict": "corrected",
+      "comparison": "官方题解对照。2-1题面写金属钠的液氨溶液，盲稿总式2Na+2PH₃→2NaPH₂+H₂守恒；参考却给NaNH₂+PH₃→NaPH₂+NH₃，属于以液氨中生成的氨基钠作碱的分步式，起始物措辞有差。第二式NaPH₂+CO→NaOCP+H₂一致。2-2 Na₂O₂桥环及每Na两个dme的结构完全匹配。2-3盲稿把B(C₆F₅)₃作为自由副产物，参考仍使它配位于ONb端氧，即{B(C₆F₅)₃}ONb配合物，应修正产物配位。2-4盲稿共享P–P边的两个五元环候选与参考图相同。2-5 Y的交替C₃P₃六元环与三个OB(ipc)₂完全相同，Z则保留六元环、三个OB取代变为OH，旧稿猜P₃环应撤回。2-6-1 WIV正确，四配位原料为平面正方形，旧稿默认四面体错误；Q的末端W–P及四ODipp方锥与候选相符。2-6-2 IrI d⁸及R=Ir₂P₂(CO)₂(PDIᴹᵉ)₂吻合，但官方每Ir五配位，旧稿把两个P都桥连到每Ir以致六配位属于未经证实的结构扩展，撤回相应IrIII推断。",
+      "checks": [
+        "每个Na由2个桥O加2个dme的4个O配位，合6。",
+        "双五环共用P–P边，两个环各5原子、共用2原子，合8个骨架原子，正好4P4C。",
+        "Y由3份OCP及3份B(ipc)₂组成，C₃P₃六元环外有3个OB取代；Z水解/醇解后不要求继续保留B和ipc。",
+        "WIV由4个ODipp⁻直接得出，d²不足以自动决定四面体，实际结构由参考给平面方形。",
+        "Ir的五配位可由3个PDI-N、1CO和1P计数，不能未经结构证据把两个P都算到同一Ir。"
+      ],
+      "pitfalls": [
+        "电子数可检验候选，却不能替代重金属配合物实际几何结构。",
+        "反应前的Lewis酸配体可在转移氧后仍结合，元素守恒对了也可能配位结构不对。",
+        "题目只给分子式时，避免凭形式P³⁻硬指定金属价态和桥联方式。"
+      ],
+      "teaching": [
+        "把经验组成、配位数、氧化态分三栏计算，每栏只用相应证据。",
+        "先画骨架再数NMR不等价位点，双五环例子展示共享边与两类P的对应。"
+      ]
+    },
+    "ccho-2021-final-1-q3": {
+      "verdict": "corrected",
+      "comparison": "官方题解对照。3-1正确正当晶胞是一个七嗪C₆N₇加共享桥N，总6C8N，旧盲稿取两单元为12C16N，虽比例对但晶胞不最小，应订正。3-2三嗪同分异构网的构型与盲稿相合，但同样须以参考图的较小原胞表示，不能由盲稿加倍原胞计数判断面积。3-3除给定C缺陷外另4种位点，与独立候选相符。3-4二面角选同侧、二维坐标距离274.807pm，与参考275pm一致。",
+      "checks": [
+        "参考菱形单胞围一七嗪主体，桥N按边界共享计1，6C:(7+1)N=3:4。",
+        "将原胞边长从3段变2段，面积比例(2/3)²=4/9，不因任选加倍晶胞而改变。",
+        "AuN为x轴，H=(203,102)、Cl=(−40.459,229.46)pm，横差243.459、纵差127.46，距离274.807pm。"
+      ],
+      "pitfalls": [
+        "组成比正确不能说明正当晶胞选取正确，应检查能否再平移缩小。",
+        "0°二面角需明确四原子的顺序，H在另一侧会给完全不同距离。"
+      ],
+      "teaching": [
+        "先以平移矢量框出一个重复单元，再做边角原子的分数计数。",
+        "用坐标法检查二面角正负和垂直投影，能避免空间直觉误判。"
+      ]
+    }
+  },
+  "blind_sha256": "0e132b9edec63511dbf261587d9de355e6b143e95764f4f2cc8eea8241b471a6"
+}

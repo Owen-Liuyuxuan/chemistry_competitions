@@ -1,0 +1,73 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T06:38:34+00:00",
+  "packet_sha256": "357522712e71585bb1b7e013cbb5b093a48bf6b1e449046b962fc0d887275b3c",
+  "sources": {
+    "icho-2023-theoretical-q10": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q10-solution-01.webp",
+        "0ea33dea1c145d3b65d700cb3e378d4bdda353236b54ff551672a59579b45ebe",
+        72
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q10-solution-02.webp",
+        "b5d1abeb80fb87f0f90e1ca2f9756e5c4a5882b4697c034a4a889d07e3919dac",
+        73
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q10-solution-03.webp",
+        "47dfb76444387e8f933efa3733a0bc8a0964b9a184b03dd41b606f4fb7c0aaf4",
+        74
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q10-solution-04.webp",
+        "c07a0f0c0146bf63ef855ee44fe255e40d6d1be20c0e95f0fdbda3d82d587af9",
+        75
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q10-solution-05.webp",
+        "703120fd6d0e6e1a5b40eb0c1b826e3024039221bb7d7694dbf5d593a59aef5b",
+        76
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q10-solution-06.webp",
+        "2e3e80b09f9e29881d70d084bf284982cd50798dfaa370cd6a436ba751c10c78",
+        77
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q10-solution-07.webp",
+        "ca028dce1f3b32f068c9a0f934dfc2b1f3c0c0169c1aa558b89bbe724bdd3e39",
+        78
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q10-solution-08.webp",
+        "51cc1d42023917b990a953cd687f6937eecb644071cc7cd0928fcf6c31f86ce4",
+        79
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q10-solution-09.webp",
+        "f70c2f27b9a5ffa5f44b8a8849f01069f77ac8bbabb2ba17cc8c4931cdb5d587",
+        80
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2023-theoretical-q10": {
+      "verdict": "corrected",
+      "comparison": "10.1 n7/t128、10.2苄基卤化物A与FmocCl D以及去Boc后的C、10.3接头a/d、10.4 Boc(i)/Trt(l)、10.5勾1/4、10.6原O虚楔保持的氯甲酸酯与单Boc乙二胺F、10.7理论1/3当量均与S10-1至9匹配。10.2 B的骨架正确，但应按KOH反应后的实际状态写羧酸钾，订正盲稿直接写COOH的酸化后形式；C则明确为铵三氟乙酸盐。评分还接受D为Fmoc-OSu与E为原羟基的三氯甲基碳酸酯，两者均是题设接受的替代活化形式。",
+      "checks": [
+        "每个B保留一个苄醚并去掉羧基苄酯，苄基不能少写CH2。",
+        "E改变O–H而不改变脯氨酸C–O连接，原手性中心构型保持。",
+        "12一分子三个可用羰基单元，故最低1/3eq；该计量下限与实际投料回收率分别考虑。"
+      ],
+      "pitfalls": [
+        "KOH皂化产物应写羧酸盐，后续酸处理才恢复COOH。",
+        "接头要同时满足装载反应和脱链释放羧酸两条件，单看名称不够。"
+      ],
+      "teaching": [
+        "将每一步列成“要去掉的保护基、须保留的保护基、反应后离子形式”表，再检查整体正交性与立体信息。"
+      ]
+    }
+  },
+  "blind_sha256": "7a95eda371dd06267961316664621bf5ac1a5066d7e64104d9f16a00bc245280"
+}

@@ -1,0 +1,179 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T06:38:34+00:00",
+  "packet_sha256": "d04af7cfbd6ac36c30d8e0ee9cc0c572affda2db20e5d02aaa6ec94a8c8c4bcf",
+  "sources": {
+    "icho-2023-theoretical-q7": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q07-solution-01.webp",
+        "9fddcb4bfe6756d7ef45d5cb1b62dbf1f6b0080c876b0a589c21d019d1d41500",
+        49
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q07-solution-02.webp",
+        "2a5d41aeb8734f437b830f018e8bf0af8516d820d11c44c63e53cb30362f6825",
+        50
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q07-solution-03.webp",
+        "5d78e275bb51fe5f1db0f3b41895dcc5cd1b6eed6a6a4f61800af98d67497e00",
+        51
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q07-solution-04.webp",
+        "2acc00ad9ec5ed18ddbff37ec7b82cf9332ed9bf5d475c9138efbb5c78c92bcf",
+        52
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q07-solution-05.webp",
+        "b0e2c0555b2e60105ed032c2993458b035575a46856f76c5b073ea3c366f105e",
+        53
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q07-solution-06.webp",
+        "f13b1e70145f165573fac7de98f7f54481ae64bed5edd6448bf24bacf8d16737",
+        54
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q07-solution-07.webp",
+        "1de479638d8695f90a254fb4f4f76439dbc778e26f9b9290c062f8bce8097e8f",
+        55
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q07-solution-08.webp",
+        "3d4e77230be19dfe274f1383b36fefde83d165a33ef46b59bb99fc4915dc33c8",
+        56
+      ]
+    ],
+    "icho-2023-theoretical-q8": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q08-solution-01.webp",
+        "05e0ac557be0d7001eaf2222785a70182e76f8575f728243de6979a6e147960a",
+        57
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q08-solution-02.webp",
+        "fbc52da5ff139040276bf623953b8ae97d9d25bb1feec954eab2c58e995ecd6a",
+        58
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q08-solution-03.webp",
+        "95edc02e6c3221a6f7433cdf5d8bfad6508daaad5b6b634c6c4466da5d3bbe52",
+        59
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q08-solution-04.webp",
+        "88f57835c3326dc01ac9cc794e55c96608cf096b43ceb350c8f64cdfca5a95bb",
+        60
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q08-solution-05.webp",
+        "d12aa23c31130bc8220eab6bb31bf099cb3bf0807e324ff7e87f8926ceed77e1",
+        61
+      ]
+    ],
+    "icho-2023-theoretical-q9": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-01.webp",
+        "17e45e224bb50667995d68ed9f3c5a7038d3b86217af7dd89a147baa0efbd7f3",
+        62
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-02.webp",
+        "cc069a669914d3b4f555687db97e67a3b1220e565ebee9612ca80a37aed4a00a",
+        63
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-03.webp",
+        "21ad57a7f3306f6e1756054ac9a51a27d1b42bcdeb1482b221567c297d573116",
+        64
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-04.webp",
+        "5adf1419b4a56c4d94590e693093de1eb8cef9ec2f4da4134373c96b2761aff0",
+        65
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-05.webp",
+        "693b9f0c2c2639c9713533b5622fb917a4f783b38e914be892006df3b3f4fb61",
+        66
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-06.webp",
+        "6a60186866676063aba98efc3153da358b2ccfc2490e323b793f61b3cc042621",
+        67
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-07.webp",
+        "54c7d7389e122b1f21f0da642719a7817d92e0f13e70f5d1ca766597319a26f5",
+        68
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-08.webp",
+        "452e7cb8ef31d276aa5b4b6fbe067c0b4cb7fd756ee201e9e263a8f508610196",
+        69
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-09.webp",
+        "1d1f8ca639dea6b4c31b68b48fa8689f483908fbfd756bf9f305a17805a3b8be",
+        70
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q09-solution-10.webp",
+        "812eb5d17b1c80a1ca4a2a580343ebfd0898bd9be80ffe8311a7c3969094591e",
+        71
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2023-theoretical-q7": {
+      "verdict": "corrected",
+      "comparison": "7.1三个勾选、7.2两种直线坐标、7.3 vmax以及7.4四形态随机顺序双底物机制全部与S7-2至4吻合。7.5位点数1/1/3、k3,A/B/C=907.8/605.2/170、k2,A=C≈102和k2,B≈405均正确。评分S7-7明确将低浓度总产物比写成1εA:1εB:3εC=3:2:5，解决盲稿保留的归一化疑问。应把KA=KB改为盲稿值的1/3，即5.1399×10⁻⁵M，把k1,A=B改为其3倍1.96465×10⁷M⁻¹s⁻¹。KC=1.73255×10⁻⁵M不变。题干“浓度比例正比效率”的概述须结合实际位点数理解。",
+      "checks": [
+        "饱和速率907.8+605.2+3×170=2023s⁻¹；A+B=1513<1650。",
+        "修正后εA:εB:3εC=3:2:5，而不是εA:εB:εC。",
+        "若k2,B=102则k2,A为负，故只有k2,A=k2,C符合物理正性。"
+      ],
+      "pitfalls": [
+        "每位点速率与整酶总产率相差活性位点数，C的3倍不能遗漏。",
+        "7.2 v对v/KM虽无法提供独立拟合信息，仍是数学上的直线。"
+      ],
+      "teaching": [
+        "先用整数位点数约束求1/1/3，再给所有低浓度通量乘对应位点数。用单位和速率常数非负性筛除错误分支。"
+      ]
+    },
+    "icho-2023-theoretical-q8": {
+      "verdict": "corrected",
+      "comparison": "8.1五MO相位、四电子占据与HOMO/LUMO，以及8.2热顺旋/光对旋与S8-2吻合。8.3盲稿连键可对应评分的右环烯酮，但相对楔向未确定；评分S8-3每种条件均接受8种烯键位置/α-H/旋向组合。按红图给一组明确答案，A左融合处上H实楔、下Me虚楔，B上H和下Me均实楔，原OH实楔保持，右环共轭双键保留。8.4仅乙烯基MgBr正确，吻合。8.5 F主答案双键在原五环的两融合原子之间，订正盲稿偏向c–d的候选，后者仅部分分；G新Me与上桥头H均实楔同面；H在原羰基碳乙炔基实楔、OH虚楔。8.6盲稿J乙烯基加成、K臭氧成醛、L分子内醇醛缩合、M加氢的连通路线正确，但补齐评分楔向。J/K的v-H与w-H按主图均虚楔，u-H和z-Me仍实楔；评分另接受J/K的α-H差向异构。L/M新右环两个融合H均虚楔，旧左桥头H与Me为实楔。",
+      "checks": [
+        "F双键位于融合键，甲基铜1,4加成后给底桥头Me而不是外侧碳甲基。",
+        "J末端CH=CH2臭氧裂解保留与环连接的一碳为CHO，K的9.61ppm由此解释。",
+        "K乙酰甲基攻同分子的醛，闭五环并脱水，L为C14H20O，M加H2得C14H22O。"
+      ],
+      "pitfalls": [
+        "Nazarov主要框架与后续失质子的双键位置是两个判断，评分可能给不同程度部分分。",
+        "共轭加成和羰基1,2加成产生不同碳骨架，CuI会改变乙烯基MgBr的选择性。"
+      ],
+      "teaching": [
+        "给五个电环化原子编号，再逐步写新键和被迁移的双键。立体步骤保留旧手性信息，仅在真实新增中心处标记待判定楔线。"
+      ]
+    },
+    "icho-2023-theoretical-q9": {
+      "verdict": "corrected",
+      "comparison": "9.1正十八烷/CO2/H2，9.2甲醇阴极半式与羧酸根阳极半式，9.3酰氧自由基后脱羧，9.4苯乙酸/苄自由基/苄正离子/苯乙酸苄酯/苄甲醚，9.6苯甲醇及氢化苯偶姻均匹配。9.5四氢呋喃环及EtO2C–CH(CH3)侧链连通匹配，评分要求同时勾Epimer和Diastereomer，补盲稿未明确的“差向异构体”用词；K/L可互换，对映成员均接受。9.7 P、Q、R与盲稿按原子回溯的连通吻合，P主图烯醇硅醚为Z；S补齐未确定的官能团重排，末端烯CH2与原呋喃融合碳（原呋喃3位）闭新六元环，原侧链C(OMe)成为环内酮羰基。原呋喃重排为二氢呋喃，双键移至含Me的相邻两碳，OMe最终位于原游离呋喃5位，形成缩醛碳。三环为原六元环、新六元酮环和五元二氢呋喃环，分子式仍C15H22O3。",
+      "checks": [
+        "9.2电荷两边均−2，碳骨架R中不含原羧基碳。",
+        "K/L既是非对映体又是差向异构体，两个中心仅一处反转，普通硅胶难分离与谱峰近似相符。",
+        "S新六环可按原支链连接碳p–CH2–CH2–C(=O)–末端CH2–原呋喃3位–p追踪，OMe位置另按评分补正。"
+      ],
+      "pitfalls": [
+        "Kolbe脱羧先扣掉羧基碳，不能把酸的总碳数直接翻倍。",
+        "S保持分子式不能排除氧化偶联中的官能团重排，甲氧基可由烯醚转到缩醛位。"
+      ],
+      "teaching": [
+        "先完成半反应与自由基去向，再用NMR中的双峰/三重峰区分侧链。复杂偶联给每个参与成环碳编号，并同时核对环数和分子式。"
+      ]
+    }
+  },
+  "blind_sha256": "9f8d3213f4f8b8f20f193cdba910c5cd6093298383188d5fe1ca758f58fbe810"
+}
