@@ -2730,5 +2730,55 @@
         "sha256": "7e5db4ff703526275cce0a143408000a342059dfb9a9357269939311a28d8029"
       }
     ]
+  },
+  {
+    "competition": "UKChO",
+    "year": 2021,
+    "stage": "round-1",
+    "kind": "problems",
+    "source_url": "https://edu.rsc.org/download?ac=515431",
+    "landing_url": "https://edu.rsc.org/uk-chemistry-olympiad/chemistry-olympiad-past-papers/1641.article",
+    "id": "ukcho-2021-round-1-problems-with-blank-booklet",
+    "title": "UKChO 2021 原题与官方空白答题册",
+    "local_path": "originals/foreign/ukcho-2021-round-1-problems-with-blank-booklet.pdf",
+    "status": "downloaded",
+    "authority": "RSC官方英文原件汇编",
+    "checked_at": "2026-12-03",
+    "notes": "逐题附入官方空白答题册框架与选项。",
+    "source_materials": [
+      {
+        "url": "https://edu.rsc.org/download?ac=515431",
+        "sha256": "50676f135c2520234e259b9e0e47965776204c2d4ee3c93c8f3bf52e2e6d1190"
+      },
+      {
+        "url": "https://edu.rsc.org/download?ac=515430",
+        "sha256": "842d6429fbe7524749d119f0de7aa6b1b9809e7606215772bb01504d6a32426a"
+      }
+    ]
+  },
+  {
+    "competition": "UKChO",
+    "year": 2020,
+    "stage": "round-1",
+    "kind": "problems",
+    "source_url": "https://edu.rsc.org/download?ac=515424",
+    "landing_url": "https://edu.rsc.org/uk-chemistry-olympiad/chemistry-olympiad-past-papers/1641.article",
+    "id": "ukcho-2020-round-1-problems-with-blank-booklet",
+    "title": "UKChO 2020 原题与官方空白答题册",
+    "local_path": "originals/foreign/ukcho-2020-round-1-problems-with-blank-booklet.pdf",
+    "status": "downloaded",
+    "authority": "RSC官方英文原件汇编",
+    "checked_at": "2026-12-03",
+    "notes": "逐题附入官方空白答题册框架与选项。",
+    "source_materials": [
+      {
+        "url": "https://edu.rsc.org/download?ac=515424",
+        "sha256": "a5214d3caeb2fa4f57b5ed2947c358616430a63cd941127fef16447ab3b44d57"
+      },
+      {
+        "url": "https://edu.rsc.org/download?ac=515419",
+        "sha256": "4776a10e0dd6fe5be1cab3a5305447531ce55e9f941ee154e4ebb2773f94fa1c"
+      }
+    ]
   }
 ]

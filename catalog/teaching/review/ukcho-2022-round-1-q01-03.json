@@ -1,0 +1,105 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T06:47:28+00:00",
+  "packet_sha256": "a1025430dcd57dde9877dafbd9aca0650395319d7e34a7438a45374d83dc1fff",
+  "sources": {
+    "ukcho-2022-round-1-q1": [
+      [
+        "derived/ukcho-2022-round-1-solutions/q01-solution-01.webp",
+        "1e4a99128529c2f44addb89b784380d2ded4221ae966bee700b574a0e7469c53",
+        2
+      ],
+      [
+        "derived/ukcho-2022-round-1-solutions/q01-solution-02.webp",
+        "4d0e3deb3507e951d03e0939cac26bbb5e5cbb81b015ee8a74dac74812c8ebe7",
+        3
+      ]
+    ],
+    "ukcho-2022-round-1-q2": [
+      [
+        "derived/ukcho-2022-round-1-solutions/q02-solution-01.webp",
+        "b6fa1d91073463161b10a3ca3e0f50de8baa1130dce054c9af82338d50944a26",
+        4
+      ]
+    ],
+    "ukcho-2022-round-1-q3": [
+      [
+        "derived/ukcho-2022-round-1-solutions/q03-solution-01.webp",
+        "45b0c87e37de3fd5ae8f1e31ea252787ff02da2f39a7ccc3cf424f05f0b45c4b",
+        5
+      ],
+      [
+        "derived/ukcho-2022-round-1-solutions/q03-solution-02.webp",
+        "775539617e5eff2f788afe86023973864551ca7336dc6980778a7f64c0e5c9b9",
+        6
+      ],
+      [
+        "derived/ukcho-2022-round-1-solutions/q03-solution-03.webp",
+        "6412ccf6b9841dbbadac1d50cc37b401dcd21d5af38fc3c2ab431461182f81a2",
+        7
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2022-round-1-q1": {
+      "verdict": "corrected",
+      "comparison": "a连通正确，但交卷应绘成题目要求的键线式。b光合作用、c发酵及d断键减成键均吻合。e盲稿用整数相对分子质量46/114，评分用46.07/114.22，按题目原子量修正为E5约31170 kJ L⁻¹、E10约30680 kJ L⁻¹；f98.4%、g94.7%吻合。",
+      "checks": [
+        "a核查八碳、C2四键及C4支链；结构连通不等于完成键线式绘图要求。",
+        "b/c逐元素守恒；d为7个C–C、18个C–H、12.5个O=O断裂，16个C=O及18个O–H形成，ΔH=−5144 kJ mol⁻¹。",
+        "e使用题给密度及小数原子量重算；f为等体积能量比，g只计辛烷的碳，900/950=94.7%。"
+      ],
+      "pitfalls": [
+        "不要把燃烧放热量正值与反应焓负值混淆。",
+        "有效数字不能弥补未使用题给原子量；中间步骤保留精度。"
+      ],
+      "teaching": [
+        "先写每升混合物中两组分体积、质量、物质的量，再加总能量。",
+        "讨论乙醇碳收支须把光合作用、发酵和燃烧串联，区分生物循环碳与化石碳。"
+      ]
+    },
+    "ukcho-2022-round-1-q2": {
+      "verdict": "matches",
+      "comparison": "a H–O–N=O及孤对数正确。b A=HNO3；c NH4⁺四面体、NO3⁻平面三角；d D=NO、E=NO2、F=N2O3、X=N2O4；e线性N≡N⁺–O⁻均与评分相符。",
+      "checks": [
+        "a18价电子；点叉图需逐一画出N一个孤对与每O两个孤对。",
+        "b元素物质的量约1:1:3。",
+        "c NH4⁺四个键域无孤对，NO3⁻三个键域且共振。",
+        "d逐条反应检查N/O守恒；e总价电子16且各原子满足八隅体、形式电荷总和零。"
+      ],
+      "pitfalls": [
+        "N2O中心N形式电荷+1不可省；端O为−1。",
+        "共振式是同一分子的不同电子表述，不能当作不同化合物。"
+      ],
+      "teaching": [
+        "用总价电子→骨架→补八隅体→形式电荷的顺序画Lewis式。",
+        "用反应网络和元素守恒识别未知物，再以分子式相互交叉验证。"
+      ]
+    },
+    "ukcho-2022-round-1-q3": {
+      "verdict": "corrected",
+      "comparison": "a–g与i–j主要判断吻合；b碳谱峰数依次1、5、4、5、3。h需纠正：E有三个C=C，盲稿称两个不完整；光反应只消耗左侧相向的两个C=C形成四元环，右侧C=C保留。F保留两个羰基及两Br，具体连边以评分透视图为准，盲稿没有完成唯一端点映射，不能算完全盲解成功。",
+      "checks": [
+        "a每顶点CH，C8H8。",
+        "b用立方体保取代基的对称操作将碳原子分轨道，再加不同环境羧基碳；结果1/5/4/5/3。",
+        "c A为乙二醇环缩酮；B两个α位合计三个Br，位置与评分一致。",
+        "d W=1,2,4-三甲基环己烯，X为降冰片烯框架带相邻CH2Br；评分不要求立体化学。",
+        "e Y环戊二烯；f C为溴代环戊二烯缩酮；g圈羰基碳和连Br碳。",
+        "h水解两个缩酮只恢复C=O，不改变碳架。E图左上与左下两烯键在F中各变单键，两对近端交联；右侧烯键原样保留。",
+        "i G两COCl；H两C(=O)OOtBu并含O–O键，C18H24O6。",
+        "j Q为顺式二醇的双环[2.2.2]二烯，酯基在原炔两碳；R为五元环硫代碳酸酯；S=CO2；T为三烯barrelene骨架，均与图相符。"
+      ],
+      "pitfalls": [
+        "复杂透视图必须逐根数π键；不能凭反应类型声称所有烯键均反应。",
+        "对称碳谱数目取决于带取代基后的对称群，不是母体对称性。",
+        "过氧酯要保留O–O键；普通羧酸酯少一个氧。"
+      ],
+      "teaching": [
+        "对D/E/F给所有碳编号，建立边列表，反应前后只标记被改动的键，可防透视图漏键。",
+        "Diels–Alder追踪四个二烯碳和两个亲二烯碳，原二烯中央键成为残留双键。",
+        "结构题评分依赖明确图示；文字候选与未完成的端点映射要显式保留为盲解局限。"
+      ]
+    }
+  },
+  "blind_sha256": "0a274ba5ce4d3b31afe768fd63567a9df00524e11098585843983a7a12bbd838"
+}

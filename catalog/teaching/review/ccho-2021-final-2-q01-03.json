@@ -1,0 +1,116 @@
+{
+  "agent": "theory_final_resume",
+  "frozen_at": "2026-12-03T06:46:23+00:00",
+  "packet_sha256": "b768e7f89eaa8a011fb4857228a9e7b9b627debf2583fdf5628d8f7ad24ee47b",
+  "sources": {
+    "ccho-2021-final-2-q1": [
+      [
+        "derived/ccho-2021-juesai-grading-2/q01-solution-01.webp",
+        "a29667cf8ef1a2e53a577d9bd540f27b38e91222fbfd9abb923deed5a47b1524",
+        1
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q01-solution-02.webp",
+        "e908a5e414896a4944235099abbd5c35cd940f817e7cf195a26add7d2f9fad02",
+        2
+      ]
+    ],
+    "ccho-2021-final-2-q2": [
+      [
+        "derived/ccho-2021-juesai-grading-2/q02-solution-01.webp",
+        "af9c3a0d12a841f830d21dd60d0bdc5a9c6cb68d151f3d1b045e8f0992de3d38",
+        2
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q02-solution-02.webp",
+        "d0d278212a75dd37efcd1354abf5f09fbc65dde52746a16b8da4fbd2617c74a5",
+        3
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q02-solution-03.webp",
+        "f0e36a92489c77ab5d2ee4491b63672e2439a73c057173358aff8269d1b1a49a",
+        4
+      ]
+    ],
+    "ccho-2021-final-2-q3": [
+      [
+        "derived/ccho-2021-juesai-grading-2/q03-solution-01.webp",
+        "cc62aeed2b16004f7b792288795be7033e89601cb13354d538bb81c3e02e2ff0",
+        4
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q03-solution-02.webp",
+        "1f05ef75a0ac84561886198beb14b6fe6abf48aba783fe8037003513c0963b6c",
+        5
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q03-solution-03.webp",
+        "2b7e751eb69da6d714c533b1c056aa1e099f0bd241140ea01ae512da19088ceb",
+        6
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q03-solution-04.webp",
+        "d7b3e54b171d30d51adf3652b22e2b4e92c23d96237e34e16d31c9a6359daafc",
+        7
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-2/q03-solution-05.webp",
+        "e35aa4c5674f0b8c6ebd68a1126f5dbe74f2ccf68cac0160d64e7c2f1cb2d943",
+        8
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2021-final-2-q1": {
+      "verdict": "corrected",
+      "comparison": "1-1含氟络合反应、1-2 Be₄O(OAc)₆及配平方程、1-3单体sp/聚合链sp³、1-4η⁵/η¹二茂铍均与官方相同。1-5-1卡宾C sp²和三中心π总2e相同。1-5-2阴离子BeII相同。1-5-3官方给BeI价电子组态2s⁰2p¹，旧稿写自由原子式2s¹，应订正为配位场下位于π型p轨道的单电子，不能直接搬孤立Be⁺基态到此配合物。",
+      "checks": [
+        "Be₄O(OAc)₆：4BeII为+8，中心O²⁻及6OAc⁻共−8。",
+        "CAAC的C上两个单电子sp²成骨架键、一个双占sp²供σ，空p参与π反馈。",
+        "BeO₃三配体阴离子：x−3=−1给x=+2；阳离子两个中性CAAC给Be+1。"
+      ],
+      "pitfalls": [
+        "形式氧化数、孤立离子电子组态与配合物中实际占据轨道不同。",
+        "两个Cp的η数不同，是读结构核心，不能套二茂铁夹心。"
+      ],
+      "teaching": [
+        "先做电荷账，再结合线形C–Be–C和π离域判断单电子所在轨道。"
+      ]
+    },
+    "ccho-2021-final-2-q2": {
+      "verdict": "corrected",
+      "comparison": "2-1 Au、2-2双氯桥Au₂Cl₆、2-3溶HCl与2-4铯盐沉淀、2-5 Cs₂[AuCl₂][AuCl₄]及AuI/III几何均与官方相同。2-6真空蒸馏Cs相同。2-7 CsAu·NH₃由百分数独立算出相同，蓝色原因应按官方为氨合电子，旧稿归于Au–Au成键跃迁的泛推测不获支持，撤回具体归因。2-8官方用静电相互作用解释短Au···H，旧稿C–H···Au氢键是可能的更细描述但不应当作已证明结构机制；离子交换证据支持离子键，CsAu与四甲基铵盐颜色不同体现Cs/Au极化及共价分量，与盲稿总体相合。参考2-5推导一处写m+n=2却又m=n=2，应为m=n=1，分子式主答案正确。",
+      "checks": [
+        "AuCl₃中Au分数196.97/(196.97+3×35.45)=64.94%。",
+        "混合价盐电荷2Cs⁺+[AuCl₂]⁻+[AuCl₄]⁻=0，含一个AuI和一个AuIII。",
+        "CsAu·NH₃中Cs=132.91/(132.91+196.97+17.034)=38.31%，n=1。",
+        "若m=n=2则m+n=4且不能符合指定Cs₂Au₂Cl₆，应以m=n=1纠正参考中间字样。"
+      ],
+      "pitfalls": [
+        "颜色改变不能不经证据就归于金属–金属跃迁，溶剂化电子也是重要来源。",
+        "比较盐的颜色与离子交换行为，可分别说明极化/共价分量和离子性。"
+      ],
+      "teaching": [
+        "以质量分数锁化学计量，再对颜色只作证据允许的层级判断，分清组成确定和电子态归属。"
+      ]
+    },
+    "ccho-2021-final-2-q3": {
+      "verdict": "corrected",
+      "comparison": "3-1每C₆₀的12个外连C、c=3×817pm、胞含3C₆₀及独立密度2.003g/cm³相符。3-2八个外连C、体心正交I相符。3-3-1 AA六方、3-3-2六B相符。3-3-3参考明确错移后为正交且有三个互垂二次轴，盲稿的正交候选获确认，原先未完成的点群核查据参考补齐。",
+      "checks": [
+        "每次[2+2]使用本单元2C，六邻居→12C，四邻居→8C。",
+        "ρ=3M/[NA(√3a²/2)(3h)]=M/[NA(√3a²/2)h]，层周期3与胞粒子3约去。",
+        "平面蜂窝两个B₃O₃结点合6B，AA堆积不在同一最短c周期中额外倍增。",
+        "相邻层半a错移选择一个面内方向，六次轴消失，而矩形化的两个面内轴及垂直轴仍是二次轴。"
+      ],
+      "pitfalls": [
+        "六方层不等于整块三维晶体一定六方，堆积平移会降点群。",
+        "密度必须用完整ABC重复周期与对应3单元，不能只改c不改单元数。"
+      ],
+      "teaching": [
+        "将层内二维平移与层间相移分开分析，最后以保留的旋转对称判断晶系。"
+      ]
+    }
+  },
+  "blind_sha256": "6d35b3ab36da3c7cc2bd7b018c90874394b1629b74c601009611b61b8714e895"
+}

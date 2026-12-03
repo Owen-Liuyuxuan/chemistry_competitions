@@ -4094,6 +4094,62 @@
       "pages": 31
     },
     {
+      "competition": "UKChO",
+      "year": 2021,
+      "stage": "round-1",
+      "kind": "problems",
+      "source_url": "https://edu.rsc.org/download?ac=515431",
+      "landing_url": "https://edu.rsc.org/uk-chemistry-olympiad/chemistry-olympiad-past-papers/1641.article",
+      "id": "ukcho-2021-round-1-problems-with-blank-booklet",
+      "title": "UKChO 2021 原题与官方空白答题册",
+      "local_path": "originals/foreign/ukcho-2021-round-1-problems-with-blank-booklet.pdf",
+      "status": "downloaded",
+      "authority": "RSC官方英文原件汇编",
+      "checked_at": "2026-12-03",
+      "notes": "逐题附入官方空白答题册框架与选项。",
+      "source_materials": [
+        {
+          "url": "https://edu.rsc.org/download?ac=515431",
+          "sha256": "50676f135c2520234e259b9e0e47965776204c2d4ee3c93c8f3bf52e2e6d1190"
+        },
+        {
+          "url": "https://edu.rsc.org/download?ac=515430",
+          "sha256": "842d6429fbe7524749d119f0de7aa6b1b9809e7606215772bb01504d6a32426a"
+        }
+      ],
+      "sha256": "24d4220f282a3f4c6c248689a74c2536785046ccb92de67a1f239425eb72b01f",
+      "size_bytes": 1988205,
+      "pages": 31
+    },
+    {
+      "competition": "UKChO",
+      "year": 2020,
+      "stage": "round-1",
+      "kind": "problems",
+      "source_url": "https://edu.rsc.org/download?ac=515424",
+      "landing_url": "https://edu.rsc.org/uk-chemistry-olympiad/chemistry-olympiad-past-papers/1641.article",
+      "id": "ukcho-2020-round-1-problems-with-blank-booklet",
+      "title": "UKChO 2020 原题与官方空白答题册",
+      "local_path": "originals/foreign/ukcho-2020-round-1-problems-with-blank-booklet.pdf",
+      "status": "downloaded",
+      "authority": "RSC官方英文原件汇编",
+      "checked_at": "2026-12-03",
+      "notes": "逐题附入官方空白答题册框架与选项。",
+      "source_materials": [
+        {
+          "url": "https://edu.rsc.org/download?ac=515424",
+          "sha256": "a5214d3caeb2fa4f57b5ed2947c358616430a63cd941127fef16447ab3b44d57"
+        },
+        {
+          "url": "https://edu.rsc.org/download?ac=515419",
+          "sha256": "4776a10e0dd6fe5be1cab3a5305447531ce55e9f941ee154e4ebb2773f94fa1c"
+        }
+      ],
+      "sha256": "03f445b27a58d37b9d89db56cf7459db4ee3487bdbabb182b31239e9108d0322",
+      "size_bytes": 1975591,
+      "pages": 30
+    },
+    {
       "id": "CHEMDES-2020-task",
       "competition": "CHEMDES",
       "year": 2020,
@@ -5447,7 +5503,7 @@
       "year": 2021,
       "stage": "round-1",
       "title": "2021 UKChO · round-1",
-      "problem_resource_id": "ukcho-2021-round-1-problems",
+      "problem_resource_id": "ukcho-2021-round-1-problems-with-blank-booklet",
       "solution_resource_id": "ukcho-2021-round-1-solutions",
       "notes": "",
       "question_ids": [
@@ -5465,7 +5521,7 @@
       "year": 2020,
       "stage": "round-1",
       "title": "2020 UKChO · round-1",
-      "problem_resource_id": "ukcho-2020-round-1-problems",
+      "problem_resource_id": "ukcho-2020-round-1-problems-with-blank-booklet",
       "solution_resource_id": "ukcho-2020-round-1-solutions",
       "notes": "",
       "question_ids": [
@@ -24977,7 +25033,7 @@
       ],
       "text_excerpt": "2 1. This question is about life on Venus In 2020, a controversial research paper announced the detection of phosphine (PH3) in the atmosphere of Venus. On Earth, phosphine typically comes from either biological processes or industrial processes and other than this is not produced ‘naturally’. Its possible presence on Venus indicates a potential biological origin, although the conditions on Venus are very different t",
       "problem": {
-        "resource_id": "ukcho-2021-round-1-problems",
+        "resource_id": "ukcho-2021-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 2,
@@ -24987,8 +25043,19 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q01-problem-01.webp",
-            "sha256": "4bc689d7708e2876b908ad4a4c2ade896f12cb3bdc7892840d2c7086d87318f5"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q01-problem-01.webp",
+            "sha256": "a4594a4a9594faecf66fdaeeefa197fb3041cee5106eae05fcf9579bf7417d3a"
+          },
+          {
+            "page": 18,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q01-problem-02.webp",
+            "sha256": "073c7c6fcb21cfdbfc843aee663c5dfd0d9b9653fcab61ab9e03862f5a791626"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25034,7 +25101,7 @@
       ],
       "text_excerpt": "3 2. This question is about capturing carbon Carbon capture is a key technology for reducing greenhouse gas emissions. One of the most promising carbon capture technologies, calcium looping, involves cycling between calcium carbonate and calcium oxide to capture CO2. The calcium carbonate used in this process most commonly comes from limestone. The captured carbon dioxide can then either be stored underground or used",
       "problem": {
-        "resource_id": "ukcho-2021-round-1-problems",
+        "resource_id": "ukcho-2021-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 3,
@@ -25044,8 +25111,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q02-problem-01.webp",
-            "sha256": "8a3842ae26f7a1c697506e5f3bac401a9a923d65897db18ee6600434552e5953"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q02-problem-01.webp",
+            "sha256": "3d153cec3b003e44d1b7be1fb60bd11eb16b0f38b11424c89e6b50fee9d452f3"
           },
           {
             "page": 4,
@@ -25055,8 +25122,30 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q02-problem-02.webp",
-            "sha256": "76d5b561cd472c1a42d44b74b8c5c31655073f8f4b3dfbc6743bfddad8264458"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q02-problem-02.webp",
+            "sha256": "9f172ba69ecda948a0179a30b577caecd759c5535d0f1bd44a90683b7cb536a3"
+          },
+          {
+            "page": 19,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q02-problem-03.webp",
+            "sha256": "ed8f4b91bbb99ca901c53c1a8414bc21b5fdb854c22a69a85cb527931eaeee8a"
+          },
+          {
+            "page": 20,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q02-problem-04.webp",
+            "sha256": "2d22d5c078c5f7dfd48400ce098ef43cfad6ad43cd12fa7c1046a1bba9c89e07"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25106,7 +25195,7 @@
       ],
       "text_excerpt": "5 3. This question is about levulinic acid In 2008 Arsenal F.C. midfielder Mathieu Flamini founded GF Biochemicals, which was the first company to mass produce levulinic acid. Levulinic acid is a versatile chemical that can be used to make pharmaceuticals, plastics and fuels. Levulinic acid can be made from renewable resources such as the sugar fructose. (a) Tick the names of the functional groups present in levulini",
       "problem": {
-        "resource_id": "ukcho-2021-round-1-problems",
+        "resource_id": "ukcho-2021-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 5,
@@ -25116,8 +25205,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q03-problem-01.webp",
-            "sha256": "a1cc23b74495d6ffaf8c6857102d4b5fc1816bce51236d65312525dfd088b080"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-01.webp",
+            "sha256": "b43d82b1bb634d9160197fd0bd76cee0d25fa3c5b4ce575f7af830c715f3eca4"
           },
           {
             "page": 6,
@@ -25127,8 +25216,41 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q03-problem-02.webp",
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-02.webp",
             "sha256": "5dada5ce39062eeca24cd4e9e1b4d7ba904955ebc937d721b00435aa2e18ca91"
+          },
+          {
+            "page": 21,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-03.webp",
+            "sha256": "6570537a648beba0721664cbf61ab96e2ec489044bbe6e6ad5c229306b623113"
+          },
+          {
+            "page": 22,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-04.webp",
+            "sha256": "1ca14e9bc03546ee972c100029621bce9a50aadb1bf576f916ecc81374863935"
+          },
+          {
+            "page": 23,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q03-problem-05.webp",
+            "sha256": "efd415677ff72512aa900158d501480ab30bf38aef73e2b403a937706092676d"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25180,7 +25302,7 @@
       ],
       "text_excerpt": "7 Q4 This question is about ‘social distancing’ within molecules The COVID-19 pandemic has introduced us to social distancing. This question is about how the arrangement of molecules in 3D space often results in parts of those molecules being as far from each other as possible. In the molecule ethane, rotation around the central C–C bond means that the relative position of the hydrogen atoms in 3D space can change. T",
       "problem": {
-        "resource_id": "ukcho-2021-round-1-problems",
+        "resource_id": "ukcho-2021-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 7,
@@ -25190,8 +25312,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q04-problem-01.webp",
-            "sha256": "450fdf9b2cabaf0ae4ded00998cbb85eb4161db3dc5b44c786662399aa221fd8"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-01.webp",
+            "sha256": "9b023dd1b8d6d8c818d11ea1b5b1ee4a9dcff45ade40b84720e8095c3c00ea7f"
           },
           {
             "page": 8,
@@ -25201,8 +25323,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q04-problem-02.webp",
-            "sha256": "be0f2fbb0c304719afa01a71ccd528335e7af62adb3c22176b2aa7bde49d0e53"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-02.webp",
+            "sha256": "f27e6f54da5b966125d3f75fbfe1a91b5ae0bcbf729ab3e16bd0be0e89b1a93e"
           },
           {
             "page": 9,
@@ -25212,8 +25334,30 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q04-problem-03.webp",
-            "sha256": "3dd15937e9e6ac71cb2257dd54dab0d304d7bd74939ecf08e48bd5c37ee04d2b"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-03.webp",
+            "sha256": "1fecaa8616fd66a2feb90ddbf52bf5a376800bbd5a98e6917230b0aefab469e5"
+          },
+          {
+            "page": 24,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-04.webp",
+            "sha256": "912f61438c8e26c7e0abb752c3b60499d2ea3e9bc5f8baeffffa234d665c8a12"
+          },
+          {
+            "page": 25,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q04-problem-05.webp",
+            "sha256": "402c478980f02496835084ef07cd5782025caa035e19ee9f50fad2e27cbb41dd"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25267,7 +25411,7 @@
       ],
       "text_excerpt": "10 5. This question is about Donald Trump and the coronavirus Donald Trump suggested several strategies for preventing or treating a coronavirus infection, which medical experts have disagreed with. These include shining UV light inside the body and injecting disinfectant. In May 2020, Trump said that he was taking hydroxychloroquine. In October 2020, it was reported that he had tested positive for COVID-19. Hydroxyc",
       "problem": {
-        "resource_id": "ukcho-2021-round-1-problems",
+        "resource_id": "ukcho-2021-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 10,
@@ -25277,8 +25421,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q05-problem-01.webp",
-            "sha256": "6e000b900f7156f34fe56c00e1a43816e2dd5571ae576fe97145974c3a454c5f"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-01.webp",
+            "sha256": "626062c2549eb35332f06f4ae768e8f50d1e35f48be57928f53be94b0584e2c2"
           },
           {
             "page": 11,
@@ -25288,8 +25432,41 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q05-problem-02.webp",
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-02.webp",
             "sha256": "21ecbeb9ea14b5458f937e9f21c597302731562ac5fbff79a7d39db8c88f2dc0"
+          },
+          {
+            "page": 26,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-03.webp",
+            "sha256": "acc3699de975affef76fa89378477fb18f71bc286a2c6fb61c6999cfa99a05da"
+          },
+          {
+            "page": 27,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-04.webp",
+            "sha256": "a9810ea22d8c3b6897e42be27f6ba06e0dc9f3c18a80ee7a717a8f04d218d0a6"
+          },
+          {
+            "page": 28,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q05-problem-05.webp",
+            "sha256": "119c73b5e17aaf9e6af40ee6714f3522e1898325c0657537ef57bc35f7c3867c"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25343,7 +25520,7 @@
       ],
       "text_excerpt": "12 6. This question is about fluorides of xenon At the time of its discovery by Scottish chemist Sir William Ramsay, the noble gas xenon was considered to be inert. It has since been discovered that xenon will react with strong oxidants. For example, xenon reacts with fluorine gas, forming a series of fluorides, XeF2, XeF4 and XeF6. (a) Write an equation for the formation of xenon tetrafluoride. The structure of xeno",
       "problem": {
-        "resource_id": "ukcho-2021-round-1-problems",
+        "resource_id": "ukcho-2021-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 12,
@@ -25353,8 +25530,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q06-problem-01.webp",
-            "sha256": "e32bbeda8af2845826aa1dd5579843552f19c9b57689f596b2e3a15c247c084a"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-01.webp",
+            "sha256": "b11491af80353eb8312823fc51b19e5e6b9547a149220494d73d6d1fd74e50f2"
           },
           {
             "page": 13,
@@ -25364,8 +25541,41 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2021-round-1-problems/q06-problem-02.webp",
-            "sha256": "693edad4bd975a5fe32941df202067723aafd4c638d204a076bf7f6a994bfae3"
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-02.webp",
+            "sha256": "ef98a4344adb8c07bb99d5e6d67ad9490da68643bde4c97ca4f61b79aa864d55"
+          },
+          {
+            "page": 29,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-03.webp",
+            "sha256": "67ffc3fbc2de76f70d502681eb1a19213b3262199a2dad0920e64db6cf721a62"
+          },
+          {
+            "page": 30,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-04.webp",
+            "sha256": "26631fde927d50491179e8c167a747c4636ef6e60fc8b3d618646980f035033f"
+          },
+          {
+            "page": 31,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2021-round-1-problems-with-blank-booklet/q06-problem-05.webp",
+            "sha256": "c7ce6ad0d8421cd60bfbcc12d5234dba13b2a1f2d50d4d3a991035f2ce8dabd6"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25417,7 +25627,7 @@
       ],
       "text_excerpt": "2 1. This question is about calcium carbide Calcium carbide (CaC2) is a colourless solid used in the production of ethyne. Calcium carbide is produced when calcium oxide reacts with carbon, forming calcium carbide and carbon monoxide. The UK IChO team mascot is pictured with a calcium carbide lamp. (a) (i) Write an equation for the formation of calcium carbide from calcium oxide. (ii) Draw a dot and cross diagram of ",
       "problem": {
-        "resource_id": "ukcho-2020-round-1-problems",
+        "resource_id": "ukcho-2020-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 2,
@@ -25427,8 +25637,19 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q01-problem-01.webp",
-            "sha256": "4fb3f742d0d54e472a13bacd66cdfe1dce8df1c106c695fc1fb5b0346c8df134"
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q01-problem-01.webp",
+            "sha256": "cf05fda423e7ad587403da7bfb2596234530c1ec6f12039c3d0c1ec1a0dd3fa0"
+          },
+          {
+            "page": 18,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q01-problem-02.webp",
+            "sha256": "1b585331f1f8215c6a4da2ca426dcad319e08f12577e230f347b31629a793c60"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25473,7 +25694,7 @@
       ],
       "text_excerpt": "3 2. This question is about hydrogen as a fuel Carbon dioxide emissions from fossil fuels are a major factor in climate change. Hydrogen is a potential alternative to fossil fuels, providing ‘clean energy’ with only water as a by- product. The UK government is investigating converting the natural gas grid to carry hydrogen instead. For this question, assume all processes take place at 298 K. Enthalpy change of format",
       "problem": {
-        "resource_id": "ukcho-2020-round-1-problems",
+        "resource_id": "ukcho-2020-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 3,
@@ -25483,7 +25704,7 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q02-problem-01.webp",
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q02-problem-01.webp",
             "sha256": "aee655e50e4beb9f1a5da4c352acdfafa4bc80ed4ab73704e54ed487c1b3e34a"
           },
           {
@@ -25494,8 +25715,19 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q02-problem-02.webp",
-            "sha256": "2612a303e6ecbc8bc5e5366c4abf073c28ea3527eb2b33da94da8eaa9f053072"
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q02-problem-02.webp",
+            "sha256": "1d2e1180431b78fba54fcc5e65d207d1247f7f9bc201a3de84ea2c75c252ddf2"
+          },
+          {
+            "page": 19,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q02-problem-03.webp",
+            "sha256": "40b9b884e54f8fd1d175bb1e0576ccae404002bccfca594f5e0312f395a6a49f"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25550,7 +25782,7 @@
       ],
       "text_excerpt": "5 3. This question is about sun cream On 1st January, the Pacific island of Palau imposed a ban on certain sun creams to protect its coral reefs. The ban restricts the use of ten products which are toxic to marine life and are linked to the bleaching of coral. Scientists are particularly concerned with two UV light-absorbing chemicals: oxybenzone and octinoxate. (a) Which functional groups are present in oxybenzone? ",
       "problem": {
-        "resource_id": "ukcho-2020-round-1-problems",
+        "resource_id": "ukcho-2020-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 5,
@@ -25560,8 +25792,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q03-problem-01.webp",
-            "sha256": "fb4754d63d0d437f0389a60d2029510d362e55afdee803887eb5800259db4184"
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-01.webp",
+            "sha256": "8d91e7af5c4954ff3e87f4fd9b024945cd43c817a4065361b3593597c78d321e"
           },
           {
             "page": 6,
@@ -25571,8 +25803,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q03-problem-02.webp",
-            "sha256": "09ffb2ed96be523c4e905b1851884a14136f6539b0bebe1cf26c9d951fd1d87a"
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-02.webp",
+            "sha256": "8fb696b7acb5b5b32fee7bcfc10736cf74711b28f8cfa9c187e88e7bba425ef1"
           },
           {
             "page": 7,
@@ -25582,8 +25814,41 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q03-problem-03.webp",
-            "sha256": "58fa69ecbfa620b3ee6a93b431da82c3d5db255f74d82e0bf1e75731e16eface"
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-03.webp",
+            "sha256": "9a94c23ad7b605255b33d0ec179c8c168d1e36c2741841a098e299d421f2a50c"
+          },
+          {
+            "page": 20,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-04.webp",
+            "sha256": "43a505b6ec52a1b1c71722ff51a27f5d47967b2cfbfe5dbae43a955c5b4e585a"
+          },
+          {
+            "page": 21,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-05.webp",
+            "sha256": "f9eedc30f8113b940380d96c072bd97e3a061b78827218e46e80a726b8fd8850"
+          },
+          {
+            "page": 22,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q03-problem-06.webp",
+            "sha256": "7b93d0602e875de37ed59ef57535bba6f6f05361402971575947b4bdde35107b"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25647,7 +25912,7 @@
       ],
       "text_excerpt": "8 4. This question is about silicon oxides Minerals formed from silicon oxides form 90% of the earth’s crust. The most common pure silicon oxide is silicon dioxide. This can be used to make silica gel, packets of which are used to keep items free of moisture. To make silica gel, solid silicon dioxide must be reacted in 1:2 ratio with sodium carbonate at 1500 °C. This reaction forms salt X and colourless gas Y. The an",
       "problem": {
-        "resource_id": "ukcho-2020-round-1-problems",
+        "resource_id": "ukcho-2020-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 8,
@@ -25657,8 +25922,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q04-problem-01.webp",
-            "sha256": "e0f1cc4cb18c6c30ddc6d995066004b7d969dea90069896dbd3b0b661f3e8c83"
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q04-problem-01.webp",
+            "sha256": "ffb6dcf5f0f5023c99142ad7e3c3df825e593bcf05ffb6fb6a22fa5f8d40bb3f"
           },
           {
             "page": 9,
@@ -25668,8 +25933,30 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q04-problem-02.webp",
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q04-problem-02.webp",
             "sha256": "33330234b64b00fc30adc4ee9271195d1c0a9a64aa16aec4bb651acbbd7ac808"
+          },
+          {
+            "page": 23,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q04-problem-03.webp",
+            "sha256": "921f6a29dafc8fa98dfdbc20c61ae4bb6b4cede378b40914450d77cc50283a27"
+          },
+          {
+            "page": 24,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q04-problem-04.webp",
+            "sha256": "2c3d8372a2846614cf01477bce2e8cbeb3e1e0ecd4dc7cfe5f70c83e6291a5c9"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25726,7 +26013,7 @@
       ],
       "text_excerpt": "10 5. This question is about colourful compounds Colourful molecules are found in leaves (β- carotene and chlorophyll), blood (haemoglobin), skin (melanin), and multivitamin supplements. They are all organic compounds with alternating single and double bonds, and we will now explore how this pattern leads to colour. (a) A simple molecule with alternating single and double bonds is buta-1,3-diene. Draw its skeletal st",
       "problem": {
-        "resource_id": "ukcho-2020-round-1-problems",
+        "resource_id": "ukcho-2020-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 10,
@@ -25736,8 +26023,8 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q05-problem-01.webp",
-            "sha256": "a78a52e3227dcae21541fdbed7f5014100e794b4a59d1ef1be4a27c9d26be5be"
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-01.webp",
+            "sha256": "08a4ce7bf5f648b787a142dcc1eab399dfef772f2485d41122d0d1f2bf8bd177"
           },
           {
             "page": 11,
@@ -25747,8 +26034,41 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q05-problem-02.webp",
-            "sha256": "96760825866ad0336bd6be567aceb0e7c6ebe3dd1988176e1facedaa1b66a6cf"
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-02.webp",
+            "sha256": "d40b2b8b4f57f7444546708941d1d5f4e0079abf8772c2099a596443701a1271"
+          },
+          {
+            "page": 25,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-03.webp",
+            "sha256": "38957ff65bcc8b07b7940a9210c4cc99805a2ca2be716b93f4e61dd450aa682a"
+          },
+          {
+            "page": 26,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-04.webp",
+            "sha256": "ef13189b4be13228019ebdd894c1882f2c0fb45bb35cac2bf5e401f52b4e8798"
+          },
+          {
+            "page": 27,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q05-problem-05.webp",
+            "sha256": "1057dd2ae48933b72a67103c7bc70716410a9e6fe23ba935c0a77779f5788585"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -25814,7 +26134,7 @@
       ],
       "text_excerpt": "12 6. This question is about anammox and ladderanes Anammox is an abbreviation for anaerobic ammonium oxidation. Despite being a crucial part of the nitrogen cycle, the bacteria responsible for this process were only identified as recently as 1999. In the membranes of these bacteria an unusual class of lipids were found. These lipids contained several fused cyclobutane rings. Such molecules are called ladderanes due ",
       "problem": {
-        "resource_id": "ukcho-2020-round-1-problems",
+        "resource_id": "ukcho-2020-round-1-problems-with-blank-booklet",
         "segments": [
           {
             "page": 12,
@@ -25824,7 +26144,7 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q06-problem-01.webp",
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-01.webp",
             "sha256": "d9a95e4d61791c64f72052f980aa02bebe7c4fd3b8599a8618816e172c2eda59"
           },
           {
@@ -25835,8 +26155,41 @@
               595.32,
               841.92
             ],
-            "image": "derived/ukcho-2020-round-1-problems/q06-problem-02.webp",
-            "sha256": "c2396d8dec690311796311b0f74e138de1199ff3c5a94cb88bf9eea891d59df7"
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-02.webp",
+            "sha256": "5adaf29f08944b38c5ac41e40b75a0cf4a488382fecfd7a4a8ef9d4d9e786942"
+          },
+          {
+            "page": 28,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-03.webp",
+            "sha256": "21d4cb82f8dda493ca1375c146053c6922a90688838a1e5141cb837b9072ac06"
+          },
+          {
+            "page": 29,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-04.webp",
+            "sha256": "fedb5fa693adc7bc7185f707a1e9605f29a7d7be30d7081ae184d2a270446291"
+          },
+          {
+            "page": 30,
+            "clip": [
+              0.0,
+              0.0,
+              595.32,
+              841.92
+            ],
+            "image": "derived/ukcho-2020-round-1-problems-with-blank-booklet/q06-problem-05.webp",
+            "sha256": "cc6ca743a07c72b0ba06ebe7b02ee9fdb2373a78946aef51f4139cfaf1dc5c68"
           }
         ],
         "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."

@@ -555,7 +555,7 @@
     "year": 2021,
     "stage": "round-1",
     "title": "2021 UKChO · round-1",
-    "problem_resource_id": "ukcho-2021-round-1-problems",
+    "problem_resource_id": "ukcho-2021-round-1-problems-with-blank-booklet",
     "solution_resource_id": "ukcho-2021-round-1-solutions",
     "notes": "",
     "question_ids": [
@@ -573,7 +573,7 @@
     "year": 2020,
     "stage": "round-1",
     "title": "2020 UKChO · round-1",
-    "problem_resource_id": "ukcho-2020-round-1-problems",
+    "problem_resource_id": "ukcho-2020-round-1-problems-with-blank-booklet",
     "solution_resource_id": "ukcho-2020-round-1-solutions",
     "notes": "",
     "question_ids": [

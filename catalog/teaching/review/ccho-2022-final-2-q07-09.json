@@ -1,0 +1,104 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T06:44:16+00:00",
+  "packet_sha256": "4835b47c78674675dd09262380e25f07838c838393fd424a07d98056c76de520",
+  "sources": {
+    "ccho-2022-final-2-q7": [
+      [
+        "derived/ccho-2022-juesai-grading-2/q07-solution-01.webp",
+        "e95aaf586e1f6ecaf9dfa7ada68a6f4e67126d3beae9c1e8cfe8701f9628e43e",
+        11
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q07-solution-02.webp",
+        "b7772ef4be63dfa47d968d07486fc55249115ca66101c22521559d405f3af3e5",
+        12
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q07-solution-03.webp",
+        "b278aadb50f6acaa8115f848b7a896b6ba3da43fbf7ba5c094777282a6d033d0",
+        13
+      ]
+    ],
+    "ccho-2022-final-2-q8": [
+      [
+        "derived/ccho-2022-juesai-grading-2/q08-solution-01.webp",
+        "98ec5277ae8efaf7263c4e20c1d008ed70c1161ed0521f510745fe128b873395",
+        13
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q08-solution-02.webp",
+        "65466ac9662a1449fc21dfaef68b7b8fbd7faa6d2a99e606f3e5b9afebc64eb6",
+        14
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q08-solution-03.webp",
+        "7cc6762bd215630d440bffb2b827af9f3ff99d89a7f234c071e00640bfb094a3",
+        15
+      ]
+    ],
+    "ccho-2022-final-2-q9": [
+      [
+        "derived/ccho-2022-juesai-grading-2/q09-solution-01.webp",
+        "921d58905dce81ee7b5233ff83e683538ce879f533e873775f2fde88750bec1a",
+        15
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q09-solution-02.webp",
+        "1986905d03201cd31d89641ff87faef13e6379df3c17dd6c6cab7743436bf619",
+        16
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-final-2-q7": {
+      "verdict": "corrected",
+      "comparison": "对照评分第12页。7-1价层MO、三键级3/2.5/2及(c){Fe(NO)₃}¹⁰/(d){CoNO}⁸均与盲稿一致，评分对π/σ高低次序不作要求。7-2 B=[Fe(TIMEN)(CH₃CN)(NO)]³⁺、t₂g⁶e_g⁰、C=[Fe(TIMEN)(NO)]²⁺/{FeNO}⁷均吻合。7-3 P为FeII、Q为FeIII–NO⁻和NO₂⁻被FeII还原的式均吻合。纯盲题7-3-3前半句印“释放NO”、后半句要求N₂O，评分原件明确释放N₂O，净式2NO⁻+H₂O→N₂O+2OH⁻与盲稿所选一致。7-3-4 R双FeIII过氧桥、S双FeIII氧桥、T FeIV=O均匹配，评分另接受T为FeIII–O自由基。盲稿对R→S副产物的疑问不影响题目要求的结构辨认，参考未要求完整反应计量。",
+      "checks": [
+        "NO0到NO+减少π*电子使键级升.5，NO−反之。",
+        "C的μ≈√15=3.873µB，支持三未成对电子，F-E总计7为奇数。",
+        "R两FeIII总+6抵两L2共−4与过氧−2，S换成氧桥−2仍电中性。"
+      ],
+      "pitfalls": [
+        "F-E上标计金属d与NOπ*之和，不能只写金属d数。",
+        "形式分电子并非唯一真实局域电荷，磁矩还需与总电子奇偶性一起核查。"
+      ],
+      "teaching": [
+        "先给任一自洽金属/NO价态，再求不随分电子口径变化的F-E数。用键角、键能和氧化态共同判断NO−。"
+      ]
+    },
+    "ccho-2022-final-2-q8": {
+      "verdict": "corrected",
+      "comparison": "对照评分第13–14页，补齐盲稿结构缺口。沿原肟碳A、O后CHPh碳B、炔近端C/远端D编号，8-1先形成五元N–O–B–C–D–N环，N与外侧A保持双键而为N⁺、Cu连C；再断O–B得硝酮O⁻–N⁺(=A)–D(ArOMe)=C=B(HPh)，即联烯B，随后形式[2+2]闭为产物四环。此处关键是含硝酮联烯而非盲稿含糊的普通Cu卡宾。8-2评分接受开四元环形成硝酮/碳正离子离域体后旋转闭环，或逆形式[2+2]给联烯和芳基腈氧化物后再组合；盲稿只提离域开环，现补准确成键及电荷。8-3 Z式的Ph和p-MeOPh共面造成1,3-烯丙基排斥，与盲稿位阻方向一致。8-4在对应联烯硝酮上，O可进攻肟碳形成N–O–C三元环（该C带Ph和Me），N仍连含Ph的联烯端；或经N–O–C–C四元氧氮杂环且一环碳带环外=CH₂的中间体，评分两者任写一个可得分，补齐盲稿未锁定结构。",
+      "checks": [
+        "五环的N三键加一双键为正价，开环后N⁺/O⁻须同时保留，评分明确缺或错电荷不得分。",
+        "原B/C/D三碳经重排成为联烯D=C=B，碳骨架完整保留。",
+        "逆[2+2]碎片为带p-CF₃Ph/H和Ph/H两端的联烯，与p-MeO苯腈氧化物，可重新组合给2a/2b。"
+      ],
+      "pitfalls": [
+        "同为累积双键和氧氮重排，不能把联烯硝酮泛写作卡宾。",
+        "画机理先核N的键级和形式电荷，再核碳数，避免结构看似近似却价态不对。"
+      ],
+      "teaching": [
+        "将原料四个关键碳固定编号，通过五环、联烯和四环逐图追踪编号，比较不同闭环端位对应的区域异构体。"
+      ]
+    },
+    "ccho-2022-final-2-q9": {
+      "verdict": "corrected",
+      "comparison": "对照评分第15–16页。9-1溴鎓和背面SN2开环方向与盲稿一致，但主要面由避开芳基的异侧形成溴鎓决定，并按构象改变最小原则避免高能扭船，得到相应1,3双直立键加成物；盲稿NH氢键定向未被评分采用，应删除为主因。9-2两分支机理与盲稿所猜恰需订正：氯化给的是苄基开链碳正离子A，C–B超共轭和大B(MIDA)位阻决定水从C–B异侧进攻；碘化则是明确三元碘鎓B，水从更正的苄位SN2开环，解释区域和立体选择。无需假设MIDA羰基邻基参与双反转，盲稿该碘支路猜测撤回。",
+      "checks": [
+        "9-1三元Br鎓在Ar异侧，Br−从反面开环，保证新两C–Br的反式关系。",
+        "氯分支中间体苄C为平面正离子，邻C带Cl/B(MIDA)，不能强画对称三元氯鎓。",
+        "碘分支I桥两个原烯碳，进攻苄位且背面断C–I，所得楔线与题图一致。"
+      ],
+      "pitfalls": [
+        "卤素大小和桥连能力不同，不能把Cl和I都强套同一种卤鎓机理。",
+        "对zigzag平面图比较两楔线前，应先把两产物转到同一构象。"
+      ],
+      "teaching": [
+        "先辨认开放碳正离子或闭合卤鎓，再分别用超共轭/位阻和SN2背面规则推导面选择。"
+      ]
+    }
+  },
+  "blind_sha256": "e6f0f70865bee139224554fc58fd1a8822d1660562d687f6d6083af2ca7bc18b"
+}

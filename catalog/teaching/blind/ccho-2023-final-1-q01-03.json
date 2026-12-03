@@ -1,0 +1,147 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T06:46:00+00:00",
+  "packet_sha256": "86da6c5c6d164a7aa8a936803ab372a99b9afbcf7eef7e12a7892322e81afb68",
+  "sources": {
+    "ccho-2023-final-1-q1": [
+      [
+        "derived/ccho-2023-juesai-1/q01-problem-01.webp",
+        "44a3cf3acc2d21cae132d2fa5ca8f00f37fad1894be1aac8492fd84abeab5cd6",
+        1
+      ]
+    ],
+    "ccho-2023-final-1-q2": [
+      [
+        "derived/ccho-2023-juesai-1/q02-problem-01.webp",
+        "5f15fa4f6fc36dde2b44a2ecc8ef3035a68d2567ead29b3ac344ef0524f380f8",
+        1
+      ],
+      [
+        "derived/ccho-2023-juesai-1/q02-problem-02.webp",
+        "c2956bb204c9d17c72b038ad8d8bf8343674c9c007be32245170d177069389ee",
+        2
+      ]
+    ],
+    "ccho-2023-final-1-q3": [
+      [
+        "derived/ccho-2023-juesai-1/q03-problem-01.webp",
+        "8a479cef1ad9fce634707fcbec3d37743f2b04ba7e3ba51a2238894ed9d72782",
+        2
+      ],
+      [
+        "derived/ccho-2023-juesai-1/q03-problem-02.webp",
+        "2d711300cff85a725e6afa74e76051ec7338dd2753784c4730d9df88958fa76a",
+        3
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2023-final-1-q1": {
+      "title": "铜场分裂与阶梯羟桥簇",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "1-1",
+          "body": "CuII为d9，沿z拉长八面体使含z轨道相对降低。典型排序dxz=dyz最低（各2e），其上dxy(2e)、dz²(2e)，dx²−y²最高(1e)。仅dxz/dyz仍二重简并，其他三轨道各不简并。dxy/dz²绝对相对次序在强拉长极限也可改变，题图较典型四方拉长按上述写。"
+        },
+        {
+          "label": "1-2-1",
+          "body": "ZnL的两酚氧可作一个O,O双齿桥配体，中心CuII由三个ZnL提供六个O成近八面体，[Cu(ZnL)₃]²⁺。每个O同时接Zn和Cu，三对双齿螯合给Δ、Λ一对旋光异构体，n=3。"
+        },
+        {
+          "label": "1-2-2",
+          "body": "ZnII d10均抗磁，仅中心CuII d9一未成对电子，μ=√[1(1+2)]μ₀=√3μ₀。忽略轨道贡献及交换耦合。"
+        },
+        {
+          "label": "1-3-1 A",
+          "body": "将立方体8顶点以Cu/OH交替放置，四Cu各连三OH、四OH各桥三Cu，Cu₄(μ₃-OH)₄立方烷。每条立方体边为Cu–O键，无Cu–Cu或O–O边。"
+        },
+        {
+          "label": "1-3-1 B",
+          "body": "用Cu1/Cu2/O1/O2形成一Cu₂O₂四边形，Cu3/Cu4/O3/O4形成另一四边形，各四边形Cu分别连本组两O。额外连Cu2–O3、Cu3–O2，得到三个共边梯级的Cu₄O₄阶梯，O2/O3为μ3，O1/O4为μ2。"
+        },
+        {
+          "label": "1-3-2",
+          "body": "六核阶梯用三个Cu₂O₂小四边形(1,2;O1,O2)、(3,4;O3,O4)、(5,6;O5,O6)，再加Cu2–O3、Cu3–O2、Cu4–O5、Cu5–O4四条连接。每Cu带一bpy的双N；Cu1、Cu6各补一H₂O，其余Cu三OH，均N₂O₃五配位。中心反演对应Cu1↔6、2↔5、3↔4和Oi↔O7−i。该邻接表符合六OH、两水与四μ3/两μ2计数，实际阶梯空间折向仍需独立构模检验。"
+        }
+      ],
+      "uncertainties": [
+        "六核阶梯的邻接表和反演已构建，CuN₂O₃的具体四方锥折向尚未作完整几何模型，partial。"
+      ]
+    },
+    "ccho-2023-final-1-q2": {
+      "title": "钪氧化物、卤化物与大环配位",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "2-1",
+          "body": "选Y。Sc小，Y比Sc大；Lu虽更低周期但镧系收缩使LuIII半径略小于YIII。应比较同配位数离子。"
+        },
+        {
+          "label": "2-2-1",
+          "body": "M(Sc₂O₃)=137.909，Z=ρa³N_A/M=16.10，最合理整数16。"
+        },
+        {
+          "label": "2-2-2",
+          "body": "a/4=.246125nm与最短O间距吻合，O可视为简单立方子网。Sc在氧立方体中心而从八角中缺去两O，得到六配位：一种缺对角顶点（体对角相对缺位）为三方畸变八面体；另一种缺同面斜对角顶点为较低对称畸变八面体。以O立方体8顶点(±1,±1,±1)画，分别删除(1,1,1)/(-1,-1,-1)或(1,1,1)/(-1,-1,1)，余六点连Sc。该bixbyite缺位模型需独立校核。"
+        },
+        {
+          "label": "2-3-1",
+          "body": "ScF₃为ReO₃型去掉A位的钙钛矿，Sc位立方角点，F位十二棱中点，ScF₆八面体共顶点，Z=1。最近Sc距即a=.402nm。"
+        },
+        {
+          "label": "2-3-2",
+          "body": "最简坐标Sc(0,0,0)，F(1/2,0,0)、(0,1/2,0)、(0,0,1/2)。该模型用题给a算ρ=2.6059g/cm³，与题给2.52有约3.4%差，说明参数非严格自洽，保留差异不改变最简单结构识别。"
+        },
+        {
+          "label": "2-4-1",
+          "body": "阴极Sc³⁺+3e⁻→Sc（溶于液态Zn，形成Sc–Zn合金）。实际熔盐为氯络阴离子时可写[ScCl₆]³⁻+3e⁻→Sc+6Cl⁻。"
+        },
+        {
+          "label": "2-4-2",
+          "body": "利用Zn沸点低、Sc沸点高，真空蒸馏去Zn，残留Sc。"
+        },
+        {
+          "label": "2-5",
+          "body": "两分子2,6-二乙酰基吡啶与两肼各脱4H₂O，闭成双吡啶四亚胺N的十四元宏环，总C₁₈H₁₈N₆。两个pyr-N及四个C=N–N=C的亚胺N共六齿围Sc，轴向再两水，近六方双锥八配位。[Sc(L)(H₂O)₂]³⁺，环连接是azine C=N–N=C而非凭空改为N=N；题称“偶氮结构”与实际缩合连接需核。"
+        }
+      ],
+      "uncertainties": [
+        "Sc₂O₃两缺位八面体模型需几何核查；ScF₃给定密度/最近距不自洽，十四元环术语与azine结构待独立检查。"
+      ]
+    },
+    "ccho-2023-final-1-q3": {
+      "title": "NHB稳定的低价硅与π体系反应",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "3-1",
+          "body": "A为带负电NHB、B中心B的电负性低于NHC的C，孤对轨道更高能、阴离子电荷进一步提高给电子能力，故A的σ给电子强于B。"
+        },
+        {
+          "label": "3-2-1 D",
+          "body": "一个MesBBr₂替换双锂化二硅烯的两Li，各释LiBr，新B(Mes)与两Si各成键构Si₂B三元环，两Si各保留一个[B]，Si–Si原双键作为2π电子源。"
+        },
+        {
+          "label": "3-2-1 E",
+          "body": "两当量邻苯二酚硼溴各以B替代一个Si–Li，E为[B]Si(Bcat)=Si(Bcat)[B]，Bcat中每B仍连O–C₆H₄–O双齿，Si–Si双键保留，无新增Si环。"
+        },
+        {
+          "label": "3-2-2",
+          "body": "D的Si₂B三环三中心p轨道贯通，Si=Si给2π电子，B空p接受离域，符合4n+2的n=0，选择②芳香性。"
+        },
+        {
+          "label": "3-3-1",
+          "body": "F与甲苯可首先以Si≡Si作亲二烯组分对甲苯四碳片段[4+2]加成，G为保留Si–Si并各接甲苯该四碳片段两端的双环加成物，留下相应双键；随后从Me转H到Si并形成环外CH₂的ene型过程得到图H。具体G接甲基芳碳或其另一段的区域选择未独立锁定。"
+        },
+        {
+          "label": "3-3-2",
+          "body": "两CO引入2C2O，I与J均要求Si–Si单键，J再加两MeOH即总+2C8H2O，必须分别包含两OMe和两新增H且保持SiSi。I候选为含Si₂C₂O₂的六元环并带C=C，J经甲醇加成/重排成含Si₂C₂的四元环，各C带OH/OMe或两个Si带OMe；未能唯一满足所有价态与C2轴，保留I/J精确连接缺口，不给确定结构。"
+        }
+      ],
+      "uncertainties": [
+        "G区域连接及I/J精确结构未独立确定；芳香性判据为简化2π模型，需核低价Si轨道适用性。"
+      ]
+    }
+  }
+}

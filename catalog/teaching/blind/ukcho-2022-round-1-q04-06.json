@@ -1,0 +1,210 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T06:44:24+00:00",
+  "packet_sha256": "8a7190fbf1361387bdc1a131b245ecf94abe1a2e41f54db6ad80f4b6557f640d",
+  "sources": {
+    "ukcho-2022-round-1-q4": [
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q04-problem-01.webp",
+        "b4aca7ffdc1fc75770cc426e10eb30581b60bf491e1d230ab24089af49409dbb",
+        8
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q04-problem-02.webp",
+        "bd35cae23798f1eacca7b8e12fd474262526045df1220aaff1fb162064d9be26",
+        9
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q04-problem-03.webp",
+        "09e526bc34543b9bb395f163bec291ddfb22984cab9e2d94da9a89b3ae7026fc",
+        25
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q04-problem-04.webp",
+        "9eb84907676ea2e0486afec967b71121ac8f0876f5a9f7415b07406323fdb830",
+        26
+      ]
+    ],
+    "ukcho-2022-round-1-q5": [
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-01.webp",
+        "2d1a7856bb11eb3f36f49427f4b3050c497ec48d19947b634eb9c2545becd535",
+        10
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-02.webp",
+        "b6240bce6703db2f90cf9f912b5578f3b93b5b440bb4058c0a712278fc3025f6",
+        11
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-03.webp",
+        "ea19673c33d168f5ca0e5bac6cc4499bd09e3787bde797312760645695e99e11",
+        12
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-04.webp",
+        "7528747fd05f5ab43f7b8cee3a77895f853179e814b8b6abb2bd12bd97a8d38f",
+        27
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-05.webp",
+        "64e578ef2152577959ed6302a5abc60ffe721bc90dce83bf0ca00d32b0413c8f",
+        28
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-06.webp",
+        "f61cf53bf32f695133faadef02da58fe87bf39fb7aeaafe78f50ed0553158174",
+        29
+      ]
+    ],
+    "ukcho-2022-round-1-q6": [
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q06-problem-01.webp",
+        "c53c88547ff5ba2fa401b2c09c3427bc551a983d6ef57a59bc6cd4dbd94f35db",
+        13
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q06-problem-02.webp",
+        "e936d192821a3891fbd4d7f8ab2770951089ec1f5d4b3623f37f8b3f0c49df3f",
+        14
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q06-problem-03.webp",
+        "bb73aca337054cc860bf82cf4aa0044dc75b1e9f695965dd2a3f1bb0662a80c4",
+        30
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q06-problem-04.webp",
+        "bc53a3ba8b362acd0463e034c30725603b576828d70da7518d6c102cbf6a3b6d",
+        31
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2022-round-1-q4": {
+      "title": "侧向层析的缓冲、结合平衡与检测阈值",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "a",
+          "body": "选缓冲溶液，HPO4²⁻/H2PO4⁻为共轭碱酸对。"
+        },
+        {
+          "label": "b",
+          "body": "选很酸。缓冲液总磷酸盐仅1mL×.0119M=1.19e−5mol，而HCl为1mL×.10M=1.00e−4mol，即使把磷酸盐继续质子化，强酸仍过量；不会保持7.4。"
+        },
+        {
+          "label": "c",
+          "body": "每cm³有7.1e6×20=1.42e8个SP。乘1000换dm³再除NA，[SP]总=2.35802e−13mol/dm³，取样0.1mL只改变数量不改变浓度。"
+        },
+        {
+          "label": "d",
+          "body": "NP浓度1.6e12×1000/NA=2.65692e−9M。KNP=31.8831，令SP总c=[SP]+[SPNP]，得[SPNP]=c×31.8831/(1+31.8831)=2.28631e−13M，自由SP=7.17098e−15M，结合比例.969589。"
+        },
+        {
+          "label": "e(i)",
+          "body": "表面按3.0mm×1.0mm=3mm²，AB=3×1.2e9=3.6e9个。深度用于溶液体积而不用于平面面积。"
+        },
+        {
+          "label": "e(ii)",
+          "body": "条体积3×1×.1=.3mm³=3e−7L。自由SP数量[SP]VNA≈1295.5，SPNP≈41304.5，总42600。"
+        },
+        {
+          "label": "f",
+          "body": "用e中的有限流过体积做物料守恒，AB相对SP极大过量。等效可用AB体积浓度3.6e9/(NA×3e−7L)=1.9927e−8M，KAB[AB]≈657.59，捕获比例657.59/(1+657.59)=.998482。SP与SPNP的AB结合常数相同，不改变二者比，0.1cm³全部样品总SP=1.42e7个，因此捕获NP≈1.42e7×.969589×.998482=1.37473e7个。此处采用每个条体积达到局部平衡、AB容量未耗尽的流通模型，需对照题目期望的流通口径。"
+        },
+        {
+          "label": "g",
+          "body": "可见NP阈值3e6/mm²×3mm²=9e6个。每病毒20SP，NP结合与捕获比例分别如上，所以N病毒,min=9e6/(20×.969589×.998482)=4.6482e5，至少约4.65e5病毒颗粒在0.1cm³样品中。"
+        }
+      ],
+      "uncertainties": [
+        "f/g采用流通小体积有限SP守恒且表面AB近似常量的平衡模型，题目若采用其他流通近似需核对。"
+      ]
+    },
+    "ukcho-2022-round-1-q5": {
+      "title": "分子中国结的合成、配位与拓扑",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "a(i)",
+          "body": "A=3-氟苯酚，硝化在OH对位形成4-NO2，原F位于3。"
+        },
+        {
+          "label": "a(ii)",
+          "body": "活性亲电体NO2⁺，O=N=O线性，N中心正电荷。"
+        },
+        {
+          "label": "b",
+          "body": "元素比C:H:N=(51.81/12):(3.62/1):(10.07/14)≈6:5:1。若余下34.50%均为O，则经验式C6H5NO3，对应硝基苯酚。暂以4-硝基苯酚为从KF/Cu引入F的前体候选，但该条件的C–H氟化解释未独立确定；元素组成也不能排除经验式倍数，B具体结构尚不唯一。"
+        },
+        {
+          "label": "c(i)",
+          "body": "C把3-氟4-硝基苯酚的O–H改成O–(CH2)5–CH=CH2（按图溴代七碳端烯链），F/NO2位置保持。K2CO3去酚质子后SN2取代末端CH2Br。"
+        },
+        {
+          "label": "c(ii)",
+          "body": "D为C的3-F被NHR替代，形成1-烯基烷氧基-3-(烷基氨基)-4-硝基苯，NO2活化邻位芳环亲核取代，R按题设保留。"
+        },
+        {
+          "label": "d",
+          "body": "E为F图右侧的单臂，N-烷基苯并咪唑2位连6-溴吡啶2位，其苯环保留原烯基烷氧取代。由D的NO2还原成邻二胺再与6-溴吡啶2-甲醛缩合成苯并咪唑；原NHR成为苯并咪唑上NR。G为2,6-二溴-4-(二甲氨基)吡啶，两个C–Br分别接F未取代噻唑并噻唑端位，形成对称三吡啶长链。"
+        },
+        {
+          "label": "e",
+          "body": "RNH2=H2NCH2CH2CH(CH3)2，3-甲基丁-1-胺。NCH2给3.26ppm2H，下一CH2给1.63ppm2H，CH给1.77ppm1H，两等价Me给.98ppm6H双峰。"
+        },
+        {
+          "label": "f",
+          "body": "每条链3组三齿N供体。左右端各为苯并咪唑未烷基化的亚胺N、邻吡啶N、邻噻唑并噻唑N；中央一组为中央吡啶N和左右两侧相邻噻唑并噻唑N。每个交点金属接两条链各3N，总6N。"
+        },
+        {
+          "label": "g",
+          "body": "选八面体，两个三齿配体各占三配位。"
+        },
+        {
+          "label": "h",
+          "body": "M²⁺=Fe²⁺，Fe(OH)2绿色空气氧化成棕Fe(OH)3。6H2O108g/mol占32%，总Mr约337.5；扣Fe55.85和水108余173.65，两个X每个86.8，符合BF4⁻(86.81)，B中心四F四面体。"
+        },
+        {
+          "label": "i",
+          "body": "按图各原始线端配对(1,9),(2,8),(3,7),(4,12),(5,11),(6,10)追踪。方案(i)形成贯穿6股的一个闭环，按图交织保持中国结；(ii)一闭环+一开链，金属去后可解穿，选单独环及线链；(iii)两闭环+一开链，闭环互扣，选两互锁环与线链；(iv)也为一个贯穿6股的闭环，但相反端点连接可连续解结，暂选单独环。i/iv的结型仍需用投影上下穿越进一步核验。"
+        }
+      ],
+      "uncertainties": [
+        "B经验式可定但具体前体结构和KF/Cu转化尚未独立解释；拓扑i/iv的结型推断需核查。"
+      ]
+    },
+    "ukcho-2022-round-1-q6": {
+      "title": "硅包覆的热力学与散射双粒径",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a",
+          "body": "过程1 Si(OEt)4+4H2O→Si(OH)4+4EtOH。过程2 Si(OH)4→SiO2+2H2O。"
+        },
+        {
+          "label": "b",
+          "body": "第一反应6倍，加第二反应，再减第三反应6倍，抵消NaOH/HF，ΔH°=6(−56.7)−100.3−6(−61.5)=−71.5kJ/mol。"
+        },
+        {
+          "label": "c",
+          "body": "lnKeq=−ln[Si(OH)4]=1680/T+.605。与lnK=−ΔH/(RT)+ΔS/R比较，ΔH=−1680R=−13.9675kJ/mol，ΔS=.605R=+5.02997J/(mol K)。"
+        },
+        {
+          "label": "d",
+          "body": "t0时c0=1+A，所以A=.56744。"
+        },
+        {
+          "label": "e",
+          "body": "f1=(1.54289−1.56744)/.170713=−.143807，f2=(1.51937−1.56744)/(.170713×2)=−.140790。a=f2−f1=.003016759nm⁻¹μs⁻¹，b=a−f1=.146825374nm⁻¹。按5位有效数字a=.0030168，b=.14683；实际直线截距是−b。"
+        },
+        {
+          "label": "f",
+          "body": "设x1=1/r1、x2=1/r2，x1+A x2=b，x1²+A x2²=2a/Γ。代入得(A²+A)x2²−2Abx2+b²−2a/Γ=0。正物理解x2=.249471916nm⁻¹，x1=.005265029nm⁻¹，故r1≈189.93nm、r2≈4.00847nm。另根x2<0对应负半径舍去。使用e四舍五入后的5有效数会给r1≈189.80nm、r2≈4.00844nm，保留中间位数可减少敏感差异。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

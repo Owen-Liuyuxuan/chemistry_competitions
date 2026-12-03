@@ -1,0 +1,158 @@
+{
+  "agent": "theory_final_resume",
+  "frozen_at": "2026-12-03T06:45:27+00:00",
+  "packet_sha256": "9cc318b558d4e61e5086de98925c99f130b1177b1927eaaf2de4fe635c95b040",
+  "sources": {
+    "ccho-2021-final-2-q1": [
+      [
+        "derived/ccho-2021-juesai-2/q01-problem-01.webp",
+        "fe25a8580e1168a10324b8f634d02b7da8c3484c71396eea30ab9528bb0c6766",
+        1
+      ]
+    ],
+    "ccho-2021-final-2-q2": [
+      [
+        "derived/ccho-2021-juesai-2/q02-problem-01.webp",
+        "3e6eba96f4e0f724da4bf185edad4390de497f88a790ce81ec31dbd0c18017d6",
+        1
+      ],
+      [
+        "derived/ccho-2021-juesai-2/q02-problem-02.webp",
+        "92f3061f13ce43e0d3f1684e98e12c3d9a5fb4df12db856c09e87a925ec0005b",
+        2
+      ]
+    ],
+    "ccho-2021-final-2-q3": [
+      [
+        "derived/ccho-2021-juesai-2/q03-problem-01.webp",
+        "b80eb68c3ef02d88cf43383042150ccbe01a86d21b564fefb6540f3538dc53f1",
+        2
+      ],
+      [
+        "derived/ccho-2021-juesai-2/q03-problem-02.webp",
+        "0530789fbacc6a77966713bcad34aa90468e2545a2b7be2388b47ca99f7b254a",
+        3
+      ],
+      [
+        "derived/ccho-2021-juesai-2/q03-problem-03.webp",
+        "b86e3b03cc26c9b861047bb30941801fb0d3a1b95796865ecb2388a3ab67a8e2",
+        4
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2021-final-2-q1": {
+      "title": "铍的配位与低价化合物",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "1-1",
+          "body": "Be+2NH₄HF₂→(NH₄)₂[BeF₄]+H₂，F⁻强配位破坏钝化层并稳定BeII。"
+        },
+        {
+          "label": "1-2",
+          "body": "四个Be形成四面体顶点，中心O²⁻，六条边各桥一AcO⁻，化合物Be₄O(OAc)₆。反应4BeCO₃+6HOAc→Be₄O(OAc)₆+4CO₂+3H₂O，Be4/C16/H24/O18守恒。"
+        },
+        {
+          "label": "1-3",
+          "body": "气相单体BeMe₂为线形，Be用sp杂化；聚合链中甲基桥构成缺电子多中心键，Be四配位近四面体，用sp³杂化。"
+        },
+        {
+          "label": "1-4",
+          "body": "二茂铍一Cp为η⁵π配位，另Cp为η¹σ配位，写(η⁵-C₅H₅)Be(η¹-C₅H₅)。σCp为环上一个碳与Be成键，πCp以环面中心与Be相连。"
+        },
+        {
+          "label": "1-5-1",
+          "body": "卡宾C为sp²，两个sp²轨道各以单电子与邻N/C成σ键，第三sp²有一对孤电子向Be供σ；未杂化p轨道空，接受Be0价层2e对两CAAC碳的反馈π作用。C–Be–C三中心π键总2电子，两个卡宾的σ供电子另计。"
+        },
+        {
+          "label": "1-5-2",
+          "body": "阴离子[Be(OTEMPO)₃]⁻有三个一负价闭壳层TEMPO烷氧胺配体，Be氧化数+2。"
+        },
+        {
+          "label": "1-5-3",
+          "body": "阳离子[Be(CAAC)₂]⁺形式BeI，价电子一个，原子价层写2s¹；在实际三中心π分子轨道中该电子离域，不能当完全局域孤立Be。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ccho-2021-final-2-q2": {
+      "title": "金的混合价卤化物与金化物",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "2-1",
+          "body": "假设P=MCl₃，则Mr(M)=3×35.45×.6493/(1−.6493)=196.9，M为Au。AuIII d⁸方平面可反磁，红色Au₂Cl₆符合二聚。"
+        },
+        {
+          "label": "2-2",
+          "body": "P=Au₂Cl₆，有两个Cl桥、每Au另两终端Cl，两个AuCl₄平面共享Cl–Cl边形成Au–Cl–Au–Cl四元环，AuIII d⁸。"
+        },
+        {
+          "label": "2-3",
+          "body": "Au₂Cl₆+2HCl→2H[AuCl₄]。"
+        },
+        {
+          "label": "2-4",
+          "body": "H[AuCl₄]+CsCl→Cs[AuCl₄]↓+HCl。"
+        },
+        {
+          "label": "2-5",
+          "body": "R=Cs₂[AuCl₂][AuCl₄]，即Cs₂Au₂Cl₆，Au质量约394/(265.8+394+212.7)=45.15%，与45.12一致。拉长八面体极限为方平面[AuCl₄]⁻，AuIII d⁸；压扁八面体极限为线形[AuCl₂]⁻，AuI d¹⁰，二者均反磁。"
+        },
+        {
+          "label": "2-6",
+          "body": "利用Cs较高蒸气压，在真空下使过量Cs蒸发或升华并冷凝到反应区外，保留CsAu固体。应以热稳定性及挥发性差异分离，不用水洗会破坏反应产物。"
+        },
+        {
+          "label": "2-7",
+          "body": "T中Cs摩尔质量占.3831，总单位量约346.9，减Cs+Au=329.9余17.0，对应CsAu·NH₃。T的Au–Au相互作用使电子能级和电荷转移吸收改变，蓝色是其新成键/聚集状态特征；加热脱NH₃回CsAu，能级恢复黄色。确切价键电子结构未由题给唯一推出。"
+        },
+        {
+          "label": "2-8",
+          "body": "Au⁻具有闭壳层5d¹⁰6s²和可极化的富电子孤对，可与四甲基铵中带部分正电的C–H形成非传统C–H···Au氢键，使Au与H距离较短。CsAu可用Cs⁺Au⁻的离子型金化物描述，但Au–Au相互作用及其溶剂化引起颜色改变，提示并非完全无方向性点电荷图像，仍有共价/极化分量。"
+        }
+      ],
+      "uncertainties": [
+        "2-7蓝色的具体跃迁及Au–Au键类型尚未独立确定，只给溶剂化与成键变化的一般判断。"
+      ]
+    },
+    "ccho-2021-final-2-q3": {
+      "title": "富勒烯共价层与COF堆积晶系",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "3-1-1",
+          "body": "六重对称平层每C₆₀与六个邻单元环加成，每个邻接用2个C，故共12个C参与跨单元共价连接。"
+        },
+        {
+          "label": "3-1-2",
+          "body": "每层二维原胞面积S=√3a²/2，含1个C₆₀；ABC重复3层令c=3×817pm，整个六方胞含3C₆₀，密度中3约去。ρ=720.66/[NA×(√3/2)×(919×10⁻¹⁰cm)²×817×10⁻¹⁰cm]=2.003g/cm³，约2.00。"
+        },
+        {
+          "label": "3-2-1",
+          "body": "正交层每C₆₀向四个邻居环加成，4×2=8个C参与跨单元连接。"
+        },
+        {
+          "label": "3-2-2",
+          "body": "AB层间同时沿a、b平移，候选平移向量(a/2,b/2,c/2)，故体心正交I点阵。"
+        },
+        {
+          "label": "3-3-1",
+          "body": "AA堆积保留层内六次轴、a=b且γ120°，c垂直层面，因此属六方晶系。"
+        },
+        {
+          "label": "3-3-2",
+          "body": "硼氧六元环为三连接结点，蜂窝平面原胞有两个结点，每结点3B，故每正当晶胞含6B，夹层AA使每层1个重复单元。"
+        },
+        {
+          "label": "3-3-3",
+          "body": "只沿a位移a/2使原六次对称降为二次，并破坏三/六次旋转。若两层是纯平移、层本身对称保持，可取互相垂直a和a+2b作为矩形常规轴，c垂直层，预测正交晶系；该基底可有面心平移。需要检查图3-4是否还保留三个互垂二次轴，不能仅因原a,b夹120°便认定六方。具体点阵和晶系尚待参考确认。"
+        }
+      ],
+      "uncertainties": [
+        "3-3-3层间错移后的三维点群未独立完全验证，正交为几何候选。"
+      ]
+    }
+  }
+}
