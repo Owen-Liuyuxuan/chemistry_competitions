@@ -1,0 +1,266 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T03:30:52+00:00",
+  "packet_sha256": "3306b7fa1c6bb1144381e6f0fcd9c99dda4d08344a282d08e761f469a334b172",
+  "sources": {
+    "icho-2023-theoretical-q1": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q01-problem-01.webp",
+        "74a5cc7387ef15cf32f9f244657063be70525ecb8aed9985bdd9b2234a46ea94",
+        9
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q01-problem-02.webp",
+        "975ae321217e5c7fa2d91c3178bbd1e0d7c2bf43aeef1b3b559be454f5af5664",
+        10
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q01-problem-03.webp",
+        "958c04f3ec92e3b1d03c9452268df6155044befcf1aef329b714989d109351b2",
+        11
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q01-problem-04.webp",
+        "3ccbd251ce251f52fda91758456ecef0e5a1d7375ef01227e5efcc64194ba89c",
+        12
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q01-problem-05.webp",
+        "2a07baf9228ba861cfd940615b688ef36f2ae28cf01371c3e01145cf00caee1b",
+        13
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q01-problem-06.webp",
+        "06aafede65f09dde91ef9cb5c86a53ee9da919e345d19ad4dadebd771b6a524d",
+        14
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q01-problem-07.webp",
+        "45012fd0c99db9d3e7807f27cd8956320ff5cd97ce073f1c1c6f28f24daa0d56",
+        15
+      ]
+    ],
+    "icho-2023-theoretical-q2": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q02-problem-01.webp",
+        "ceb06d10ca51985b9acac4eb82714786d107fb299d6d84bb8a76c64603c811b0",
+        16
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q02-problem-02.webp",
+        "e4d41ee7e843a8433501ba19832ab643c7fe56e5ec10338aba371198e4437215",
+        17
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q02-problem-03.webp",
+        "f96673253fd2ad29f2543ae0a6af4a450e023c03e7ef15ccdf18da3247f5c6d0",
+        18
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q02-problem-04.webp",
+        "9d14a9d9197a297b53addda698f181cc2a6f980bd2027c790333844a49718f77",
+        19
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q02-problem-05.webp",
+        "e680a066cfd419f97b13b3f7082c2a1a743a60d9cef2320182ae1f7dad8026f1",
+        20
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q02-problem-06.webp",
+        "8f58929171334e7d09ec3975ede6c04ef716a9290ce7918f24f55c1b5157efdc",
+        21
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q02-problem-07.webp",
+        "07f6848065fa76ab7a62b8d158c875a4912d6a498f1b04b4a4ad1e0324c1168a",
+        22
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q02-problem-08.webp",
+        "9cd5c3dbe849144fc08af0715be733f6915c5b2dfb8a0b1726a48af3378d4bd7",
+        23
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q02-problem-09.webp",
+        "aeae018621de4bbce04775cb547cad0e9e71f16a5ac6d15bed540f9bd9140d01",
+        24
+      ]
+    ],
+    "icho-2023-theoretical-q3": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-01.webp",
+        "2103a92266e0f398f06c88ba125213434a3cbbf3de4120097768c9c8d02ef62c",
+        25
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-02.webp",
+        "12954242d055e26b507db09fe4a0a76c74d3ee766a81b9ae544364040ca26770",
+        26
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-03.webp",
+        "2b3c1c29f0d5d4a41c45d555bfbd23f0c4a9b060091e88293ebd8d289e84f279",
+        27
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-04.webp",
+        "81d820e5ee4f3962bf1cca271aa2812bc903c88be935cd32f75ce4ba226162f8",
+        28
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-05.webp",
+        "16d3a31bf23b391e85fdccbab8b2f6565656164df06cb99b317b79d9e1987609",
+        29
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-06.webp",
+        "570759fd76a50b732cc2fad3429b5d3c610bcc0637bd7cd487b8accb1b731d25",
+        30
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-07.webp",
+        "bb3940d8ee35242bb65f355d272f40075d8318723c7e95579093b3f9967e0c6e",
+        31
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-08.webp",
+        "a86a1299d8f7d9f11c41d84f08a3a47ed1f200a0e946b57f3d9f3df680b6df40",
+        32
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-09.webp",
+        "425b9190e6158ad0dff783f55d08f948fa8a8aecac45dc660d50aad4fdf46d24",
+        33
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q03-problem-10.webp",
+        "0bc89f91d4d7f5087978645b9417b5d8e0b99a660fe90a569d09795018271ef1",
+        34
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2023-theoretical-q1": {
+      "title": "分子影像中的锝配位、氧化还原与衰变",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "1.1",
+          "body": "β⁻衰变使质量数不变、核电荷增加1。A=⁹⁹Mo，B=⁰₋₁e；完整弱衰变另有反电子中微子。"
+        },
+        {
+          "label": "1.2",
+          "body": "a 中六个异腈均中性而配离子为+1，Tc(I)。b 中膦/叔胺中性、N³⁻与二硫代氨基甲酸根−1，总+1，Tc(V)。c 为端氧−2、两硫醇盐−2、左侧去质子化酰胺N−1，Tc(V)。d 的三CO及三N供体均中性，总+1，Tc(I)。"
+        },
+        {
+          "label": "1.3",
+          "body": "Latimer图不能直接平均电位，要平均nE。i=[1×(−0.57)+2×1.39]/3=0.7367 V≈0.74 V。Re的整体七电子0.40 V与前段三电子0.52 V给ii=(7×0.40−3×0.52)/4=0.31 V。"
+        },
+        {
+          "label": "1.4",
+          "body": "[MnO₄]⁻最强。相应到零价的整体电位1.06 V最大，且到+IV为1.69 V，也高于Tc约0.74和Re0.52。"
+        },
+        {
+          "label": "1.5",
+          "body": "不歧化。TcO₂还原成Tc的E=0.27 V，氧化成TcO₄²⁻逆向需对照1.39 V，Ecell=0.27−1.39=−1.12 V。"
+        },
+        {
+          "label": "1.6",
+          "body": "选a图，在孤立最低的dxy轨道填↑↓，其余空。两个电子成对解释抗磁，b/c的最低轨道仍有简并，通常先单占。"
+        },
+        {
+          "label": "1.7",
+          "body": "还原 TcO₄⁻+6H⁺+4Cl⁻+2e⁻→[TcOCl₄]⁻+3H₂O。氧化2Cl⁻→Cl₂+2e⁻。相加TcO₄⁻+6H⁺+6Cl⁻→[TcOCl₄]⁻+3H₂O+Cl₂。四丁铵为旁观离子，Tc由VII到V。"
+        },
+        {
+          "label": "1.8",
+          "body": "λ=ln2/(6.015×3600 s)。A=λN，n=A/(λNA)=12.5×10⁹×21654/(ln2×6.022×10²³)=6.485×10⁻¹⁰ mol。"
+        },
+        {
+          "label": "1.9",
+          "body": "A/A₀=2^(−t/6.015h)。阈值0.01给t=6.015ln100/ln2=39.963 h。严格低于1%需t>39.963 h，约40.0 h。题设忽略排泄。"
+        },
+        {
+          "label": "1.10",
+          "body": "A为fac-[TcVII(O)₃(tacn)]⁺，三N占八面体的一面，三端氧占另一面。B保留tacn和一个Tc=O，其余两个氧分别与原烯烃的两个碳成键，形成Tc–O–CH(CH₂OR)–CH₂–O五元螯环。两个氧成为二醇盐总−2，另端氧−2且总+1，Tc为V；这是烯烃氧化与金属VII→V的形式氧化还原。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2023-theoretical-q2": {
+      "title": "二氧化碳电还原与泡沫电极的电荷衡算",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "2.1",
+          "body": "酸性介质乙醇半式2CO₂+12H⁺+12e⁻→C₂H₅OH+3H₂O；正丙醇半式3CO₂+18H⁺+18e⁻→C₃H₇OH+5H₂O。每个碳从+4平均降至−2，分别12e和18e。"
+        },
+        {
+          "label": "2.2",
+          "body": "与6H₂→12H⁺+12e⁻相加，2CO₂+6H₂→C₂H₅OH(l)+3H₂O(l)。ΔH°=−346.450 kJ/mol，ΔS°=−841.95 J mol⁻¹K⁻¹，ΔG°=−95.4226 kJ/mol。E°=−ΔG°/(12F)=+0.08242 V。氢阳极标准电位0，因此也为对应还原电位。"
+        },
+        {
+          "label": "2.3",
+          "body": "阴极同时Cu²⁺+2e⁻→Cu、2H⁺+2e⁻→H₂。Pt阳极水氧化2H₂O→O₂+4H⁺+4e⁻。硫酸根按题目水溶液模型作旁观离子。"
+        },
+        {
+          "label": "2.4",
+          "body": "从左至右80 s、5 s、20 s。持续析氢使气泡成长并合并，沉积孔洞逐渐变大。图中左孔最大、中最细密、右居中，按同标尺比较。"
+        },
+        {
+          "label": "2.5",
+          "body": "Cu质量0.00486 g，Ag质量0.00054 g。所需金属电荷F[2×0.00486/63.546+0.00054/107.868]=15.2414 C。总电荷|j|At=3×1×20=60 C，FE=25.402%。Cu²⁺与Ag⁺分别2e和1e。"
+        },
+        {
+          "label": "2.6",
+          "body": "乙醇n=0.0413 g L⁻¹×0.035 L/46.08=3.137×10⁻⁵ mol，j=−12Fn/(3600×1 cm²)=−10.0889 mA cm⁻²。正丙醇n=0.0074×0.035/60.10=4.3095×10⁻⁶ mol，j=−18Fn/3600=−2.0790 mA cm⁻²。对应FE33.63%、6.930%。"
+        },
+        {
+          "label": "2.7",
+          "body": "氢分电流绝对值30−10.0889−2.0790=17.8321 mA。nH₂=0.0178321×3600/(2F)，再V=nRT/p，得8.246×10⁻⁶ m³=8.246 mL。若用题给备用FE45.1%+4.8%，则H₂分数50.1%，得到约6.95 mL；该备用分支不替代已算出的实际醇产量。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2023-theoretical-q3": {
+      "title": "人工光合作用的热力学与钴催化循环",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "3.1",
+          "body": "先解离H₂为2H，吸热432 kJ/mol，再两次电离2×13.6 eV×96.485 kJ mol⁻¹eV⁻¹，最后两H⁺水合2×(−1190)。总ΔH=+676.392 kJ/mol。"
+        },
+        {
+          "label": "3.2",
+          "body": "每mol水分解为H₂+1/2O₂转移2mol电子。ΔG°=2F×1.23=237.353 kJ/mol，ΔH°=285 kJ/mol。ΔS°=(285000−237353)/298.15=159.81 J mol⁻¹K⁻¹。热中性电压ΔH°/(2F)=1.4769 V≈1.48 V。"
+        },
+        {
+          "label": "3.3",
+          "body": "salen两酚氧各−1，总配体−2，中性salcomin为Co(II)。选平面正方形，四个供体是同平面N₂O₂。"
+        },
+        {
+          "label": "3.4",
+          "body": "两CoII各向O₂转一电子得到两CoIII及O₂²⁻。画(salen)CoIII–O–O–CoIII(salen)，两金属通过μ-过氧桥连接；两个salen各−2使整体仍中性。"
+        },
+        {
+          "label": "3.5",
+          "body": "设salen恒为L²⁻。变化一ECEC，CoII L⁰ +e⁻→CoI L⁻（E），+H⁺→CoIII(H)L⁰（C*，金属I→III而H⁺成H⁻），+e⁻→CoII(H)L⁻（E），+H⁺→CoII L⁰+H₂（C）。变化二ECCE，前两步相同，CoIII(H)L⁰+H⁺→CoIII L⁺+H₂（C），再+e⁻→CoII L⁰（E）。均4步、净2H⁺+2e⁻→H₂，金属价态不超过III。"
+        },
+        {
+          "label": "3.6",
+          "body": "pH7时O₂/H₂O电位1.23−0.41=0.82 V。仅Co(H₂O)₆³⁺/²⁺的1.92 V足够氧化水，4[Co(H₂O)₆]³⁺+2H₂O→4[Co(H₂O)₆]²⁺+O₂+4H⁺，Ecell=1.10 V。还原质子需钴II/III还原电位低于−0.41，仅[Co(CN)₅]²⁻/³⁻为−0.60，2[Co(CN)₅]³⁻+2H⁺→2[Co(CN)₅]²⁻+H₂，Ecell=0.19 V。"
+        },
+        {
+          "label": "3.7",
+          "body": "保留糖和其余R，NADPH的烟酰胺环C4由CH₂失去H⁻，形成芳香吡啶鎓。N仍连糖且带+，环内三条交替双键；C4剩一个H，酰胺基仍在C3。"
+        },
+        {
+          "label": "3.8",
+          "body": "100 nE s⁻¹cm⁻²=10⁻⁷ mol光子s⁻¹cm⁻²，在1cm²上为6.022×10¹⁶光子/s。产1nmol H₂/s需2nmol H原子/s，ϕ=20%要求吸收10nmol光子/s，占入射100nmol的10%。I/I₀=.9，吸光度−log10(.9)=.0457575。c=A/(εl)=.0457575/(8×10⁴×1)=5.720×10⁻⁷ M。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}

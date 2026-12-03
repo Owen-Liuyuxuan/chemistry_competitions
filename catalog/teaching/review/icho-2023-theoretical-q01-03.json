@@ -1,0 +1,149 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T03:32:02+00:00",
+  "packet_sha256": "7577e27d6ea26de083be654407b006bd5eaf7041456529cac6646bc7a0ca51e6",
+  "sources": {
+    "icho-2023-theoretical-q1": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q01-solution-01.webp",
+        "0175dd9d161a35b9de271843666fef1bf2838ffb9f7001fa222a1266acce5c79",
+        9
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q01-solution-02.webp",
+        "61a71a3e72dad4c7ae6a6ba116fa83c2623424d93bce1491383ca09c4c8cabf5",
+        10
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q01-solution-03.webp",
+        "656147d1aac5c285d4e0c4a5d7a0bf03b047c65328c0e1fc9f4e8991bf3f19e9",
+        11
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q01-solution-04.webp",
+        "3657e5f4534aa37d8a061a7c2b14616e24924c252abbf80bc183b223dd89cf01",
+        12
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q01-solution-05.webp",
+        "6611eb6f9949e8bf605be55fb6abc78317b96135f9abdfa53c13a5fb0a61c4c8",
+        13
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q01-solution-06.webp",
+        "0f7c01cc2f0764f7067a2dc8ba32752ceeed97bbe975252adc0d26bc8c1373eb",
+        14
+      ]
+    ],
+    "icho-2023-theoretical-q2": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q02-solution-01.webp",
+        "8e9031f585f1cfb1435526823e3e76f152fe072e343305025640a7dbd90d9263",
+        15
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q02-solution-02.webp",
+        "de06303086742a1c99d40bb3fa0dc5182d0b1a9c0464e2990bfb1d0bbe637b8b",
+        16
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q02-solution-03.webp",
+        "e73410dbd6313809453df033eb13f51c1d2b36e319e93e78d15e95dfdde0a06a",
+        17
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q02-solution-04.webp",
+        "51374bbda850f459ec7aa27118f175df0377d7d80b3ec1f293a56e220d8114fa",
+        18
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q02-solution-05.webp",
+        "3bf4cc0f8b471721887b3c8192869a5004b8d149c202c18a2a811d031e9bc9ba",
+        19
+      ]
+    ],
+    "icho-2023-theoretical-q3": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q03-solution-01.webp",
+        "3510524be45090b90e7361200c9e94d86d9591159d32100feb827c764d7043df",
+        20
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q03-solution-02.webp",
+        "a2a99057c8b24b3ecd0f2cf00da080eaad7f8acdca2ef130203d85e35d6c32d9",
+        21
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q03-solution-03.webp",
+        "6170e187a041e8cd95bd23af0876247e63b12e3bbd79d18f2da03ccdf657c066",
+        22
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q03-solution-04.webp",
+        "ae7544a9bc9d4525f2014c3ae9773fd27e46a83cd875da29d786d41872f6ca9a",
+        23
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q03-solution-05.webp",
+        "5589a4db18bcc182982667c8f59ce867fc4eb3c3cbd474256fe14b91d49d96fd",
+        24
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q03-solution-06.webp",
+        "c1e620c53a60bf03167f335b9787b135fd788783ec11f54d58b9ef1bf1dd2125",
+        25
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2023-theoretical-q1": {
+      "verdict": "source_issue",
+      "comparison": "1.1 母核⁹⁹Mo与电子、1.2 四配合物氧化态I/V/V/I、1.3两电位0.74/0.31V、1.4高锰酸根、1.5不歧化及1.6 a图dxy配对均与S1-1至S1-4一致。1.7两半式及净式与评分等价，旁观四丁铵省略。1.8–1.9 评分S1-5将题给6.015h改用6h，得0.647nmol及39.86h；盲稿保留题给半衰期得0.64846nmol及39.9628h，同一模型，分别保留。1.10已视觉核对S1-6，fac三氧A与五元二醇盐环B连通、VII/V均一致。",
+      "checks": [
+        "按两电子守恒检查TcVII→TcV和2Cl⁻→Cl₂，净反应不残留电子。",
+        "将n=6.4846×10⁻¹⁰mol代入λnNA恢复12.5GBq。",
+        "1.9 以t=39.9628h回代恰为1%，严格低于须再经过正时间。"
+      ],
+      "pitfalls": [
+        "异腈和CO作中性配体，端氮化物为−3，氧化态不能只数配位键。",
+        "Latimer电位按电子数加权，半衰期需先换秒再算Bq。"
+      ],
+      "teaching": [
+        "先分别写总电荷和配体形式电荷，再用ΔG=−nFE串接电位。将评分的中途取整与按原题保留精度的结果并排比较。"
+      ]
+    },
+    "icho-2023-theoretical-q2": {
+      "verdict": "source_issue",
+      "comparison": "2.1两半式及2.3三种电极反应与S2-2一致。2.2盲稿ΔH=−346.45kJ/mol、ΔS=−841.95J/(mol K)、ΔG=−95.4226kJ/mol、E=.082416V；评分把ΔS写−842，却列ΔG−95.53与.0825，前者代入实际应−95.4077，存在小算术差。2.4评分S2-4仍留三个空白框而没有印时间标签，故左80/中5/右20s保持由孔径成长机理独立判断，无法从该参考图再核对所填时间。2.5评分把铜电荷取14.7C，但按其所列7.65×10⁻⁵mol应约14.762C；盲稿保留质量/摩尔质量得总15.2414C与25.402%，评分15.18C与25.3%。2.6分电流−10.0889与−2.0790mA/cm²，与评分−10.09/−2.07同模型；2.7主支8.246mL与8.25mL吻合。题面备用项误指Task2.5，评分改为Task2.6；备用FE50.1%独立算6.951mL，评分报告7.00mL。",
+      "checks": [
+        "2.5按铜2e与银1e分别计电荷，15.2414/60=25.402%。",
+        "2.6总醇分电流12.1679mA与剩余H₂17.8321mA相加30mA。",
+        "备用支0.501×108/(2F)mol的H₂以pV=nRT给6.951mL。"
+      ],
+      "pitfalls": [
+        "同一装置的金属沉积FE和之后CO₂还原FE属于两个实验，不能相互代换。",
+        "mg/L需乘0.035L，氢气电子计量2，阴极电流按题设保留负号。"
+      ],
+      "teaching": [
+        "用一张电荷收支表逐列写金属、乙醇、丙醇和氢气的电子数，核查各阶段FE分母。对显微图先比较同标尺孔径，再联系气泡长大过程。"
+      ]
+    },
+    "icho-2023-theoretical-q3": {
+      "verdict": "source_issue",
+      "comparison": "3.1盲解+676.392kJ/mol由解离、电离和水合三步相加；S3-1只列评分规则而未印数值解，故保留独立热化学核算。3.2热中性1.48V一致，评分把ΔG先取237kJ/mol且将285−237进一步写48，给161J/(mol K)；保留1.23V和F得159.81，差源中途取整。3.3 CoII平面正方形、3.4 μ-过氧桥、3.5 ECEC与ECCE两循环均视觉核对S3-3/4吻合。盲稿电荷计入L²⁻，评分图用Co物种简写，两者金属价态相同。3.6选六水钴III氧化水、五氰钴II还原水及1.10/.19V均吻合；评分最后水还原净式写游离“O²⁻”，在水溶液应改2[Co(CN)₅]³⁻+2H₂O→2[Co(CN)₅]²⁻+H₂+2OH⁻，与盲稿质子形式等价。3.7吡啶鎓恢复及3.8 c=5.72×10⁻⁷M均吻合。3.8评分a强调所需吸收6×10¹⁵光子/s，盲稿同时给入射6.022×10¹⁶及吸收6.022×10¹⁵，应明确两种数量。",
+      "checks": [
+        "每循环净耗2H⁺和2e，质子变氢化物时CoI→CoIII，金属最高III。",
+        "3.6水溶液氢气生成净式按原子与电荷均守恒，游离氧化物应质子化为OH⁻。",
+        "3.8所需吸收10%使透过率.9，−log10(.9)/(8×10⁴×1)=5.7197×10⁻⁷M。"
+      ],
+      "pitfalls": [
+        "H₂由两个H原子构成，20%光子到H原子效率需要将1nmolH₂先乘2。",
+        "催化循环需区分配离子总电荷与金属氧化态，氢化物形成使金属被形式氧化两级。"
+      ],
+      "teaching": [
+        "先画热化学循环确认每步符号，再用ΔG、ΔH分别对应可逆与热中性电压。催化循环每个顶点并列标金属价态和总电荷，检查一圈的净电子和质子数。"
+      ]
+    }
+  },
+  "blind_sha256": "1f20b86ac41a0f5f3d30821b8368d219f9ede8f9846b3f9996be10942392abb1"
+}

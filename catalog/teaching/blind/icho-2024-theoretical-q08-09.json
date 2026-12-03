@@ -1,0 +1,166 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:50:35+00:00",
+  "packet_sha256": "899aa27fa114a452b3e96f74d86abb4c8ce8fa1a92a19268bbc89bf873d6eb57",
+  "sources": {
+    "icho-2024-theoretical-q8": [
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q08-problem-01.webp",
+        "6b8281d47de524d4e0cc01883a1905d6542f270d083bbe477163c0b8bd007064",
+        50
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q08-problem-02.webp",
+        "1ab0c944b82b3e79f8a2fd85de122ab7d6a12c938afff33e333ca77a6d52ec3e",
+        51
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q08-problem-03.webp",
+        "abc6e2f7aa597a34ba0c2c83bc628b1fb5bc575ee128cdbaf101e41605f63b11",
+        52
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q08-problem-04.webp",
+        "115273666c317ade4515065333e0273fb5e08ba3316b7ee6548a439ffd4b6284",
+        53
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q08-problem-05.webp",
+        "7fa031106a8a5cc86bf473e32c31d7a6cbd413f69a8479e2def5cda2b4565580",
+        54
+      ]
+    ],
+    "icho-2024-theoretical-q9": [
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q09-problem-01.webp",
+        "1e207366244ce0f75c79ca78cb90739217714bdf15fb5b8b2e17ca68cc700bc5",
+        55
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q09-problem-02.webp",
+        "8a2b99312dc184dd46fe856e97f051ac9b9528fc1ecb71563075c9b2b364f591",
+        56
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q09-problem-03.webp",
+        "afc3f46813dcbabbc3be88252bb63ab69dd0e414595a192a156401f133e83727",
+        57
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q09-problem-04.webp",
+        "cee0f8a7078b4e70addf803f9af2303b412ea93234f1eaa055324cff316aeea7",
+        58
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q09-problem-05.webp",
+        "b68af2a34eca81045b1610ab5e0bd40a1d7ef220a77967bf448c526b25fd216c",
+        59
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q09-problem-06.webp",
+        "6ab7586a9538ddc89df40e2e50b213350ce7588f541d99128a03e0584152f6e8",
+        60
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q09-problem-07.webp",
+        "027b853ad86e53fa001cea5952595db2638fc22723b56a73dd72763b1b30829a",
+        61
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-problems/q09-problem-08.webp",
+        "7c998de303d4ab9a39c2fb30797e018e7ef0dd4bd0341724a77a8a69ac48d619",
+        62
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q8": {
+      "title": "红花天然产物的合成与结构追踪",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "8.1 A",
+          "body": "A为2,4,6-三甲氧基苯乙酮，CH₃CO–C₆H₂(OMe)₃，乙酰基占原均三甲氧基苯的等价空位。"
+        },
+        {
+          "label": "8.1 B",
+          "body": "A与对甲氧基苯甲醛碱催化缩合，B=(E)-(2,4,6-(MeO)₃C₆H₂)–CO–CH=CH–C₆H₄–OMe-p。AlCl₃随后去掉一个邻位甲氧基的甲基，与题给2-OH、4/6-OMe查尔酮一致。"
+        },
+        {
+          "label": "8.1 C–E",
+          "body": "C为5-hydroxy-7,4′-dimethoxyflavone，分子式C₁₇H₁₄O₅：邻OH作为环氧闭六元含氧环后，另一个邻OMe去甲基留下5-OH，与给定分子式相符。D为5,7,4′-trimethoxyflavone，保护C仅有酚OH。E为3-hydroxy-5,7,4′-trimethoxyflavone，DMDO引入3-OH；BBr₃最终去三个甲基得到kaempferol。"
+        },
+        {
+          "label": "8.2 F–H",
+          "body": "F为原酚O-烯丙基化物，保持芳基Me和NO₂。以最终吲哚编号，G为5-allyloxy-1H-indole，Me与NO₂经烯胺化/还原关环成吲哚。H为N-tosyl-5-allyloxyindole。"
+        },
+        {
+          "label": "8.2 I",
+          "body": "H的烯丙醚经Claisen重排成为题给4-allyl-5-hydroxy-1-tosylindole；再用图示4-benzyloxy-3-methoxybenzyl bromide对5-OH作O-苄基化。I为4-allyl-5-[(4-benzyloxy-3-methoxybenzyl)oxy]-1-tosylindole。"
+        },
+        {
+          "label": "8.2 J、K",
+          "body": "J把I的芳环4位侧链Ar–CH₂–CH=CH₂变为Ar–CH₂–CH(OH)–CH₂OH，其余保护基不变。随后邻二醇氧化裂解为Ar–CH₂–CHO，再NaClO₂氧化为K的Ar–CH₂–COOH。K的12ppm峰为羧酸OH。"
+        },
+        {
+          "label": "8.3 M候选及立体关系",
+          "body": "L含一个环上活泼CH，HC(OEt)₃可提供中央CH，将两份类似L的环在原活泼CH位置缩合成ring–CH=ring形式的共轭双环体系，接近carthamin中心桥。LiCl处理推测脱乙酰并保留原手性C–O，两个原S中心保持同源构型。L的11种氢信号可数为芳氢2、侧链烯氢2、EtCH₂非等价2、EtCH₃1、两OMe2、AcMe1及环CH1；M失去乙酰甲基且中央新CH抵消被消耗环CH，若两半在MeOD中快速互变等价可解释10峰。精确M的甲氧基保留与互变双键位置未独立锁定，保留此候选并标未完成。"
+        }
+      ],
+      "uncertainties": [
+        "8.2 G/H吲哚取代编号由题给后续4-allyl-5-OH骨架回推，需评分逐位核对。",
+        "8.3 M精确连接、互变形式及两个手性中心完整楔向尚未锁定。"
+      ]
+    },
+    "icho-2024-theoretical-q9": {
+      "title": "卟啉主族配位及金属多重键",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "9.1 分子式排序",
+          "body": "I去Mg并补2H为b C₅₅H₇₄N₄O₅；II水解去植醇链为e C₃₅H₃₆N₄O₅；III去CO₂Me净差C₂H₂O₂为c C₃₃H₃₄N₄O₃；A已给C₃₃H₃₆N₄O₂，IV芳构化脱2H为d C₃₃H₃₄N₄O₂；V脱CO₂为a C₃₂H₃₄N₄。"
+        },
+        {
+          "label": "9.2 A、B外围结构",
+          "body": "保持起始叶绿素外围碳连接作为编号参照。A去Mg、去植醇、去甲氧羰基，将左上乙烯基还原为乙基、五元并环羰基还原为CH₂，左下原丙酸植酯改为CH₂CH₂COOH，右下尚为未芳构化吡咯片段。B将右下片段芳构化，丙酸链脱羧成乙基，保留五元并环碳骨架，四N螯合一个VO单元。外围含乙基与甲基沿起始图保持相对位置。A还原发生具体双键的完整局域图尚待核对，现给原子追踪候选。"
+        },
+        {
+          "label": "9.3 V氧化态",
+          "body": "卟啉二阴离子加端氧O²⁻总−4，B中V为+4（vanadyl，d¹）。"
+        },
+        {
+          "label": "9.4 硼配合物",
+          "body": "X₁为Cl₂B–BCl₂（二元B₂Cl₄）。X₂为卟啉四N上各一对N分别螯合BCl₂的双硼配合物，两个B各两个N加两个Cl配位，整体中性；Na/K还原脱两Cl得到图示含B–B键及每B一Cl的双硼配合物。再抽走两Cl，[X₃]²⁺为平面B–B各结合一对相邻卟啉N的二阳离子，电荷为整体+2。"
+        },
+        {
+          "label": "9.5 电荷及镜面",
+          "body": "Y系列P(V)与卟啉2−及两个轴向单负配体形成整体+1，n=1。忽略Et，Y₁理想四方对称，四个竖直镜面和卟啉水平镜面，共5个。"
+        },
+        {
+          "label": "9.6 Y₁–Y₃",
+          "body": "Y₁=[P(OEP)Cl₂]⁺，两个Cl处在卟啉上下轴。Y₂=[P(OEP)(OH)₂]⁺，轴Cl水解为OH。经溴化后选择性F交换，Y₃=[P(OEP)BrF]⁺，上下配体不同使水平镜面消失，余四个竖面。给定末中性P(O)(Hal)用酸碱可逆解释一个轴向配体被OH替代并去质子化。"
+        },
+        {
+          "label": "9.7 夹层",
+          "body": "Zr(OEP)₂为OEP–Zr–OEP双层夹心，Zr各与两环四N共八配位。Eu₂(OEP)₃为OEP–Eu–OEP–Eu–OEP三层。Bi₂(OEP)₂Cl₂候选为Cl–Bi–OEP···OEP–Bi–Cl，两Bi各偏离本环平面，在两外侧与轴Cl结合；相比环中心半径2.0Å，M–N距离2.3Å要求金属离面约√(2.3²−2²)=1.14Å。也可能Bi/Cl在夹层内构成不同桥联，暂不锁定该第三例。"
+        },
+        {
+          "label": "9.8 成键d轨道",
+          "body": "取M–M轴为z。σ由两dz²沿轴同相端对端重叠，轴上无节点面；πxz、πyz各由包含z轴的四叶轨道侧向同相相接，分别有yz、xz一个通过键轴的节面；δ由两个dxy四叶轨道同相相接，有xz和yz两个通过键轴的节面。相邻重叠叶同号，整体同时翻转相位不改变轨道。"
+        },
+        {
+          "label": "9.9 金属键级",
+          "body": "每OEP为2−，中性Mo/Ir二聚物金属均+2，分别每Mo d⁴、每Ir d⁷；Re二聚物整体+1，两Re总+5，共9个d电子。按图σ<π<δ<δ*<π*<σ*，Mo8e=(σ²π⁴δ²)键级4；Ir14e=(σ²π⁴δ²δ*²π*⁴)键级1；Re9e=(σ²π⁴δ²δ*¹)键级3.5。"
+        },
+        {
+          "label": "9.10 45°旋转",
+          "body": "σ的dz²绕z不变，选b。两重简并π轨道互作线性组合，整体σ/π能级分裂不变，π选b。δ的dxy相对转45°变成与另一dxy正交，忽略高能dx²−y²参与时δ重叠降为零，选d。"
+        }
+      ],
+      "uncertainties": [
+        "9.2 A的还原部位与局域键级完整图尚待评分核对。",
+        "9.7 Bi₂(OEP)₂Cl₂夹层/桥联几何未唯一确定。"
+      ]
+    }
+  }
+}

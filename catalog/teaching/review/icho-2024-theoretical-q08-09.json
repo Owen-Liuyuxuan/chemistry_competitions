@@ -1,0 +1,111 @@
+{
+  "agent": "icho_theory",
+  "frozen_at": "2026-11-30T00:51:42+00:00",
+  "packet_sha256": "159879a55abefdeda0b24f3b956525dcacc54e5973897faf7c82b31b9259b5a6",
+  "sources": {
+    "icho-2024-theoretical-q8": [
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q08-solution-01.webp",
+        "0f7742ed6cc6bee781141f3154c33192f377122797374f0a702a6a39902e4649",
+        66
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q08-solution-02.webp",
+        "a091e47515f12860ef93783059da521ce2462b3f1d7419e965490e96be1920f1",
+        67
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q08-solution-03.webp",
+        "b8d39a1ea12330e0a9ae37396604607589a54c3fb920e14442c79b8c08e4b744",
+        68
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q08-solution-04.webp",
+        "8096a667f3d2eb82a51d9e6f7220b331e7d09041aba6b2246d39b49eda879210",
+        69
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q08-solution-05.webp",
+        "6bf6c7a8e39538983402394defea3dff63660cddecd069423c9760e1fdd2ff4f",
+        70
+      ]
+    ],
+    "icho-2024-theoretical-q9": [
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q09-solution-01.webp",
+        "944d61c505d80e253b388af4c2be31104d59db6e49be69e98c59bc4ee57b2890",
+        73
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q09-solution-02.webp",
+        "d8c3a9819631ac23d4a03dfa252fb08e6d83d39fa5009479e740af22f06c77b0",
+        74
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q09-solution-03.webp",
+        "17804778efadc06a34c40b6539c4c8a76b8dbe227eb3d874425dd0fcc9983b7e",
+        75
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q09-solution-04.webp",
+        "8de6965aaa5a93bd9f2019be07294371db1e3f3ddd3da3be6c6527698328928b",
+        76
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q09-solution-05.webp",
+        "84664d2102e7f179b9769873e33d05060c1ceddfa26f2ad757bb40d38001de56",
+        77
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q09-solution-06.webp",
+        "9bab58a4cc209f6f5a3bee1efff1e98d4db9d034fe3fde501ffd30c540601a30",
+        78
+      ],
+      [
+        "derived/icho-2024-theoretical-mirror-solutions/q09-solution-07.webp",
+        "9d70beda8f8316008f555d979635a09e92f6bb752c7a35bc0345d6a77c4fc975",
+        79
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-theoretical-q8": {
+      "verdict": "corrected",
+      "comparison": "8.1 A、B、C、D、E经评分图逐一核验，与盲稿的三甲氧基苯乙酮、查尔酮及黄酮序列一致。C主答案5-OH，评分也接受其他去甲基位置，但OH必须恰好一个。8.2 F–K连键均相合，G/H为5-烯丙氧吲哚，I为4-烯丙基、5-苄醚，J为邻二醇，K为4-CH₂COOH。8.3盲稿识别了中央一碳桥二聚，但错误推测脱乙酰。评分M保留两份OAc和Et原手性中心，LiCl所去的是环上烯醇OMe的甲基。两份底物在原环CH处经中央CH共轭连接，每半环改有酚/烯醇OH，外侧对甲氧苯基保留。评分楔向在同一图中左Et虚楔/OAc实楔，右Et实楔/OAc虚楔，保持两个底物同源绝对构型。任何等价共振形式接受。",
+      "checks": [
+        "8.1 C从三甲氧查尔酮经成环和额外去甲基保留一个OH，分子式C₁₇H₁₄O₅符合题给。",
+        "8.2 末端Ar–CH₂CH=CH₂经邻二醇、断裂、醛氧化得到Ar–CH₂COOH，侧链碳数减少1。",
+        "8.3 L的11个非交换氢信号中去掉环OMe一组，原环CH被中央桥CH替代；等价两半在所给条件给10种信号。若脱OAc则与评分保留的乙酰甲基不符。"
+      ],
+      "pitfalls": [
+        "把LiCl作用默认成酯去保护会删错OAc；应结合M的共轭核心和氢谱信号重建被去掉的甲基。",
+        "画吲哚结构时应保留Ts直到题目明确脱保护，评分K缺Ts扣分。"
+      ],
+      "teaching": [
+        "为每步建立原子映射表，分别追踪环烯醇OMe、芳基OMe和OAc三类保护基。",
+        "对8.3先用氢谱去除一个独立甲基信号的约束，再判断中央桥连接和两半立体等价关系。"
+      ]
+    },
+    "icho-2024-theoretical-q9": {
+      "verdict": "corrected",
+      "comparison": "9.1 b/e/c/d/a与评分图一致。9.2需要订正盲稿额外还原左上乙烯基的推测，评分A和B都保留该乙烯基；A只做去Mg、酯水解、去甲氧羰基及并五环羰基→CH₂，左下吡咯仍未芳构化。B再芳构化、脱羧、螯合VO。评分提示其他结构修改每项扣分。9.3 V(+4)一致。9.4 X₁、X₂、X₃²⁺均与双硼图一致。9.5 +1和5镜面一致。9.6 Y₁、Y₂一致，Y₃应为[P(OEP)(OH)F]⁺，保留一个OH、另一个换成F；盲稿Br/F双卤错误。9.7 Zr和Eu夹层吻合；Bi应为OEP–Bi(μ-Cl)₂Bi–OEP，两个Bi在两环之间，由两Cl双桥连接，盲稿外侧轴Cl候选错误。9.8 同相σ/π/δ描述与评分相位图一致。9.9 4、1、3.5完全一致。9.10 b/b/d一致。",
+      "checks": [
+        "A分子式C₃₃H₃₆N₄O₂不允许在已经去O的羰基还原之外再无偿加2H还原乙烯基，完整原子守恒可检出该额外修改。",
+        "Y₃中P(+5)+OEP(−2)+OH(−1)+F(−1)=+1，两个不等轴配体仅去掉水平镜面。",
+        "Bi₂夹心中两个Bi(III)、两OEP²⁻、两Cl⁻电荷总零，双μ-Cl桥与金属离面几何吻合。",
+        "d电子总数8、14、9给成键减反键差8、2、7，对应键级4、1、3.5。"
+      ],
+      "pitfalls": [
+        "题给还原不意味着所有可还原双键都改变，应以产品分子式和允许原子数逐步约束。",
+        "由同一+1电荷和镜面对称性只能限制轴配体类别，不能直接把Y₃猜成两个卤素。",
+        "金属离面距离能说明不共面，但不能单独确定金属位于卟啉外侧还是内侧。"
+      ],
+      "teaching": [
+        "把叶绿素降解拆成元素增减表，逐步对照每个氧原子和碳片段，保留未被反应说明涉及的双键。",
+        "将卟啉、轴配体与金属氧化态分别计电荷，再把轴配体是否相同映射到水平镜面。",
+        "夹心配合物同时检查配位距离、桥联、总电荷和对称面，再画简化结构。"
+      ]
+    }
+  },
+  "blind_sha256": "1f1db804bed929631c6cbb6409366a190a19ffde1b90feec44639861918ab8bc"
+}
