@@ -1,0 +1,136 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T06:41:38+00:00",
+  "packet_sha256": "2af9a90aff258f6993d3c16ef53b10eb09b1e6834fde57438b3898559eb96baa",
+  "sources": {
+    "ccho-2022-final-2-q7": [
+      [
+        "derived/ccho-2022-juesai-2/q07-problem-01.webp",
+        "a756a7117967c66b67fafc962d55064aa2fd980e40f8fcbdba1eb4ebbdedaa25",
+        4
+      ],
+      [
+        "derived/ccho-2022-juesai-2/q07-problem-02.webp",
+        "dcacde78459d7648e79fb599f8f56afea4cdda7095f1acc6798950b2d30838f3",
+        5
+      ]
+    ],
+    "ccho-2022-final-2-q8": [
+      [
+        "derived/ccho-2022-juesai-2/q08-problem-01.webp",
+        "85d28eea1993b406a5bc9899f64039f97598e8fcc8243c0580491e0969566ef6",
+        5
+      ],
+      [
+        "derived/ccho-2022-juesai-2/q08-problem-02.webp",
+        "de6a949e2889642ace3c51417c34b1b6da101d836e1220d2f5ba1f1570664a95",
+        6
+      ]
+    ],
+    "ccho-2022-final-2-q9": [
+      [
+        "derived/ccho-2022-juesai-2/q09-problem-01.webp",
+        "6a7c99299e353b880fdb7b9d2c28823080e3a1bff20d885d26ad01f194d680c2",
+        6
+      ],
+      [
+        "derived/ccho-2022-juesai-2/q09-problem-02.webp",
+        "45e6bdf64b0a4863e3822fdca89878d01d21ec96819b90fbdc2b452058286b74",
+        7
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-final-2-q7": {
+      "title": "NO非惰性配体与铁氧活化",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "7-1-1",
+          "body": "NO价层11电子，(σ2s)²(σ*2s)²(σ2p_z)²(π2p_x,π2p_y)⁴(π*2p)¹。NO⁺去反键电子键级3，NO键级2.5，NO⁻添反键电子键级2。"
+        },
+        {
+          "label": "7-1-2",
+          "body": "(c)中NHC中性，三个NO先按中性，Fe为+1、d7，三个π*各1，记{Fe(NO)₃}¹⁰。(d)双亚胺酚? 图中为二胺二吡咯配体，两个吡咯N各−1，总配体−2，若NO0则CoII d7加NO1得{CoNO}⁸。图中N配体形式电荷需评分再核。"
+        },
+        {
+          "label": "7-2-1",
+          "body": "TIMEN为三卡宾C与中心胺N共四齿中性配体，B再加NO和MeCN成六配位。以FeII–NO⁺计B阳离子[Fe(TIMEN)(NO)(CH₃CN)]³⁺，盐可写该离子与3BF₄⁻。"
+        },
+        {
+          "label": "7-2-2",
+          "body": "抗磁支持低自旋d6，正八面体t₂g⁶e_g⁰，三个t₂g轨道各成对，e_g全空。"
+        },
+        {
+          "label": "7-2-3",
+          "body": "C不含MeCN，为[Fe(TIMEN)(NO)]²⁺候选，五配位。若FeI–NO⁺则d7，高自旋可有3未成对，μ=√15=3.873μB近3.84；F-E {FeNO}⁷。还原伴失一MeCN，总电荷由3+至2+。"
+        },
+        {
+          "label": "7-3-1",
+          "body": "课堂净氧化还原式NO₂⁻+Fe²⁺+2H⁺→NO+Fe³⁺+H₂O。对应分子式2NaNO₂+2FeSO₄+2H₂SO₄→2NO+Fe₂(SO₄)₃+Na₂SO₄+2H₂O。"
+        },
+        {
+          "label": "7-3-2",
+          "body": "L1三胺中性，L2为二硅醇氧失H的2−螯合体。P不带电FeII；Q保持不带电且弯曲NO，候选FeIII–NO⁻，N–O反键电子增多解释键能小。"
+        },
+        {
+          "label": "7-3-3",
+          "body": "NO⁻被水质子化成HNO后两分子结合脱水给N₂O，净式2NO⁻+H₂O→N₂O+2OH⁻。题段先写释放NO、后句要求N₂O有冲突，以后句N₂O的配平为准。"
+        },
+        {
+          "label": "7-3-4",
+          "body": "P两FeII与O₂给R=(L1L2)FeIII–O–O–FeIII(L1L2)，过氧桥−2。加热可裂O–O并与其他FeII反应给S=(L1L2)FeIII–O–FeIII(L1L2)，μ-oxo桥−2。冷冻光照均裂过氧桥得两个T=(L1L2)FeIV=O，FeIV氧可夺酚H。R→S整体氧数需另一O的去向，题未明示副产物，候选S来源机理待核。"
+        }
+      ],
+      "uncertainties": [
+        "配体(d)形式电荷、C金属/NO分电子口径及R/S/T具体结构需评分核对；7-3-3题文NO/N₂O冲突保留。"
+      ]
+    },
+    "ccho-2022-final-2-q8": {
+      "title": "铜催化炔基肟醚重排与杂环分流",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "8-1",
+          "body": "CuI先π配位于炔键，肟N可分子内进攻炔碳形成环化含Cu中间体，再断O–炔丙碳键和重组C–C产生四元氮氧化物。若将初始肟碳标A、O后CHPh标B、炔近端标C、远端ArOMe碳标D，2a四环顺序N–A–C–D，B在C外侧形成C=B，原O留N上，意味着新键A–C、N–D并断N–O? O实际N上需原O迁到N。推测经氮氧三原子片段[3,3]重排、Cu卡宾及环化。关键中间体的准确连键尚未唯一推导。"
+        },
+        {
+          "label": "8-2",
+          "body": "Z-2a可热开环为离域1,4偶极/烯基硝酮候选，允许原双键转动；同一中间体不同端位闭环给E-2a或交换两个Ar位置的E-2b，须有至少一次四元环C–C键打开才能交换骨架。具体断键和共振体需核。"
+        },
+        {
+          "label": "8-3",
+          "body": "Z外烯几何使Ph和邻近大芳基空间排斥更强，并可能满足逆电环化的轨道共面；E更稳定、进入开环通道的能垒较高。在固定热条件只观察Z向E，不能把E不反应写成微观可逆性失效。"
+        },
+        {
+          "label": "8-4",
+          "body": "五元N/O杂环3相对四元N氧化物分支保留N–O环内键，需由共同重排的含Cu卡宾/离域三原子偶极中间体以另一端分子内捕获闭五元环。精确对应新键尚未独立锁定，留缺口。"
+        }
+      ],
+      "uncertainties": [
+        "8-1/8-2/8-4准确Cu卡宾/偶极连键与环化途径未唯一锁定。"
+      ]
+    },
+    "ccho-2022-final-2-q9": {
+      "title": "卤鎓加成的区域与面选择",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "9-1",
+          "body": "先在环己烯双键形成三元溴鎓，Br⁻背面开环形成反式二溴。以原C1-NH实楔为基准，主产物的两Br在原烯碳分别实/虚楔，副产物两楔互换。NH与Br₂或Br⁻的定向氢键/离子相互作用和相邻杂芳基的遮挡共同改变溴鎓两面形成能垒。仅由二维图未能唯一判断NH定向的精确Br₂复合物，故主面选择理由保留。"
+        },
+        {
+          "label": "9-2 氯支路",
+          "body": "烯基B(MIDA)的N→B配位使B四配位，碳硼键不按普通游离硼酸迁移。HOCl来源先形成环状氯鎓，水从苄位背面开环，故OH在Ph碳、Cl在B碳，图示OH/Cl为anti，外消旋。"
+        },
+        {
+          "label": "9-2 碘支路",
+          "body": "HOI首先在烯烃上形成碘鎓/紧密离子对，苄位正电荷稳定仍使OH在Ph碳、I在B碳。但图示OH实楔、I虚楔在E原烯烃的zigzag构象中实际对应与氯分支相反的相对构型，不能以同一纯背面开环解释。候选为MIDA羰基氧邻基参与打开碘鎓，再水解产生双反转，导致净syn加成；精确桥连O和B相邻电子效应待评分核验。"
+        }
+      ],
+      "uncertainties": [
+        "溴化NH定向复合体、HOI分支的邻基参与原子及精确中间体需评分。"
+      ]
+    }
+  }
+}

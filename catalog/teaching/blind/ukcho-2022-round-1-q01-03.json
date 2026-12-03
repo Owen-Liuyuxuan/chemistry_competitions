@@ -1,0 +1,186 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T06:42:18+00:00",
+  "packet_sha256": "9dc82eb621708f673ab8f19a9990d79fadf9628904f2f6d36372a800b19b9992",
+  "sources": {
+    "ukcho-2022-round-1-q1": [
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q01-problem-01.webp",
+        "1c9e0748a0e95fb498a24d91fe98f09857b268aa59a07c9a64141312b228e204",
+        2
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q01-problem-02.webp",
+        "2e99131fa0d1473a8619c49b9271ad3818e02c829d9021bedd29b2c8456a08dc",
+        3
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q01-problem-03.webp",
+        "30264cb2bda7c3c10d94952ee8bc62f29aa962593b03f99e8c16c2ff36d3af9c",
+        19
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q01-problem-04.webp",
+        "972d832e0c13b2b7019a4bffc63b36cb4e638725696d709503a6d3d9d63fd57e",
+        20
+      ]
+    ],
+    "ukcho-2022-round-1-q2": [
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q02-problem-01.webp",
+        "1465091e2b9dbd56aea07205744b5f74f33d4fd5d6cc4d584e1a9df2f8bb4fe3",
+        4
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q02-problem-02.webp",
+        "9966852b2aa2aeb46931c30bd482bae507012a1c7861116dc878ad3761652d32",
+        21
+      ]
+    ],
+    "ukcho-2022-round-1-q3": [
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-01.webp",
+        "7925b196663b753fac436e431e879939aa1b957be7cd217c700cb8a90d93b551",
+        5
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-02.webp",
+        "539a56b84e5d3a18f31ca1c37ecb329d604a21508e5f892a2a63f919b1e1aa63",
+        6
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-03.webp",
+        "a48581602013464afb159617365871b69df9c7f06ed27ad281a05146b09e0947",
+        7
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-04.webp",
+        "28a112cffa4f0d3c61524b0f9a7261d3467ffd732d175e282c4c798fc2e2f945",
+        22
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-05.webp",
+        "b9400bc37ebfb505608d6cc4747c34d14ff9999d84963c2f28b92cf2d09c3c0e",
+        23
+      ],
+      [
+        "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-06.webp",
+        "1fe0f990143b1a2b34f08a6956237a20a12b0c76205838a8b350143927b212cc",
+        24
+      ]
+    ]
+  },
+  "entries": {
+    "ukcho-2022-round-1-q1": {
+      "title": "E5与E10燃油的能量和碳收支",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a",
+          "body": "2,2,4-三甲基戊烷的连通为CH3–C(CH3)2–CH2–CH(CH3)–CH3；骨架中心C2四键、C4三碳一H，共八碳。"
+        },
+        {
+          "label": "b",
+          "body": "6CO2+6H2O→C6H12O6+6O2，光照提供能量。"
+        },
+        {
+          "label": "c",
+          "body": "C6H12O6→2C2H5OH+2CO2。"
+        },
+        {
+          "label": "d",
+          "body": "C8H18+12.5O2→8CO2+9H2O。断键7C–C+18C–H+12.5O=O，成键16C=O+18O–H。ΔH=7×347+18×413+12.5×498−16×805−18×464=−5144kJ/mol。"
+        },
+        {
+          "label": "e",
+          "body": "取Mr乙醇46、辛烷114。E5含39.45g乙醇和667.85g辛烷，放热(39.45/46)1276+(667.85/114)5144=31229.6kJ/L。E10含78.9g乙醇和632.7g辛烷，放热30737.8kJ/L。报能量释放取正数。"
+        },
+        {
+          "label": "f",
+          "body": "E10/E5能量比例30737.8/31229.6×100%=98.425%，约98.4%。"
+        },
+        {
+          "label": "g",
+          "body": "只计辛烷碳，比例按辛烷物质的量比=900/950×100%=94.7368%，约94.7%。两混合物辛烷密度和化学计量因子相消。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2022-round-1-q2": {
+      "title": "亚硝酸、氮氧化物及Lewis电子计数",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "a",
+          "body": "H–O–N=O，羟基O两个孤对，端氧两个孤对，N一个孤对。总价电子1+5+2×6=18，三键域与各孤对满足H二电子、其余八电子，按点叉区分成键电子来源。"
+        },
+        {
+          "label": "b",
+          "body": "100g样品H约1.60mol，N约22.23/14=1.588mol，O约76.17/16=4.761mol，约1:1:3，所以A=HNO3。HNO2被氧化增一个O。"
+        },
+        {
+          "label": "c",
+          "body": "B=NH4⁺，N四H四面体，键角约109.5°无孤对；C=NO3⁻平面三角，120°，N中心与三O，三个共振式平均等价。这里只作离子结构及课堂分解计量判断。"
+        },
+        {
+          "label": "d",
+          "body": "2HNO2→NO+NO2+H2O，所以D=NO，E=NO2，X=N2O4由2NO2⇌N2O4。NO+NO2→N2O3，F=N2O3；其形式分解N2O3→N2O+O2守恒。"
+        },
+        {
+          "label": "e",
+          "body": "线性N–N–O，主Lewis式:N≡N⁺–O⁻，端N一孤对、O三孤对，中心N无孤对，另可有⁻N=N⁺=O共振。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "ukcho-2022-round-1-q3": {
+      "title": "立方烷的对称性、Diels–Alder与骨架转化",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "a",
+          "body": "立方体8顶点各CH，分子式C8H8，每个C连接三条棱和一个H。"
+        },
+        {
+          "label": "b",
+          "body": "13C峰依次1、5、4、5、3。单羧酸按距取代顶点0/1/2/3棱分4组顶点，加羧基1。邻位二取代顶点按对称分3组，加羧基1；面对角二取代分4组，加羧基1；体对角二取代分取代2顶点与其余6顶点两组，加羧基1。"
+        },
+        {
+          "label": "c",
+          "body": "A为环戊酮的乙二醇环缩酮，原羰基C成为与O–CH2–CH2–O五环共享的螺原子。B在原环的两个α碳上带三个Br，例如C2为CBr2、C5为CHBr，其余C3/C4为CH2，原缩酮保留。Br–Cα–C缩酮–O恰3键。"
+        },
+        {
+          "label": "d",
+          "body": "W为1,2,4-三甲基环己-1-烯（由2,3-二甲基丁二烯与丙烯成六环，原二烯中间键成为剩余C=C）。X为降冰片-2-烯框架，在原亲二烯双键两个碳（5/6位）各带CH2Br且二者cis，因原Z-烯保持相对构型；端/外具体偏向题目未指定可给cis候选。"
+        },
+        {
+          "label": "e",
+          "body": "Y=环戊二烯，二聚成二环戊二烯，保留一条原二烯中央烯键及未参与的另一分子烯键。"
+        },
+        {
+          "label": "f",
+          "body": "C为A原五环的C2=C3与C4=C5双烯，C2带Br，原C1缩酮保留，式C7H7O2Br。B连续两次消HBr即可得到该双烯。"
+        },
+        {
+          "label": "g",
+          "body": "一般α-溴酮有两类亲电碳，羰基碳以及与Br相连α碳；羰基C因C=O极化，α碳可发生亲核取代/重排。"
+        },
+        {
+          "label": "h",
+          "body": "E为题图D中上下两个乙二醇缩酮各水解回C=O，D的碳架、两Br和两C=C位置均不变，失去两份C2H4O保护残基后为C10H6O2Br2。F由两处相互靠近的C=C光化学[2+2]各两端成两根新σ键，四个烯碳共同成新四元环，原两个羰基和两Br保留，使整体为题定两四元环笼状。具体原图透视框架中的两端对应暂按同侧最近端配对，需核对空白框架。 已重新读取官方空白册6页E/F框架，框架只给相同透视碳骨架，不额外指定官能团。"
+        },
+        {
+          "label": "i",
+          "body": "G是立方烷-1,4-二甲酰氯，两COOH均成COCl。H将两COCl变成C(=O)–O–O–C(CH3)3过氧酯，故C8H6+2×C5H9O3=C18H24O6，热分解脱羧并得H回立方烷。"
+        },
+        {
+          "label": "j",
+          "body": "Q由cis-5,6-二羟基环己-1,3-二烯与DMAD的炔Diels–Alder形成双环[2.2.2]辛-2,5-二烯骨架，原炔两个碳各带CO2Me，原二醇两个碳形成第三条饱和桥并保持cis-OH。R把这两个邻OH用O–C(=S)–O接成环状硫代碳酸酯，式Q+CS−2H=C13H12SO6。其后含磷还原剂去硫并消去产生S=CO2，第三条饱和桥形成C=C，T为barrelene-1,2-二羧酸二甲酯，式C12H12O4，皂化得题给二酸。"
+        }
+      ],
+      "uncertainties": [
+        "官方空白答题册框架已补齐并重读；h的[2+2]透视图四端对应尚未完全唯一确定，保留最近端同侧配对候选。"
+      ]
+    }
+  }
+}

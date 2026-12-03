@@ -1,0 +1,104 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T06:40:05+00:00",
+  "packet_sha256": "8ad2bb64060bb72f384261a6ca692e3556f0cf14b4280674825ff9c664aa3a2d",
+  "sources": {
+    "ccho-2022-final-2-q4": [
+      [
+        "derived/ccho-2022-juesai-grading-2/q04-solution-01.webp",
+        "80df4fea7b40696c44ce702d14845145d67ebc9ebc1c3cf0686df70c03faf831",
+        6
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q04-solution-02.webp",
+        "39c56b82ab8db29f0c5b6185fdf97338667fe53983dd0ac2add2f4cbcca519cf",
+        7
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q04-solution-03.webp",
+        "86ee211ca713f40035015ad6880aa539a19c88336b8d86b431922e7210a36ba5",
+        8
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q04-solution-04.webp",
+        "cb57d4757faa0d38e50cee07f3eaf7cad00a7ec576fce4a212acc7a9327b6c48",
+        9
+      ]
+    ],
+    "ccho-2022-final-2-q5": [
+      [
+        "derived/ccho-2022-juesai-grading-2/q05-solution-01.webp",
+        "0bd26d66fabe106b40eafd2a196ce3a938f73889c00a88cd0f4f2ec64be5cf30",
+        9
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q05-solution-02.webp",
+        "f714ac1aa792e64b0fd767d4c5602c829c46434eb3d41da667eb29446b20388f",
+        10
+      ]
+    ],
+    "ccho-2022-final-2-q6": [
+      [
+        "derived/ccho-2022-juesai-grading-2/q06-solution-01.webp",
+        "d10e3638599c1989267f33688893455029a35fe04a86e8c029be691ddccf7fd9",
+        10
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-2/q06-solution-02.webp",
+        "cb57d4757faa0d38e50cee07f3eaf7cad00a7ec576fce4a212acc7a9327b6c48",
+        11
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-final-2-q4": {
+      "verdict": "matches",
+      "comparison": "对照评分第7–8页。4-1选择末期9号KD8.41，8号8.37也收，与盲稿一致。4-2 KD=k₁/k₋₁一致。4-3评分同时给Fe(2)和Fe(1)两种拟合，盲稿采用Fe(1)，斜率−1.39352×10⁻⁴min⁻¹，k₋₁=1.5143×10⁻⁵、k₁=1.2734×10⁻⁴，符合评分Fe(1)分支−1.39×10⁻⁴、1.51×10⁻⁵、1.27×10⁻⁴。表中舍入使两Fe列总量略变，评分Fe(2)分支得到1.54×10⁻⁵/1.30×10⁻⁴，明确两个路径均接受。",
+      "checks": [
+        "末期两时刻近乎不变而初期比值变化，支持用末期作平衡。",
+        "Fe总分数初始.0219，x_eq=.0219/(1+8.4095)，对ln(x−x_eq)拟合与评分ln(9.20x−.02142)只差近似常数和平移。",
+        "k₁/k₋₁=8.4095，回代平衡比值闭合。"
+      ],
+      "pitfalls": [
+        "速率常数由初期数据求，平衡常数由末期数据求，不能把两种数据选择混用。",
+        "用Fe(1)或Fe(2)要选一致的守恒总量，表格舍入会导致拟合微差。"
+      ],
+      "teaching": [
+        "先用守恒减少为一个变量，显式求平衡点，再把偏离平衡的量取对数线性化。"
+      ]
+    },
+    "ccho-2022-final-2-q5": {
+      "verdict": "corrected",
+      "comparison": "对照评分第9页。5-1 AB₅、5-2五坐标、5-3 L2层270.5pm和层间265.7pm、5-4-2 c倍增至860.0pm全部吻合。评分旁注L1的540.9√3/3印为314.1pm，独立乘算为312.289pm，此旁注不计分，记录算术差。5-4-1 H_R=3正确，H_T评分要求4，写1只给该项半分。盲稿只数三个实B围成的kagome小三角形，漏计L2原三角密堆网中含空位顶点的三角格。按原三角网每晶胞4个格点（其中1为空位）、8个基本三角格，半占得4H_T，总原胞AB₅H₇，D有序倍胞A₂B₁₀D₁₄，订正盲稿H₄/D₈。",
+      "checks": [
+        "L2每原胞三实B加一空位，作为三角格拓扑仍有四个格点，每格点关联六三角形，除每三角形三顶点得8格。",
+        "L1基本菱形3块，H_R为3；L2半占8/2=4。",
+        "a不变、c倍增是为恢复相邻L2朝上/朝下氘占位的平移周期。"
+      ],
+      "pitfalls": [
+        "空位是原格点未放金属原子，不能因此删除相邻几何三角格。",
+        "金属子晶胞保持不代表有序氘化物的化学晶胞保持。"
+      ],
+      "teaching": [
+        "先画完整三角网再标空位，分别统计几何空隙与实际金属原子。把D朝向作为额外层标签寻找最小重复周期。"
+      ]
+    },
+    "ccho-2022-final-2-q6": {
+      "verdict": "corrected",
+      "comparison": "对照评分第10页。6-1 Cu₃(BTC)₂·3H₂O与盲稿一致，评分用18.0算总式量657.7，盲稿18.015得658.28，均识别Cu。6-2-1评分A主列CuO，同时明示Cu₂S或CuS亦可，故盲稿Cu₂S候选被接受；B=CuSO₄，C=CuNH₄SO₃全吻合。6-2-2反应1盲稿离子式补上旁观硫酸根后就是评分2Cu(NH₃)₄SO₄+3SO₂+4H₂O→2CuNH₄SO₃+3(NH₄)₂SO₄。反应2评分是强酸使CuI歧化，2CuNH₄SO₃+2H₂SO₄→Cu+CuSO₄+2SO₂+2H₂O+(NH₄)₂SO₄。盲稿将亚硫酸根氧化而使全部Cu还原的式虽原子配平，却给错主反应路径，必须订正为一半Cu0、一半CuII。",
+      "checks": [
+        "歧化2CuI→Cu0+CuII，电子各1而S在两SO₂中仍+4。",
+        "评分反应2硫总数4、氧14、H12，两边守恒；两Cu分到金属和CuSO₄。",
+        "反应1盲稿净离子式总电荷+4两边一致，配上两原硫酸根可组成评分三份硫酸铵。"
+      ],
+      "pitfalls": [
+        "配平正确只说明候选满足守恒，不能证明实际氧化还原路径正确。",
+        "浓酸中亚硫酸根主要转为SO₂，需优先检验CuI歧化，不能默认硫被氧化为硫酸根。"
+      ],
+      "teaching": [
+        "将Cu和S氧化数分别标到候选产物，比较“金属歧化”和“配体还原”两条电子路径，再以题设酸性条件选择并配平。"
+      ]
+    }
+  },
+  "blind_sha256": "796268998eefe16a1015a3cb100397dbf8d074d1cad2cfcad82b48aeef85e4e9"
+}

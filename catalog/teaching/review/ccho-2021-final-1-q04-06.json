@@ -1,0 +1,128 @@
+{
+  "agent": "theory_final_resume",
+  "frozen_at": "2026-12-03T06:40:17+00:00",
+  "packet_sha256": "3a5db40ddb62827202f42a09e18f396d0062f8dc044813727f31f89dd65369e8",
+  "sources": {
+    "ccho-2021-final-1-q4": [
+      [
+        "derived/ccho-2021-juesai-grading-1/q04-solution-01.webp",
+        "ab91d1f8c073ae3afc4162a90402bdc0dd904dc3b664c13df6d059ac5d9ff91b",
+        7
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q04-solution-02.webp",
+        "2fba29bde2dc6a81c8625107c646f2c090cbf3910901390968bbc1fb545544cd",
+        8
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q04-solution-03.webp",
+        "a6658832ad08378374352ba97db780c4f0fbd415cfe7cc93fb5916980d2a928e",
+        9
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q04-solution-04.webp",
+        "e35aa4c5674f0b8c6ebd68a1126f5dbe74f2ccf68cac0160d64e7c2f1cb2d943",
+        10
+      ]
+    ],
+    "ccho-2021-final-1-q5": [
+      [
+        "derived/ccho-2021-juesai-grading-1/q05-solution-01.webp",
+        "91d65c9a1e9ecb1fe7c4a1c6bc2dd86cd795b6e37d92b2f27dc3c662cc83c493",
+        10
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q05-solution-02.webp",
+        "c38413f2497363cbc07bef5861f3d23f4497fc32ab79f998ebf04ec912c36542",
+        11
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q05-solution-03.webp",
+        "e59e3c9dae05e7cd3e22ad767bae3c476a839630c9ba725e9ca9fe433bc70a34",
+        12
+      ]
+    ],
+    "ccho-2021-final-1-q6": [
+      [
+        "derived/ccho-2021-juesai-grading-1/q06-solution-01.webp",
+        "ae9ad74a4795243637b305547451d9788151a98d32d833108a9aa72e296257b7",
+        12
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q06-solution-02.webp",
+        "1a6b0b0da49ba97ad7ee33d62a9ba0f547a17a5030eb58ddbee745017877e3b8",
+        13
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q06-solution-03.webp",
+        "536a781eb5ee5f2cd949a90959192a0a0c53c7f37afb081f19cdab539d058c4c",
+        14
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q06-solution-04.webp",
+        "0b0561a6c5c461158944e1deb909a6ee87ceb6731e96d98e39747fa337744b6c",
+        15
+      ],
+      [
+        "derived/ccho-2021-juesai-grading-1/q06-solution-05.webp",
+        "4dd8c2e17e5fa166e5fd9a437a4201e4c912987a3d430c746d56b2f16e304a51",
+        16
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2021-final-1-q4": {
+      "verdict": "corrected",
+      "comparison": "4-1以咪唑基替换对羟基苯基、保留原咪唑啉酮与外双键，与参考结构相同。4-2参考明确π–π堆积增大电子离域、减小能隙，与盲稿的非共价堆积解释相符。4-3酰胺N孤对参与羰基共轭、配位下降相符。4-4 nR=6、nH=10、nC=2相同。参考先将R/K/D/E电荷取±1，H取.042、C取−.15后回代精确得到−7.88；盲稿保留全部pKa计算为−7.88784，差来自中途取位近似，不是另一个整数解。参考确认后解除盲稿关于该整数解的疑问。",
+      "checks": [
+        "近似电荷(20+6−18−16)+.042×10−.15×2=−7.88。",
+        "精算对每类分别用1/(1+10^±(pH−pKa))，给−7.88784，揭示取位如何累积到末位。",
+        "组氨酸芳杂环通过外双键共轭，咪唑基的N-H与亚胺N均保留。"
+      ],
+      "pitfalls": [
+        "逐残基电荷取位误差会乘以残基个数，不能误判整数数量有新解。",
+        "空间π堆积可改变电子离域，无须出现新的共价连接。"
+      ],
+      "teaching": [
+        "同时列精算与参考近似两行回代，理解答案的数据精度口径。"
+      ]
+    },
+    "ccho-2021-final-1-q5": {
+      "verdict": "matches",
+      "comparison": "5-1 DB+3、CBPQT+4相同。5-2每个联吡啶单元各接受1e形成一个自由基阳离子，双自由基环总+2，与参考结构一致；自由基配对吸引及降低静电排斥解释相符。5-3 IPP异丙基阻挡返滑相符。5-4总电子3、净氧化还原能量573kJ/mol、效率约10%，与盲稿10.3%相同。题干用[CBPQT-DB]³⁻描述还原中间体是相对受3e的简写，绝对电荷应是+4，已继续保留口径说明。",
+      "checks": [
+        "原两分子总+7，接受3e后+4；氧化后回+7，电荷守恒。",
+        "Zn提供3e需要1.5mol，MB⁺一分子受1e需要3mol，净方程与参考一致。",
+        "3×96485×1.98=573120.9J/mol，59/573.12=.102945。"
+      ],
+      "pitfalls": [
+        "计算效率需用两个氧化还原步骤净能量，不只计还原剂释放的一段。",
+        "位阻门是动力学能垒，不能说环永远不能经过。"
+      ],
+      "teaching": [
+        "把一次循环的电子账和自由能账并排列出，显式约去中间态电势。"
+      ]
+    },
+    "ccho-2021-final-1-q6": {
+      "verdict": "source_issue",
+      "comparison": "6-1反应级数1、1、0与kapp≈1.2×10²相同。6-2稳态式及成烯醇决速相同。6-3表观52.9与真正决速23kJ/mol相同。6-4参考kH/kD=6.54与盲稿6.55仅原子质量取12或12.01及舍入差。6-5原盲题印Cl⁻，官方带答案版本却明确印Cl₂，且给快去质子化/慢捕Cl₂的机理，正是盲稿提出的条件性候选，原印字应订正为Cl₂后再使用。6-6盲题误写HOAc在D₃O⁺/H₃O⁺中，官方版本题意为DOAc/D₂O与HOAc/H₂O比较；在题给单键零点能近似下pKa减小，与盲稿相同，参考确认了所采用的简化模型。",
+      "checks": [
+        "r比值数据中Br₂变2倍速率不变，酮变2倍速率变2倍，pH变1对应H⁺变10倍，逐项支持级数。",
+        "Ea,app=Rln2/(1/298−1/308)=52.89kJ/mol，减质子化焓30得22.89。",
+        "νCD≈2172cm⁻¹，差零点能≈4.65kJ/mol，exp(ΔE/RT)≈6.54。",
+        "对Cl₂机理，KH+OH⁻⇌K⁻+H₂O，K⁻+Cl₂→KCl+Cl⁻，慢步v=k2[K⁻][Cl₂]=k2Keq[OH⁻][KH][Cl₂]。",
+        "同位素平衡模型中3000cm⁻¹的产物键氘代降ZPE较多，因此KaD/KaH>1，pKaD较小。"
+      ],
+      "pitfalls": [
+        "表观活化能包含前平衡焓，不能直接当作决速步活化能。",
+        "Cl⁻与Cl₂的上下标差会改变整个机理的可行性，应以清楚的官方题答版本核对。",
+        "KIE比值需注明H/D方向，取倒数会把正常效应误写为逆效应。"
+      ],
+      "teaching": [
+        "从速率数据先推出级数，再用稳态近似推式，最后用KIE定位断键。",
+        "将错误重排版本与官方版本的Cl标注并列，训练判断OCR和重排版符号错误。"
+      ]
+    }
+  },
+  "blind_sha256": "ab7190d3bc3ec3c2eb706c4ce8ebcc85853c19c76b1fd401b638adab110377c8"
+}

@@ -2705,5 +2705,30 @@
     ],
     "full_exam_component": "icho-2026-practical-q3-problems",
     "question_number": 3
+  },
+  {
+    "competition": "UKChO",
+    "year": 2022,
+    "stage": "round-1",
+    "kind": "problems",
+    "source_url": "https://edu.rsc.org/download?ac=518812",
+    "landing_url": "https://edu.rsc.org/uk-chemistry-olympiad/chemistry-olympiad-past-papers/1641.article",
+    "id": "ukcho-2022-round-1-problems-with-blank-booklet",
+    "title": "UKChO 2022 原题与官方空白答题册",
+    "local_path": "originals/foreign/ukcho-2022-round-1-problems-with-blank-booklet.pdf",
+    "status": "downloaded",
+    "authority": "RSC官方英文原件汇编",
+    "checked_at": "2026-12-03",
+    "notes": "原题后附官方空白答题册，逐题配入作答框架。",
+    "source_materials": [
+      {
+        "url": "https://edu.rsc.org/download?ac=518812",
+        "sha256": "4d96e1c5adb31045bafa272da154b98c118675e8796ac2d2d4d3d3a9bcbe928a"
+      },
+      {
+        "url": "https://edu.rsc.org/download?ac=518816",
+        "sha256": "7e5db4ff703526275cce0a143408000a342059dfb9a9357269939311a28d8029"
+      }
+    ]
   }
 ]

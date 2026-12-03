@@ -17855,7 +17855,7 @@
     ],
     "text_excerpt": "2 Q1 This question is about E10 petrol To help tackle the causes of climate change, in September 2021 the UK government changed the standard petrol grade at fuel pumps from E5 to E10 petrol. These E values refer to the percentage of ethanol in the ethanol-hydrocarbon fuel mixture. It has been argued that the change from E5 to E10 was one contributing factor to the petrol shortage in October 2021 as retailers attempte",
     "problem": {
-      "resource_id": "ukcho-2022-round-1-problems",
+      "resource_id": "ukcho-2022-round-1-problems-with-blank-booklet",
       "segments": [
         {
           "page": 2,
@@ -17865,8 +17865,8 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q01-problem-01.webp",
-          "sha256": "b3b16011bf54d3e58d40402f80efaedf48ef809c0b9b5d99630e3d15911842e6"
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q01-problem-01.webp",
+          "sha256": "1c9e0748a0e95fb498a24d91fe98f09857b268aa59a07c9a64141312b228e204"
         },
         {
           "page": 3,
@@ -17876,8 +17876,30 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q01-problem-02.webp",
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q01-problem-02.webp",
           "sha256": "2e99131fa0d1473a8619c49b9271ad3818e02c829d9021bedd29b2c8456a08dc"
+        },
+        {
+          "page": 19,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q01-problem-03.webp",
+          "sha256": "30264cb2bda7c3c10d94952ee8bc62f29aa962593b03f99e8c16c2ff36d3af9c"
+        },
+        {
+          "page": 20,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q01-problem-04.webp",
+          "sha256": "972d832e0c13b2b7019a4bffc63b36cb4e638725696d709503a6d3d9d63fd57e"
         }
       ],
       "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -17931,7 +17953,7 @@
     ],
     "text_excerpt": "4 2. This question is about the chemistry of nitrous oxide Nitrous oxide, N2O, is used as a propellant in whipped cream, as a fuel additive to improve combustion in car engines, and as an anaesthetic in medicine and dentistry. When inhaled, nitrous oxide can result in hysterical euphoria, which led to the nickname “laughing gas”. It is now known that there are serious health risks associated with using nitrous oxide ",
     "problem": {
-      "resource_id": "ukcho-2022-round-1-problems",
+      "resource_id": "ukcho-2022-round-1-problems-with-blank-booklet",
       "segments": [
         {
           "page": 4,
@@ -17941,8 +17963,19 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q02-problem-01.webp",
-          "sha256": "b80c122e253104ed51d25dbc91f12cb6971432e5d08815440f5a99a25ab19841"
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q02-problem-01.webp",
+          "sha256": "1465091e2b9dbd56aea07205744b5f74f33d4fd5d6cc4d584e1a9df2f8bb4fe3"
+        },
+        {
+          "page": 21,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q02-problem-02.webp",
+          "sha256": "9966852b2aa2aeb46931c30bd482bae507012a1c7861116dc878ad3761652d32"
         }
       ],
       "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -17988,7 +18021,7 @@
     ],
     "text_excerpt": "5 3. This question is about cubane Platonic solids are three-dimensional shapes where all faces, edges, and angles are congruent (identical). There are only five such solids. Plato hypothesised that the classical elements — air, earth, fire, and water — each corresponded to one of the shapes. With the advances in chemistry in the last 2360 years, we no longer think that there are four elements or that they are made o",
     "problem": {
-      "resource_id": "ukcho-2022-round-1-problems",
+      "resource_id": "ukcho-2022-round-1-problems-with-blank-booklet",
       "segments": [
         {
           "page": 5,
@@ -17998,7 +18031,7 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q03-problem-01.webp",
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-01.webp",
           "sha256": "7925b196663b753fac436e431e879939aa1b957be7cd217c700cb8a90d93b551"
         },
         {
@@ -18009,7 +18042,7 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q03-problem-02.webp",
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-02.webp",
           "sha256": "539a56b84e5d3a18f31ca1c37ecb329d604a21508e5f892a2a63f919b1e1aa63"
         },
         {
@@ -18020,8 +18053,41 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q03-problem-03.webp",
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-03.webp",
           "sha256": "a48581602013464afb159617365871b69df9c7f06ed27ad281a05146b09e0947"
+        },
+        {
+          "page": 22,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-04.webp",
+          "sha256": "28a112cffa4f0d3c61524b0f9a7261d3467ffd732d175e282c4c798fc2e2f945"
+        },
+        {
+          "page": 23,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-05.webp",
+          "sha256": "b9400bc37ebfb505608d6cc4747c34d14ff9999d84963c2f28b92cf2d09c3c0e"
+        },
+        {
+          "page": 24,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q03-problem-06.webp",
+          "sha256": "1fe0f990143b1a2b34f08a6956237a20a12b0c76205838a8b350143927b212cc"
         }
       ],
       "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -18086,7 +18152,7 @@
     ],
     "text_excerpt": "8 Q4 This question is about coronavirus testing A typical lateral flow test works by a sample liquid flowing along a paper medium (from left-to-right in the picture). Lateral flow tests for COVID-19 use the strong binding between spike proteins on the surface of virus particles and antibodies to detect coronavirus. The red/pink colour in many lateral flow tests is from gold nanoparticles coated with antibodies. To us",
     "problem": {
-      "resource_id": "ukcho-2022-round-1-problems",
+      "resource_id": "ukcho-2022-round-1-problems-with-blank-booklet",
       "segments": [
         {
           "page": 8,
@@ -18096,8 +18162,8 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q04-problem-01.webp",
-          "sha256": "ff0ab41ce90be9ebf5c84f92cb77720c90446bdbf5467c268b35c64d7a511be9"
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q04-problem-01.webp",
+          "sha256": "b4aca7ffdc1fc75770cc426e10eb30581b60bf491e1d230ab24089af49409dbb"
         },
         {
           "page": 9,
@@ -18107,8 +18173,30 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q04-problem-02.webp",
-          "sha256": "c487763e5994acb6448a7516d2bee488347102719f075c0bbbca0b3a9ac18afb"
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q04-problem-02.webp",
+          "sha256": "bd35cae23798f1eacca7b8e12fd474262526045df1220aaff1fb162064d9be26"
+        },
+        {
+          "page": 25,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q04-problem-03.webp",
+          "sha256": "09e526bc34543b9bb395f163bec291ddfb22984cab9e2d94da9a89b3ae7026fc"
+        },
+        {
+          "page": 26,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q04-problem-04.webp",
+          "sha256": "9eb84907676ea2e0486afec967b71121ac8f0876f5a9f7415b07406323fdb830"
         }
       ],
       "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -18168,7 +18256,7 @@
     ],
     "text_excerpt": "10 5. This question is about making the smallest Chinese knot The 2022 International Chemistry Olympiad is being organised by Tianjin University in China. Traditional Chinese culture often features decorative knots tied from strands of cord or material. In 2021, researchers managed to tie a molecule into the smallest ever Chinese knot. They first synthesised an organic ligand to act as the strands of thread. Coordina",
     "problem": {
-      "resource_id": "ukcho-2022-round-1-problems",
+      "resource_id": "ukcho-2022-round-1-problems-with-blank-booklet",
       "segments": [
         {
           "page": 10,
@@ -18178,7 +18266,7 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q05-problem-01.webp",
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-01.webp",
           "sha256": "2d1a7856bb11eb3f36f49427f4b3050c497ec48d19947b634eb9c2545becd535"
         },
         {
@@ -18189,8 +18277,8 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q05-problem-02.webp",
-          "sha256": "4f26cf8702b03af85e843fb7ea5f079f0cfa73171b88c2aeeac74864ccd94983"
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-02.webp",
+          "sha256": "b6240bce6703db2f90cf9f912b5578f3b93b5b440bb4058c0a712278fc3025f6"
         },
         {
           "page": 12,
@@ -18200,8 +18288,41 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q05-problem-03.webp",
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-03.webp",
           "sha256": "ea19673c33d168f5ca0e5bac6cc4499bd09e3787bde797312760645695e99e11"
+        },
+        {
+          "page": 27,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-04.webp",
+          "sha256": "7528747fd05f5ab43f7b8cee3a77895f853179e814b8b6abb2bd12bd97a8d38f"
+        },
+        {
+          "page": 28,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-05.webp",
+          "sha256": "64e578ef2152577959ed6302a5abc60ffe721bc90dce83bf0ca00d32b0413c8f"
+        },
+        {
+          "page": 29,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q05-problem-06.webp",
+          "sha256": "f61cf53bf32f695133faadef02da58fe87bf39fb7aeaafe78f50ed0553158174"
         }
       ],
       "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
@@ -18255,7 +18376,7 @@
     ],
     "text_excerpt": "13 6. This question is about storing vaccines Because of degradation of components, vaccines need to be refrigerated, which increases their cost and makes distribution difficult. A recently developed process called “ensilication” can drastically improve the vaccines’ stability. Ensilicated vaccine components can be stored at room temperature and withstand heating up to 100 °C. The ensilication process begins with the",
     "problem": {
-      "resource_id": "ukcho-2022-round-1-problems",
+      "resource_id": "ukcho-2022-round-1-problems-with-blank-booklet",
       "segments": [
         {
           "page": 13,
@@ -18265,8 +18386,8 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q06-problem-01.webp",
-          "sha256": "3a27d74013fba9f51e11215da47d48460865981335f447288205da95c5c1d3d0"
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q06-problem-01.webp",
+          "sha256": "c53c88547ff5ba2fa401b2c09c3427bc551a983d6ef57a59bc6cd4dbd94f35db"
         },
         {
           "page": 14,
@@ -18276,8 +18397,30 @@
             595.32,
             841.92
           ],
-          "image": "derived/ukcho-2022-round-1-problems/q06-problem-02.webp",
-          "sha256": "076f26755eca76c1fef88de9dff198216d0a6b1c8c519579924c2589f9d432f3"
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q06-problem-02.webp",
+          "sha256": "e936d192821a3891fbd4d7f8ab2770951089ec1f5d4b3623f37f8b3f0c49df3f"
+        },
+        {
+          "page": 30,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q06-problem-03.webp",
+          "sha256": "bb73aca337054cc860bf82cf4aa0044dc75b1e9f695965dd2a3f1bb0662a80c4"
+        },
+        {
+          "page": 31,
+          "clip": [
+            0.0,
+            0.0,
+            595.32,
+            841.92
+          ],
+          "image": "derived/ukcho-2022-round-1-problems-with-blank-booklet/q06-problem-04.webp",
+          "sha256": "bc53a3ba8b362acd0463e034c30725603b576828d70da7518d6c102cbf6a3b6d"
         }
       ],
       "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."

@@ -1386,7 +1386,7 @@
     "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
   },
   {
-    "resource_id": "ukcho-2022-round-1-problems",
+    "resource_id": "ukcho-2022-round-1-problems-with-blank-booklet",
     "role": "problems",
     "sections": [
       {
@@ -1395,7 +1395,45 @@
         "page": 2,
         "y": 64.72,
         "end_page": 3,
-        "end_y": 841.92
+        "end_y": 841.92,
+        "segments": [
+          {
+            "page": 2,
+            "clip": [
+              0,
+              64.72,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 3,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 19,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 20,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          }
+        ]
       },
       {
         "number": 2,
@@ -1403,7 +1441,27 @@
         "page": 4,
         "y": 64.72,
         "end_page": 4,
-        "end_y": 841.92
+        "end_y": 841.92,
+        "segments": [
+          {
+            "page": 4,
+            "clip": [
+              0,
+              64.72,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 21,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          }
+        ]
       },
       {
         "number": 3,
@@ -1411,7 +1469,63 @@
         "page": 5,
         "y": 64.73,
         "end_page": 7,
-        "end_y": 841.92
+        "end_y": 841.92,
+        "segments": [
+          {
+            "page": 5,
+            "clip": [
+              0,
+              64.73,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 6,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 7,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 22,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 23,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 24,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          }
+        ]
       },
       {
         "number": 4,
@@ -1419,7 +1533,45 @@
         "page": 8,
         "y": 64.72,
         "end_page": 9,
-        "end_y": 841.92
+        "end_y": 841.92,
+        "segments": [
+          {
+            "page": 8,
+            "clip": [
+              0,
+              64.72,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 9,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 25,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 26,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          }
+        ]
       },
       {
         "number": 5,
@@ -1427,7 +1579,63 @@
         "page": 10,
         "y": 64.72,
         "end_page": 12,
-        "end_y": 841.92
+        "end_y": 841.92,
+        "segments": [
+          {
+            "page": 10,
+            "clip": [
+              0,
+              64.72,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 11,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 12,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 27,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 28,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 29,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          }
+        ]
       },
       {
         "number": 6,
@@ -1435,7 +1643,45 @@
         "page": 13,
         "y": 64.72,
         "end_page": 14,
-        "end_y": 841.92
+        "end_y": 841.92,
+        "segments": [
+          {
+            "page": 13,
+            "clip": [
+              0,
+              64.72,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 14,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 30,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          },
+          {
+            "page": 31,
+            "clip": [
+              0,
+              0,
+              595.32,
+              841.92
+            ]
+          }
+        ]
       }
     ],
     "notes": "Excludes cover, constants/periodic table and acknowledgements; full exam retains shared reference material."
