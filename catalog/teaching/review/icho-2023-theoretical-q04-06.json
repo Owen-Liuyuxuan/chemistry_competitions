@@ -1,0 +1,179 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T03:35:29+00:00",
+  "packet_sha256": "ba6bd0c5272427521a4a0a91b79571a2448f5ed4a382ba6a723b9df4790c530f",
+  "sources": {
+    "icho-2023-theoretical-q4": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q04-solution-01.webp",
+        "6e3efba3d6cd029c8dc05f67443204626fbb7622898a72d60d80bbb9157a92b9",
+        26
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q04-solution-02.webp",
+        "3e2347e8efff26ff8158c6d10343d82ace92c53cda2343b839c0a6504ed34fb2",
+        27
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q04-solution-03.webp",
+        "64e6e367922f72aaa375bd2a395a221745d3ff7f8e20a8b5578477f900f8cb2e",
+        28
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q04-solution-04.webp",
+        "f5da4afd70715a3e99c69dd463cec060a0544797c7b0879e281b95e8d59cab18",
+        29
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q04-solution-05.webp",
+        "2a7e948d64cc8dbbdf9255a477d5fb8c5f897fc1f1b5f2454a2d864db4044d2f",
+        30
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q04-solution-06.webp",
+        "4699f7015a927b3fae756ae72f6fd799f5fe2d2083e3c91e991ab72e4aa505ef",
+        31
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q04-solution-07.webp",
+        "185fc1b7d49e172635bd01ef3a88ebb562a11840265ad3b321898d54fc4405a8",
+        32
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q04-solution-08.webp",
+        "45fdc4f93c66648cbffce75447ccd623d65eef491aa75a3a028c9a8deb2ae468",
+        33
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q04-solution-09.webp",
+        "98cda914f1fd4837dbd17879b8aa0627d7359fbdc97ceb732f77a253b9f78fc1",
+        34
+      ]
+    ],
+    "icho-2023-theoretical-q5": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q05-solution-01.webp",
+        "f7520f2786ec5d977568b544c6ae2702ecfcc52af4494bf81ba76340b1e27dab",
+        35
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q05-solution-02.webp",
+        "a41dff98c0d901535f715d87e373455c3dc5564e0ca00e98a6d2107a7d96e994",
+        36
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q05-solution-03.webp",
+        "c3df3373b439a930a4b705f784583e0de36b121874a5da943f3b9ea02c23c840",
+        37
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q05-solution-04.webp",
+        "8d3df7d280ff6cef65fe0cdd99057e11dfbce658d334a71d4511e4191f467667",
+        38
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q05-solution-05.webp",
+        "a800f3fa5960e1da11ed14ec967b63ebc5dbe9cad830e457c3969ba69c278f4a",
+        39
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q05-solution-06.webp",
+        "d4de4470b2a03ebf431cd726723c7ecbadc9e70276ff432b837da17566331153",
+        40
+      ]
+    ],
+    "icho-2023-theoretical-q6": [
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q06-solution-01.webp",
+        "b62fda354f199c8f833a023d3d1d72a29f56b973ee957648abdd9efb4bfc73cb",
+        41
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q06-solution-02.webp",
+        "b64a4cd4d08fc3042950f2abfef044ce226244d2ab36e1db9b29ac8a266adc9c",
+        42
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q06-solution-03.webp",
+        "719a0f9f5ce19b0b0f4c12942691b4e65f927e2e54cb0153147758ce741b0bc8",
+        43
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q06-solution-04.webp",
+        "c4f2e76d9f770e7fe4ae484a78745ee9c2d4d7dfe94326d804075c97bed02008",
+        44
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q06-solution-05.webp",
+        "f31d8e8df93a2cfec73e22af5863051597f3e55072e044ebd245d64855588384",
+        45
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q06-solution-06.webp",
+        "a7f7d5dbf4039e7e1b3880b84acd93b2b700c0b37640ac8451045224fe42ee8c",
+        46
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q06-solution-07.webp",
+        "d0f4ce4d200364a0535b5888376444e41a45ead2c5bf8b63431ee547812f6c3b",
+        47
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-solutions/q06-solution-08.webp",
+        "e5ea7fa63f1a036bde5d116877cbf458f4206aa81bfcf1e910db93c5b03c2c96",
+        48
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2023-theoretical-q4": {
+      "verdict": "corrected",
+      "comparison": "4.1 I/S/Te/Xe和4.2 Xe/P/Te/Cl全部与S4-2/3一致。4.3三角双锥电子域及90/90/180/120°，4.4甲基1/2信号均吻合。4.5视觉核对S4-5，F及随后CF3均与环O轴向相对，盲稿所列候选为评分结构，AgI/TMSF吻合。4.6阳离子电子域四面体、原子三角锥以及含碘硼酸根均吻合。4.7评分明确两种非对映盐，订正盲稿暂倾向4的判断；固定手性硼骨架不能再将两个示意加碘方向独立乘2，所计区别来自Te的两构型。4.8干体系六电子TCICA式及钾盐总式完全匹配。4.9 1.029×10⁵s⁻¹与1.03×10⁵一致；S4-9首行第二个Arrhenius式漏负号，之后温度比式和数值正确。",
+      "checks": [
+        "C6H4F9IS按式算碳质量分数约17.75%，与元素判断交叉核对。",
+        "6与A/B的O和另一强电负性基团处轴向，Te孤对赤道；阳离子失I后为四电子域。",
+        "TCICA还原受6e并放3Cl⁻，与3RI各失2e相消。"
+      ],
+      "pitfalls": [
+        "题问电子域几何与只画成键原子的形状要分别回答。",
+        "固定手性骨架的加成方向不能未经对称性核查直接额外乘2。"
+      ],
+      "teaching": [
+        "先用价电子数确定AXmEn，再用键长和元素质量分数筛选周期。盐的异构体计数逐一指出实际可独立变化的构型元素。"
+      ]
+    },
+    "icho-2023-theoretical-q5": {
+      "verdict": "source_issue",
+      "comparison": "5.1二氢噻吩两双键位置、四氢噻吩、1-丁烯及丁烷与S5-1图一致，A/B可互换。5.2六同位素体、5.3 HD³⁴S的1.22×10⁻³%与D2³⁴S的8.57×10⁻⁸%完全匹配。5.4守恒式n=n气(α−γ)与S5-3一致，评分先将体积差取0.250mL得1.02×10⁻⁵mol，盲稿保留差0.253mL得1.02754×10⁻⁵。5.5方法一致，评分中途舍入给R15.5nm，盲稿15.36nm。5.6盲稿D1.073×10⁻²⁰与评分1.07×10⁻²⁰吻合；评分S5-6用面积1.49m²代入表面硫公式却印4.59×10⁻⁶，独立代入应4.50×10⁻⁶，其后算F实际也使用4.5×10⁻⁶。",
+      "checks": [
+        "HD概率需乘两个H位点的组合数2，D2不再乘2。",
+        "表面每两个S还需分摊一个Mo的面积，总A=nS NA(AS+AMo/2)。",
+        "真实35nm颗粒表面硫约4.51×10⁻⁶mol，总交换减表面得体相交换，F约.00525适用线性展开。"
+      ],
+      "pitfalls": [
+        "流量是气体混合物总流量，要乘1%和10min，再用α−γ。",
+        "35nm是独立测得真实半径，不能把5.5不考虑体相的表观半径代回扩散公式。"
+      ],
+      "teaching": [
+        "先画入口/出口/表面的同位素收支，再从总Mo量求固相体积。将面积与体积之比直接化为3/R，随后在真实半径下分开表面和体相。"
+      ]
+    },
+    "icho-2023-theoretical-q6": {
+      "verdict": "source_issue",
+      "comparison": "6.1 S1两位点/S2一位点，6.2反应Cu2.693%，6.3伪一级、6.5勾前两项、6.6信号对数直线、6.7标定前两项及6.8 S2更快，全部与S6-1至6一致。6.4评分写r=kS1[S1]+kS2[S2]，盲稿把ki明确为位点消失常数而写r=.5k1[S1]+k2[S2]，可通过kS1=k1/2变换到评分反应通量常数。评分6.6又把同符号kS1直接当S1消失常数，未说明这一计量归一，教学时应明确两种定义。6.9甲基丙烯酸、酸氢a和甲基d吻合。6.10 2,5-呋喃二甲酸及全部谱峰归属吻合，评分另接受3,4异构体但题目仅要求一种，盲稿已满足。",
+      "checks": [
+        "甲烷C氧化2级消耗2个CuII，2n甲烷/n总Cu给2.69%。",
+        "后段斜率2.6×10⁻³与EPR已知S1常数2.604×10⁻³匹配，前段约8×10⁻³，故S2快。",
+        "若κ1定义−d[S1]/dt=κ1[S1]，则−d[CH4]/dt=.5κ1[S1]+κ2[S2]；使用反应通量常数时κ1=2kS1。"
+      ],
+      "pitfalls": [
+        "不能因消耗两个单铜位点就把S1速率写成二级，题设顺序访问与独立耗尽可为一级。",
+        "EPR绝对自旋数需标定，相对时间比的斜率可消去强度比例常数。"
+      ],
+      "teaching": [
+        "写速率律前先规定是位点消失还是甲烷通量。用压力给总消耗，再用EPR只追踪S1，将两类观测联合指认快慢过程。"
+      ]
+    }
+  },
+  "blind_sha256": "78fa0d3406f846fca525a5422b5addcba45df5f6cf3d5eaec6726c531ff2d721"
+}

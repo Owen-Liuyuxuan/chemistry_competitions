@@ -1,0 +1,142 @@
+{
+  "agent": "theory_cn_resume",
+  "frozen_at": "2026-12-03T03:35:39+00:00",
+  "packet_sha256": "90f585088c80fd29d19cea62573dfc408f5c22a4ca6bb03583be47b77e09c0e3",
+  "sources": {
+    "ccho-2022-final-1-q4": [
+      [
+        "derived/ccho-2022-juesai-grading-1/q04-solution-01.webp",
+        "6222cec3982fc294c58056ea7490c74097750344d2e2194bcaf5070fa9c89d7b",
+        4
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q04-solution-02.webp",
+        "d9f5d2400650d15faf3df6df75fd15c14e25856723ab54400e4a85f6799eb673",
+        5
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q04-solution-03.webp",
+        "496e2d0fd708a1902a0def7f17d15afc32409e0d991b25f9857aa6d4255efc37",
+        6
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q04-solution-04.webp",
+        "8835a237e29c02ba016da2df4e5793ac5bc040df49985570acc6900e08c0509e",
+        7
+      ]
+    ],
+    "ccho-2022-final-1-q5": [
+      [
+        "derived/ccho-2022-juesai-grading-1/q05-solution-01.webp",
+        "a2550b29ab05eb3bbb6ab24bec9ac64b585dfa58c3b75a344234a763898e22a6",
+        7
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q05-solution-02.webp",
+        "16ede8b88abef8c8564915620465a418fd0b16c4181c9778c662205208f6828d",
+        8
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q05-solution-03.webp",
+        "4e8ce5d24c74631feef67f9be2c2a825c8db9788fed43b1854bf4a90abb4f5e0",
+        9
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q05-solution-04.webp",
+        "1cedcb639fb18b6003a1ed3a790dcd6cc8bd19a88fe206964bb127c4a816c087",
+        10
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q05-solution-05.webp",
+        "760017618107417138bcfa333e6056db12ec0c9d216532a661a2a6c06b8445ed",
+        11
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q05-solution-06.webp",
+        "8835a237e29c02ba016da2df4e5793ac5bc040df49985570acc6900e08c0509e",
+        12
+      ]
+    ],
+    "ccho-2022-final-1-q6": [
+      [
+        "derived/ccho-2022-juesai-grading-1/q06-solution-01.webp",
+        "52578195baefe1a874f9106af66060dd61c302c6915e611ee9162a10595d56a6",
+        12
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q06-solution-02.webp",
+        "ef9bd19812414870a4da64a5578b2ddc68bc7ed2d18cdadb7479ab122fbf08ce",
+        13
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q06-solution-03.webp",
+        "380663365b8674687992c8acac4fef678d6f08bf3a241a3602f962218800f8fb",
+        14
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q06-solution-04.webp",
+        "3f9dd99f9aa9e0983c5e05c7430bca03231404625ac08574c6a68bcad9cf255c",
+        15
+      ],
+      [
+        "derived/ccho-2022-juesai-grading-1/q06-solution-05.webp",
+        "8835a237e29c02ba016da2df4e5793ac5bc040df49985570acc6900e08c0509e",
+        16
+      ]
+    ]
+  },
+  "entries": {
+    "ccho-2022-final-1-q4": {
+      "verdict": "source_issue",
+      "comparison": "对照评分第4–6页。4-1补评分的第二目的“消除尿样本身颜色干扰”，盲稿只有还原性干扰与有机基质，未明确颜色。4-2三式、4-3原样平均142.7µg/L均匹配。4-4自然对数推导c=ln(A_F/A_t)/(k₂t)与盲稿一致，评分把常用对数写成lg(A_F/A_t)/(2.303k₂t)，视觉核对第5页确实把换底因子放错分母，正确应2.303lg(A_F/A_t)/(k₂t)。4-5评分按表中浓度直接作为动力学所用浓度，k₂平均5.36×10⁴ L mol⁻¹ min⁻¹=8.93×10² L mol⁻¹ s⁻¹，确认盲稿第一口径，未采用额外16.2稀释因子。",
+      "checks": [
+        "逐个吸光度转换再平均得原样142.715µg/L。",
+        "lnx=2.302585lgx，故换常用对数必须乘2.303，不能除。",
+        "两标准按直接口径给5.27090×10⁴和5.44701×10⁴，平均5.35896×10⁴。"
+      ],
+      "pitfalls": [
+        "基体消解同时针对化学还原性和光学本底颜色。",
+        "用同一时间的空白A_F与有碘A_t相除，才能消去背景一级速率。",
+        "标准曲线给定的浓度口径应按该题评分直接使用，不能擅自叠加稀释。"
+      ],
+      "teaching": [
+        "把检测反应拆为背景衰减和催化衰减，再用空白相减建立校正。每次从ln换lg后用一个数值比值回代检查系数。"
+      ]
+    },
+    "ccho-2022-final-1-q5": {
+      "verdict": "matches",
+      "comparison": "对照评分第7–11页。5-1 ΔH>0，5-2 Tmax=2899.72K且高温更利NO生成，5-3-1选A与盲稿一致。5-3-2评分η=.5116、Q=242.52kJ、W=124.07kJ，保留精度的盲稿给.511641、242.5266、124.0865，同公式。5-4-1评分最大电功227.51kJ与盲稿227.509吻合。5-4-2评分先把E取1.18V，再减.21得.97V，电功187.18kJ；盲稿先保留W₁再扣2F×.210给186.985kJ，约0.20kJ差来自提前舍入。5-4-3均给约.66，100kJ备选约.53。",
+      "checks": [
+        "同一γ下两绝热线有T₂/T₁=T₃/T₄，推出η=1−6^−.4。",
+        "最大电功−ΔG=227.509kJ，损失电功40.5237kJ，得186.985kJ；若用.97V则为187.1809kJ。",
+        "两种精度所得氢用量比都按两位小数为.66。"
+      ],
+      "pitfalls": [
+        "绝热恒容的ΔU=0不意味着ΔH=0。",
+        "燃烧升温须用Cv，电池恒温最大非体积功用−ΔG。",
+        "把E过早取两位小数会使后续电功出现可见差异。"
+      ],
+      "teaching": [
+        "先画状态路径并列出恒容/恒温约束，分别用内能守恒和吉布斯能。所有阶段以1mol氢为基准，最后才舍入。"
+      ]
+    },
+    "ccho-2022-final-1-q6": {
+      "verdict": "corrected",
+      "comparison": "对照评分第12–15页。6-1两极限速率包括快烯烃v=2k_d[D]均匹配。6-2评分的三中间体是C6带α向BH₂/C5带αH的普通syn加成物，脱硼氢形成C6=C7烯烃，再从另一面加成为C6带βBH₂的产物；C3–OH在图中仍保持OH。盲稿提出O–BH₂预配位未在评分三图中出现，应删除其作为必要起点的猜测。6-3四中间体依次为初加成B在原tBu/Me烯碳、H在二苯甲碳；B再与同侧苯环邻位成键生成五元含B环；β消除使原Me端成为末端烯烃、BH₂保留在芳环邻位；分子内再加成使B连该末端碳，生成六元含B环，氧化两C–B键分别得到CH₂OH和邻酚OH。评分图的tBu与所示Ph为同面实楔，补齐盲稿四图。6-4 J并非氮插入扩环，而是原五/六并环保持，两个桥头H同面实楔，在五元环邻桥头的次甲基上接NHBn，也为实楔，外消旋。盲稿氮插入猜测错误。6-5水蒸气3.13kPa、HN₃分压3.87kPa、气相约55%及危险判断匹配。",
+      "checks": [
+        "6-2中间烯烃由5=6移到6=7，允许C5-H保留而C6-B改面，解释最终相对anti。",
+        "6-3先五元硼环后六元硼环，将两次氧化后的OH一一映射至原C–B键。",
+        "6-4 J没有桥头季碳手性中心，两个桥头均保留H，符合题设。",
+        "6-5 y=3.87/(3.87+3.13)=.553，液相质量分数与气相体积分数不可混用。"
+      ],
+      "pitfalls": [
+        "硼氢化后的可逆迁移会改变位置和面向，不能把最终anti关系硬解释为单步anti加成。",
+        "叠氮参与有机硼胺化不必然意味着骨架氮插入，需检查题设无季碳中心和碳环是否保持。"
+      ],
+      "teaching": [
+        "给碳编号并跟踪每个C–B键，分别画初加成、脱硼氢、再加成。氧化或胺化只在最后把所跟踪的键换成目标官能团。"
+      ]
+    }
+  },
+  "blind_sha256": "94f1904079dcf3c5e0c130183e72ccef57c3665b3418ab3993cd58f24fab09a2"
+}

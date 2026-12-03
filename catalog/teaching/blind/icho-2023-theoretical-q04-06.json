@@ -1,0 +1,263 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T03:34:22+00:00",
+  "packet_sha256": "30c6a1dbb0464fee65925ae05587f271bd2433fdd9f4264f47325198ff77340a",
+  "sources": {
+    "icho-2023-theoretical-q4": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-01.webp",
+        "9cc5ab0a6b16df85cea72eea975b9b1794c79a7c89c591734b6851b738886733",
+        35
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-02.webp",
+        "b6e8dee1439f2848b9f3cebd620635930c71d79b8f64a67b7fff11711b5a0aa4",
+        36
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-03.webp",
+        "ad9c381ecad7ae79a799536512bc999abf6d1aa76c521d7c7dea6dc28a4d1bd7",
+        37
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-04.webp",
+        "3c7314970549523e402b7b45b97b870cffbff38b9b06bae310cead3119e337d4",
+        38
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-05.webp",
+        "27f38ee21cb69098fda12f6a1f56d8e6e28a704924d027559a9d4e787a6ae4c8",
+        39
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-06.webp",
+        "0b8495e826c03ca662eaf611ab48803b07d079ce9f262c151c846cad1565084a",
+        40
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-07.webp",
+        "457533e8f356c01421f50acc6b74ec87029e917e529ea30bbe1d3f9df3bea099",
+        41
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-08.webp",
+        "64cee2db5c7cdb5d95525fb915f5d4ecbc810f204cc268defbbba586cffd823e",
+        42
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-09.webp",
+        "096784a2c64a80ba6825c3b248499aa432f98fe7e4437090f5841a6e34a8fe28",
+        43
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q04-problem-10.webp",
+        "69e39ebdd1aa060c00cc9799f295bfce5f3388cb907d27c7ba23fd00aebf8ede",
+        44
+      ]
+    ],
+    "icho-2023-theoretical-q5": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q05-problem-01.webp",
+        "b236e17db9db112b87a8352a34c4ec2a07fe4997a971504c33b36dcc8b607fcf",
+        45
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q05-problem-02.webp",
+        "3d625573fdb5af65841a1b494d98cd0fa9b93ca230eb01381b3d379cf29e3885",
+        46
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q05-problem-03.webp",
+        "84e050f44c5316dd6bc0008b4782a07f3baab1484bfe9f91b33482e778a8fd22",
+        47
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q05-problem-04.webp",
+        "051c9c749e06f6996d0de872720fae400e111fdfecc7e5cf51cd158b0db1ce51",
+        48
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q05-problem-05.webp",
+        "b824f33934c08745e6864123786d0c73ae9816c3ab5a97aa9e6b7bc3b5b07f7b",
+        49
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q05-problem-06.webp",
+        "b7d18febe43b69659a5b9b7362f2fd7a7ce56741d9a969ddebcf4c9019aae9d3",
+        50
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q05-problem-07.webp",
+        "b60dc6804487e54664556449dbf3b963c052b7a52f66eaf053e1e81a624221f2",
+        51
+      ]
+    ],
+    "icho-2023-theoretical-q6": [
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q06-problem-01.webp",
+        "4a894ed577f0d8c432743b3a0868984de626daa61c98ee980e52bed9543eb3fb",
+        52
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q06-problem-02.webp",
+        "b5993ed363cb7f67739fe771dc330bbaa3635457d2033a287d5afb06170dfb0f",
+        53
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q06-problem-03.webp",
+        "fc2fea67165646ce4fe5271f7da1943a8ad29810014a889743d173a39d2aa9a8",
+        54
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q06-problem-04.webp",
+        "e7c447ef2c24c01f6d6e269882019978389a4c748aa2c316ae073a2696c2f227",
+        55
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q06-problem-05.webp",
+        "6823dd59c49caea6c5cafd73d41562bd82642e03b1f82a530c7a9ffa957d1a82",
+        56
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q06-problem-06.webp",
+        "fc9cb67d4a4c238fb2b63170d24f5448626d240a2fcd535546767011b1bca539",
+        57
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q06-problem-07.webp",
+        "4c050816d12769daff612b6d156dfb2b5c75e90a54fd5c7fcc976c0f7cd36677",
+        58
+      ],
+      [
+        "derived/icho-2023-theoretical-mirror-problems/q06-problem-08.webp",
+        "bd7f8b12f9c1feb80b57f1a097a40398b03f791910e9a44c104e3c1786d1519a",
+        59
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2023-theoretical-q4": {
+      "title": "含氟超价化合物的电子域、手性与反应计量",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "4.1",
+          "body": "E1=I，五键一孤对AX5E为四方锥；E2=S，六键无孤对AX6为八面体。C6H4F9IS质量约406，碳质量分数72.066/406≈17.75%，吻合。E3=Te，TeF5⁻的价电子6+1，五键一孤对；E4=Xe，XeF5⁻为五键两孤对AX5E2，两个孤对轴向而五F平面五边形。"
+        },
+        {
+          "label": "4.2",
+          "body": "1′ E5=Xe⁺、E6=P⁻；1″ E7=Te⁻、E8=Cl⁺。保持五配位方锥需要中心有效7价电子，六配位八面体需有效6价电子，再用所给键长选择周期。E8的Cl–F典型下限1.63Å稍大于目标1.58Å，按“close”而非必须完全等值判断。"
+        },
+        {
+          "label": "4.3",
+          "body": "6为TeIV四键一孤对AX4E，电子域三角双锥。孤对占赤道，环O与I占两个轴向，C1和C2在赤道。理想C1–Te–I=90°，C2–Te–I=90°，I–Te–O=180°，C1–Te–C2=120°。"
+        },
+        {
+          "label": "4.4",
+          "body": "4两个甲基在非手性环境等价，1个信号；6的Te四个配位基团不同构成手性局部，两个甲基成为非对映异位，2个信号。"
+        },
+        {
+          "label": "4.5",
+          "body": "AgF把I换F，A保留Te–C1、Te–C2、Te–O环架，F与O轴向，副产物C=AgI。之后CF3替代Te–F生成B，副产物D=(CH3)3SiF，分子量约92.08。B按CF3比苯基更偏轴向的候选，将CF3与环O轴向相对，两芳基赤道，孤对赤道；最终B轴向排列尚待核对。"
+        },
+        {
+          "label": "4.6",
+          "body": "Lewis酸B中心接受I⁻得到[R2B(C6F5)I]⁻；Te阳离子保留两Te–C和环Te–O的三键，带+1及一个孤对，电子域四面体、原子几何三角锥。"
+        },
+        {
+          "label": "4.7",
+          "body": "Te阳离子三种配位基团不同，有一对R/S。若固定手性硼骨架的两个加碘面产生非对映硼中心，可有2×2=4盐；若其两环臂由C2等价而消去该加成面区别，则2。当前未独立锁定硼骨架对称操作，应保留2与4的候选，暂倾向4。"
+        },
+        {
+          "label": "4.8",
+          "body": "干燥KF条件按无质子形式配平。氧化RI+2F⁻→RIF2+2e⁻。还原C3Cl3N3O3+6e⁻→C3N3O3³⁻+3Cl⁻。相加3RI+6F⁻+C3Cl3N3O3→3RIF2+C3N3O3³⁻+3Cl⁻，或6KF反应给K3C3N3O3与3KCl，环骨架保持。若另写酸性半式需同时补3H⁺形成氰尿酸，不能在干体系凭空引入H。"
+        },
+        {
+          "label": "4.9",
+          "body": "Arrhenius比值ln(k298/2500)=Ea/R(1/228−1/298)。Ea=30000J/mol，得k298=1.0291×10⁵s⁻¹，温升使速率增大约41.16倍。"
+        }
+      ],
+      "uncertainties": [
+        "4.5 B的轴向CF3/O排列与4.7固定手性硼骨架加成面是否再产生两异构体尚未唯一确定。"
+      ]
+    },
+    "icho-2023-theoretical-q5": {
+      "title": "加氢脱硫、同位素交换与颗粒扩散",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "5.1",
+          "body": "A/B为二氢噻吩的两种双键位置异构体，可对调标签，分别S1–C2=C3–C4H2–C5H2环与S1–C2H2–C3=C4–C5H2环。C为四氢噻吩，D为CH2=CHCH2CH3（1-丁烯），E为正丁烷。C失硫加1H2总H计量给C4H8+H2S。"
+        },
+        {
+          "label": "5.2",
+          "body": "六种同位素体H2³²S、HD³²S、D2³²S、H2³⁴S、HD³⁴S、D2³⁴S。交换两个氢的位置不形成新组成。"
+        },
+        {
+          "label": "5.3",
+          "body": "同时含D与34S者HD³⁴S和D2³⁴S。前者概率2×.99986×.00014×.0437=.0000122343，百分数.00122343%；后者.00014²×.0437=8.5652×10⁻¹⁰，百分数8.5652×10⁻⁸%。不将给出的硫天然丰度重新归一。"
+        },
+        {
+          "label": "5.4",
+          "body": "总H2S物质的量pvtϕ/(RT)=8.12285×10⁻⁵mol，出口与入口34S差额为n(α−γ)=1.02754×10⁻⁵mol。按图终态表面全34S，交换硫量即此差额。若终态表面按源气99.95%而非完全纯34S，则除.9995得1.02805×10⁻⁵mol，差0.05%；这里采用图示全交换近似。"
+        },
+        {
+          "label": "5.5",
+          "body": "Mo总量1.235×.0428/95.95=5.5089×10⁻⁴mol。MoS2质量约.0882g、总体积1.743×10⁻⁸m³。表面S:Mo=2:1，面积A=nS NA(AS+AMo/2)=约3.40m²。球形总面积/总体积=3/R，得R=3V/A=15.36nm。必须把表面Mo所占面积一并加上。"
+        },
+        {
+          "label": "5.6",
+          "body": "用真实R35.0nm，总面积3V/R，表面硫量nS,surf=4.510×10⁻⁶mol。总硫2nMo=1.1018×10⁻³mol，体相硫为总量减表面。实验总交换量1.02754×10⁻⁵mol，体相交换量=其减4.510×10⁻⁶，F=.005254。1−exp(−Dt/R²)≈Dt/R²，所以D=FR²/t=1.073×10⁻²⁰m²/s，t=600s。Dt/R²约.00525符合小量展开。"
+        }
+      ],
+      "uncertainties": []
+    },
+    "icho-2023-theoretical-q6": {
+      "title": "甲烷单氧转移的位点计量、动力学与谱学",
+      "status": "solved",
+      "steps": [
+        {
+          "label": "6.1",
+          "body": "甲烷C从−IV到甲醇−II失2e，CuII各接受1e。单铜S1需2个位点，双铜S2需1个位点。"
+        },
+        {
+          "label": "6.2",
+          "body": "压降8Pa给nCH4=ΔpV/(RT)=8×.001/(8.314×528)=1.822×10⁻⁶mol。反应铜=2nCH4；铜总量=.200g×.043/63.546=1.353×10⁻⁴mol，反应百分率2.693%。"
+        },
+        {
+          "label": "6.3",
+          "body": "选伪一级。ln[(p−p∞)/(p0−p∞)]有分段直线，两种活性位点衰减速率不同。甲烷本身只消耗不到1%，所以该观察主要反映位点耗尽的伪一级过程。"
+        },
+        {
+          "label": "6.4",
+          "body": "令ki定义为第i类位点的一级消失常数，−d[S1]/dt=k1[S1]，−d[S2]/dt=k2[S2]。按6.1甲烷消耗速率rCH4=(1/2)k1[S1]+k2[S2]，不再显式含近似恒定[CH4]。若把r1定义为甲烷反应通量的系数则k1的1/2吸收进常数，需保持与6.6一致。"
+        },
+        {
+          "label": "6.5",
+          "body": "勾前两项，至少两类位点不同速率，高温总体更快。归一化图不能推出最终反应铜分数变大，故第三项不勾；图中两段均随升温变陡，第四项不勾。"
+        },
+        {
+          "label": "6.6",
+          "body": "[S1]正比I2，由d[S1]/dt=−k1[S1]积分，ln[I2(t)/I2(0)]=−k1t，或lnI2(t)=lnI2(0)−k1t。"
+        },
+        {
+          "label": "6.7",
+          "body": "需标定绝对总自旋数与绝对浓度，勾第1、2项。速率常数用相对信号比的斜率可消去比例系数；不同物种类型可由g/超精细等谱形信息辨识，绝对强度标定非必要。"
+        },
+        {
+          "label": "6.8",
+          "body": "528K后段用(1000s,−9.1)、(2000s,−11.7)得k慢≈2.6×10⁻³s⁻¹，与EPR的S1=2.604×10⁻³一致。前段(约200s,−5.4)、(约400s,−7.0)给约8×10⁻³，故快反应对应S2，选S2更快。"
+        },
+        {
+          "label": "6.9",
+          "body": "分子式C4H6O2。12.2ppm交换酸氢及两个烯基H不等价、2.0ppm甲基给甲基丙烯酸CH2=C(CH3)COOH。a为COOH，d为C=C–CH3。"
+        },
+        {
+          "label": "6.10",
+          "body": "C6H4O5、三种碳及等积分两种氢符合呋喃-2,5-二甲酸。a=呋喃3/4位两等价H，b=两个羧酸H，碳1=两个等价羧基碳165.1ppm；150.6为环2/5位，120.6为环3/4位。"
+        }
+      ],
+      "uncertainties": []
+    }
+  }
+}
