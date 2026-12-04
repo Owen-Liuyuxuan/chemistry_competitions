@@ -75,3 +75,48 @@
     grid-template-columns: minmax(12rem, 1.75fr) repeat(5, minmax(0, 1fr));
   }
 }
+.lesson-guide-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+}
+.lesson-guide-head h3 {
+  margin: 0;
+}
+.lesson-module-badge {
+  display: inline-block;
+  padding: .15rem .6rem;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  color: var(--green);
+  font-size: .8125rem;
+}
+.lesson-insight {
+  margin-top: 1rem;
+  padding: .9rem 1.1rem;
+  background: var(--soft);
+  border-left: 3px solid var(--copper);
+}
+.lesson-insight h4 {
+  margin: 0 0 .35rem;
+  font-size: .95rem;
+  color: var(--copper);
+}
+.lesson-insight .lesson-text {
+  margin-top: 0;
+}
+.lesson-audit {
+  background: var(--paper);
+}
+.lesson-audit > summary {
+  font-size: 1rem;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+.lesson-audit-body {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}

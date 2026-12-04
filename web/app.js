@@ -124,8 +124,8 @@
 
   function questionCard(question) {
     const lesson = teaching[question.id];
-    const title = lesson?.title || question.title || `第 ${question.number} 题`;
-    const lessonStatus = lesson?.review ? '教学拆解已整理' : lesson?.blind ? '已有盲解' : '';
+    const title = lesson?.guide?.title || lesson?.title || question.title || `第 ${question.number} 题`;
+    const lessonStatus = lesson?.guide ? '教学讲义已整理' : lesson?.review ? '教学拆解已整理' : lesson?.blind ? '已有盲解' : '';
     let answerLabel = '○ 答案待补充';
     if (question.format === 'open_project') answerLabel = '◇ 开放任务，无唯一答案';
     if (lesson?.review?.verdict === 'withdrawn') answerLabel = '原卷撤题';
@@ -218,13 +218,39 @@
       ${noteList('易错点', followup.pitfalls)}
       ${noteList('教学要点', followup.teaching)}
     </section>` : '';
-    return `<div class="teaching-reader">
-      <p class="lesson-meta">AI 辅助解析 · 化学结构与题面条件请对照原卷</p>
+    const guide = lesson.guide;
+    const guidePanel = guide ? `<section class="lesson-panel lesson-guide">
+      <div class="lesson-guide-head">
+        <h3>教学讲义</h3>
+        <span class="lesson-module-badge">${escape(guide.module)}</span>
+      </div>
+      <div class="lesson-insight">
+        <h4>破题思路</h4>
+        <p class="lesson-text">${lessonText(guide.opening_insight)}</p>
+      </div>
+      <div class="lesson-notes"><h4>分步解析</h4></div>
+      ${guide.steps.map(({label, body}) =>
+        `<section class="lesson-step"><h4>${escape(label)}</h4><p>${lessonText(body)}</p></section>`).join('')}
+      ${noteList('易错辨析', guide.pitfalls)}
+      ${noteList('方法迁移', guide.takeaways)}
+      ${guide.errata?.length ? noteList('原卷与参考勘误说明', guide.errata) : ''}
+    </section>` : '';
+    const auditContent = `<p class="lesson-meta">AI 辅助解析 · 化学结构与题面条件请对照原卷</p>
       ${audit}
-      <details class="lesson-panel" open><summary>独立盲解</summary>
+      <details class="lesson-panel"${guide ? '' : ' open'}><summary>独立盲解</summary>
         <p class="lesson-status">${escape(blindLabels[blind.status])}</p>
         ${steps}${noteList('盲解时的疑问', blind.uncertainties)}
-      </details>${analysis}${supplement}
+      </details>${analysis}${supplement}`;
+    if (guide) {
+      return `<div class="teaching-reader">
+        ${guidePanel}
+        <details class="lesson-panel lesson-audit"><summary>原始盲解与评分核查记录（质检归档）</summary>
+          <div class="lesson-audit-body">${auditContent}</div>
+        </details>
+      </div>`;
+    }
+    return `<div class="teaching-reader">
+      ${auditContent}
     </div>`;
   }
 
@@ -232,7 +258,7 @@
     const question = currentQuestion;
     if (!question) return;
     $('#reader-meta').textContent = `${competitionName(question.competition)} · ${question.year} · ${question.stage} · 第 ${question.number} 题`;
-    $('#reader-title').textContent = teaching[question.id]?.title || question.title || `第 ${question.number} 题`;
+    $('#reader-title').textContent = teaching[question.id]?.guide?.title || teaching[question.id]?.title || question.title || `第 ${question.number} 题`;
     $('#reader-tags').innerHTML = (question.tags || []).map((tag) => tagHtml(tag)).join('');
     $('#reader-status').textContent = `切分状态：${statusLabel(question.review_status)}${question.notes ? ' · '+question.notes : ''}`;
     for (const button of document.querySelectorAll('[data-reader-tab]')) {
