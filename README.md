@@ -2,7 +2,7 @@
 
 参照 [Physics Atlas](https://github.com/Owen-Liuyuxuan/physics_competitions) 建立的化学竞赛资料与逐题索引仓库，范围为 **2020–2026**。当前包含资料调研、原卷归档、题答分切，以及全库独立盲解、复核与教学拆解。
 
-[打开网页](https://owen-liuyuxuan.github.io/chemistry_competitions/) · [覆盖范围与缺口](notes/COVERAGE.md) · [维护说明](CONTRIBUTING.md)
+[打开网页](https://owen-liuyuxuan.github.io/chemistry_competitions/) · [覆盖范围与缺口](notes/COVERAGE.md) · [维护说明](CONTRIBUTING.md) · [部署与跨设备恢复](notes/DEPLOYMENT.md)
 
 ## 当前数据
 
@@ -53,6 +53,7 @@ catalog/                    整卷/逐题/来源/覆盖JSON及OCR定位缓存
   teaching/blind/           原始盲解与来源指纹
   teaching/review/          初次评分复核、易错点与教学要点
   teaching/followup/        后得评分的补充复核及历史文件指纹
+  teaching/guide/           合并订正后的学生讲义，可持续修订
 derived/                    逐题WebP切片，保持原版图文
 web/                        HTML/CSS/JS前端源文件
 scripts/                    采集、定位、分切、构建与校验

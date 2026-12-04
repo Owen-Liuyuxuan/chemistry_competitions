@@ -80,7 +80,11 @@
     $('#stats').innerHTML = [[data.papers.length,'份卷与任务','整卷与开放项目独立建档'],[data.questions.length,'道题目','保留原页与题答关联'],[archived,'份原件','含题卷、答案和赛事资料'],[ids.length,'类竞赛',`${paired} 道题已关联答案原件`]].map(([number,label,note]) => `<div class="stat"><strong>${number.toLocaleString('zh-CN')}</strong><span>${label}</span><small>${escape(note)}</small></div>`).join('');
     const latestReview = Object.values(teaching)
       .map((record) => record.followup?.frozen_at || record.review_frozen_at).filter(Boolean).sort().at(-1);
-    if (latestReview) $('#edition-status').textContent = `2020—2026 · 复核更新 ${freezeTime.format(new Date(latestReview))}`;
+    const guides = Object.values(teaching).filter((record) => record.guide).length;
+    $('#edition-status').textContent = teachingAvailable
+      ? `2020—2026 · 学生讲义 ${guides}/${data.questions.length}`
+      : '2020—2026 · 教学资料暂不可用';
+    if (latestReview) $('#edition-status').title = `复核更新 ${freezeTime.format(new Date(latestReview))}`;
     for (const name of ['papers','questions','coverage']) $(`#${name}-count`).textContent = data[name].length.toLocaleString('zh-CN');
   }
 
@@ -102,6 +106,9 @@
         if (answer === 'missing' && hasAnswer(row)) return false;
       }
       const searchText = [row.id,row.title,row.year,row.stage,row.competition,competitionName(row.competition),row.text_excerpt,row.notes,lesson?.title,
+        lesson?.guide?.title,lesson?.guide?.module,lesson?.guide?.opening_insight,
+        ...(lesson?.guide?.steps || []).flatMap((step) => [step.label,step.body]),
+        ...(lesson?.guide?.pitfalls || []),...(lesson?.guide?.takeaways || []),...(lesson?.guide?.errata || []),
         verdictLabels[lesson?.review?.verdict],lesson?.review?.comparison,...(lesson?.review?.pitfalls || []),...(lesson?.review?.teaching || []),lesson?.followup?.comparison,...(lesson?.followup?.pitfalls || []),...(lesson?.followup?.teaching || []),...(row.tags || []),...(view === 'papers' ? getQuestionTags(row) : []),statusLabel(row.status)].join(' ').toLocaleLowerCase();
       return terms.every((term) => searchText.includes(term));
     });

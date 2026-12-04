@@ -27,3 +27,11 @@
 `catalog/teaching/followup/` 保存后得评分的复核。每题引用初次复核文件名与 SHA-256，来源原件同时记录路径、哈希和页数。将新评分原件提交到 `originals/` 并补来源清单，保留原盲解和初次复核。`scripts/teaching.py` 构建时核对历史和新源指纹，网页显示补充时间、页码与订正。
 
 从新克隆的仓库运行 README 的构建命令即可复现网页。跨设备以已提交的阶段快照为准，题包可用 `teaching_packets.py` 重建。尚在 `output/` 的未冻结工作稿需要在切换设备前另行保存，完整阶段记录应先冻结并提交。
+
+## 学生讲义修订与发布
+
+`catalog/teaching/guide/` 是学生讲义的独立层。阅读 `notes/TEACHING_STYLE_GUIDE.md` 后，逐题将后续复核和初次对照中的订正纳入主解法，保留来源不足及未解限制；只有实际的原卷或参考错误进入 `errata`。已有历史阶段文件不随讲义润色改写。
+
+运行 `python scripts/audit_guides.py --strict --output output/guide-audit.json` 检查已写讲义的规范并列出尚缺题号；用 `--require-complete` 检查全806题覆盖。自动检查不代替化学内容和各小问覆盖的审查。`python scripts/teaching_progress.py --output output/progress.json` 同时统计原始记录和讲义，可用于跨环境分派。
+
+部署、独立克隆恢复、工作分支与两个站点的版本区别见 [部署与跨设备恢复](notes/DEPLOYMENT.md)。生产更新通过 `main` 的 Pages 工作流完成，PR 检查不会发布站点。

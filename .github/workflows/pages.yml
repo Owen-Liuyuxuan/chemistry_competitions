@@ -22,6 +22,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
+      - run: python scripts/audit_guides.py --strict
       - run: python scripts/build_site.py
       - run: python scripts/verify.py
       - run: node --check web/app.js
