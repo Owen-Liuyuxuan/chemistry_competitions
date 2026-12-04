@@ -1,0 +1,347 @@
+{
+  "agent": "finish_cn_practical",
+  "frozen_at": "2026-12-04T00:28:59+00:00",
+  "packet_sha256": "d9bbbc7f797b8734ef7e333017b6d422367e3005e9d574122d0798aa2ab39fe6",
+  "sources": {
+    "icho-2024-practical-q1": [
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-01.webp",
+        "8fa17a8238550153a8029470226ea87ebca0e067a54bf8b4e78cfbebff459e12",
+        6
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-02.webp",
+        "c61a198fb3a567f1e79598c65f6b88c890b348d61610d36569d8e5213ab4424d",
+        7
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-03.webp",
+        "3800af9d07d7b3bb3eb849326f02a2e326e42a87240c8e6a93f8c04951f8bec9",
+        8
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-04.webp",
+        "1a875792eabcba4242d1e34b09cea37ea411b9a8a3f3781f63d626b053dda479",
+        9
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-05.webp",
+        "af4926bb0b4903857d53ccfd384569f1758a97bc1f0612527b9fa0a64bbfa1e1",
+        10
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-06.webp",
+        "7d601da07d3b84904c5da3d221f5ea6a2021e677e9cd78cc96d9dd79848168dc",
+        11
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-07.webp",
+        "325d3b6305f516071af7df64f5cbc887e164bddadf20eca7c8758077629bf6df",
+        12
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-08.webp",
+        "e250a868f737bc48ac19deba8689793dedc0ac448faf65c8f8b05d58f0900e6c",
+        13
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-09.webp",
+        "108c71b38931ecdd13eee900f5a0f16d1dd3cda2e1ca5f35d09ff94c9a0ed2af",
+        14
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-10.webp",
+        "40ef4e2227ec34168b71c7364fe33e567bfa90d98e00854c42f0ed1d830eb3d3",
+        15
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q01-problem-11.webp",
+        "5e6d9a5d1fbc17857a7f23836b8e7ea7efa11183b40b9d963e85c51ac85efe72",
+        16
+      ]
+    ],
+    "icho-2024-practical-q2": [
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-01.webp",
+        "bdc60371f2751ba679ff5a2a51a7f53b55042197982864dd1479409f942027f1",
+        17
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-02.webp",
+        "3966a4d1b3ee8b998f5451e6abe9502f9ff5070ab139d0ca83535719c5f3e840",
+        18
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-03.webp",
+        "976377e2263db8a9c12c1ebffa50f27db97beb14488cbb4aca574669180c49e5",
+        19
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-04.webp",
+        "d676e84ce96dc8397aa57053a20d74affbd6c5d5645f54d037a42467074b03e8",
+        20
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-05.webp",
+        "6c2a40851aec488d3ab86397d848e7d8e282451f34648aadbf10170a622eda50",
+        21
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-06.webp",
+        "e6572a41557a23841e311fc08987cbf58ccdfb20d9cdc561de93da2997369373",
+        22
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-07.webp",
+        "92e97a598a895a249be33404565f5394b20a81e8abccf80e4a7d8dfecf98de14",
+        23
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-08.webp",
+        "f2c1bdc8c7a1bba99fd1d420ff5f5c0bd67b6dc66f39684341ad7a429b56bb8b",
+        24
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-09.webp",
+        "0eecd5bf9706e2230771643ef9d81b1793cf92ba15d28c4085c6c26e0c583302",
+        25
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-10.webp",
+        "5cf14197e02b0c8865bb6cca7ed6f116d52ee1bc4623c252b808f722d35cc918",
+        26
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-11.webp",
+        "dc5460e378588be9ad335aeef24654cd3be6d602a4adc66f4a3942009d14b283",
+        27
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-12.webp",
+        "860e145ce9ad1b2d22d1ee8aaae6e05fb95a9f17411c519e05f77ca0ce27372c",
+        28
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-13.webp",
+        "87cd4e501c07040ef12af94e42f5b8bd023e6b181b634901fd3170d0e3d3463e",
+        29
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-14.webp",
+        "758d53748807d4eaade341076ea01b6fb84f6c4c25129475972556a00ef8fa93",
+        30
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-15.webp",
+        "23676d01bd48ca9e06be55f0ff477cdbe6d569acaf864018becab16425ac54d6",
+        31
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-16.webp",
+        "27f9ccfff61305fe3ba84559568d983c9a1343fbd097473dcef310cd9ab7f89a",
+        32
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-17.webp",
+        "98c595fedc0e354d402435a9826f110436827df0ee61f6c1f78915b07ed82369",
+        33
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-18.webp",
+        "1369725faeeb87be87f66178c36e1ed03f4b69c7f49330e69f9a02042a13207c",
+        34
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-19.webp",
+        "8c5c389df8dcbaa8718c4baa7b08acbe9ad4225e3e178c0824c74a4501e70639",
+        35
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-20.webp",
+        "b66e3b715386ad88af398a3a2081ed04d864b513f2e4340eb4658e8ca1c4a73c",
+        36
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-21.webp",
+        "4245e64b84446ab6f376313eca71fd823ea0b543e221a7d4bf4eca2237c2c36e",
+        37
+      ],
+      [
+        "derived/icho-2024-practical-mirror-problems/q02-problem-22.webp",
+        "41ee3c0ac6a8804003298b569bd728167529baa9abe6449e866943784f4ada53",
+        38
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-practical-q1": {
+      "title": "指示剂TLC与八种酸碱溶液鉴别",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "1.1 展开剂选择",
+          "body": "实测三种展开条件后，比较各斑点是否紧凑、拖尾和重叠情况，选分离度最高的一种。未取得TLC板，EA/EN/EB字母不填。用同一板各样品相对位置比较，Rf=原点至斑点中心距离/原点至溶剂前沿距离。"
+        },
+        {
+          "label": "1.2 中性分子",
+          "body": "硅胶对离子和极性物种保留通常较强，同一指示剂跨酸/中/碱展开剂的迁移变化可帮助识别电荷；唯一中性形式预期较易随有机流动相迁移。必须联合颜色和斑点改变判断，不能把最高Rf无条件等同中性。A–D与所对应展开剂未知。"
+        },
+        {
+          "label": "1.3 二阴离子",
+          "body": "比较同一指示剂在碱性展开剂中的新颜色/低迁移斑点，结合其可能的第二次去质子化，建立单阴离子与二阴离子的配对。实际字母和具体板号必须从板观测填入，目前未知。"
+        },
+        {
+          "label": "1.4 八种溶液",
+          "body": "先用各指标的酸/碱颜色向量粗排pH，再用等体积混合和HCl中和检验。0.1M估计pH：草酸约1.29、磷酸约1.63、丙酸约2.94、硼酸约5.08、NaH2PO4约4.68、丙酸钠约8.94、Na3PO4约12.6、NaOH约13；这些仅是理论排序，不生成管1–8与物质的伪对应。草酸首步解离需二次方程，不用弱酸小电离近似。"
+        },
+        {
+          "label": "1.5 草酸与磷酸",
+          "body": "候选鉴别方案为各取等体积酸与已识别的0.1M NaOH，在首当量点分别形成HC2O4−与H2PO4−，估计pH分别(1.27+4.28)/2=2.775和(2.15+7.20)/2=4.675，选择在两者之间变色的实测指示剂。需实际确认A–D中有足够区分的变色范围，所用字母及两管颜色均未知。"
+        },
+        {
+          "label": "1.6 NaOH与Na3PO4",
+          "body": "候选方案为等体积0.1M样品与0.1M HCl混合。NaOH恰中和成近中性，Na3PO4消耗首当量后主要为HPO4²−，pH约(7.20+12.35)/2=9.775。用在7–9.8范围变色的指标区分，字母/颜色待实测。只比较原液pH约13与12.6可能分辨不足。"
+        },
+        {
+          "label": "1.7 丙酸与丙酸钠",
+          "body": "原液pH约2.94与8.94，选择在此范围内变色的指标可直接观察两种颜色。也可等体积混合产生pH约4.87缓冲液作验证。没有观察，不能填写COLOR格。"
+        },
+        {
+          "label": "1.8 三色指示剂",
+          "body": "给每个指标添加到已排序的酸度环境，找在低/中/高pH出现三种稳定颜色的同一字母。三色意味着两个可见质子化平衡；中间颜色须实测，不能从两端颜色调色猜出。"
+        },
+        {
+          "label": "1.9 两端颜色",
+          "body": "以已识别的强酸环境和NaOH建立约pH1.5、13条件，记录A–D两端色码。实际八格未知，理论酸碱指示剂名称也未给出。"
+        },
+        {
+          "label": "1.10 变色顺序",
+          "body": "将各溶液按pH和酸/盐混合建立的缓冲点排序，找每次颜色切换的区间，按递增pH排五次转变，三色指标出现两次。边界不是相同浓度溶液的酸强弱名字排序。"
+        },
+        {
+          "label": "1.11 TLC板实物",
+          "body": "题中12分评阅TLC板本身，附页A1-5为板位模板。需保留前沿、基线、A–D位置和展开剂标签。当前无实际TLC实验与照片，因此不伪画斑点。"
+        }
+      ],
+      "uncertainties": [
+        "未实际取得TLC板、指示剂身份/颜色、1–8样品编码，因此所有依观测答案保持未知。",
+        "所列鉴别方案和近似pH为独立理论预测，尚需验证实际指示剂变色范围。"
+      ]
+    },
+    "icho-2024-practical-q2": {
+      "title": "称量滴定与不同介质的Mn/I电子计量",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "A.1 质量原始记录",
+          "body": "记五水硫代硫酸钠晶体质量ms和所配溶液总质量m0。滴定液瓶+滴管同一组合在前后称量，差值才是所加溶液质量；未进行称量，全部原始数字未知。"
+        },
+        {
+          "label": "A.2 无水质量分数",
+          "body": "w1=(ms/m0)×158.11/248.18。给定约2.5g晶体配约50g仅是操作建议，不能用约数冒充准确称量。"
+        },
+        {
+          "label": "A.3 原始滴定称量",
+          "body": "对每次记录KMnO4样品净质量及硫代硫酸钠瓶+滴管的初末总质量，外表干燥，不能在天平上逐滴加液读终点。"
+        },
+        {
+          "label": "A.4 归一化质量",
+          "body": "每次硫代硫酸钠溶液耗量t与KMnO4样品质量p给t5=5.00t/p。多次归一后才可比较重现性，不直接平均不同样品量的t。"
+        },
+        {
+          "label": "A.5 接受值",
+          "body": "m1取通过重现性检查的t5代表值，保留真实各次记录。没有滴定数据不填m1。"
+        },
+        {
+          "label": "A.6 反应计量",
+          "body": "2MnO4−+10I−+16H+→2Mn²++5I2+8H2O；I2+2S2O3²−→2I−+S4O6²−。因此每mol MnO4−对应5mol S2O3²−。过量I−下也可用I3−描述游离碘平衡，电子数不变。"
+        },
+        {
+          "label": "A.7 KMnO4质量分数",
+          "body": "5.00g样品内nMn=m1w1/(5×158.11)，w2=m1w1×158.03/(25.00×158.11)。w1/w2均用分数而非百分数数值。"
+        },
+        {
+          "label": "B.1 原始数据",
+          "body": "记录每份KI溶液净质量以及KMnO4瓶+滴管前后差。反应瓶含有两相，须从滴定剂瓶质量差取耗量。"
+        },
+        {
+          "label": "B.2 归一",
+          "body": "样品质量i、滴定KMnO4质量p给p10=10.00p/i。反复取得独立终点，原始i/p未知。"
+        },
+        {
+          "label": "B.3 代表耗量",
+          "body": "m2为10.00g KI样品所需KMnO4溶液质量的接受值，未知。"
+        },
+        {
+          "label": "B.4 有机相颜色",
+          "body": "I2易分配到CH2Cl2，在终点前有机相预期紫色，候选选b。MnO4−主要留在水相；实际相色仍需观测确认。"
+        },
+        {
+          "label": "B.5 过量氧化剂",
+          "body": "候选b，高酸度、高氯浓度中MnO4−可氧化Cl−，因此不能把大量过量滴定剂用于观察持久紫色。酸性MnO4−并非靠选项a所述歧化消失。"
+        },
+        {
+          "label": "B.6 电子比",
+          "body": "以1% KI只作近似识别：rB=[m2w2/158.03]/[10.00×0.01/166.00]。实际m2未知，不能报实验比值。强氯介质稳定I(I)物种的候选使rB=2/5。"
+        },
+        {
+          "label": "B.7 碘氧化数",
+          "body": "MnVII→MnII每Mn收5e，I从−1升到x放x+1电子，故x=5rB−1。候选ICl或氯络合I(I)对应x=+1，但测量应先算rB再取最合理整数。"
+        },
+        {
+          "label": "B.8 KI准确分数",
+          "body": "若确认I产物为+1，nI=(5/2)nMn，w3=(5/2)(m2w2/158.03)×166.00/10.00。不能先用约1%算出比值再将近似浓度当最终测量结果。"
+        },
+        {
+          "label": "C.1 原始质量",
+          "body": "记录KMnO4样品净质量与HCOONa瓶+滴管初末差。逐滴、充分混合，观察残余紫色而非只看深色沉淀。"
+        },
+        {
+          "label": "C.2 归一化",
+          "body": "甲酸钠溶液耗量f和KMnO4样品质量p给f5=5.00f/p。"
+        },
+        {
+          "label": "C.3 接受值与甲酸钠标定",
+          "body": "m3为f5的代表值。1个HCOO−供2e，使2个MnVII变MnVI，故甲酸钠每克溶液摩尔浓度qF=5.00w2/(2×158.03×m3)，单位mol/g。m3未知。"
+        },
+        {
+          "label": "C.4 含沉淀总式",
+          "body": "2MnO4−(aq)+HCOO−(aq)+3OH−(aq)+2Ba²+(aq)→2BaMnO4(s)+CO3²−(aq)+2H2O(l)。碳酸盐是否另有BaCO3沉淀取决于过量Ba²+，若将其一并计入，可两侧加Ba²+并写BaCO3(s)，电子数仍为2。"
+        },
+        {
+          "label": "D.1 稀释质量",
+          "body": "原KI取质量u与加水质量v，最终u+v。需真实记录，题称五倍稀释不保证滴加近似体积给精确五倍质量。"
+        },
+        {
+          "label": "D.2 稀释液分数",
+          "body": "w4=w3×u/(u+v)，若确实总质量5u才为w3/5。"
+        },
+        {
+          "label": "D.3 原始数据",
+          "body": "记录稀释KI样品质量i、所加KMnO4质量p、滴定剩余KMnO4所耗甲酸钠质量f。各称量未知。"
+        },
+        {
+          "label": "D.4 三质量表",
+          "body": "每列一组i/p/f，扣除容器且保持滴管组合一致，防止把甲酸钠耗量误作已消耗的氧化剂。"
+        },
+        {
+          "label": "D.5 剩余氧化剂扣除",
+          "body": "由C标定，f g甲酸钠对应残余KMnO4溶液质量5.00f/m3；因此真正与I−反应的氧化剂质量p−5.00f/m3，按10.00g KI样品归一得m4=10.00[p−5.00f/m3]/i。结果需正且不大于初加p对应量。"
+        },
+        {
+          "label": "D.6 碱性电子比",
+          "body": "rD=[m4w2/158.03]/[10.00w4/166.00]。MnVII→MnVI每Mn只收1e，候选I−→IO3−供6e所以rD≈6。不能沿用B的5电子Mn计量。"
+        },
+        {
+          "label": "D.7 碘产物氧化数",
+          "body": "按上式x=rD−1，候选IO3−为+5；若数据不是整数，应先保留实验比而非改原始滴定数使之恰为6。"
+        }
+      ],
+      "uncertainties": [
+        "全部准确质量与滴定接受值m1–m4未知，质量分数只能给计算式。",
+        "B中I(+1)、D中I(+5)为独立化学预测，须结合实际滴定比确认。",
+        "C的总式是否同时将碳酸钡沉淀列入需按溶液中Ba²+余量及评分口径核查。"
+      ]
+    }
+  }
+}

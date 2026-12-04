@@ -1,0 +1,169 @@
+{
+  "agent": "finish_icho_review",
+  "frozen_at": "2026-12-04T00:28:40+00:00",
+  "packet_sha256": "59168d75727f5fc7f88c56542a9d115abf512e4b0d3b364c94a0e96c3981619d",
+  "sources": {
+    "icho-2025-practical-q1": [
+      [
+        "derived/icho-2025-practical-mirror-solutions/q01-solution-01.webp",
+        "646604b43c5448ef6e02205b05ae38d18dc751497ca1adb8e52bfcb6ff9ec0ef",
+        1
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q01-solution-02.webp",
+        "233e659bc3f13113965cafac26df76be84cf2456b62972628d520a89cf858702",
+        2
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q01-solution-03.webp",
+        "058424eedf356949425288a765e25c3a9e529e2cb6d43b91b79ef4da497040ee",
+        3
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q01-solution-04.webp",
+        "fcdc36908e144b4a04bc8e2a8a0a2035ae68ff2a879de3566f133fc74f5db611",
+        4
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q01-solution-05.webp",
+        "1b3ce5f17d2a955962641effdece53fd7d3688e3f90745fcfc027f6d55fb0435",
+        5
+      ]
+    ],
+    "icho-2025-practical-q2": [
+      [
+        "derived/icho-2025-practical-mirror-solutions/q02-solution-01.webp",
+        "bdbe1386fcd35b6caed051c102914b578499b4728ae2c4649f8aabf930b27c83",
+        5
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q02-solution-02.webp",
+        "ac9ebbe05fac1fc43a45df9462bf7bd232ec684daf7bd06cf469c3f92fc0704f",
+        6
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q02-solution-03.webp",
+        "f1373f0598665e43f94a456bc601b380c88d33f507fce86ab1bd6df1e43d643b",
+        7
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q02-solution-04.webp",
+        "8828afdc2b4e99869ff3ee18fb95e8c94d61cdfd8679fac031c0d916ef465f6f",
+        8
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q02-solution-05.webp",
+        "39770870dbf44b4a4be8131bee29c161edf2940a7e46346f348ed8a1e4ae8d31",
+        9
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q02-solution-06.webp",
+        "19a6ec78c3fe1c35183b6ab45910732db65761f20736973b5458049e8cb48d82",
+        10
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q02-solution-07.webp",
+        "e3be09e3f1a943455a1f8975fdcd5688ff3f824b7ae0a0c33cf679b174134efe",
+        11
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q02-solution-08.webp",
+        "b0872865370aa10c514fc3744693159dee865ab4777cd6817bb7ba9a0788d6b0",
+        12
+      ]
+    ],
+    "icho-2025-practical-q3": [
+      [
+        "derived/icho-2025-practical-mirror-solutions/q03-solution-01.webp",
+        "d85f4aa01984a0a4571ef39fd07ae4c4abd00c61286d38a918315df334fc3fd4",
+        12
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q03-solution-02.webp",
+        "4ec0f35ff41e4aab522c1e08bfbe7ea711842c60c4c9f6cece1df0baa7f5079e",
+        13
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q03-solution-03.webp",
+        "dda9c270f18dc231cfbd5db2290309a7b69afd061ad54d9d55f37dade49e7bf3",
+        14
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q03-solution-04.webp",
+        "05bdf70b6759976344a2989cf9974d05d0c100a07f7e756e1f5581fd5f5d5c50",
+        15
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q03-solution-05.webp",
+        "573425c8db78f1a551e3502441165daed93f740d4c4e9a3c417d8d33b9b5e6e4",
+        16
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q03-solution-06.webp",
+        "0d242dbf3df016ef6d6f469e0e8e2003a2dea44fc7b409af5001174a93bd3516",
+        17
+      ],
+      [
+        "derived/icho-2025-practical-mirror-solutions/q03-solution-07.webp",
+        "b63204cc94fc151ca2fc2ada1ce1cd0c8b8e0aa5071205e8a58d682b0fefbfe8",
+        18
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2025-practical-q1": {
+      "verdict": "partial",
+      "comparison": "1.1 水与评分第1页一致。\n1.2 盲稿的等物质的量投料、约256 mg理论产物质量可独立核算。评分第1–2页按烘干质量与UV–Vis纯度计算纯产率，纯度p和收率相乘后评分。实际产物质量、纯度仍未知。\n1.3 交接时间与签名为零分记录项，盲稿保持未知。\n1.4 评分第3页确认每个组成点由选中的行求均值，划掉的孔不参与，未选行时使用全部有效孔。还需扣背景，并按等待时间校正主值。盲稿的xFe、总体积与择孔原则吻合，补上主值的时间漂移和机器标准差判分，未生成九个吸光值。\n1.5 评分主答案为Fe:配体=1:1，也允许与学生数据自洽的替代比例。盲稿预期峰0.5与主答案一致，但该预期不构成本次Job图实测。\n1.6 n=5、z=+3与评分一致。\n1.7 已视觉核验评分第4页原图，双去质子化N2O2四齿配体加内界Cl、FeIII，与盲稿连接表达一致。评分明确扣除未配位Cl、未去质子化OH、错误配位原子与额外溶剂配位。无实际Job或样品结果，本题维持partial。",
+      "checks": [
+        "0.1264 mol/L×0.00500 L=0.000632 mol，与题定0.632 mmol配体相同，0.000632×约405.6=约0.256 g。",
+        "每孔Fe+L总体积100 μL，再加100 μL乙醇，Fe摩尔分数从0.1至0.9，总浓度2.25×10⁻⁴ mol/L。",
+        "n=−1+√(1+5.89²)=约4.975，整数取5，√35=5.916 BM。配合物电荷为+3−2−1=0。"
+      ],
+      "pitfalls": [
+        "纯产率需同时考虑样品纯度与干质量，湿产物质量会高估。",
+        "Job组成比应由实测曲线支持，1:1投料、预期峰和评分主答案均不能代替实测吸光值。",
+        "迟交后的吸光衰减由主值时间校正处理，选择异常孔需有实验记录。"
+      ],
+      "teaching": [
+        "将样品制备、组成推断、磁矩电子数和配位结构连成证据链，逐项区分输入数据、推导结果与待测量。用形式电荷和配位原子计数核查结构。"
+      ]
+    },
+    "icho-2025-practical-q2": {
+      "verdict": "partial",
+      "comparison": "2.1 评分第5页依据真实TLC照片检查起终线、标签、斑点分离和Rf，盲稿的记录规则相合。本次无板与照片，Rf继续未知。\n2.2–2.3 评分第6–8页公布官方混合物与预期试验表。Mix1 Tyr+Lys，Mix2 Trp+Ser，Mix3 Cys+His，Mix4 Phe+Pro，Mix5 Glu+Arg。预期较高Rf分别为Tyr、Trp、Cys、Phe、Glu。Ehrlich仅Mix2阳性，硝普钠仅Mix3阳性，Sakaguchi仅Mix5阳性，Pauly为Mix1与Mix3阳性，Gerngross仅Mix1阳性。Mix1预期pH8–10，其余6–7。盲稿的各官能团试验、Pro黄色点、pH与全局排除逻辑均相合；上述编号对应来自评分，不能作为本次实测记录。\n2.4–2.5 标准化原始滴定数据与认可体积仍未知。评分主值写XX.XX mL，未公开具体值。2.4不直接计分，2.5以主值±0.05 mL满分，±0.25 mL外零分，中间线性。\n2.6 Cu:EDTA=1:1、cCu=0.00400 VEDTA，体积数值用mL，与评分第10页一致。\n2.7–2.8 样品滴定读数与认可体积保持未知。2.7为记录项，2.8参考主值仍XX.XX，容许区间为−0.05至+0.15 mL，不能从评分推回一个真实体积。\n2.9 盲稿以N,O双齿氨基酸根形成Cu配合物，计量相合。评分接受cis/trans及加水后五、六配位，补充这些允许结构，不把盲稿近方平面候选当唯一几何。\n2.10 评分明确Cu:氨基酸=1:2与100.0/10.00倍取样因子。盲稿M=3125/(VEDTA·VCu)与评分代数等价。两体积缺失，未知样品的M与身份继续未知，本题维持partial。",
+      "checks": [
+        "10.00 mL分取液含0.250 g×10.00/100.0=0.0250 g样品。nAA=2cCuVCu×10⁻³ mol，故M=12.5/(cCuVCu)=3125/(VEDTA·VCu) g/mol。",
+        "预期试验组合可独立排出Tyr、Trp、Cys、His、Arg，再用Pro黄色点和酸碱配对约束确认其他四种。该推理与评分流程一致。",
+        "评分未给滴定主值，所有XX.XX占位符保持原义，未补入假体积。"
+      ],
+      "pitfalls": [
+        "紫脲酸铵终点和EDTA标准化终点不同，认可体积必须来自各自记录。",
+        "取样稀释因子10及Cu:氨基酸1:2缺一都会改变摩尔质量。",
+        "单个混合溶液pH不能直接等同某氨基酸的pI，Rf也应在同板条件下比较。"
+      ],
+      "teaching": [
+        "先用一个五列证据表展示pH、侧链试验与TLC，练习全局一一分配。随后以单位统一的两级滴定方程推导摩尔质量，保留未知体积作为变量。"
+      ]
+    },
+    "icho-2025-practical-q3": {
+      "verdict": "source_issue",
+      "comparison": "3.1–3.4 评分第12–13页的官方预期为PS热前A、B、C可见，B较弱，热后新增B。板图本身须与真实板一致，本次无实测照片，盲稿各图维持未知。\n3.5–3.8 评分预期AS热前无可见斑点，热后A–D均可显，确认加热前后必须分别记录。\n3.9–3.11 官方UV最弱选择为B，三张实物板质量仍据照片判分。本次未执行拍照、交接与签名，状态保持未知。评分3.9标题写after heating，题面UV步骤为不染色的直接观察，复核采用原题的实验条件，并将评分标题保留为来源差异。\n3.12–3.14 评分最强保留/最极性主选C，最弱保留/最不极性主选A，次选B和D各得部分分。3.13预期勾b/g/i。3.14实际编号为1=B（苄醇）、2=D（苯乙酮）、3=A（查耳酮）、4=C（肉桂醇）。盲稿结构读取一致，编号由评分补充，仍未填成实测结果。\n3.15–3.17 评分E/F/H可溶且PS可见，G不溶且不可见；Rf主范围E/H约0.5、F约0.25。实测溶解、斑点、Rf仍未知。\n3.18–3.20 评分公布F=5芳胺、H=6芳醛、E=8芳酰乙酸酯、G=10羟胺盐，7醚、9NaCl、11LiBH4未使用。E+H与F+G无反应为题给条件。盲稿保留其余配对待测，评分补充E+F为两原料且无产物，E+G一原料加一产物，F+H两原料加一产物，G+H两原料加两产物，较长加热可仅一产物。盲稿条件反应库中的E+F氨解/烯胺候选不能当本条件实际产物，现按评分订正。\n3.21 盲稿中芳胺+醛的亚胺、羟胺+醛的肟及羟胺+β酮酯的环化均可作条件机理推导。主评分第17页明确将具体产物另指向追加评分附件，当前题包未包含该附件，因此G+H第二产物及各副产物的唯一归属仍留待补证，不从TLC点数直接指定结构。\n3.22 盲稿保留实物与照片未知，与按真实TLC判分一致。评分第12页同时保留73分含3.23和62分止于3.22两张总分表，第17页也残留3.23联合评分标题，原题止于3.22。复核按22个原题小问覆盖，保留版本残留说明。本题数据与追加产物评分仍不完整，标source_issue。",
+      "checks": [
+        "3.14四个结构与编号逐项回代，UV最弱B对应苄醇，PS热后新增B及AS热后均显的证据相容。",
+        "3.20编号替换回配对矩阵，E+H为β酮酯+醛，F+G为芳胺+羟胺盐，均与题给无反应及评分矩阵一致。",
+        "E+F没有产物的评分条件撤销了盲稿对该配对可能氨解的实际归属，通用反应可能性须由条件与观察进一步筛选。",
+        "评分引用追加3.19–3.21附件，现有18页主评分未给该附件的具体产物结构，故保持未确认标记。"
+      ],
+      "pitfalls": [
+        "热后新出现的斑点与热前已显斑点应分开记录。",
+        "同样出现一个新TLC点不能单独确认官能团或唯一产物。",
+        "评分公布的主映射和预期Rf不能代替本次的照片、签名与实测数值。",
+        "多版评分表中的残留3.23不能增加原题中不存在的小问。"
+      ],
+      "teaching": [
+        "围绕观察—可视化机制—相对保留—身份假设—配对反应设计证据链，并要求每一步说明可排除和仍兼容的候选。以E+F为例说明官能团反应库需要结合实际条件验证。"
+      ]
+    }
+  },
+  "blind_sha256": "edd024bd939be2769fa0fe8ef40e6968fad2927c5f5c49d532530ee356b61db5"
+}

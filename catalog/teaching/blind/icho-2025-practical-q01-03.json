@@ -1,0 +1,364 @@
+{
+  "agent": "theory_icho_resume",
+  "frozen_at": "2026-12-03T12:21:41+00:00",
+  "packet_sha256": "825976887393de00703bd642c32f50b195cee77b5c883573d0e385e8f0c0753c",
+  "sources": {
+    "icho-2025-practical-q1": [
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-01.webp",
+        "16f8a0bd2e2e8256f3ea58a4b3394c9adcc1bbd452280107826365d3699a0d70",
+        11
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-02.webp",
+        "042fd00e4f41f9ce4331560f0c139853c059b3e9f5b1264d3b4f22be9d7f22b8",
+        12
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-03.webp",
+        "21c8c58319e3450d490045a7b9c15f25deeb5c3dfea041d67171fadf2ed1a313",
+        13
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-04.webp",
+        "3f11721482a9f3bab2a69370984ce3f81bc8d5b07b4a4080a1a466c4edf4fd00",
+        14
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-05.webp",
+        "aec3a88f13b5477661e4ab654b037118704103cede0cd80df7ac16defa1ee804",
+        15
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-06.webp",
+        "e36f5289dc695efec207399fd6af83dca6b7b38a65b6b569098c777d4ab58d25",
+        16
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-07.webp",
+        "d43f71434f4dd5ffa83007a1498b38a06e59311c1702ad32ba4c8c3f49300e72",
+        17
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-08.webp",
+        "1c24c08436efa1f6334836f2aa9a6a75606558632de09e11b513772bf9deead3",
+        18
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-09.webp",
+        "6ca7575a3dcfe55b6aa5eb1e8899fdb50b24414e1018a96c0279cf7ccaac8368",
+        40
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q01-problem-10.webp",
+        "bfa75e9887037eb8364d0fa4eb1a050a7e07ba172f1e551a9ede21f8ebf59d59",
+        41
+      ]
+    ],
+    "icho-2025-practical-q2": [
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-01.webp",
+        "f045faa6efa4dd5807fd02a29a0ea52a4ecc45ef4b665ef0fcc8bebeb8a6e35b",
+        18
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-02.webp",
+        "3a27852a728d789bcbe4945367764e06896231e0120c4a9ff1fa8d2dd20fd9ff",
+        19
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-03.webp",
+        "92c2dd4565b896692716a2bb3c4023472ce0571a2564135441b779532ac292d2",
+        20
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-04.webp",
+        "8e4bde5c98e307613f7f781c01d604026a28c0477e43484f78961e4427f7d2f3",
+        21
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-05.webp",
+        "38eeee0def19ead0753dbf38bcececc2e837f493a362925a814e7aebf0c69b27",
+        22
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-06.webp",
+        "a1e01a0e10feedc27ac7497039542e956ba946014661e10fc2e8810e3d036bd9",
+        23
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-07.webp",
+        "a7090dc7439034c9dbf3a45764a88d0a313a4a3408bfced1d1e3b0ed263d20b6",
+        24
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-08.webp",
+        "72fb88062af3aef005cbbe8bbaa41a153668ed67fc27e068bc32256cd6bb9169",
+        25
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-09.webp",
+        "778f4e0a9205e03f1ff904bb7524f0a15697bc411b44bfa4de3339ac1d5aa30e",
+        26
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-10.webp",
+        "1c86efb30590f1b59764cb0c569357f0bce197053231639b3f9f6612ad7c7911",
+        27
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-11.webp",
+        "5404355b033410cf7c8f7fc04cf5bff8219652c977eb523ef8296c5886cdea54",
+        28
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-12.webp",
+        "2c31645bb74b869609decc2719e2fa301a1ace557d46917a9437bb6e6a267cde",
+        29
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-13.webp",
+        "f748c952f1e1ef7735d50c9589c7b716a026f4c12f7da535d3ab8c3d3b28f511",
+        42
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-14.webp",
+        "f75ec93d22c0db17dde3f7df8dc61631e25af6b3b96706b38c62219322644ec4",
+        43
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-15.webp",
+        "123c13e9b98186ba24a1854bb1ae8c149f25b1c3762c33a9ad5366631190a5b8",
+        44
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q02-problem-16.webp",
+        "4dff1fc130c560562971ce3881e85cb8b1a4878e7838c37fdd2ec6abb875600b",
+        45
+      ]
+    ],
+    "icho-2025-practical-q3": [
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-01.webp",
+        "60acdadc6b6bd8063d907c7577b1be8f90173f52afac901b31e36d2036d3e48d",
+        29
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-02.webp",
+        "0c4c2b16761a32be71bbb5b807e919a79346d73614ede89a3311108a9002328e",
+        30
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-03.webp",
+        "17b29ecbd63a56e3ac404a1c24bc6757fcf3d5ba8c2c88bc02fdeb01e5a542fc",
+        31
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-04.webp",
+        "542073c6ec85486720eee48603890d3bfdda6d0d53f8bf41b682c17640debf05",
+        32
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-05.webp",
+        "81d326d5575a04e7144e9c3649acd55c0310db0909740e28f8ff8618e84cac72",
+        33
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-06.webp",
+        "660e1820cf410a467350b2fb648c60bb8f6b942f3bc5cb193f317e902014fb11",
+        34
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-07.webp",
+        "0d435c29f678ce7fcb15a78c178813dbc2d27940148fc35857d9f3b714ba55ca",
+        35
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-08.webp",
+        "154e52fe004d0dec5e0c057fe5cb47754c5d0c44310ef30d21700ab4b3a6cbbf",
+        36
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-09.webp",
+        "6fbfa9a61d9ef4d95f25182d4fe402eed65d3cedb0f7518e17b1fca7e066a4ab",
+        37
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-10.webp",
+        "3a0041ae207fd47b78d6ae4f1c7721d3ca77e8006359a6ba1e41d6577cd9f004",
+        38
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-11.webp",
+        "d6ad9fa77ec9b4eccc954bd66d6c35e640b0a94e1a649d4d66034b8a0c58e08e",
+        39
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-12.webp",
+        "1db33dc448b9aaf64e9d62fce22eebe5f8e3ad12627f40dda6f4a8d69f27fcb6",
+        46
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-13.webp",
+        "0a188087a011cfdd6cf15cda06d03dc1bf0f2622e3ca6168b794e5e8c96fd70b",
+        47
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-14.webp",
+        "72863ab3c61b7580ff64a800edac3b71f40335fd2c732b0b4c644ed15d647f81",
+        48
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-15.webp",
+        "c68219eab621bf63eed8049b8552b63ae0f5f435c7b0a2373ef7229892b366e8",
+        49
+      ],
+      [
+        "derived/icho-2025-practical-problems-with-answer-booklet/q03-problem-16.webp",
+        "af93076df81c02e998df8a91c16e60f177f2c78013df6111264a6803cedf0d73",
+        50
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2025-practical-q1": {
+      "title": "Fe–salen制备、Job法与磁矩结构判定",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "1.1",
+          "body": "X=H2O，每个醛与伯胺形成C=N消一水，共两分子水。"
+        },
+        {
+          "label": "1.2",
+          "body": "题定200mg配体=.632mmol；FeCl3为.1264M×5mL=.632mmol，投料1:1。执行60°C反应20min、停止加热再搅10min、冷却抽滤、仅2mL冰乙醇洗一次、抽气约3min；冷洗减少产物溶解损失。没有实际称量、纯度或实验产物，不能填实收率和签名。若产物为无溶剂FeLCl、L²⁻=C20H14N2O2，Mr约405.6，理论质量约256mg，仅为理论上限。"
+        },
+        {
+          "label": "1.3/1.4",
+          "body": "板列1–9严格对应表中Fe-stock10至90µL，配体90至10µL、乙醇100µL，总200µL。每列Fe+L总浓度2.25e−4M，xFe=.1/.2/…/.9。先全部加配体，再乙醇，最后Fe并迅速提交，控制降解；可做三行平行，择行及剔除孔必须基于真实读数/操作记录。无吸光打印条、时间和孔数据，全部保持未知，不虚拟签名/读数。"
+        },
+        {
+          "label": "1.5",
+          "body": "Job法将认可孔吸光均值对xFe作图，峰位x*给Fe:L=x*:(1−x*)（需单主物种及近似线性吸光假设）。按四齿N2O2配体和投料推结构候选1:1、预期峰.5，但没有实测吸光，不能把预期峰当测量结论；不编造九个A或画假数据图。"
+        },
+        {
+          "label": "1.6",
+          "body": "μ=√[n(n+2)]=5.89，解n=−1+√(1+5.89²)≈4.975，取5未配对电子；μspin(n5)=√35=5.916BM。高自旋d5铁为FeIII，z=+3。"
+        },
+        {
+          "label": "1.7",
+          "body": "以1:1候选画FeIII和双去质子化配体：中央邻苯二胺苯环的两个相邻C各连N=CH–邻O⁻苯环，两亚胺N与两个酚氧O同时接Fe；一个Cl直接与Fe成键作第五配体，形成N2O2基面+Cl顶点的方锥候选[Fe{O–C6H4–CH=N–C6H4–N=CH–C6H4–O}Cl]。三个苯环的邻位连接须全画，不用“Salen”缩写替代。Fe+3、L−2、Cl−1净零，AgNO3无AgCl支持Cl在内界，而非游离对离子。结构的实验Fe:L仍待Job数据，五配位几何可有畸变。"
+        }
+      ],
+      "uncertainties": [
+        "无实物产率、孔吸光、运行时间与签名；1:1及结构为理论候选，不能冒充Job实测。"
+      ]
+    },
+    "icho-2025-practical-q2": {
+      "title": "氨基酸混合物鉴别与铜配位滴定",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "2.1",
+          "body": "TLC实物未提供，不能生成斑点或Rf；起点距底≥1cm，五泳道分别对应Mix1–5，跑完立刻标前沿，显色后圈所有点。Rf=斑点中心距/前沿距，同板比较；过热可能把本应紫/黄变棕。"
+        },
+        {
+          "label": "2.2",
+          "body": "没有Mix编号对应的实验pH及色测，表中均未知。仅建立解释规则：Ehrlich吲哚阳性指Trp；硝普钠短暂红指Cys巯基；Sakaguchi稳定红指Arg胍基；Pauly重氮偶联可指His或Tyr；Gerngross酚红指Tyr；茚三酮黄点支持Pro仲α胺，其余通常棕紫。需结合空白与交叉试验，不能把规则直接填成Mix1–5的+号。"
+        },
+        {
+          "label": "2.3",
+          "body": "十种氨基酸各用一次、每混合物两种，构成全局一一分配约束。pH辅助识别酸性Glu、碱性Lys/Arg/His，不能以单个混合pH当纯氨基酸pI。Phe/Ser等缺特异侧链试验者结合TLC及排除法。每对higher Rf只按实测距离勾，不由“疏水性”粗略预测代替。无TLC/色测，五对身份与较高Rf保持未知。"
+        },
+        {
+          "label": "2.4/2.5",
+          "body": "标准化滴定初/终读数记录到滴定管允许精度，T=Vf−V0；重复至合适平行性后选认可VEDTA。题定终点粉红至稳定亮绿，白背景观察。无读数，认可体积保持未知。"
+        },
+        {
+          "label": "2.6",
+          "body": "Cu²⁺与EDTA1:1；5.00mL Cu溶液耗0.0200M EDTA VEDTA mL，所以cCu=.0200×VEDTA/5.00=.00400VEDTA mol L⁻¹（VEDTA数值以mL）。缓冲液/指示剂体积不改变Cu的物质的量。"
+        },
+        {
+          "label": "2.7/2.8",
+          "body": "Sample X250mg在100mL容量瓶定容，取10.00mL；勿把最初提供的25mL当最终容量。新配pH10紫脲酸铵指示剂立即用，以中间紫色完全消失为终点。无实际滴定，V0/Vf/认可VCu未知，不猜自然氨基酸身份。"
+        },
+        {
+          "label": "2.9",
+          "body": "Cu²⁺与2个α氨基酸根NH2–CH(R)–COO⁻分别由N及一O螯合，形成两个五元环，合理结构[Cu{NH2CH(R)COO}2]，四配位N2O2可画近方平面；每配体−1总中性。R是题允许缩写；不可用两个羧基O而忽略氨基N。"
+        },
+        {
+          "label": "2.10",
+          "body": "10mL样品含.250g×10/100=.0250g。nAA=2nCu=2cCu×VCu×10⁻³，故M=.0250/(2cCuVCu×10⁻³)=12.5/(cCuVCu) g mol⁻¹，VCu用mL；联立2.6得M=3125/(VEDTA VCu)。无两认可滴定体积，不能给数值M或硬匹配氨基酸表。"
+        }
+      ],
+      "uncertainties": [
+        "没有TLC、pH、显色观察或两类滴定体积，Mix分配与Sample X身份及Mr未知。"
+      ]
+    },
+    "icho-2025-practical-q3": {
+      "title": "TLC显色与未知物反应网络鉴别",
+      "status": "partial",
+      "steps": [
+        {
+          "label": "3.1/3.2",
+          "body": "PS未加热是否显点必须实测。理论上可氧化烯烃/醇等可能还原KMnO4显色，但无A–D数据不勾泳道、不画假斑点。"
+        },
+        {
+          "label": "3.3/3.4",
+          "body": "PS加热后仅记录新增斑点，再绘全板；“新增”不等于把热前已见的重复勾一次。无照片保持未知。"
+        },
+        {
+          "label": "3.5/3.6",
+          "body": "AS热前颜色与斑点需实测，不能仅按官能团填。"
+        },
+        {
+          "label": "3.7/3.8",
+          "body": "AS热后新增斑点与全板草图依实物；避免过热焦化造成所有物质都被假判阳性。"
+        },
+        {
+          "label": "3.9/3.10",
+          "body": "UV板不染不加热，按指定灯下吸收最弱泳道作标记；理论上3的扩展共轭较强、1苄醇较弱，但无真实A–D映射或灯下信号，不能确定最弱字母和图。"
+        },
+        {
+          "label": "3.11",
+          "body": "三张板的拍照、签名和实物提交均未执行，不能虚构完成证据。"
+        },
+        {
+          "label": "3.12",
+          "body": "同硅胶/同流动相下Rf最低者最强保留，常与极性/氢键能力相关；最高者较弱保留。需实际A–D的Rf，不能仅凭结构或不同板比较得字母。"
+        },
+        {
+          "label": "3.13",
+          "body": "题目明确只据本次实验观察，因此a–i全部待观察选择。即使理论预期KMnO4可显烯烃、UV可显吸光化合物，也不能伪称已观察b/i；AS加热依赖也待测。"
+        },
+        {
+          "label": "3.14",
+          "body": "候选结构已从原图读明：1=PhCH2OH苄醇；2=PhCOCH3苯乙酮；3=PhCOCH=CHPh查耳酮；4=HOCH2CH=CHPh肉桂醇。以多显色行为+Rf交叉匹配A–D，无实测映射不指定。"
+        },
+        {
+          "label": "3.15/3.16/3.17",
+          "body": "E–H乙酸乙酯溶解性、纯物TLC和PS可视化Y/N均未知。无显色者后续不需参考泳道，但不能据此直接断言不存在。"
+        },
+        {
+          "label": "3.18/3.19",
+          "body": "题干已给E+H无反应、F+G无反应，可确定这两项N；其余EF/EG/FH/GH仅表示要求测试，不必然都是Y。近无溶剂加热10min后与纯物并排TLC，新产物/原料变化支持反应，不能仅靠变色/溶解判定。FH需1:6，其他1:3，跨洗脱剂Rf不可直接对比。"
+        },
+        {
+          "label": "3.20",
+          "body": "候选5芳胺、6芳醛、7二烷基醚、8芳酰乙酸烷基酯(β酮酯)、9NaCl、10NH3OH⁺Cl⁻、11LiBH4。无四瓶TLC/反应观察，不能唯一排布E/F/G/H或决定哪3个缺席。若某瓶与所有伙伴不反应，7/9等惰性候选与可视性、溶解性再联立，不可凭气味或物态猜。"
+        },
+        {
+          "label": "3.21 条件反应库",
+          "body": "若5+6：ArNH2+Ar′CHO→Ar′CH=NAr+H2O（亚胺）。若6+10：芳醛与羟胺缩合ArCH=NOH（肟，注意盐及酸碱平衡）。若8+10：先酮肟，再羟基O分子内进攻酯，失AlkOH得3-芳基异噁唑-5(4H)-酮环（环O–N=C(Ar)–CH2–C(=O)–O），可能有互变式。若8+5：酯氨解候选ArCOCH2CONHAr′+AlkOH，为两有机产物；也可能在酮位与胺缩合形成β烯胺酯，需实测和提示判别。若11+6：还原芳醛得ArCH2OH；若11+8：可先还原酮得ArCH(OH)CH2CO2Alk，或进一步酯还原成二醇，依条件而定。上述为按试剂身份的条件库，不能映射到实际EF等产物或当真实观察。"
+        },
+        {
+          "label": "3.22",
+          "body": "所有TLC实物与照片未提供，不能声称已摆放/拍照。保留应记录的样品名、溶剂前沿、参考/反应泳道与显色时点清单供真实实验复现。"
+        }
+      ],
+      "uncertainties": [
+        "全部实测TLC、显色、Rf、溶解性与四瓶身份未知；3.13禁止用先验替观察；反应库不能代替真实样品配对。"
+      ]
+    }
+  }
+}
