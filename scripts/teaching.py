@@ -180,6 +180,33 @@ def assemble(questions, papers):
                 }
             result[qid]["review"] = review
             result[qid]["review_frozen_at"] = batch["frozen_at"]
+    for path in sorted((TEACHING / "followup").glob("*.json")):
+        followup = read_json(path)
+        reference = followup["reference"]
+        source = ROOT / reference["path"]
+        require(source.is_file() and digest(source) == reference["sha256"],
+                f"{path.name}: supplemental reference changed")
+        for qid, entry in followup["entries"].items():
+            require(qid in result and "review" in result[qid], f"{qid}: initial review missing")
+            previous = TEACHING / "review" / entry["previous_review_batch"]
+            require(digest(previous) == entry["previous_review_sha256"],
+                    f"{qid}: previous review changed")
+            require(qid in read_json(previous)["entries"], f"{qid}: wrong previous review")
+            require(followup["frozen_at"] >= result[qid]["review_frozen_at"],
+                    f"{qid}: follow-up preceded initial review")
+            require("followup" not in result[qid], f"{qid}: duplicate follow-up")
+            pages = entry["reference_pages"]
+            require(text_list(entry["checks"], 1) and pages and all(
+                type(page) is int and 1 <= page <= reference["pages"] for page in pages),
+                f"{qid}: supplemental checks or page references missing")
+            question = {**questions[qid], "solution": {"resource_id": "supplemental"}}
+            validate_review(qid, entry, question, papers[question["paper_id"]], result[qid]["blind"])
+            result[qid]["followup"] = {
+                **entry,
+                "frozen_at": followup["frozen_at"],
+                "reference": {"label": reference["label"],
+                              "url": reference["path"] + f"#page={pages[0]}"},
+            }
     return result
 
 

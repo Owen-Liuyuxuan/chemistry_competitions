@@ -15,7 +15,7 @@
     verified:'已核验', reviewed:'已复核', auto:'自动提取，待复核', machine_checked:'程序校验',
     boundary_verified:'边界已核验', automatic:'自动提取，待复核', manual:'已人工标定'
   };
-  const kindLabels = {problems:'试题',solutions:'参考答案',combined:'题目与答案',preparatory:'预备题',report:'赛事资料',rules:'赛事规则'};
+  const kindLabels = {problems:'试题',solutions:'参考答案',combined:'题目与答案',supplemental:'补充评分',preparatory:'预备题',report:'赛事资料',rules:'赛事规则'};
   let data, resources, competitions;
   let teaching = {};
   let teachingAvailable = true;
@@ -39,7 +39,7 @@
   const pageSize = 24;
   const statusLabel = (value) => labels[value] || value || '待核验';
   const competitionName = (id) => competitions.get(id)?.name || id || '化学竞赛';
-  const onlineAnswer = (id) => teaching[id]?.review?.reference;
+  const onlineAnswer = (id) => teaching[id]?.followup?.reference || teaching[id]?.review?.reference;
   const paperOnlineAnswer = (paper) => (paper.question_ids || []).map(onlineAnswer).find(Boolean);
   const hasAnswer = (row) => view === 'papers'
     ? Boolean(row.solution_resource_id || paperOnlineAnswer(row))
@@ -79,7 +79,7 @@
     const paired = data.questions.filter((row) => row.solution).length;
     $('#stats').innerHTML = [[data.papers.length,'份卷与任务','整卷与开放项目独立建档'],[data.questions.length,'道题目','保留原页与题答关联'],[archived,'份原件','含题卷、答案和赛事资料'],[ids.length,'类竞赛',`${paired} 道题已关联答案原件`]].map(([number,label,note]) => `<div class="stat"><strong>${number.toLocaleString('zh-CN')}</strong><span>${label}</span><small>${escape(note)}</small></div>`).join('');
     const latestReview = Object.values(teaching)
-      .map((record) => record.review_frozen_at).filter(Boolean).sort().at(-1);
+      .map((record) => record.followup?.frozen_at || record.review_frozen_at).filter(Boolean).sort().at(-1);
     if (latestReview) $('#edition-status').textContent = `2020—2026 · 复核更新 ${freezeTime.format(new Date(latestReview))}`;
     for (const name of ['papers','questions','coverage']) $(`#${name}-count`).textContent = data[name].length.toLocaleString('zh-CN');
   }
@@ -102,7 +102,7 @@
         if (answer === 'missing' && hasAnswer(row)) return false;
       }
       const searchText = [row.id,row.title,row.year,row.stage,row.competition,competitionName(row.competition),row.text_excerpt,row.notes,lesson?.title,
-        verdictLabels[lesson?.review?.verdict],lesson?.review?.comparison,...(lesson?.review?.pitfalls || []),...(lesson?.review?.teaching || []),...(row.tags || []),...(view === 'papers' ? getQuestionTags(row) : []),statusLabel(row.status)].join(' ').toLocaleLowerCase();
+        verdictLabels[lesson?.review?.verdict],lesson?.review?.comparison,...(lesson?.review?.pitfalls || []),...(lesson?.review?.teaching || []),lesson?.followup?.comparison,...(lesson?.followup?.pitfalls || []),...(lesson?.followup?.teaching || []),...(row.tags || []),...(view === 'papers' ? getQuestionTags(row) : []),statusLabel(row.status)].join(' ').toLocaleLowerCase();
       return terms.every((term) => searchText.includes(term));
     });
     const sort = $('#sort').value;
@@ -117,7 +117,7 @@
     const online = paperOnlineAnswer(paper);
     let answerLabel = '参考答案待补充';
     if (paper.format === 'open_project') answerLabel = '开放任务，无唯一答案';
-    if (online) answerLabel = '有在线注释解答';
+    if (online) answerLabel = '另有参考解答';
     if (paper.solution_resource_id) answerLabel = '已关联参考答案';
     return `<article class="paper-card"><div class="paper-year">${escape(paper.year)}<small>ARCHIVE</small></div><div><p class="card-kicker">${escape(competitionName(paper.competition))} · ${escape(paper.stage)}</p><h3>${escape(paper.title)}</h3><div class="paper-meta"><span>${count ? `${count} 道独立题目` : '逐题切分待补充'}</span><span>${problem?.pages ? `${problem.pages} 页原卷` : statusLabel(problem?.status)}</span><span>${answerLabel}</span></div>${tags.length ? `<div class="tags">${tags.map((tag) => tagHtml(tag,true)).join('')}</div>` : ''}${paper.notes ? `<p class="card-note">${escape(paper.notes)}</p>` : ''}</div><div class="paper-actions">${resourceLink(problem,'打开试题原卷','primary')}${solution && solution.id !== problem?.id ? resourceLink(solution,'参考答案原卷') : ''}${count ? `<button type="button" data-paper="${escape(paper.id)}">浏览本卷 ${count} 道题 →</button>` : ''}<div class="source-links">${sourceLink(problem?.landing_url || problem?.source_url)}${solution && solution.id !== problem?.id ? sourceLink(solution.landing_url || solution.source_url,'答案来源') : ''}${online ? sourceLink(online.url, online.label) : ''}</div></div></article>`;
   }
@@ -129,7 +129,7 @@
     let answerLabel = '○ 答案待补充';
     if (question.format === 'open_project') answerLabel = '◇ 开放任务，无唯一答案';
     if (lesson?.review?.verdict === 'withdrawn') answerLabel = '原卷撤题';
-    if (onlineAnswer(question.id)) answerLabel = '有在线注释解答';
+    if (onlineAnswer(question.id)) answerLabel = '另有参考解答';
     if (question.solution) answerLabel = '● 已关联答案';
     return `<article class="question-card"><div class="question-top"><span>${escape(question.competition)} / ${escape(question.year)} / ${escape(question.stage)}</span><span class="question-number">${escape(question.number)}</span></div><h3><button type="button" data-question="${escape(question.id)}">${escape(title)}</button></h3>${question.excerpt_method === 'ocr' ? '<p class="excerpt">题面以原卷图像展示 · OCR 文本用于辅助检索</p>' : question.text_excerpt ? `<p class="excerpt">${escape(question.text_excerpt)}</p>` : ''}<div class="tags">${(question.tags || []).map((tag) => tagHtml(tag,true)).join('')}</div>${lessonStatus ? `<p class="question-lesson">${lessonStatus}</p>` : ''}<div class="question-bottom"><span class="answer-status ${hasAnswer(question) ? 'paired' : ''}">${answerLabel}</span><button type="button" class="read-button" data-question="${escape(question.id)}">阅读原题 ↗</button></div></article>`;
   }
@@ -200,20 +200,31 @@
     const steps = blind.steps.map(({label, body}) =>
       `<section class="lesson-step"><h4>${escape(label)}</h4><p>${escape(body)}</p></section>`).join('');
     const analysis = review ? `<section class="lesson-panel">
-      <h3>对照与教学</h3><p class="lesson-status">${escape(verdictLabels[review.verdict])}</p>
+      <h3>${lesson.followup ? '初次核查与教学' : '对照与教学'}</h3><p class="lesson-status">${escape(verdictLabels[review.verdict])}</p>
       <p class="lesson-text">${lessonText(review.comparison)}</p>
       ${review.reference ? `<p>${sourceLink(review.reference.url, review.reference.label)}</p>` : ''}
       ${noteList('核查依据', review.checks)}
       ${noteList('易错点', review.pitfalls)}
       ${noteList('教学要点', review.teaching)}
     </section>` : '<p class="lesson-status">参考资料对照与教学拆解待整理。</p>';
+    const followup = lesson.followup;
+    const supplement = followup ? `<section class="lesson-panel">
+      <h3>补充资料复核</h3>
+      <p class="lesson-status">${escape(verdictLabels[followup.verdict])}</p>
+      <p class="lesson-meta">复核冻结 ${escape(freezeTime.format(new Date(followup.frozen_at)))} · PDF 第 ${escape(followup.reference_pages.join('、'))} 页</p>
+      <p class="lesson-text">${lessonText(followup.comparison)}</p>
+      <p>${sourceLink(followup.reference.url, followup.reference.label)}</p>
+      ${noteList('核查依据', followup.checks)}
+      ${noteList('易错点', followup.pitfalls)}
+      ${noteList('教学要点', followup.teaching)}
+    </section>` : '';
     return `<div class="teaching-reader">
       <p class="lesson-meta">AI 辅助解析 · 化学结构与题面条件请对照原卷</p>
       ${audit}
       <details class="lesson-panel" open><summary>独立盲解</summary>
         <p class="lesson-status">${escape(blindLabels[blind.status])}</p>
         ${steps}${noteList('盲解时的疑问', blind.uncertainties)}
-      </details>${analysis}
+      </details>${analysis}${supplement}
     </div>`;
   }
 
@@ -234,7 +245,7 @@
     if (readerTab === 'teaching') {
       $('#reader-body').innerHTML = renderTeaching(question);
     } else if (readerTab === 'solution' && !block && online) {
-      $('#reader-body').innerHTML = `<section class="lesson-panel"><h3>在线注释解答</h3><p>${sourceLink(online.url, online.label)}</p></section>`;
+      $('#reader-body').innerHTML = `<section class="lesson-panel"><h3>参考解答来源</h3><p>${sourceLink(online.url, online.label)}</p></section>`;
     } else if (readerTab === 'solution' && teaching[question.id]?.review?.verdict === 'withdrawn') {
       $('#reader-body').innerHTML = '<div class="empty"><h3>原卷撤题</h3><p>撤题说明可在教学拆解中查阅。</p></div>';
     } else if (!block) {

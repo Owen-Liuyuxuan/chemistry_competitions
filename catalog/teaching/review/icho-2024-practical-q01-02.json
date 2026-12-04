@@ -1,0 +1,194 @@
+{
+  "agent": "finish_cn_practical",
+  "frozen_at": "2026-12-04T00:33:06+00:00",
+  "packet_sha256": "054969c77466816d4109ccd865c0d77bd678b997ee9469b95fee62d29e243360",
+  "sources": {
+    "icho-2024-practical-q1": [
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-01.webp",
+        "8fa17a8238550153a8029470226ea87ebca0e067a54bf8b4e78cfbebff459e12",
+        6
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-02.webp",
+        "c61a198fb3a567f1e79598c65f6b88c890b348d61610d36569d8e5213ab4424d",
+        7
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-03.webp",
+        "16a3767eb75bb412e2338fd483b392ed272ff518d8635ceea5647728fa276283",
+        8
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-04.webp",
+        "eac195984bb6e78f2ec91bf25cb4cc18ec2806b898ff9b0ee34a638bba3cfc46",
+        9
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-05.webp",
+        "8e012ed32e0decd0be8a3f2bc2379345003671a096bec00be6ba5eb857a2f5c3",
+        10
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-06.webp",
+        "491c0ef6a65f94cfe3c34cd44e5d95113517ebea3fdbe48c3560c39a603e7079",
+        11
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-07.webp",
+        "eb34b7fdee02e7d601c6770b31ec0230b46c53f95ed78394a8e3d4f4b7244650",
+        12
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-08.webp",
+        "0fc03a8c5ae2022ad65255a820ad00766c74f4cf9ab57bdeb2887c1166171b9e",
+        13
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-09.webp",
+        "3b8c5677351a164291a0a313d7ab15d232b78cc6423d723924b686d72988eae5",
+        14
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-10.webp",
+        "b952fec95dd7d8fa84fa45546ecb7ea3801ac3f24b6b163eccf7d2c2e80d9c8f",
+        15
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-11.webp",
+        "b545ffd3100031ec27aefa2ca640c8d46a235e228ccb26a8deb23c7addf0dd0c",
+        16
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-12.webp",
+        "f6f4bb361eb1b57f65204bce621551e5c067a08e1529da2a9b076657118f9645",
+        17
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-13.webp",
+        "f69b2ec7c5f8cda0396d17a9fa3ca7592327941217b3dd1ca3ff8ea520009a09",
+        18
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-14.webp",
+        "3dcc70c12adf1cf1399f00b38a7ccd92376ab585681f7ac474042cb80b632462",
+        19
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q01-solution-15.webp",
+        "28560a042dc31d5a09094da5bbed2680836573848aa0202f280d2f54593c2415",
+        20
+      ]
+    ],
+    "icho-2024-practical-q2": [
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-01.webp",
+        "bdc60371f2751ba679ff5a2a51a7f53b55042197982864dd1479409f942027f1",
+        26
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-02.webp",
+        "3966a4d1b3ee8b998f5451e6abe9502f9ff5070ab139d0ca83535719c5f3e840",
+        27
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-03.webp",
+        "976377e2263db8a9c12c1ebffa50f27db97beb14488cbb4aca574669180c49e5",
+        28
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-04.webp",
+        "fae38f21e7060772168054a80aee96f6b2901ae70893a1eb8c67d9c569431413",
+        29
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-05.webp",
+        "672cae11b77dd5f9d294199f759165ae06ae203e9eee5d88274a4bb11a17736e",
+        30
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-06.webp",
+        "6b24586990c07e8889565a628f2f8e63b282feffffac47033b7d9762f734d996",
+        31
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-07.webp",
+        "45e58a15524ef10439e48b9148ee36ef47454794cc537683583c0144e9173c2e",
+        32
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-08.webp",
+        "8f26febcdb223750011377238e214e1f7cb8128411f7034819d77dd6f427e9d5",
+        33
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-09.webp",
+        "3df3728e0c9cd2fac9c2f42d5416aeb9c642bf81757cb9ea8ca53a101c445eba",
+        34
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-10.webp",
+        "32533f6d3777b0cd65a902572a753d9d66c78d19a382aed10c6f75d35f1d0050",
+        35
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-11.webp",
+        "71c8400174cc4915734a8ce59ce84a1edba1928fbfe71761cacd83c23123f285",
+        36
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-12.webp",
+        "2551d5504ae5bf49096ce28f3d11d7bfa3448e1abfddf517d95d9691f844b38e",
+        37
+      ],
+      [
+        "derived/icho-2024-practical-mirror-solutions/q02-solution-13.webp",
+        "f5ba945d44e8f89c9cbae25c43bda1046692e582927e547d1825bd4ca4e5181c",
+        38
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2024-practical-q1": {
+      "verdict": "corrected",
+      "comparison": "对照官方Q1-4至Q1-14。1.1 官方选EB；盲稿只有实验判据，现补参考最优展开剂。1.2 D为thymolphthalein，三种展开剂均有近前沿的无色中性形式，与盲稿的高迁移中性候选相符。1.3 官方将A（phenol red）及C（bromocresol green）的碱性低Rf形式判作二阴离子，不能只按Rf而忽略颜色，B的低Rf黄色形态是反例。1.4 实际1–8瓶号仍未知，官方只给可依据颜色向量与酸碱混合区分的方法。1.5 草酸/磷酸可加已识别NaOH形成酸式盐/缓冲液，盲方案符合官方允许的鉴别类别。1.6 等体积HCl区分强碱与磷酸钠，与官方方法一致，B可区分混合后两者。官方此段给约pH9.2，盲稿两性盐近似9.775只作理论估算，均预测高于中和NaOH的近7，不把两数当相同精度。1.7 直接比较丙酸与丙酸钠颜色即可，盲方案吻合。1.8 B为thymol blue，中间色Y。1.9 官方两端色码A为O/Y→R/P/V、B为R/P/V→B/V、C为Y→B、D为N→B，此为参考预期，实际观测仍未知。1.10 官方顺序B<C<A<B<D。1.11 官方分开给基线/前沿、标签、铅笔圈点、斑点大小/分离、Rf范围与展开高度分，盲稿保留无实物板状态。",
+      "checks": [
+        "1.4–1.7 草酸pKa1经原图确认1.27，OCR把等号与数字拆开；首当量HC2O4−的两性近似pH2.775，H2PO4−近似4.675，符合两者可由同浓度NaOH改造后区分。",
+        "1.6 对0.05M Na2HPO4使用全部磷酸分布与电荷守恒、含水自解离的理想浓度模型，数值约pH9.69；9.775为忽略水项的两性近似。官方约9.2可作为定性区分说明，不作精确pH标定。",
+        "1.2–1.3 参考将中性D与低迁移A/C二阴离子结合酸碱颜色识别，补齐了盲稿无法从未知指标字母推出的身份。",
+        "1.11 官方Rf误差容限属于评分标准，不能将其当作当前已经测得的斑点。"
+      ],
+      "pitfalls": [
+        "TLC改变展开剂同时改变质子化状态，单凭不同指标之间的Rf大小不能唯一判断电荷。",
+        "双色/三色指标有多次平衡，排列中B应出现两次。",
+        "把参考预期颜色抄进实测记录会混淆身份推断与观测证据。"
+      ],
+      "teaching": [
+        "以三层表格组织实际颜色、由颜色推断的酸碱形式及官方预期，分别保留其证据来源。",
+        "用同浓度等体积混合将不易区分的原液变为pH差更大的酸式盐，再选恰在其间变色的指标。"
+      ]
+    },
+    "icho-2024-practical-q2": {
+      "verdict": "corrected",
+      "comparison": "对照官方Q2-4至Q2-12。A.1/A.3/A.5、B.1/B.3、C.1/C.3、D.1/D.3–D.5均需真实质量；官方约8g、4g、1.7g和14g等为标准预期，不填作本次实测。A.2五水盐换无水w1、A.4按5g归一、A.6两步碘量式、A.7 w2公式与盲稿一致。B.2按10g归一，B.4/B.5均选b，B.6约rB=.4与B.7 I(+1)确认，B.8 w3公式与盲稿一致。C.2/C.3标定关系一致，C.4官方明确将BaCO3(s)也列入，选用盲稿已经指出的三Ba²+沉淀分支，补全成3Ba²+而非只保留溶液CO3²−。D.2按实际称量稀释比，D.4/D.5剩余氧化剂扣除式与盲稿完全一致。D.6官方比值约7，D.7接受按数据推得+7及/或+5，盲稿单一IO3−/+5预期过窄，现订正为由实测电子比判断可能混合产物，不能强迫rD=6。",
+      "checks": [
+        "A.2 w1=ms·158.11/(m0·248.18)，A.7 w2=m1w1·158.03/(25.00·158.11)，与评分逐因子一致。",
+        "B.8 w3=(5/2)m2w2·166.00/(10.00·158.03)，Mn收5e而I放2e，比例2:5确认。",
+        "C.4 HCOO−+2MnO4−+3OH−+3Ba²+→BaCO3(s)+2BaMnO4(s)+2H2O，左/右电荷均0，C1/Mn2/Ba3/O13/H4守恒。",
+        "D.5 m4=10.00[p−5.00f/m3]/i，与官方反滴定式相同；先扣残余再归一样品量。",
+        "D.6–7 Mn每mol收1e，因此xI=rD−1。rD≈7对应平均氧化数约+6，可由+5/+7混合解释；+5单产物给6、+7单产物给8。没有实测rD不能给混合比例。"
+      ],
+      "pitfalls": [
+        "不同介质中Mn的终态不同，不能将A/B的五电子计量套入C/D。",
+        "称量配液的约2.5g/50g及五倍稀释目标均不能替代精确标签和称量。",
+        "D为回滴，直接把全部初加KMnO4当作I−耗量将系统性高估氧化数。",
+        "把约7的电子比硬舍为6会抹掉混合氧化态信息。"
+      ],
+      "teaching": [
+        "先画电子账本，再把mol/g标定关系串成质量比，最后代真实测量数值。",
+        "将D的rD保留为实验量，展示r=6、7、8分别对应的平均碘价态，说明为何整数氧化数和实测平均值不同。"
+      ]
+    }
+  },
+  "blind_sha256": "f916429226aadb71e9aafd63b885697ce89c4466c2ba3fe18e8a06fde5d51dee"
+}

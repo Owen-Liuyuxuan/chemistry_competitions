@@ -1153,6 +1153,24 @@
     "size_bytes": 2718647
   },
   {
+    "id": "ccho-2020-final-1-scoring-recovered",
+    "competition": "CChO",
+    "year": 2020,
+    "stage": "决赛理论第一场补充评分",
+    "kind": "supplemental",
+    "title": "2020 国决第一场题目与评分扫描（不完整）",
+    "source_url": "https://cdn.zizzs.com/17162002139082020%E5%B9%B4%E7%AC%AC34%E5%B1%8A%E4%B8%AD%E5%9B%BD%E5%8C%96%E5%AD%A6%E7%AB%9E%E8%B5%9B%E5%86%B3%E8%B5%9B%E7%90%86%E8%AE%BA%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%EF%BC%88%E7%AC%AC%E4%B8%80%E5%9C%BA%EF%BC%89.pdf",
+    "landing_url": "https://cdn.zizzs.com/17162002139082020%E5%B9%B4%E7%AC%AC34%E5%B1%8A%E4%B8%AD%E5%9B%BD%E5%8C%96%E5%AD%A6%E7%AB%9E%E8%B5%9B%E5%86%B3%E8%B5%9B%E7%90%86%E8%AE%BA%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%EF%BC%88%E7%AC%AC%E4%B8%80%E5%9C%BA%EF%BC%89.pdf",
+    "authority": "自主选拔在线转载的评分扫描",
+    "local_path": "originals/china/ccho-2020-final-1-scoring-recovered.pdf",
+    "status": "partial",
+    "checked_at": "2026-12-04",
+    "notes": "21个PDF页，前20页对应印刷24-1至24-20，末页广告。缺印刷24-21至24-24。逐页核验第9题的9-1与9-2评分均在PDF第20页。补充对照保留原盲解和初次无参考复核。",
+    "sha256": "54d926be0efd82b06c3b87f1035a663e99552bebaddb9d3c74d7d9e497842aa9",
+    "size_bytes": 2716849,
+    "pages": 21
+  },
+  {
     "id": "usnco-2026-national-i-combined",
     "competition": "USNCO",
     "year": 2026,

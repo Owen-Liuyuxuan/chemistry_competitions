@@ -1,0 +1,224 @@
+{
+  "agent": "finish_cn_practical",
+  "frozen_at": "2026-12-04T00:33:07+00:00",
+  "packet_sha256": "3bf4577317936633ce9d0351dda1735425b7ff924873818f35c91e6a82b38762",
+  "sources": {
+    "icho-2023-practical-q1": [
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-01.webp",
+        "4e7e4ac99aa3782152071fd9154168241f85dd5bb8bf33135cf23a0538a5ef81",
+        22
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-02.webp",
+        "5bb5a059edac1eca927c5b7323bec26721d031625c6fb3fa6d079ecd40c655dc",
+        23
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-03.webp",
+        "009f2f7d8f3c92ee11a17e04bbcc96826a0c4f6769f6a7644cce02659e8fec50",
+        24
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-04.webp",
+        "d0989e4b1066a2f65e0d3cd2a11398fe07e1a11666acc2bc660a1d24fb655049",
+        25
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-05.webp",
+        "3440fe9c504dec5b2abf6a202da4dec7e0b1fb9b87ff1f0e07912a65ab6cfd51",
+        26
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-06.webp",
+        "baf940bac4b54dd743377b6d67dbf0b5acb70b3937983d3bfb79905f82a502f7",
+        27
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-07.webp",
+        "17a1e559d77f3be39e4fee9b14ed0c76e4e3b0d36a49b6d453704a790e13f926",
+        28
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-08.webp",
+        "db82800e090bb70d91c1f8d831ce54fa561f0b13fbefb34936927571ec471384",
+        29
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-09.webp",
+        "ccfd5f31433e862ffd29bfbdf0de6007f92fa3bb06d6fb5ed8e57bb8fe0828f6",
+        30
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-10.webp",
+        "4908dacdca3b8b8d2ee65789eccec4663cbdd4ccdfa09548781769deb55111b8",
+        31
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-11.webp",
+        "5717fbc58040c2dae1bd4aa60da385c0fec7b27f892dc30b9641190ea9f26a7a",
+        32
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-12.webp",
+        "7e8a7f2ed5ef88386594c9bf6445b46c1f9f83754b0375c0c514d9e80f5034ba",
+        33
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-13.webp",
+        "6a51a9f312f7d3cb2e306183de81a1c849bbc51a29e79a807eaca44554849db3",
+        34
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q01-solution-14.webp",
+        "6219383de731f5a3dc0ecc438bc3d5abc1d370ebacd2b0fe464985b2a0a5c89a",
+        35
+      ]
+    ],
+    "icho-2023-practical-q2": [
+      [
+        "derived/icho-2023-practical-mirror-solutions/q02-solution-01.webp",
+        "f47f6ef641e4c30be1431071430c81ef2adab15255a919a10667e40f3d164e6b",
+        36
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q02-solution-02.webp",
+        "21ffa4447c1aa89f05f973eb4e45afcc1c86ea8f9d3ef9b786a63a4f77bddfde",
+        37
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q02-solution-03.webp",
+        "36f402a6be2368405931cfbba48630eba0e603a087f4e498cd9f6c1d8eadb432",
+        38
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q02-solution-04.webp",
+        "e0d42e7001340fe51c09d532aa72b9f9a39fdf3eda94cf5a630dc641cfefc3d6",
+        39
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q02-solution-05.webp",
+        "e6d4c9b32d493b4c0876773235186cc87b85421dc67252a8f7ff8b8ee5d16a4a",
+        40
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q02-solution-06.webp",
+        "2cef149d7497eb81122620c28090fd1cba145eb3f9ce1988ada4a9029dd39408",
+        41
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q02-solution-07.webp",
+        "8f163eb35c316803be2b7a60a56b8e4eb0f3fb721fe77072351ada0abc96ef1d",
+        42
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q02-solution-08.webp",
+        "888aefd2123a87cc67c005ef648520b511d8eb75dd0f5b1db33f0cc9adeb7df9",
+        43
+      ]
+    ],
+    "icho-2023-practical-q3": [
+      [
+        "derived/icho-2023-practical-mirror-solutions/q03-solution-01.webp",
+        "2a5fcfc6ebc8e0a366d8f2855dc9e76a2973e2a928c49817d3802070c5ca06f4",
+        44
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q03-solution-02.webp",
+        "ab23ec7a72bc701d6ff91c747861f77c659d0fa6dc62cbf8f26c94a4450148aa",
+        45
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q03-solution-03.webp",
+        "ea1c00767bf853a1afda3d278251b99fc0f8429d228e04964419dbbab2a150de",
+        46
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q03-solution-04.webp",
+        "4bb7351dd0e6e1022ce83ff5adcb09e03b8bcc9540e2806d5e828c886f02c14f",
+        47
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q03-solution-05.webp",
+        "8f64ba74b20394010679051292f058277dd79a6024a63542df0b3d4c269842a5",
+        48
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q03-solution-06.webp",
+        "18f83e21cf9f9cd0fa32fb11b9da4322ee60a51307a26a5a84ab0bb056530fa1",
+        49
+      ],
+      [
+        "derived/icho-2023-practical-mirror-solutions/q03-solution-07.webp",
+        "ee6ca520dea87870317eb8e8874135509d32afec319d6beada8464816c21fbdb",
+        50
+      ]
+    ]
+  },
+  "entries": {
+    "icho-2023-practical-q1": {
+      "verdict": "corrected",
+      "comparison": "对照官方S1-12至S1-14并视觉确认红色选框。1.1a/b官方均A更极性，与独立理论预期一致；1.1c/d官方明确依TLC图而定，本次无实测故残料有无仍未知。1.2 A为对甲氧基苯甲酸第2项，1.3 CHCl3第3项，1.4a C升价、b Cl降价，均与盲稿一致。1.5 B为1-(3-chloro-4-methoxyphenyl)ethan-1-one第2项，确认环上OMe邻位氯代，不能以同分子式α氯代酮替代。1.6参考选HSO4−第4项，与盲稿按忽略质子化状态写硫酸盐一致。盲解partial来自实验未做，复核补入评分允许的淬灭产物具体质子化选项与产率标准，不能改成全题实际完成。",
+      "checks": [
+        "1.2–1.4 羰基C从+2至+3、甲基C从−3至+2，共失6e，3OCl−各收2e，电子账与CHCl3碳去向吻合。",
+        "1.5 题卷A1-4与评分S1-13第2图均为保留COCH3、在OMe邻位引入Cl；该项通过视觉确认。",
+        "1.6 评分HSO4−和盲稿SO4²−仅质子化差，题目明确忽略酸碱平衡。",
+        "产物A标准最高分门槛80%产率、B为70%，评分又将100–110%按100%而>110%给0；这些是参考评分规则，未代入本次未知产率。",
+        "TLC两板的标记、展开和圈点分别计分；官方不给没有TLC草图的1.1分，因此理论极性排序不能代替观测图。"
+      ],
+      "pitfalls": [
+        "分子式相同的芳环氯代与α氯代酮，定位效应和原图连键需要一起核查。",
+        "酸化获得的白固体不自动保证纯度或反应完全，残料应由同板/同点样TLC判断。",
+        "称量产率超过100%可能来自水或杂质，不能据此声称反应更完全。"
+      ],
+      "teaching": [
+        "用原子标号追踪乙酰基两颗碳，结合电子守恒解释同一漂白剂为何在不同pH产生不同转化。",
+        "网页并列独立理论答案、官方结构与必须实测的TLC/产率空项。"
+      ]
+    },
+    "icho-2023-practical-q2": {
+      "verdict": "corrected",
+      "comparison": "对照S2-6至S2-8。2.1 [FeY]−、2.2 Fe全样20倍回算、2.3返滴剩余EDTA再扣Fe得到Ca、2.4补足100%得结晶水，均与盲稿一致。2.5稳定FeIII于酸性溶液、2.6赤铁矿+石灰石也一致。2.7盲稿误选乙醇还原FeIII，官方明确排除此项，正确为第三项Eriochrome Black T逐渐竞争FeIII–EDTA并形成红色络合物；有机溶剂是动力学抑制竞争作用，不能把延迟红色等同即时滴定终点。官方给1175mg矿样、550mg标样、V1=14.8mL/V2=8.3mL为标准示例，全部不转作本次实测。",
+      "checks": [
+        "全样/5mL份比100/5=20，nFe=20CEV1，nCa=20[CE(.0400−V1)−cBV2]；CE=.0100M，cB=mc/(147.0×.250)，单位统一为g和L。",
+        "按评分示例V1=14.8mL得nFe=2.96mmol、mFeCl3≈480mg，与其40.9%一致。",
+        "评分Ca约2.55mmol、283mg、24.1%，水约412mg、35.1%，使用其已经取整的体积/中间值重算可有末位差；应以真实标签及未舍入体积计算自身样品，不能强行改数据贴合示例。",
+        "2.5 FeIII水解逐步生成羟基络合物并可能沉淀FeOOH，酸度控制影响分析前的物料完整性。",
+        "2.7 评分明确说乙醇不易氧化；盲稿由“有乙醇+FeIII”推还原缺少依据，已按官方竞争配位机制订正。"
+      ],
+      "pitfalls": [
+        "把40.0mL过量EDTA与V1相减后忘扣Ca标准回滴，会把Ca计量算高。",
+        "Fe与Ca都是1:1 EDTA，但低pH直接滴定只选择Fe，返滴阶段才联合计算。",
+        "指示剂有随时间变化的副反应，终点应在规定时间内观察。"
+      ],
+      "teaching": [
+        "画两份相同样品的EDTA账本，将Fe、Ca及剩余EDTA三部分用颜色区别后推公式。",
+        "把2.7作为证据校准练习，逐一排除还原、水解、吸附猜测，再读出竞争络合的时间尺度。"
+      ]
+    },
+    "icho-2023-practical-q3": {
+      "verdict": "corrected",
+      "comparison": "对照S3-3至S3-7。3.1官方提供15组标准观察，3.2给参考编号S1 Na+/K+/PO4³−、S2 Ag+/NO3−、S3 Fe³+/Cl−、S4 Ba²+/S²−、S5 Mn²+/CH3COO−/SO4²−、S6 Ca²+/I−。此为官方参考分配，本次无实测S管不能声称已识别样品。盲稿的两管三离子/四管二离子约束与表吻合。3.3原反应库大部分适用，但需补Ag+氧化MnII形成Ag/MnO2、FeIII与醋酸根红色簇配合物、Ca(OH)2水解沉淀及CaSO4慢析出，才能解释完整标准网络。",
+      "checks": [
+        "3.1 官方15组合依序为S1-S2黄沉淀，S1-S3淡黄，S1-S4白，S1-S5米色，S1-S6白；S2-S3白，S2-S4黑，S2-S5金属Ag与黑MnO2，S2-S6淡黄；S3-S4褐/黑，S3-S5红棕溶液，S3-S6棕溶液；S4-S5白BaSO4+米MnS，S4-S6白Ca(OH)2，S5-S6白CaSO4。均为官方预期而非本次实测。",
+        "3.2 两个三离子管分别S1和S5，其余四管各两离子，共14离子；Na/K同管及每离子只出现一次均满足。",
+        "3.3 S1与五管依次用3Ag++PO4³−→Ag3PO4，Fe³++PO4³−→FePO4，3Ba²++2PO4³−→Ba3(PO4)2，3Mn²++2PO4³−→Mn3(PO4)2，3Ca²++2PO4³−→Ca3(PO4)2，均沉淀；评分也接受羟基磷酸盐。",
+        "3.3 S2与S3/S4/S6分别Ag++Cl−→AgCl、2Ag++S²−→Ag2S、Ag++I−→AgI；S2-S5应Mn²++2Ag++2H2O→MnO2+2Ag+4H+，固态Ag与MnO2同时解释金属/黑色。",
+        "3.3 S3-S4官方接受2Fe³++3S²−→2FeS+S，或水解生成Fe(OH)3与H2S/HS−；S3-S5为3Fe³++6AcO−+H2O→[Fe3O(AcO)6]++2H+；S3-S6为2Fe³++3I−→2Fe²++I3−。每式电荷平衡。",
+        "3.3 S4-S5同时写Ba²++SO4²−→BaSO4和Mn²++S²−→MnS；S4-S6可Ca²++S²−+2H2O→Ca(OH)2+H2S；S5-S6为Ca²++SO4²−→CaSO4。注意后两者允许较慢出现，题设等待时间是鉴别信息。",
+        "原盲稿未列Ag/Mn氧化还原及Fe醋酸簇，说明只套常用沉淀表不足恢复全套网络。"
+      ],
+      "pitfalls": [
+        "Ag与MnO2同时沉淀容易被误看成单一硫化物，进而错放Mn²+或S²−。",
+        "FeIII与醋酸根的红色络合变化不是沉淀，不能把所有组合都填↓。",
+        "空气可氧化I−/S²−导致原液发黄，单凭黄色不可靠判FeIII。",
+        "CaSO4和Ca(OH)2可缓慢析出，立即读表会丢掉关键排除关系。"
+      ],
+      "teaching": [
+        "把标准15组合写成离子约束图，先锁Fe/Ag，再定位I/S，最后用慢析出分离Ca/Ba及SO4归属。",
+        "比较盲稿通用反应库与完整标准网络，集中教学氧化还原、络合、水解和沉淀四类机制如何同时作用。"
+      ]
+    }
+  },
+  "blind_sha256": "47535d5ebd81209dbbb4cb0c13819c895d25da40c65acd63350ad30c86c6f6a6"
+}
