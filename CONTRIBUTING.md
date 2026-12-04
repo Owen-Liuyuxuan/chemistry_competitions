@@ -21,3 +21,9 @@
 用 `python scripts/teaching_progress.py` 查看各竞赛的已冻结盲解、已冻结对照和按卷待办。在线补充答案登记在 `catalog/teaching/external-references.json`，逐题对照写入对应页码，原卷撤题记录其状态。
 
 用 `python scripts/prepare_teaching_batches.py` 为待盲解题生成题包。脚本复用现有题包，并写出 `output/teaching/ready.json`，可由题号查找批次。题答仍共用切片的题会列入待分切清单。
+
+## 补充复核与跨电脑接续
+
+`catalog/teaching/followup/` 保存后得评分的复核。每题引用初次复核文件名与 SHA-256，来源原件同时记录路径、哈希和页数。将新评分原件提交到 `originals/` 并补来源清单，保留原盲解和初次复核。`scripts/teaching.py` 构建时核对历史和新源指纹，网页显示补充时间、页码与订正。
+
+从新克隆的仓库运行 README 的构建命令即可复现网页。跨设备以已提交的阶段快照为准，题包可用 `teaching_packets.py` 重建。尚在 `output/` 的未冻结工作稿需要在切换设备前另行保存，完整阶段记录应先冻结并提交。
