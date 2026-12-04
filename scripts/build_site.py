@@ -5,7 +5,8 @@ from teaching import assemble, load_catalog, write_json
 R=Path(__file__).resolve().parents[1];out=R/'dist';out.mkdir(exist_ok=True)
 for name in ['index.html','style.css','app.js']:shutil.copy2(R/'web'/name,out/name)
 (out/'data').mkdir(exist_ok=True);shutil.copy2(R/'catalog/catalog.json',out/'data/catalog.json')
-write_json(out/'data/teaching.json', assemble(*load_catalog()))
+teaching=assemble(*load_catalog())
+write_json(out/'data/teaching.json', teaching)
 # Tie a deployed archive to its source without relying on the hosting platform.
 try:
  revision=subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip()
@@ -13,7 +14,9 @@ try:
 except (OSError,subprocess.CalledProcessError):
  revision=None;dirty=None
 write_json(out/'data/build.json', {'source_revision':revision,'source_dirty':dirty,
- 'repository':'https://github.com/Owen-Liuyuxuan/chemistry_competitions'})
+ 'repository':'https://github.com/Owen-Liuyuxuan/chemistry_competitions',
+ 'questions':len(teaching),'student_guides':sum('guide' in row for row in teaching.values()),
+ 'reviews':sum('review' in row for row in teaching.values())})
 # Only PDF originals referenced by catalog are copied; raw page images remain in source archive.
 rows=json.loads((R/'catalog/resources.json').read_text(encoding='utf-8'))
 for row in rows:

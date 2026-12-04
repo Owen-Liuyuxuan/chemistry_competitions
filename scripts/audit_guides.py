@@ -16,7 +16,7 @@ FILLER = (
 )
 LEADING_DECIMAL = re.compile(r"(?<![A-Za-z0-9_.])\.\d+")
 UNSPACED_UNIT = re.compile(
-    r"\d(?:mmol|μmol|nmol|mol|mL|μL|nL|kJ|MJ|kPa|MPa|Pa|mV|V|K|"
+    r"(?<![A-Za-z0-9.])\d+(?:\.\d+)?(?:mmol|μmol|nmol|mol|mL|μL|nL|kJ|MJ|kPa|MPa|Pa|mV|V|K|"
     r"nm|pm|cm|mm|mg|μg|kg|g|ns|ms|min|eV|Å)(?![A-Za-z_₀₁₂₃₄₅₆₇₈₉])"
 )
 
@@ -44,7 +44,7 @@ def main():
                                   ("unspaced_unit", UNSPACED_UNIT)):
                 for match in pattern.finditer(text):
                     # In algebra, n/(2V) and 2V(O₂) use V as a volume variable.
-                    if (kind == "unspaced_unit" and re.fullmatch(r"\dV", match.group())
+                    if (kind == "unspaced_unit" and re.fullmatch(r"\d+(?:\.\d+)?V", match.group())
                             and text[match.end():match.end()+1] in ("(", ")", "]", "}")):
                         continue
                     issues.append({"question": qid, "kind": kind, "match": match.group(),
