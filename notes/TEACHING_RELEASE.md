@@ -19,6 +19,12 @@
 
 复杂结构沿用原卷编号与图示阅读。临时字母映射需要相应配图，无法唯一判定的连接或构型留在具体小问说明。
 
+## 三道题的读法
+
+- [CChO 2021 国决第二场第 7 题](https://owen-liuyuxuan.github.io/chemistry_competitions/#question/ccho-2021-final-2-q7)涉及多个转化。读到 α-H 条件时，把该氢标在原结构上，再追踪缺少它会影响哪一步。
+- [IChO 2023 理论第 6 题](https://owen-liuyuxuan.github.io/chemistry_competitions/#question/icho-2023-theoretical-q6)有两种计数对象。先写清速率表达式统计反应位点还是生成的甲烷，再用二者的计量比换算速率常数。
+- [UKChO 2026 第 3 题](https://owen-liuyuxuan.github.io/chemistry_competitions/#question/ukcho-2026-round-1-q3)可先判断水对哪一种互变异构体的稳定作用更强，再计算平衡常数。计算后的增减方向可以反查热力学循环的符号。
+
 ## 讲义与历史记录的关系
 
 | 数据层 | 用途 | 修订方式 |
