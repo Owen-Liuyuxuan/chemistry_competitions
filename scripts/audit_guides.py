@@ -17,7 +17,7 @@ FILLER = (
 LEADING_DECIMAL = re.compile(r"(?<![A-Za-z0-9_.])\.\d+")
 UNSPACED_UNIT = re.compile(
     r"(?<![A-Za-z0-9.])\d+(?:\.\d+)?(?:mmol|μmol|nmol|mol|mL|μL|nL|kJ|MJ|kPa|MPa|Pa|mV|V|K|"
-    r"nm|pm|cm|mm|mg|μg|kg|g|ns|ms|min|eV|Å)(?![A-Za-z_₀₁₂₃₄₅₆₇₈₉])"
+    r"nm|pm|cm|mm|mg|μg|kg|g|ns|ms|min|eV|Å)(?![A-Za-z0-9_₀₁₂₃₄₅₆₇₈₉])"
 )
 
 

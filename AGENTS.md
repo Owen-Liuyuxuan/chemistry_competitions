@@ -1,11 +1,9 @@
-# 接续化学竞赛资料库
+# 维护化学竞赛资料库
 
-先读 `README.md`、`notes/DEPLOYMENT.md` 和 `CONTRIBUTING.md`。用 `python scripts/teaching_progress.py` 与 `python scripts/audit_guides.py` 检查实际进度，不从旧对话或文件数推断覆盖。
+从 [README](README.md) 进入题库。跨设备恢复和发布步骤见[部署说明](notes/DEPLOYMENT.md)，补充题目、答案和评分资料见[维护说明](CONTRIBUTING.md)。
 
-学生讲义位于 `catalog/teaching/guide/*.json`，规范见 `notes/TEACHING_STYLE_GUIDE.md`。逐题整合 `followup`、`review` 的订正后编写连贯解法。覆盖各小问，保留原件不足和未解限制。不要用模板替换关键词冒充逐题分析。
+修订学生讲义时，在 `catalog/teaching/guide/` 逐题整合初次复核与后续订正，按[讲义规范](notes/TEACHING_STYLE_GUIDE.md) 写清每个小问的判据与结论。原件、切片及其指纹关联已冻结的盲解、复核和补充记录。新评分资料通过追加复核纳入；新的盲解由未接触参考答案的解题者完成。
 
-`catalog/teaching/blind/`、`review/`、`followup/` 是已冻结历史。仅修订讲义时不重写这些记录，也不更改其引用的原件、切片和哈希。新得答案按维护说明追加复核。重做盲解须由未看过答案的代理执行，不能将阅读参考后的推导标为盲解。
+在仓库根目录运行 `python scripts/teaching_progress.py` 查看各卷覆盖。提交前运行 `python scripts/audit_guides.py --require-complete`、`python scripts/build_site.py`、`python scripts/verify.py` 和 `node --check web/app.js`。
 
-提交前运行构建、`scripts/verify.py`、讲义检查和 `node --check web/app.js`。`--require-complete` 只有所有806题均有讲义且格式检查通过时才通过；不能删题或填充占位文本使其通过。
-
-`main` 是 GitHub Pages 生产来源。本轮806题修订在 PR #1 分支 `feat/teaching-audit-and-guide-pilot` 追加。接续前先核对 PR 状态：尚未合并时跟踪原分支；已经合并时从最新 `main` 新建 `codex/` 分支开展后续工作，不把新工作追加到已关闭的 PR。部署按用户当前授权执行。切换环境前提交推送可复用材料；`output/`、`dist/`、`sites/` 均被忽略，不能作为唯一交接载体。
+从最新 `main` 创建工作分支。将可复用的材料提交并推送到 GitHub，再切换设备。`output/` 保存本地草稿和报告，`dist/` 与 `sites/` 存放构建结果和 Sites 同步副本。

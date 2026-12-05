@@ -16,7 +16,7 @@ jobs:
         with:
           node-version: '22'
       - run: pip install -r requirements.txt
-      - run: python scripts/audit_guides.py --strict --output output/guide-audit.json
+      - run: python scripts/audit_guides.py --require-complete --output output/guide-audit.json
       - run: python scripts/teaching_progress.py --output output/progress.json
       - run: python scripts/build_site.py
       - run: python scripts/verify.py

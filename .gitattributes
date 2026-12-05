@@ -10,3 +10,4 @@
 *.webp binary
 *.png binary
 *.jpg binary
+research/**/*.html -text !eol

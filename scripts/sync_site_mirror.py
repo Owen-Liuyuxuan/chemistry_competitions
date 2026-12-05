@@ -48,7 +48,7 @@ def refresh(checkout):
             path = resource["local_path"]
             resource["local_path"] = asset_url(path, resource["sha256"], public_originals)
 
-    for path in ("index.html", "app.js", "style.css", "data/teaching.json"):
+    for path in ("index.html", "app.js", "style.css", "data/teaching.json", "data/build.json"):
         shutil.copy2(source / path, target / path)
     write_json(target / "data" / "catalog.json", catalog)
 
