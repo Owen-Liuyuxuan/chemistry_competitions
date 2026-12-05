@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:19:04+00:00",
+  "generated_at": "2026-12-05T00:28:05+00:00",
   "entries": {
     "ccho-2022-final-1-q1": {
       "title": "反应产物识别与配平",
@@ -8,7 +8,7 @@
       "steps": [
         {
           "label": "1-1",
-          "body": "酸性铵氢与BH₄⁻的氢化氢先给H₂，脱质子的NMe₃配位BH₃。[(CH₃)₃NH]Cl+LiBH₄→(CH₃)₃N·BH₃+LiCl+H₂。"
+          "body": "铵盐的酸性N–H与BH₄⁻中的氢化物氢结合生成H₂，剩余NMe₃再向BH₃配位。总反应为[(CH₃)₃NH]Cl+LiBH₄→(CH₃)₃N·BH₃+LiCl+H₂。分别核对N/B/Li/Cl各一个及氢原子总数，可检验产物与配平。"
         },
         {
           "label": "1-2",
@@ -16,15 +16,15 @@
         },
         {
           "label": "1-3",
-          "body": "Mo₂(OAc)₄为Mo—Mo四重键的桨轮起始物。2Mo(CO)₆+4CH₃COOH→Mo₂(CH₃COO)₄+12CO+2H₂。两Mo由0到+2共失4e，4个酸性氢得4e成2H₂，CO和H₂均为还原性气体。"
+          "body": "Mo₂(OAc)₄是具有Mo–Mo四重键的桨轮配合物。反应为2Mo(CO)₆+4CH₃COOH→Mo₂(CH₃COO)₄+12CO+2H₂。两个Mo从0价升为+II价，共失去4个电子；4个酸性氢共得到4个电子，生成2个H₂。十二个CO配体完整离去，CO和H₂均为题目所指还原性气体。"
         },
         {
           "label": "1-4",
-          "body": "Se歧化，一份升至+4、两份降至−2，被Ag⁺以黑色Ag₂Se移出。3Se+4AgNO₃+3H₂O→2Ag₂Se↓+H₂SeO₃+4HNO₃。硝酸解释强酸性。"
+          "body": "硒从0价歧化，其中一个Se升至+IV，两个Se降至−II，分别失、得4个电子。Ag⁺将Se(−II)以黑色Ag₂Se移出，推动反应。配平得3Se+4AgNO₃+3H₂O→2Ag₂Se↓+H₂SeO₃+4HNO₃；生成硝酸也解释溶液强酸性。"
         },
         {
           "label": "1-5",
-          "body": "以题给Xe[PtF₆]形式作总计量，水解生成Xe、PtO₂、HF及O₂，2Xe[PtF₆]+6H₂O→2Xe+2PtO₂+12HF+O₂。6个O为4个PtO₂中的O加2个O₂中的O，总H12入12HF。"
+          "body": "按题给Xe[PtF₆]式量计，水解产物为Xe、PtO₂、HF和O₂。配平式为2Xe[PtF₆]+6H₂O→2Xe+2PtO₂+12HF+O₂。6个O中4个进入2个PtO₂，另2个形成O₂；12个H全部进入HF，可据此核对水系数。"
         }
       ],
       "pitfalls": [
@@ -261,7 +261,7 @@
         },
         {
           "label": "1-2",
-          "body": "显色体为Mn(IV)的[Mn(CH₂NO)₆]²⁻，每个去质子甲醛肟配体−1。2Mn²⁺+12CH₂NOH+O₂+8OH⁻→2[Mn(CH₂NO)₆]²⁻+10H₂O；两Mn共失4电子、O₂得4电子，配位组成及总电荷闭合。"
+          "body": "显色体为Mn(IV)的[Mn(CH₂NO)₆]²⁻，每个去质子甲醛肟配体带−1电荷。配平式2Mn²⁺+12CH₂NOH+O₂+8OH⁻→2[Mn(CH₂NO)₆]²⁻+10H₂O中，两个Mn各失去两个电子，O₂共得到四个电子。由配体总−6和金属+4还可反验每个配合物的−2电荷。"
         },
         {
           "label": "1-3",
@@ -440,11 +440,11 @@
         },
         {
           "label": "7-2-2",
-          "body": "抗磁支持低自旋d6，正八面体t₂g⁶e_g⁰，三个t₂g轨道各成对，e_g全空。"
+          "body": "抗磁支持低自旋d⁶，正八面体t₂g⁶e_g⁰，三个t₂g轨道各成对，e_g全空。"
         },
         {
           "label": "7-2-3",
-          "body": "C不含MeCN，为[Fe(TIMEN)(NO)]²⁺候选，五配位。若FeI–NO⁺则d7，高自旋可有3未成对，μ=√15=3.873μB近3.84；F-E {FeNO}⁷。还原伴失一MeCN，总电荷由3+至2+。"
+          "body": "C不含MeCN，为[Fe(TIMEN)(NO)]²⁺候选，五配位。若FeI–NO⁺则d⁷，高自旋可有3未成对，μ=√15=3.873μB近3.84；F-E {FeNO}⁷。还原伴失一MeCN，总电荷由3+至2+。"
         },
         {
           "label": "7-3-1",
@@ -460,7 +460,7 @@
         },
         {
           "label": "7-3-4",
-          "body": "P两FeII与O₂给R=(L1L2)FeIII–O–O–FeIII(L1L2)，过氧桥−2。加热可裂O–O并与其他FeII反应给S=(L1L2)FeIII–O–FeIII(L1L2)，μ-oxo桥−2。冷冻光照均裂过氧桥得两个T=(L1L2)FeIV=O，FeIV氧可夺酚H。R→S整体氧数需另一O的去向，题未明示副产物，候选S来源机理待核。"
+          "body": "P两FeII与O₂给R=(L1L2)Fe(III)–O–O–Fe(III)(L1L2)，过氧桥−2。加热可裂O–O并与其他FeII反应给S=(L1L2)Fe(III)–O–Fe(III)(L1L2)，μ-oxo桥−2。冷冻光照均裂过氧桥得两个T=(L1L2)Fe(IV)=O，Fe(IV)氧可夺酚H。R→S整体氧数需另一O的去向，题未明示副产物，候选S来源机理待核。"
         }
       ],
       "pitfalls": [

@@ -8,4 +8,4 @@
 
 提交前运行构建、`scripts/verify.py`、讲义检查和 `node --check web/app.js`。`--require-complete` 只有所有806题均有讲义且格式检查通过时才通过；不能删题或填充占位文本使其通过。
 
-`main` 是 GitHub Pages 生产来源。教学修订在 PR #1 分支 `feat/teaching-audit-and-guide-pilot` 追加；部署按用户当前授权执行。切换环境前提交推送可复用材料；`output/`、`dist/`、`sites/` 均被忽略，不能作为唯一交接载体。
+`main` 是 GitHub Pages 生产来源。本轮806题修订在 PR #1 分支 `feat/teaching-audit-and-guide-pilot` 追加。接续前先核对 PR 状态：尚未合并时跟踪原分支；已经合并时从最新 `main` 新建 `codex/` 分支开展后续工作，不把新工作追加到已关闭的 PR。部署按用户当前授权执行。切换环境前提交推送可复用材料；`output/`、`dist/`、`sites/` 均被忽略，不能作为唯一交接载体。

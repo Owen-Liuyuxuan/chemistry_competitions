@@ -41,6 +41,16 @@ git switch --track origin/feat/teaching-audit-and-guide-pilot
 
 已有本地分支时用 `git switch feat/teaching-audit-and-guide-pilot`，再 `git pull --ff-only`。切换前保存本地改动。806 是题目总数；已冻结复核数与学生讲义数为不同指标，以进度脚本为准。
 
+若 PR #1 已合并，继续工作时直接更新 `main` 并新开工作分支，例如：
+
+```bash
+git switch main
+git pull --ff-only
+git switch -c codex/teaching-followup
+```
+
+原 PR 分支保留本轮提交历史，不作为已关闭 PR 的新工作入口。
+
 ## 仓库中保留什么
 
 | 路径 | 接续用途 |
