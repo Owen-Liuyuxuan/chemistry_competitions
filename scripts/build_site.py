@@ -27,9 +27,14 @@ def source_version():
 def main():
     data = OUTPUT / "data"
     data.mkdir(parents=True, exist_ok=True)
-    for name in ("index.html", "style.css", "app.js"):
-        shutil.copy2(ROOT / "web" / name, OUTPUT / name)
-    shutil.copy2(ROOT / "catalog/catalog.json", data / "catalog.json")
+    # Older Windows checkouts can retain CRLF even when the Git tree is clean.
+    for source, target in (
+        (ROOT / "web/index.html", OUTPUT / "index.html"),
+        (ROOT / "web/style.css", OUTPUT / "style.css"),
+        (ROOT / "web/app.js", OUTPUT / "app.js"),
+        (ROOT / "catalog/catalog.json", data / "catalog.json"),
+    ):
+        target.write_text(source.read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
 
     teaching = assemble(*load_catalog())
     write_json(data / "teaching.json", teaching)
