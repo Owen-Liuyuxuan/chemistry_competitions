@@ -84,7 +84,7 @@
     $('#edition-status').textContent = teachingAvailable
       ? `2020—2026 · 学生讲义 ${guides}/${data.questions.length}`
       : '2020—2026 · 教学资料暂不可用';
-    if (latestReview) $('#edition-status').title = `复核更新 ${freezeTime.format(new Date(latestReview))}`;
+    if (latestReview) $('#edition-status').title = `答案资料更新于 ${freezeTime.format(new Date(latestReview))}`;
     for (const name of ['papers','questions','coverage']) $(`#${name}-count`).textContent = data[name].length.toLocaleString('zh-CN');
   }
 
@@ -132,7 +132,7 @@
   function questionCard(question) {
     const lesson = teaching[question.id];
     const title = lesson?.guide?.title || lesson?.title || question.title || `第 ${question.number} 题`;
-    const lessonStatus = lesson?.guide ? '教学讲义已整理' : lesson?.review ? '教学拆解已整理' : lesson?.blind ? '已有盲解' : '';
+    const lessonStatus = lesson?.guide ? '解题讲义' : lesson?.review ? '答案分析' : lesson?.blind ? '独立解题记录' : '';
     let answerLabel = '○ 答案待补充';
     if (question.format === 'open_project') answerLabel = '◇ 开放任务，无唯一答案';
     if (lesson?.review?.verdict === 'withdrawn') answerLabel = '原卷撤题';
@@ -172,8 +172,8 @@
     if (view === 'questions' && teachingAvailable) {
       const lessons = data.questions.map((row) => teachingState(row.id));
       const reviewed = lessons.filter((state) => state === 'reviewed').length;
-      const blind = lessons.filter((state) => state !== 'queued').length;
-      $('#teaching-progress').textContent = `全库 ${data.questions.length} 道题与任务 · ${blind} 份盲解 · ${reviewed} 份教学拆解`;
+      const guides = data.questions.filter((row) => teaching[row.id]?.guide).length;
+      $('#teaching-progress').textContent = `${data.questions.length} 道题与任务 · ${guides} 份解题讲义 · ${reviewed} 份答案分析`;
     } else {
       $('#teaching-progress').textContent = '教学数据暂时无法读取。';
     }
@@ -194,7 +194,7 @@
   function renderTeaching(question) {
     const lesson = teaching[question.id];
     if (!lesson) {
-      const title = teachingAvailable ? '这道题的盲解待整理' : '教学数据暂时无法读取';
+      const title = teachingAvailable ? '这道题暂无解题资料' : '教学数据暂时无法读取';
       return `<div class="empty"><h3>${title}</h3></div>`;
     }
     const {blind, review} = lesson;
@@ -242,7 +242,7 @@
       ${noteList('方法迁移', guide.takeaways)}
       ${guide.errata?.length ? noteList('原卷与参考勘误说明', guide.errata) : ''}
     </section>` : '';
-    const auditContent = `<p class="lesson-meta">AI 辅助解析 · 化学结构与题面条件请对照原卷</p>
+    const auditContent = `<p class="lesson-meta">解题记录与参考答案的对照</p>
       ${audit}
       <details class="lesson-panel"${guide ? '' : ' open'}><summary>独立盲解</summary>
         <p class="lesson-status">${escape(blindLabels[blind.status])}</p>
@@ -251,7 +251,7 @@
     if (guide) {
       return `<div class="teaching-reader">
         ${guidePanel}
-        <details class="lesson-panel lesson-audit"><summary>原始盲解与评分核查记录（质检归档）</summary>
+        <details class="lesson-panel lesson-audit"><summary>查看原始解题与答案对照记录</summary>
           <div class="lesson-audit-body">${auditContent}</div>
         </details>
       </div>`;
