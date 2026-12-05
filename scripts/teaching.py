@@ -10,6 +10,25 @@ TEACHING = ROOT / "catalog" / "teaching"
 BLIND_STATES = {"solved", "partial", "blocked"}
 REVIEW_STATES = {"matches", "corrected", "alternative", "source_issue",
                  "partial", "no_reference", "open_project", "withdrawn"}
+GUIDE_MODULES = {
+    "晶体结构与晶胞",
+    "滴定与定量分析",
+    "物化热动电",
+    "有机机理与立体",
+    "无机结构与表征",
+}
+FORBIDDEN_GUIDE_TERMS = (
+    "盲解",
+    "盲稿",
+    "冻稿",
+    "本批",
+    "题包",
+    "评分图",
+    "评分表",
+    "口径",
+    "未声称参考确认",
+    "候选题",
+)
 
 
 def require(condition, message):
@@ -86,6 +105,45 @@ def validate_review(qid, row, question, paper, blind):
     require(text_list(row.get("checks")), f"{qid}: invalid checks")
     if verdict in {"no_reference", "open_project"}:
         require(row["checks"], f"{qid}: independent checks required")
+
+
+def _iter_guide_strings(row):
+    for key in ("title", "module", "opening_insight"):
+        val = row.get(key)
+        if isinstance(val, str):
+            yield val
+    for step in row.get("steps") or []:
+        if isinstance(step, dict):
+            for key in ("label", "body"):
+                val = step.get(key)
+                if isinstance(val, str):
+                    yield val
+    for key in ("pitfalls", "takeaways", "errata"):
+        for val in row.get(key) or []:
+            if isinstance(val, str):
+                yield val
+
+
+def validate_guide(qid, row):
+    """Validate a student-facing teaching guide entry and block internal audit jargon."""
+    require(nonempty(row.get("title")), f"{qid}: guide missing title")
+    require(row.get("module") in GUIDE_MODULES, f"{qid}: invalid guide module {row.get('module')!r}")
+    require(nonempty(row.get("opening_insight")), f"{qid}: guide missing opening_insight")
+    steps = row.get("steps")
+    require(
+        isinstance(steps, list) and bool(steps) and all(
+            isinstance(step, dict) and nonempty(step.get("label")) and nonempty(step.get("body"))
+            for step in steps
+        ),
+        f"{qid}: invalid guide steps",
+    )
+    require(text_list(row.get("pitfalls"), 1), f"{qid}: guide missing pitfalls")
+    require(text_list(row.get("takeaways"), 1), f"{qid}: guide missing takeaways")
+    if "errata" in row and row["errata"] is not None:
+        require(text_list(row["errata"], 0), f"{qid}: invalid guide errata")
+    for text in _iter_guide_strings(row):
+        for bad in FORBIDDEN_GUIDE_TERMS:
+            require(bad not in text, f"{qid}: forbidden audit term {bad!r} in guide")
 
 
 def source_fingerprints(questions, ids, field):
@@ -207,6 +265,19 @@ def assemble(questions, papers):
                 "reference": {"label": reference["label"],
                               "url": reference["path"] + f"#page={pages[0]}"},
             }
+    guide_dir = TEACHING / "guide"
+    if guide_dir.exists():
+        for path in sorted(guide_dir.glob("*.json")):
+            batch = read_json(path)
+            generated_at = batch.get("generated_at")
+            require(nonempty(generated_at), f"{path.name}: guide missing generated_at")
+            entries = batch.get("entries") or {}
+            require(set(entries) <= result.keys(), f"{path.name}: guide references unknown question")
+            for qid, entry in entries.items():
+                require("guide" not in result[qid], f"{qid}: duplicate guide record")
+                validate_guide(qid, entry)
+                result[qid]["guide"] = entry
+                result[qid]["guide_updated_at"] = generated_at
     return result
 
 

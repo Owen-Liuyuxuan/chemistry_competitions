@@ -4,7 +4,7 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 from teaching_packets import ROOT, read_json, write_json
 
@@ -48,7 +48,17 @@ def refresh(checkout):
             path = resource["local_path"]
             resource["local_path"] = asset_url(path, resource["sha256"], public_originals)
 
-    for path in ("index.html", "app.js", "style.css", "data/teaching.json"):
+    # Follow-up citations point directly into the archive, outside the catalog URLs.
+    for entry in read_json(source / "data/teaching.json").values():
+        for stage in ("review", "followup"):
+            citation = entry.get(stage, {}).get("reference", {}).get("url", "")
+            if citation.startswith("originals/"):
+                path = urlsplit(citation).path
+                destination = target / path
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(source / path, destination)
+
+    for path in ("index.html", "app.js", "style.css", "data/teaching.json", "data/build.json"):
         shutil.copy2(source / path, target / path)
     write_json(target / "data" / "catalog.json", catalog)
 

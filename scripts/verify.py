@@ -41,6 +41,11 @@ for d in docs.values():d.close()
 teaching = assemble(questions, papers)
 if (R/'dist').exists():
  assert read_json(R/'dist/data/teaching.json') == teaching
+ build=read_json(R/'dist/data/build.json')
+ assert build['questions']==len(questions)
+ assert build['student_guides']==sum('guide' in row for row in teaching.values())
+ assert build['reviews']==sum('review' in row for row in teaching.values())
+ assert build['source_revision'] is None or (len(build['source_revision'])==40 and all(c in '0123456789abcdef' for c in build['source_revision']))
  for q in questions.values():
   for b in [q['problem'],q['solution']]:
    if b:

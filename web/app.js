@@ -80,7 +80,11 @@
     $('#stats').innerHTML = [[data.papers.length,'份卷与任务','整卷与开放项目独立建档'],[data.questions.length,'道题目','保留原页与题答关联'],[archived,'份原件','含题卷、答案和赛事资料'],[ids.length,'类竞赛',`${paired} 道题已关联答案原件`]].map(([number,label,note]) => `<div class="stat"><strong>${number.toLocaleString('zh-CN')}</strong><span>${label}</span><small>${escape(note)}</small></div>`).join('');
     const latestReview = Object.values(teaching)
       .map((record) => record.followup?.frozen_at || record.review_frozen_at).filter(Boolean).sort().at(-1);
-    if (latestReview) $('#edition-status').textContent = `2020—2026 · 复核更新 ${freezeTime.format(new Date(latestReview))}`;
+    const guides = Object.values(teaching).filter((record) => record.guide).length;
+    $('#edition-status').textContent = teachingAvailable
+      ? `2020—2026 · 学生讲义 ${guides}/${data.questions.length}`
+      : '2020—2026 · 教学资料暂不可用';
+    if (latestReview) $('#edition-status').title = `答案资料更新于 ${freezeTime.format(new Date(latestReview))}`;
     for (const name of ['papers','questions','coverage']) $(`#${name}-count`).textContent = data[name].length.toLocaleString('zh-CN');
   }
 
@@ -102,6 +106,9 @@
         if (answer === 'missing' && hasAnswer(row)) return false;
       }
       const searchText = [row.id,row.title,row.year,row.stage,row.competition,competitionName(row.competition),row.text_excerpt,row.notes,lesson?.title,
+        lesson?.guide?.title,lesson?.guide?.module,lesson?.guide?.opening_insight,
+        ...(lesson?.guide?.steps || []).flatMap((step) => [step.label,step.body]),
+        ...(lesson?.guide?.pitfalls || []),...(lesson?.guide?.takeaways || []),...(lesson?.guide?.errata || []),
         verdictLabels[lesson?.review?.verdict],lesson?.review?.comparison,...(lesson?.review?.pitfalls || []),...(lesson?.review?.teaching || []),lesson?.followup?.comparison,...(lesson?.followup?.pitfalls || []),...(lesson?.followup?.teaching || []),...(row.tags || []),...(view === 'papers' ? getQuestionTags(row) : []),statusLabel(row.status)].join(' ').toLocaleLowerCase();
       return terms.every((term) => searchText.includes(term));
     });
@@ -124,8 +131,8 @@
 
   function questionCard(question) {
     const lesson = teaching[question.id];
-    const title = lesson?.title || question.title || `第 ${question.number} 题`;
-    const lessonStatus = lesson?.review ? '教学拆解已整理' : lesson?.blind ? '已有盲解' : '';
+    const title = lesson?.guide?.title || lesson?.title || question.title || `第 ${question.number} 题`;
+    const lessonStatus = lesson?.guide ? '解题讲义' : lesson?.review ? '答案分析' : lesson?.blind ? '独立解题记录' : '';
     let answerLabel = '○ 答案待补充';
     if (question.format === 'open_project') answerLabel = '◇ 开放任务，无唯一答案';
     if (lesson?.review?.verdict === 'withdrawn') answerLabel = '原卷撤题';
@@ -165,8 +172,8 @@
     if (view === 'questions' && teachingAvailable) {
       const lessons = data.questions.map((row) => teachingState(row.id));
       const reviewed = lessons.filter((state) => state === 'reviewed').length;
-      const blind = lessons.filter((state) => state !== 'queued').length;
-      $('#teaching-progress').textContent = `全库 ${data.questions.length} 道题与任务 · ${blind} 份盲解 · ${reviewed} 份教学拆解`;
+      const guides = data.questions.filter((row) => teaching[row.id]?.guide).length;
+      $('#teaching-progress').textContent = `${data.questions.length} 道题与任务 · ${guides} 份解题讲义 · ${reviewed} 份答案分析`;
     } else {
       $('#teaching-progress').textContent = '教学数据暂时无法读取。';
     }
@@ -187,7 +194,7 @@
   function renderTeaching(question) {
     const lesson = teaching[question.id];
     if (!lesson) {
-      const title = teachingAvailable ? '这道题的盲解待整理' : '教学数据暂时无法读取';
+      const title = teachingAvailable ? '这道题暂无解题资料' : '教学数据暂时无法读取';
       return `<div class="empty"><h3>${title}</h3></div>`;
     }
     const {blind, review} = lesson;
@@ -218,13 +225,39 @@
       ${noteList('易错点', followup.pitfalls)}
       ${noteList('教学要点', followup.teaching)}
     </section>` : '';
-    return `<div class="teaching-reader">
-      <p class="lesson-meta">AI 辅助解析 · 化学结构与题面条件请对照原卷</p>
+    const guide = lesson.guide;
+    const guidePanel = guide ? `<section class="lesson-panel lesson-guide">
+      <div class="lesson-guide-head">
+        <h3>教学讲义</h3>
+        <span class="lesson-module-badge">${escape(guide.module)}</span>
+      </div>
+      <div class="lesson-insight">
+        <h4>破题思路</h4>
+        <p class="lesson-text">${lessonText(guide.opening_insight)}</p>
+      </div>
+      <div class="lesson-notes"><h4>分步解析</h4></div>
+      ${guide.steps.map(({label, body}) =>
+        `<section class="lesson-step"><h4>${escape(label)}</h4><p>${lessonText(body)}</p></section>`).join('')}
+      ${noteList('易错辨析', guide.pitfalls)}
+      ${noteList('方法迁移', guide.takeaways)}
+      ${guide.errata?.length ? noteList('原卷与参考勘误说明', guide.errata) : ''}
+    </section>` : '';
+    const auditContent = `<p class="lesson-meta">解题记录与参考答案的对照</p>
       ${audit}
-      <details class="lesson-panel" open><summary>独立盲解</summary>
+      <details class="lesson-panel"${guide ? '' : ' open'}><summary>独立盲解</summary>
         <p class="lesson-status">${escape(blindLabels[blind.status])}</p>
         ${steps}${noteList('盲解时的疑问', blind.uncertainties)}
-      </details>${analysis}${supplement}
+      </details>${analysis}${supplement}`;
+    if (guide) {
+      return `<div class="teaching-reader">
+        ${guidePanel}
+        <details class="lesson-panel lesson-audit"><summary>查看原始解题与答案对照记录</summary>
+          <div class="lesson-audit-body">${auditContent}</div>
+        </details>
+      </div>`;
+    }
+    return `<div class="teaching-reader">
+      ${auditContent}
     </div>`;
   }
 
@@ -232,7 +265,7 @@
     const question = currentQuestion;
     if (!question) return;
     $('#reader-meta').textContent = `${competitionName(question.competition)} · ${question.year} · ${question.stage} · 第 ${question.number} 题`;
-    $('#reader-title').textContent = teaching[question.id]?.title || question.title || `第 ${question.number} 题`;
+    $('#reader-title').textContent = teaching[question.id]?.guide?.title || teaching[question.id]?.title || question.title || `第 ${question.number} 题`;
     $('#reader-tags').innerHTML = (question.tags || []).map((tag) => tagHtml(tag)).join('');
     $('#reader-status').textContent = `切分状态：${statusLabel(question.review_status)}${question.notes ? ' · '+question.notes : ''}`;
     for (const button of document.querySelectorAll('[data-reader-tab]')) {

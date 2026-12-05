@@ -30,17 +30,17 @@
         <label><span>年份</span><select id="year"><option value="">2020—2026</option></select></label>
         <label id="tag-filter"><span>化学主题</span><select id="tag"><option value="">全部主题</option></select></label>
         <label id="answer-filter"><span>参考答案</span><select id="answer"><option value="">全部状态</option><option value="paired">已关联答案</option><option value="missing">未关联答案</option></select></label>
-        <label id="teaching-filter" hidden><span>教学拆解</span><select id="teaching"><option value="">全部进度</option><option value="reviewed">已整理教学拆解</option><option value="blind">盲解已交，待对照</option><option value="queued">待盲解</option></select></label>
+        <label id="teaching-filter" hidden><span>学习资料</span><select id="teaching"><option value="">全部资料</option><option value="reviewed">讲义与答案分析</option><option value="blind">独立解题记录</option><option value="queued">暂无解题资料</option></select></label>
       </form>
       <p id="teaching-progress" class="teaching-progress" hidden></p>
       <div class="list-toolbar"><span id="active-description">按年份浏览竞赛整卷</span><div><label class="sort-label" for="sort">排序</label><select id="sort" aria-label="资料排序"><option value="newest">年份：由近及远</option><option value="oldest">年份：由远及近</option><option value="competition">竞赛名称</option></select><button id="reset" class="text-button" type="button">重置筛选</button></div></div>
       <div id="results" class="results" aria-live="polite" aria-busy="true"><div class="empty"><h3>正在打开资料目录</h3><p>请稍候。</p></div></div>
       <div id="pagination" class="pagination" aria-label="结果分页"></div>
     </section>
-    <section class="provenance"><span class="eyebrow">READ THE SOURCE</span><div><h2>原卷、切片、出处，保留一条完整线索。</h2><p>逐题页面保留原页页码和整卷入口；资料记录区分主办方原件、第三方镜像与期刊整理。专题、配对和切分审核状态随条目展示，便于持续修订。</p></div></section>
+    <section class="provenance"><span class="eyebrow">READ THE SOURCE</span><div><h2>原卷、切片、出处，保留一条完整线索。</h2><p>逐题页面保留原页页码和整卷入口；资料记录区分主办方原件、第三方镜像与期刊整理。可从题目返回整卷，并查看参考答案的出处与页码。</p></div></section>
   </main>
   <footer><div><strong>CHEMISTRY ATLAS</strong><span>化学竞赛资料库 · 2020—2026</span></div><p>试题及参考答案版权归原主办方或作者所有。各资料附原始来源与获取状态。</p><a href="data/catalog.json" download>下载结构化索引 ↗</a></footer>
-  <dialog id="reader" aria-labelledby="reader-title"><div class="reader-shell"><header class="reader-header"><div><p id="reader-meta" class="eyebrow"></p><h2 id="reader-title"></h2></div><button id="close-reader" class="icon-button" type="button" aria-label="关闭题目阅读器">×</button></header><div id="reader-tags" class="tags"></div><nav class="reader-tabs" aria-label="题答切换"><button type="button" data-reader-tab="problem" class="active" aria-pressed="true">原题阅读</button><button type="button" data-reader-tab="solution" aria-pressed="false">参考答案</button><button type="button" data-reader-tab="teaching" aria-pressed="false">教学拆解</button></nav><div id="reader-body" class="reader-body"></div><footer class="reader-footer"><span id="reader-status"></span><div><button id="previous-question" type="button">← 上一题</button><button id="next-question" type="button">下一题 →</button></div></footer></div></dialog>
+  <dialog id="reader" aria-labelledby="reader-title"><div class="reader-shell"><header class="reader-header"><div><p id="reader-meta" class="eyebrow"></p><h2 id="reader-title"></h2></div><button id="close-reader" class="icon-button" type="button" aria-label="关闭题目阅读器">×</button></header><div id="reader-tags" class="tags"></div><nav class="reader-tabs" aria-label="题答切换"><button type="button" data-reader-tab="problem" class="active" aria-pressed="true">原题阅读</button><button type="button" data-reader-tab="solution" aria-pressed="false">参考答案</button><button type="button" data-reader-tab="teaching" aria-pressed="false">解题讲义</button></nav><div id="reader-body" class="reader-body"></div><footer class="reader-footer"><span id="reader-status"></span><div><button id="previous-question" type="button">← 上一题</button><button id="next-question" type="button">下一题 →</button></div></footer></div></dialog>
   <noscript><p class="noscript">检索与逐题阅读需要 JavaScript。可直接下载 <a href="data/catalog.json">结构化索引</a> 查看全部资料来源。</p></noscript>
 </body>
 </html>
